@@ -272,6 +272,246 @@
    "author_id": "calvin",
    "translator": "AI 초벌 번역(주석·시편 115·124편 설교: ChatGPT 초벌 · Claude 검수, 시편 119편 설교: Claude) · 신학 감수 전",
    "blurb": "칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다."
+  },
+  {
+   "pdf": "content/alexander/psalms-commentary/pdf/*_1권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1850년 뉴욕판(전 3권)",
+   "badge_b": "1850년 뉴욕판(전 3권)",
+   "title": "알렉산더의 시편 주해",
+   "title_b": [
+    "알렉산더의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제1권 · 시편 1–50편"
+   ],
+   "latin": "The Psalms Translated and Explained (1850)",
+   "author": "조지프 애디슨 알렉산더 지음",
+   "source": "Joseph Addison Alexander, The Psalms Translated and Explained, 3 vols., New York: Baker and Scribner, 1850. 공개 스캔본 기준.",
+   "author_id": "alexander",
+   "blurb": "조지프 애디슨 알렉산더(1809–1860)는 프린스턴 신학교에서 구약과 신약을 가르친 장로교 성경학자입니다. 『번역과 해설을 곁들인 시편』(1850)은 히브리어 본문을 자기 말로 옮기고 절마다 낱말과 문법, 앞뒤 문맥을 짧게 풀었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/alexander/psalms-commentary/pdf/*_2권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1850년 뉴욕판(전 3권)",
+   "badge_b": "1850년 뉴욕판(전 3권)",
+   "title": "알렉산더의 시편 주해",
+   "title_b": [
+    "알렉산더의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제2권 · 시편 51–100편"
+   ],
+   "latin": "The Psalms Translated and Explained (1850)",
+   "author": "조지프 애디슨 알렉산더 지음",
+   "source": "Joseph Addison Alexander, The Psalms Translated and Explained, 3 vols., New York: Baker and Scribner, 1850. 공개 스캔본 기준.",
+   "author_id": "alexander",
+   "blurb": "조지프 애디슨 알렉산더(1809–1860)는 프린스턴 신학교에서 구약과 신약을 가르친 장로교 성경학자입니다. 『번역과 해설을 곁들인 시편』(1850)은 히브리어 본문을 자기 말로 옮기고 절마다 낱말과 문법, 앞뒤 문맥을 짧게 풀었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/alexander/psalms-commentary/pdf/*_3권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1850년 뉴욕판(전 3권)",
+   "badge_b": "1850년 뉴욕판(전 3권)",
+   "title": "알렉산더의 시편 주해",
+   "title_b": [
+    "알렉산더의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제3권 · 시편 101–150편"
+   ],
+   "latin": "The Psalms Translated and Explained (1850)",
+   "author": "조지프 애디슨 알렉산더 지음",
+   "source": "Joseph Addison Alexander, The Psalms Translated and Explained, 3 vols., New York: Baker and Scribner, 1850. 공개 스캔본 기준.",
+   "author_id": "alexander",
+   "blurb": "조지프 애디슨 알렉산더(1809–1860)는 프린스턴 신학교에서 구약과 신약을 가르친 장로교 성경학자입니다. 『번역과 해설을 곁들인 시편』(1850)은 히브리어 본문을 자기 말로 옮기고 절마다 낱말과 문법, 앞뒤 문맥을 짧게 풀었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bucer/psalms-commentary/pdf/*_1권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1547년 바젤판",
+   "badge_b": "1547년 바젤판",
+   "title": "부처의 시편 주해",
+   "title_b": [
+    "부처의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제1권 · 머리말과 시편 1–41편"
+   ],
+   "latin": "Sacrorum Psalmorum libri quinque (1547)",
+   "author": "마르틴 부처 지음",
+   "source": "Martin Bucer, Sacrorum Psalmorum libri quinque (아레티우스 펠리누스라는 이름으로 처음 펴냄), 1547년 바젤판. 공개 스캔본 기준.",
+   "author_id": "bucer",
+   "blurb": "마르틴 부처(1491–1551)는 스트라스부르의 종교개혁자입니다. 1529년 아레티우스 펠리누스라는 필명으로 시편 주해를 펴냈고, 히브리어 본문을 라틴어로 옮긴 뒤 의역과 직역, 히브리인 주석가들(킴히, 이븐 에즈라)의 풀이를 견주어 절마다 해설했습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bucer/psalms-commentary/pdf/*_2권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1547년 바젤판",
+   "badge_b": "1547년 바젤판",
+   "title": "부처의 시편 주해",
+   "title_b": [
+    "부처의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제2권 · 시편 42–150편"
+   ],
+   "latin": "Sacrorum Psalmorum libri quinque (1547)",
+   "author": "마르틴 부처 지음",
+   "source": "Martin Bucer, Sacrorum Psalmorum libri quinque (아레티우스 펠리누스라는 이름으로 처음 펴냄), 1547년 바젤판. 공개 스캔본 기준.",
+   "author_id": "bucer",
+   "blurb": "마르틴 부처(1491–1551)는 스트라스부르의 종교개혁자입니다. 1529년 아레티우스 펠리누스라는 필명으로 시편 주해를 펴냈고, 히브리어 본문을 라틴어로 옮긴 뒤 의역과 직역, 히브리인 주석가들(킴히, 이븐 에즈라)의 풀이를 견주어 절마다 해설했습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/dickson/psalms-commentary/pdf/*_1권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1653–1655년 런던판(전 3권)",
+   "badge_b": "1653–1655년 런던판(전 3권)",
+   "title": "딕슨의 시편 해설",
+   "title_b": [
+    "딕슨의",
+    "시편 해설"
+   ],
+   "sub": [
+    "제1권 · 머리말과 시편 1–50편"
+   ],
+   "latin": "A Brief Explication of the Psalms (1653–1655)",
+   "author": "데이비드 딕슨 지음",
+   "source": "David Dickson, A Brief Explication of the first Fifty Psalms (London 1655), the other Fifty Psalms (1653), the last Fifty Psalmes (1654). EEBO-TCP 공개 전사본(CC0, A35941·A35945·A35943)과 대조.",
+   "author_id": "dickson",
+   "blurb": "데이비드 딕슨(약 1583–1663)은 스코틀랜드 언약도 목사이자 글래스고와 에든버러 대학의 신학 교수입니다. 『시편 간략 해설』(1653–1655)은 각 편의 줄거리와 절마다의 뜻을 짧게 풀고, 거기서 배울 교훈을 번호를 매겨 적었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/dickson/psalms-commentary/pdf/*_2권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1653–1655년 런던판(전 3권)",
+   "badge_b": "1653–1655년 런던판(전 3권)",
+   "title": "딕슨의 시편 해설",
+   "title_b": [
+    "딕슨의",
+    "시편 해설"
+   ],
+   "sub": [
+    "제2권 · 시편 51–100편"
+   ],
+   "latin": "A Brief Explication of the Psalms (1653–1655)",
+   "author": "데이비드 딕슨 지음",
+   "source": "David Dickson, A Brief Explication of the first Fifty Psalms (London 1655), the other Fifty Psalms (1653), the last Fifty Psalmes (1654). EEBO-TCP 공개 전사본(CC0, A35941·A35945·A35943)과 대조.",
+   "author_id": "dickson",
+   "blurb": "데이비드 딕슨(약 1583–1663)은 스코틀랜드 언약도 목사이자 글래스고와 에든버러 대학의 신학 교수입니다. 『시편 간략 해설』(1653–1655)은 각 편의 줄거리와 절마다의 뜻을 짧게 풀고, 거기서 배울 교훈을 번호를 매겨 적었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/dickson/psalms-commentary/pdf/*_3권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1653–1655년 런던판(전 3권)",
+   "badge_b": "1653–1655년 런던판(전 3권)",
+   "title": "딕슨의 시편 해설",
+   "title_b": [
+    "딕슨의",
+    "시편 해설"
+   ],
+   "sub": [
+    "제3권 · 시편 101–150편"
+   ],
+   "latin": "A Brief Explication of the Psalms (1653–1655)",
+   "author": "데이비드 딕슨 지음",
+   "source": "David Dickson, A Brief Explication of the first Fifty Psalms (London 1655), the other Fifty Psalms (1653), the last Fifty Psalmes (1654). EEBO-TCP 공개 전사본(CC0, A35941·A35945·A35943)과 대조.",
+   "author_id": "dickson",
+   "blurb": "데이비드 딕슨(약 1583–1663)은 스코틀랜드 언약도 목사이자 글래스고와 에든버러 대학의 신학 교수입니다. 『시편 간략 해설』(1653–1655)은 각 편의 줄거리와 절마다의 뜻을 짧게 풀고, 거기서 배울 교훈을 번호를 매겨 적었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/musculus/psalms-commentary/pdf/*_1권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1551년 바젤판",
+   "badge_b": "1551년 바젤판",
+   "title": "무스쿨루스의 시편 주해",
+   "title_b": [
+    "무스쿨루스의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제1권 · 머리말과 시편 1–21편"
+   ],
+   "latin": "In sacrosanctum Davidis Psalterium commentarii (1551)",
+   "author": "볼프강 무스쿨루스 지음",
+   "source": "Wolfgang Musculus, In sacrosanctum Davidis Psalterium commentarii, Basel: Herwagen, 1551. 바젤 대학도서관 공개 스캔본(e-rara) 기준.",
+   "author_id": "musculus",
+   "blurb": "볼프강 무스쿨루스(1497–1563)는 아우크스부르크와 베른에서 일한 개혁파 신학자입니다. 『다윗 시편 주해』(1551)는 편마다 표제와 논지, 여러 역본의 독법 비교(히브리어, 그리스어역, 라틴 통용역, 히에로니무스, 파그니누스, 펠릭스 프라텐시스 등), 풀이, '살필 점'으로 이어지는 큰 주해입니다. 권말에 맹세와 이자에 관한 두 부록이 있습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/musculus/psalms-commentary/pdf/*_2권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1551년 바젤판",
+   "badge_b": "1551년 바젤판",
+   "title": "무스쿨루스의 시편 주해",
+   "title_b": [
+    "무스쿨루스의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제2권 · 시편 22–72편"
+   ],
+   "latin": "In sacrosanctum Davidis Psalterium commentarii (1551)",
+   "author": "볼프강 무스쿨루스 지음",
+   "source": "Wolfgang Musculus, In sacrosanctum Davidis Psalterium commentarii, Basel: Herwagen, 1551. 바젤 대학도서관 공개 스캔본(e-rara) 기준.",
+   "author_id": "musculus",
+   "blurb": "볼프강 무스쿨루스(1497–1563)는 아우크스부르크와 베른에서 일한 개혁파 신학자입니다. 『다윗 시편 주해』(1551)는 편마다 표제와 논지, 여러 역본의 독법 비교(히브리어, 그리스어역, 라틴 통용역, 히에로니무스, 파그니누스, 펠릭스 프라텐시스 등), 풀이, '살필 점'으로 이어지는 큰 주해입니다. 권말에 맹세와 이자에 관한 두 부록이 있습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/musculus/psalms-commentary/pdf/*_3권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1551년 바젤판",
+   "badge_b": "1551년 바젤판",
+   "title": "무스쿨루스의 시편 주해",
+   "title_b": [
+    "무스쿨루스의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제3권 · 시편 73–100편"
+   ],
+   "latin": "In sacrosanctum Davidis Psalterium commentarii (1551)",
+   "author": "볼프강 무스쿨루스 지음",
+   "source": "Wolfgang Musculus, In sacrosanctum Davidis Psalterium commentarii, Basel: Herwagen, 1551. 바젤 대학도서관 공개 스캔본(e-rara) 기준.",
+   "author_id": "musculus",
+   "blurb": "볼프강 무스쿨루스(1497–1563)는 아우크스부르크와 베른에서 일한 개혁파 신학자입니다. 『다윗 시편 주해』(1551)는 편마다 표제와 논지, 여러 역본의 독법 비교(히브리어, 그리스어역, 라틴 통용역, 히에로니무스, 파그니누스, 펠릭스 프라텐시스 등), 풀이, '살필 점'으로 이어지는 큰 주해입니다. 권말에 맹세와 이자에 관한 두 부록이 있습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/musculus/psalms-commentary/pdf/*_4권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1551년 바젤판",
+   "badge_b": "1551년 바젤판",
+   "title": "무스쿨루스의 시편 주해",
+   "title_b": [
+    "무스쿨루스의",
+    "시편 주해"
+   ],
+   "sub": [
+    "제4권 · 시편 101–150편과 부록"
+   ],
+   "latin": "In sacrosanctum Davidis Psalterium commentarii (1551)",
+   "author": "볼프강 무스쿨루스 지음",
+   "source": "Wolfgang Musculus, In sacrosanctum Davidis Psalterium commentarii, Basel: Herwagen, 1551. 바젤 대학도서관 공개 스캔본(e-rara) 기준.",
+   "author_id": "musculus",
+   "blurb": "볼프강 무스쿨루스(1497–1563)는 아우크스부르크와 베른에서 일한 개혁파 신학자입니다. 『다윗 시편 주해』(1551)는 편마다 표제와 논지, 여러 역본의 독법 비교(히브리어, 그리스어역, 라틴 통용역, 히에로니무스, 파그니누스, 펠릭스 프라텐시스 등), 풀이, '살필 점'으로 이어지는 큰 주해입니다. 권말에 맹세와 이자에 관한 두 부록이 있습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
   }
  ],
  "authors": {
@@ -289,6 +529,26 @@
    "name": "마르틴 루터",
    "bg": "#3b2a1a",
    "line": "#6e5c48"
+  },
+  "alexander": {
+   "name": "조지프 애디슨 알렉산더",
+   "bg": "#283a52",
+   "line": "#5b6b80"
+  },
+  "bucer": {
+   "name": "마르틴 부처",
+   "bg": "#3d2a45",
+   "line": "#6d5a72"
+  },
+  "dickson": {
+   "name": "데이비드 딕슨",
+   "bg": "#2c3b24",
+   "line": "#5f6b55"
+  },
+  "musculus": {
+   "name": "볼프강 무스쿨루스",
+   "bg": "#1f4040",
+   "line": "#5a7270"
   }
  }
 }
