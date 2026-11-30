@@ -1105,7 +1105,7 @@ def 읽기쪽(w, u):
           f'<div class="co">{e(쪽범위(w, u))}</div></div>')
     책 = KRV.get(w.get("krv_book", ""), {}).get("verses", {})
     구절 = 구절목록(u["ref"], 책) if 책 else None
-    칼빈본문 = (f'<div class="ko calvin"><span class="lbl">{T("칼빈이 읽은 본문 · 프랑스어에서 옮김 (Claude 번역)", "The text Calvin read · translated into Korean from the French (by Claude)")}</span>'
+    칼빈본문 = (f'<div class="ko calvin"><span class="lbl">{T("칼빈이 읽은 본문 · 프랑스어에서 옮김 (" + w.get("box_translator", "Claude 번역") + ")", "The text Calvin read · translated into Korean from the French (" + w.get("box_translator_en", "by Claude") + ")")}</span>'
               f'{각주표시(e(둥근따옴표(u["box"])))}</div>')
     if not 구절 and not u["box"].strip():
         # 본문 상자가 없는 글(신조 등)은 빈 상자를 숨긴다

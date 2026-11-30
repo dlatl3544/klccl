@@ -250,6 +250,28 @@
    "author_id": "calvin",
    "blurb": "칼빈이 1557년 제네바에서 펴낸 라틴어 시편 주석의 첫째 권입니다. 자기 회심과 제네바 사역을 돌아보는 독자 서문과 시편 1–90편의 주석을 칼빈 전집(CO) 31권을 저본으로 라틴어 원문에서 옮겼습니다.",
    "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/calvin/psalms-commentary/pdf/*시편주석_2권*.pdf",
+   "also": "content/calvin/psalm-sermons/pdf/",
+   "series": "열린 제네바 총서 · 칼빈 주석 2",
+   "badge": "CR 60 (CO 32)",
+   "badge_b": "CR 60 · CO 32",
+   "title": "칼빈의 시편 주석",
+   "title_b": [
+    "칼빈의",
+    "시편 주석"
+   ],
+   "sub": [
+    "제2권 · 시편 91–150편",
+    "시편 115·124편 설교와 시편 119편 설교"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 32",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442, 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "author_id": "calvin",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전",
+   "blurb": "칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다."
   }
  ],
  "authors": {
