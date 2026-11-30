@@ -377,9 +377,19 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
     b = SITE.get("base_url", "").rstrip("/")
     대체 = (f'<link rel="alternate" hreflang="ko" href="{b}/{p}"><link rel="alternate" hreflang="en" href="{b}/en/{p}">'
           if b and 경로 != "404.html" else "")
+    # SNS 링크 미리보기(Open Graph·트위터 카드): 이미지와 주소는 절대 주소여야 한다
+    공유 = ""
+    if b:
+        쪽주소 = f"{b}/{'en/' if LANG == 'en' else ''}{p}" if 경로 != "404.html" else f"{b}/"
+        공유 = (f'<meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE["name"] + " " + SITE["full"])}">'
+              f'<meta property="og:title" content="{e(쪽제목)}"><meta property="og:description" content="{e(설명 or SITE["tagline"])}">'
+              f'<meta property="og:url" content="{e(쪽주소)}"><meta property="og:locale" content="{T("ko_KR", "en_US")}">'
+              f'<meta property="og:image" content="{b}/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+              f'<meta property="og:image:alt" content="{e(SITE["name"] + " " + SITE["full"])}">'
+              f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{b}/assets/og-image.png">')
     return f"""<!DOCTYPE html>
 <html lang="{T('ko', 'en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(쪽제목)}</title><meta name="description" content="{e(설명 or SITE['tagline'])}">{대체}
+<title>{e(쪽제목)}</title><meta name="description" content="{e(설명 or SITE['tagline'])}">{대체}{공유}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
