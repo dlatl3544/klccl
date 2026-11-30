@@ -230,6 +230,26 @@
    "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 1. Band, Weimar 1883, 233–238쪽(WA 1:233–238) 기준.",
    "author_id": "luther",
    "blurb": "마르틴 루터(1483–1546)가 1517년 비텐베르크에서 면벌부의 효력을 두고 학술 논쟁을 청하며 내건 라틴어 논제 95개입니다. 바이마르판 루터 전집 1권의 라틴어 원문에서 옮겼습니다."
+  },
+  {
+   "pdf": "content/calvin/psalms-commentary/pdf/*시편주석_1권*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 1",
+   "badge": "CR 59 (CO 31)",
+   "badge_b": "CR 59 · CO 31",
+   "title": "칼빈의 시편 주석",
+   "title_b": [
+    "칼빈의",
+    "시편 주석"
+   ],
+   "sub": [
+    "제1권 · 서문과 시편 1–90편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 31",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 31 (Corpus Reformatorum 59), Brunsvigae 1887, coll. 13–842. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈이 1557년 제네바에서 펴낸 라틴어 시편 주석의 첫째 권입니다. 자기 회심과 제네바 사역을 돌아보는 독자 서문과 시편 1–90편의 주석을 칼빈 전집(CO) 31권을 저본으로 라틴어 원문에서 옮겼습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
   }
  ],
  "authors": {
