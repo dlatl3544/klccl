@@ -181,8 +181,10 @@ def 원문읽기(경로: Path) -> dict:
     if not 경로.exists():
         return {}
     글 = 경로.read_text(encoding="utf-8")
+    # 쪽 표시 ⟦n⟧ 뒤에 줄바꿈 없이 본문이 바로 붙거나, 문장 중간에 쪽이 바뀌는 원문도 있다.
+    # 표시가 어디에 있든 그 자리에서 쪽을 나눈다.
     return {쪽값(m.group(1)): [p.strip() for p in m.group(2).strip().split("\n") if p.strip()]
-            for m in re.finditer(r"⟦(\d+|[IVXLC]+)⟧\n(.*?)(?=⟦(?:\d+|[IVXLC]+)⟧|\Z)", 글, re.S)}
+            for m in re.finditer(r"⟦(\d+|[IVXLC]+)⟧[ \t]*\n?(.*?)(?=⟦(?:\d+|[IVXLC]+)⟧|\Z)", 글, re.S)}
 
 
 def 저작읽기() -> list:
