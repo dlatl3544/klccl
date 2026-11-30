@@ -427,11 +427,15 @@ def 막대(items) -> str:
 
 
 def 요약(items) -> str:
-    c = 집계(items)
     if not items:
         return T("준비 중", "In preparation")
-    return T(f"{c[1]+c[2]+c[3]}/{len(items)} 번역 · 웹 {c[2]+c[3]} · 대역 {c[3]}",
-             f"{c[1]+c[2]+c[3]}/{len(items)} translated · web {c[2]+c[3]} · parallel {c[3]}")
+    # 0번은 서문이다. 본문 편수(예: 시편 150편)에 섞어 세지 않고 따로 표시한다.
+    서문 = [x for x in items if x.get("no") == 0]
+    본문 = [x for x in items if x.get("no") != 0] or items
+    c = 집계(본문)
+    덧 = (T(" · 서문 별도", " · plus preface") if 서문 and 본문 is not items else "")
+    return T(f"{c[1]+c[2]+c[3]}/{len(본문)} 번역 · 웹 {c[2]+c[3]} · 대역 {c[3]}{덧}",
+             f"{c[1]+c[2]+c[3]}/{len(본문)} translated · web {c[2]+c[3]} · parallel {c[3]}{덧}")
 
 
 def 저작주소(w) -> str:
