@@ -27,7 +27,7 @@
   const menu = $('#menuBtn');
   if (menu) menu.onclick = () => $('#shelf').classList.toggle('open');
 
-  // 서가: 갈래·시대·원어·상태 거르기
+  // 서가: 갈래·시대·원어·저자 거르기
   const works = $('#works');
   if (works) {
     const sel = {};
@@ -37,7 +37,7 @@
         const ok = Object.entries(sel).every(([k, v]) => !v || c.dataset[k] === v);
         c.hidden = !ok; if (ok) n++;
       });
-      $('#count').textContent = T(`${n}종`, `${n} work${n === 1 ? '' : 's'}`);
+      $('#count').textContent = T(`${n}권`, `${n} book${n === 1 ? '' : 's'}`);
       $('#empty').hidden = n > 0;
     }
     document.querySelectorAll('.chips').forEach(g => g.addEventListener('click', ev => {

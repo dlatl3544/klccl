@@ -18,6 +18,7 @@ import html
 import json
 import re
 import shutil
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -345,7 +346,7 @@ def 장이름(이름, c) -> str:
     return T(f"{이름} {c}장", f"{이름} {c}")
 
 
-def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = None, 서가: str = "", 설명: str = "", 하위: str = "", 하위목록: list = None) -> str:
+def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = None, 서가: str = "", 설명: str = "", 하위: str = "", 하위목록: list = None, 넓게: bool = False) -> str:
     """경로는 언어별 사이트 뿌리 기준 상대 경로(예: 'sources/co/index.html'). 링크는 모두 상대 경로로 만든다.
     {R}: 같은 언어 사이트의 뿌리(영문판은 docs/en/), {A}: 공용 자료(assets, data, PDF, 악보)가 있는 docs/ 뿌리"""
     깊이 = 경로.count("/")
@@ -362,7 +363,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
     본문 = 본문.replace("{R}", R).replace("{A}", A)
     서가 = 서가.replace("{R}", R).replace("{A}", A)
     배치 = (f'<div class="layout"><aside id="shelf">{서가}</aside><main>{빵글}{본문}{바닥(R)}</main></div>' if 서가
-          else f'<div class="layout single"><main>{빵글}<div class="page">{본문}</div>{바닥(R)}</main></div>')
+          else f'<div class="layout single"><main>{빵글}<div class="page{' wide' if 넓게 else ''}">{본문}</div>{바닥(R)}</main></div>')
     쪽제목 = f"{제목} · {SITE['name']} {SITE['full']}" if 제목 else f"{SITE['name']} {SITE['full']}"
     # 언어 전환: 한국어판 쪽과 영문판(en/) 쪽은 경로가 1:1로 맞는다
     p = 경로[:-len("index.html")] if 경로.endswith("index.html") else 경로
@@ -594,33 +595,80 @@ def 홈():
     쪽들["index.html"] = 틀("index.html", "", 본문, "home")
 
 
+def 표지그림(w, v) -> str:
+    """권 PDF의 1면(겉표지)을 작은 JPG로 만든다: content/<저자>/<저작>/cover/<PDF이름>.jpg.
+    pdftoppm 이 있으면 없거나 낡은 그림을 새로 만들고, 없으면 저장소에 있는 그림을 그대로 쓴다. 그림 이름(없으면 빈 값)을 돌려준다"""
+    f = v.get("pdf")
+    if not isinstance(f, str):
+        return ""
+    원본 = 뿌리 / "content" / w["author"] / w["id"] / "pdf" / f
+    그림 = 뿌리 / "content" / w["author"] / w["id"] / "cover" / (Path(f).stem + ".jpg")
+    if 원본.exists() and (not 그림.exists() or 그림.stat().st_mtime < 원본.stat().st_mtime) and shutil.which("pdftoppm"):
+        그림.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-singlefile", "-jpeg", "-jpegopt", "quality=82",
+                        "-scale-to-x", "360", "-scale-to-y", "-1", str(원본), str(그림.with_suffix(""))], check=False)
+    return 그림.name if 그림.exists() else ""
+
+
+def 권이름(v) -> tuple:
+    """권 제목을 (제목, 덧말)로 나눈다. '시편 주해 1 (시편 1–50편)' → ('시편 주해 1', '시편 1–50편'). '(CO n)' 덧말은 권 표시와 겹치므로 버린다"""
+    t = v.get("title", "")
+    m = re.match(r"^(.*?)\s*\((.*)\)\s*$", t)
+    if not m:
+        return t, ""
+    덧 = "" if re.fullmatch(r"CO \d+", m.group(2)) else m.group(2)
+    return m.group(1), 덧
+
+
+def 권꼬리표(w, v) -> str:
+    """카드의 권 표시: CO 권은 'CR 59 (CO 31)', 그 밖은 '1권 · 1547년 바젤판'처럼"""
+    if isinstance(v.get("co"), int):   # CO 권(저본 줄이 긴 설명으로 적힌 저작도 포함)
+        return f'{권표(v)} (CO {v["co"]})'
+    앞 = T(f'{v["no"]}권 · ', f'Vol. {v["no"]} · ') if len(w["volumes"]) > 1 else ""
+    return 앞 + w.get("source_short", "")
+
+
 def 서가쪽():
-    """신조를 뺀 모든 저작: 갈래·시대·원어 거르기 (신조는 신조 탭에만 둔다)"""
+    """신조를 뺀 모든 저작을 권(PDF)마다 표지 카드로 늘어놓는다. 갈래·시대·원어·저자로 거른다(신조는 신조 탭에만 둔다)"""
     칸 = ""
     도서들 = [w for w in WORKS if w.get("genre") != "catechisms"]
-    for w in 도서들:
+    있는저자 = {w["author"] for w in 도서들}
+    # 저자 차례: 종교개혁자(루터, 칼빈)를 앞에, 나머지는 저자 목록의 차례(시대 순)
+    저자순 = sorted([x for x in LIB["authors"] if x["id"] in 있는저자],
+                 key=lambda x: (0 if x["id"] == "luther" else 1 if x["id"] == "calvin" else 2))
+    차례 = {x["id"]: i for i, x in enumerate(저자순)}
+    권들 = sorted([(w, v) for w in 도서들 for v in w["volumes"]],
+                key=lambda t: (차례[t[0]["author"]], t[1]["co"] if isinstance(t[1].get("co"), int) else 9999, 도서들.index(t[0]), t[1]["no"]))
+    for w, v in 권들:
         a = 저자이름[w["author"]]
-        it = 저작항목(w)
-        c = 집계(it)
-        상태 = "web" if c[2] + c[3] else ("done" if c[1] else "plan")
-        제목 = T(f'「{e(w["title"])}」', f'<i>{e(w["title"])}</i>')
-        칸 += (f'<a class="card wk" href="{{R}}{저작주소(w)}" data-genre="{w.get("genre", "")}" data-era="{a["era"]}" '
-              f'data-lang="{e(w.get("lang", ""))}" data-state="{상태}">'
-              f'<div class="g">{e(a["name"])} · {e(갈래이름.get(w.get("genre"), ""))} · {e(w.get("lang", ""))}</div>'
-              f'<h3>{제목}</h3><p>{e(w["summary"])}</p>{막대(it)}<span class="mini">{요약(it)}</span></a>')
+        속성 = (f'href="{{R}}{저작주소(w)}" data-genre="{w.get("genre", "")}" data-era="{a["era"]}" '
+              f'data-lang="{e(w.get("lang", ""))}" data-author="{w["author"]}"')
+        머리 = f'<div class="g">{e(a["name"])} · {e(갈래이름.get(w.get("genre"), ""))} · {e(w.get("lang", ""))}</div>'
+        그림 = 표지그림(w, v)
+        제목, 덧 = 권이름(v)
+        if 그림:
+            표지 = f'<img src="{{R}}{저작주소(w)}cover/{e(그림)}" alt="" loading="lazy" width="360" height="510">'
+        else:   # 표지 그림이 없으면 PDF 겉표지 꼴(저자 색, 금색 이중 테두리)을 CSS로 그린다
+            표지 = (f'<div class="fake c-{w["author"]}"><span>{e(a["name"])}</span><b>{e(제목)}</b><i>KLCCL</i></div>')
+        칸 += (f'<a class="bk wk" {속성} title="{e(w["summary"])}">{머리}<div class="cv">{표지}</div>'
+              f'<div class="vb">{e(권꼬리표(w, v))}</div>'
+              f'<h3>{T(f"「{e(제목)}」", f"<i>{e(제목)}</i>")}</h3>'
+              + (f'<div class="sub">{e(덧)}</div>' if 덧 else "") + '</a>')
     def 칩(종류, 목록):
         return (f'<div class="chips" data-filter="{종류}"><button class="btn on" data-v="">{T("전체", "All")}</button>'
                 + "".join(f'<button class="btn" data-v="{e(v)}">{e(t)}</button>' for v, t in 목록) + "</div>")
+    있는갈래 = {w.get("genre") for w in 도서들}
+    있는시대 = {저자이름[w["author"]]["era"] for w in 도서들}
     원어들 = sorted({w.get("lang", "") for w in 도서들 if w.get("lang")})
-    본문 = (T('<h1>도서</h1><p class="lead">이 도서관에 오른 저작입니다(신조는 신조 탭에 따로 둡니다). 설교집과 주석, 교리서, 서신, 경건 서적을 갈래와 시대, 원어로 골라 볼 수 있습니다. 주석과 설교를 성경 책별로 찾으려면 위의 「주석·설교」를 누르십시오.</p>',
-              '<h1>Books</h1><p class="lead">The works in this library (the creeds are kept separately under Creeds). Sermons, commentaries, doctrinal works, letters, and devotional books can be filtered by genre, era, and original language. The translations are in Korean. To find commentaries and sermons by book of the Bible, choose "Commentaries &amp; Sermons" above.</p>')
-          + f'<div class="filters"><span>{T("갈래", "Genre")}</span>{칩("genre", [(g["id"], g["name"]) for g in LIB["genres"] if g["id"] != "catechisms"])}'
-          f'<span>{T("시대", "Era")}</span>{칩("era", [(x["id"], x["name"]) for x in LIB["eras"]])}'
+    본문 = (T('<h1>도서</h1><p class="lead">이 도서관에 오른 책입니다(신조는 신조 탭에 따로 둡니다). 표지를 누르면 그 책을 원문과 나란히 읽고 PDF를 내려받을 수 있습니다. 주석과 설교를 성경 책별로 찾으려면 위의 「주석·설교」를 누르십시오.</p>',
+              '<h1>Books</h1><p class="lead">The books in this library (the creeds are kept separately under Creeds). Click a cover to read the book alongside the original and download the PDF. The translations are in Korean. To find commentaries and sermons by book of the Bible, choose "Commentaries &amp; Sermons" above.</p>')
+          + f'<div class="filters"><span>{T("갈래", "Genre")}</span>{칩("genre", [(g["id"], g["name"]) for g in LIB["genres"] if g["id"] in 있는갈래])}'
+          f'<span>{T("시대", "Era")}</span>{칩("era", [(x["id"], x["name"]) for x in LIB["eras"] if x["id"] in 있는시대])}'
           f'<span>{T("원어", "Language")}</span>{칩("lang", [(x, x) for x in 원어들])}'
-          f'<span>{T("상태", "Status")}</span>{칩("state", [("web", T("웹에서 읽기", "Read on the web")), ("done", T("번역 완료", "Translated")), ("plan", T("예정", "Planned"))])}</div>'
-          f'<p class="mini" id="count"></p><div class="cards" id="works">{칸}</div>'
-          f'<p class="mini" id="empty" hidden>{T("조건에 맞는 저작이 아직 없습니다. 서가는 번역이 끝나는 대로 늘어납니다.", "No works match these filters yet. The shelves grow as translations are finished.")}</p>')
-    쪽들["books/index.html"] = 틀("books/index.html", T("도서", "Books"), 본문, "books", [("", SITE["name"]), (None, T("도서", "Books"))], 하위="books", 하위목록=도서하위)
+          f'<span>{T("저자", "Author")}</span>{칩("author", [(x["id"], x["name"]) for x in 저자순])}</div>'
+          f'<p class="mini" id="count"></p><div class="shelfgrid" id="works">{칸}</div>'
+          f'<p class="mini" id="empty" hidden>{T("조건에 맞는 책이 아직 없습니다.", "No books match these filters yet.")}</p>')
+    쪽들["books/index.html"] = 틀("books/index.html", T("도서", "Books"), 본문, "books", [("", SITE["name"]), (None, T("도서", "Books"))], 하위="books", 하위목록=도서하위, 넓게=True)
 
 
 def 저자쪽():
@@ -1293,6 +1341,9 @@ def 쓰기():
                 if 원본.exists():
                     (출력 / 저작주소(w) / "pdf").mkdir(parents=True, exist_ok=True)
                     shutil.copy2(원본, 출력 / 저작주소(w) / "pdf" / v["pdf"])
+        표지폴더 = 뿌리 / "content" / w["author"] / w["id"] / "cover"
+        if 표지폴더.exists():
+            shutil.copytree(표지폴더, 출력 / 저작주소(w) / "cover", dirs_exist_ok=True)
     # 한국어 제네바 시편가: content/psalter/genevan/{pdf,xml} → docs/psalter/{pdf,xml}
     for 하위 in ("pdf", "xml", "img", "mp3"):
         if (PSALTER_DIR / 하위).exists():
