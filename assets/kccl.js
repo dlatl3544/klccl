@@ -56,7 +56,7 @@
     const bt = $('#bibleToggle');
     if (bt) bt.onclick = () => {
       const open = bt.getAttribute('aria-expanded') !== 'true';
-      bt.setAttribute('aria-expanded', open); bt.classList.toggle('on', open);
+      bt.setAttribute('aria-expanded', open);   // 색은 '전체' 단추처럼 늘 금색으로 둔다
       document.querySelectorAll('.filters .bb').forEach(x => x.hidden = !open);
       if (!open) {
         document.querySelectorAll('.chips[data-filter="bible"] button').forEach(x => x.classList.remove('on'));
