@@ -222,19 +222,19 @@
   });
 })();
 
-// 방문자 수(GoatCounter): 바닥글에 오늘과 전체를 보인다. 불러오지 못하면 자리를 감춘 채 둔다
+// 방문자 수(GoatCounter): 바닥글에 오늘과 전체를 보인다. 자리는 늘 보이고, 불러오지 못한 숫자는 '-'로 둔다
 (function () {
   const box = document.querySelectorAll('.foot .visits');
-  if (!box.length || !window.fetch) return;
+  if (!box.length) return;
+  box.forEach(b => b.hidden = false);
+  if (!window.fetch) return;
   const base = 'https://klccl.goatcounter.com/counter/TOTAL.json';
   // 오늘은 한국 시각 기준 날짜(yyyy-mm-dd)로 묻는다
   const kst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
-  const get = u => fetch(u).then(r => r.ok ? r.json() : Promise.reject()).then(j => j.count);
-  Promise.all([get(base + '?start=' + kst), get(base)]).then(([today, total]) => {
-    box.forEach(b => {
-      b.querySelector('[data-v="today"]').textContent = today;
-      b.querySelector('[data-v="total"]').textContent = total;
-      b.hidden = false;
-    });
-  }).catch(() => {});
+  // 기록이 아직 없으면 GoatCounter가 404를 돌려주므로 0으로 본다. 두 숫자는 따로 불러 하나가 실패해도 다른 하나는 보인다
+  const get = (u, key) => fetch(u).then(r => r.status === 404 ? { count: '0' } : r.ok ? r.json() : Promise.reject(r.status))
+    .then(j => box.forEach(b => b.querySelector(`[data-v="${key}"]`).textContent = j.count))
+    .catch(err => console.warn('[KLCCL] 방문자 수를 불러오지 못했습니다:', key, err));
+  get(base + '?start=' + kst, 'today');
+  get(base, 'total');
 })();
