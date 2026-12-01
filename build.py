@@ -675,7 +675,7 @@ def 서가쪽():
             칩들 = "".join(f'<button class="btn{"" if b["code"] in 있는권 else " none"}" data-v="{b["code"]}">{e(b["name"])}</button>'
                          for b in BIBLE["books"] if b.get("testament_ko", b["testament"]) == 약)
             return f'<span class="bb" hidden>{이름}</span><div class="chips bb" data-filter="bible" hidden>{칩들}</div>'
-        return (f'<span></span><div class="chips"><button class="btn on" id="bibleToggle" aria-expanded="false">{T("성경권별 보기", "Browse by book of the Bible")}</button></div>'
+        return (f'<span></span><div class="chips"><button class="btn on" id="bibleToggle" aria-expanded="false">{T("성경권별 보기", "Books of the Bible")}</button></div>'
                 + 줄("구약", T("구약", "OT")) + 줄("신약", T("신약", "NT")))
     본문 = (T('<h1>도서</h1><p class="lead">이 도서관에 오른 책입니다(신조는 신조 탭에 따로 둡니다). 표지를 누르면 그 책을 원문과 나란히 읽고 PDF를 내려받을 수 있습니다. 주석과 설교를 성경 책별로 찾으려면 위의 「주석·설교」를 누르십시오.</p>',
               '<h1>Books</h1><p class="lead">The books in this library (the creeds are kept separately under Creeds). Click a cover to read the book alongside the original and download the PDF. The translations are in Korean. To find commentaries and sermons by book of the Bible, choose "Commentaries &amp; Sermons" above.</p>')
