@@ -34,17 +34,35 @@
     function runFilter() {
       let n = 0;
       works.querySelectorAll('.wk').forEach(c => {
-        const ok = Object.entries(sel).every(([k, v]) => !v || c.dataset[k] === v);
+        // 성경 권은 한 책이 여러 권을 다룰 수 있어 빈칸으로 나눈 목록 안에 있는지 본다
+        const ok = Object.entries(sel).every(([k, v]) => !v || (k === 'bible' ? (c.dataset.bible || '').split(' ').includes(v) : c.dataset[k] === v));
         c.hidden = !ok; if (ok) n++;
       });
       $('#count').textContent = T(`${n}권`, `${n} book${n === 1 ? '' : 's'}`);
       $('#empty').hidden = n > 0;
     }
-    document.querySelectorAll('.chips').forEach(g => g.addEventListener('click', ev => {
+    document.querySelectorAll('.chips[data-filter]').forEach(g => g.addEventListener('click', ev => {
       const b = ev.target.closest('button'); if (!b) return;
+      if (g.dataset.filter === 'bible') {
+        // 구약·신약 두 줄이 한 선택을 나눠 쓴다. 고른 권을 다시 누르면 풀린다
+        const off = b.classList.contains('on');
+        document.querySelectorAll('.chips[data-filter="bible"] button').forEach(x => x.classList.toggle('on', !off && x === b));
+        sel.bible = off ? '' : b.dataset.v; runFilter(); return;
+      }
       g.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
       sel[g.dataset.filter] = b.dataset.v; runFilter();
     }));
+    // '성경권별' 단추: 누르면 구약·신약 권 목록을 펼치고, 다시 누르면 감추며 권 선택도 푼다
+    const bt = $('#bibleToggle');
+    if (bt) bt.onclick = () => {
+      const open = bt.getAttribute('aria-expanded') !== 'true';
+      bt.setAttribute('aria-expanded', open); bt.classList.toggle('on', open);
+      document.querySelectorAll('.filters .bb').forEach(x => x.hidden = !open);
+      if (!open) {
+        document.querySelectorAll('.chips[data-filter="bible"] button').forEach(x => x.classList.remove('on'));
+        sel.bible = ''; runFilter();
+      }
+    };
     runFilter();
   }
 

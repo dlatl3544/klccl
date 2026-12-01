@@ -344,3 +344,9 @@ html.fs:has(#fsBtn) .fs-exit{display:block;position:fixed;right:calc(14px + env(
   opacity:.55;cursor:pointer;transition:opacity .2s}
 html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1}
 @media (max-width:900px){ html.fs:has(#fsBtn) .reader{padding-left:18px;padding-right:18px} }
+
+/* 도서 서가의 성경권별 칩: 주석·설교가 아직 없는 권은 흐리게 */
+.filters .bb[hidden]{display:none}
+.chips[data-filter="bible"] .btn{font-size:12px;padding:3px 8px}
+.chips[data-filter="bible"] .btn.none{opacity:.45}
+.chips[data-filter="bible"] .btn.none.on{opacity:1}

@@ -628,6 +628,14 @@ def 권꼬리표(w, v) -> str:
     return 앞 + w.get("source_short", "")
 
 
+def 성경코드(w) -> str:
+    """주석·설교만 다룬 성경 권의 코드를 빈칸으로 이어 돌려준다(예: 'psa'). 다른 갈래는 빈 값"""
+    if w.get("genre") not in ("commentaries", "sermons"):
+        return ""
+    약어 = {b["abbr"]: b["code"] for b in BIBLE["books"]}
+    return " ".join(약어[x] for x in w.get("bible", []) if x in 약어)
+
+
 def 서가쪽():
     """신조를 뺀 모든 저작을 권(PDF)마다 표지 카드로 늘어놓는다. 갈래·시대·원어·저자로 거른다(신조는 신조 탭에만 둔다)"""
     칸 = ""
@@ -642,7 +650,7 @@ def 서가쪽():
     for w, v in 권들:
         a = 저자이름[w["author"]]
         속성 = (f'href="{{R}}{저작주소(w)}" data-genre="{w.get("genre", "")}" data-era="{a["era"]}" '
-              f'data-lang="{e(w.get("lang", ""))}" data-author="{w["author"]}"')
+              f'data-lang="{e(w.get("lang", ""))}" data-author="{w["author"]}" data-bible="{e(성경코드(w))}"')
         머리 = f'<div class="g">{e(a["name"])} · {e(갈래이름.get(w.get("genre"), ""))} · {e(w.get("lang", ""))}</div>'
         그림 = 표지그림(w, v)
         제목, 덧 = 권이름(v)
@@ -660,9 +668,18 @@ def 서가쪽():
     있는갈래 = {w.get("genre") for w in 도서들}
     있는시대 = {저자이름[w["author"]]["era"] for w in 도서들}
     원어들 = sorted({w.get("lang", "") for w in 도서들 if w.get("lang")})
+    def 성경칩(도서들):
+        """'성경권별' 단추를 누르면 구약 39권, 신약 27권 칩이 펼쳐진다. 주석·설교가 있는 권은 진하게"""
+        있는권 = {c for w in 도서들 for c in 성경코드(w).split()}
+        def 줄(약, 이름):
+            칩들 = "".join(f'<button class="btn{"" if b["code"] in 있는권 else " none"}" data-v="{b["code"]}">{e(b["name"])}</button>'
+                         for b in BIBLE["books"] if b.get("testament_ko", b["testament"]) == 약)
+            return f'<span class="bb" hidden>{이름}</span><div class="chips bb" data-filter="bible" hidden>{칩들}</div>'
+        return (f'<span></span><div class="chips"><button class="btn" id="bibleToggle" aria-expanded="false">{T("성경권별", "By book of the Bible")}</button></div>'
+                + 줄("구약", T("구약", "OT")) + 줄("신약", T("신약", "NT")))
     본문 = (T('<h1>도서</h1><p class="lead">이 도서관에 오른 책입니다(신조는 신조 탭에 따로 둡니다). 표지를 누르면 그 책을 원문과 나란히 읽고 PDF를 내려받을 수 있습니다. 주석과 설교를 성경 책별로 찾으려면 위의 「주석·설교」를 누르십시오.</p>',
               '<h1>Books</h1><p class="lead">The books in this library (the creeds are kept separately under Creeds). Click a cover to read the book alongside the original and download the PDF. The translations are in Korean. To find commentaries and sermons by book of the Bible, choose "Commentaries &amp; Sermons" above.</p>')
-          + f'<div class="filters"><span>{T("갈래", "Genre")}</span>{칩("genre", [(g["id"], g["name"]) for g in LIB["genres"] if g["id"] in 있는갈래])}'
+          + f'<div class="filters">{성경칩(도서들)}<span>{T("갈래", "Genre")}</span>{칩("genre", [(g["id"], g["name"]) for g in LIB["genres"] if g["id"] in 있는갈래])}'
           f'<span>{T("시대", "Era")}</span>{칩("era", [(x["id"], x["name"]) for x in LIB["eras"] if x["id"] in 있는시대])}'
           f'<span>{T("원어", "Language")}</span>{칩("lang", [(x, x) for x in 원어들])}'
           f'<span>{T("저자", "Author")}</span>{칩("author", [(x["id"], x["name"]) for x in 저자순])}</div>'
