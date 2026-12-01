@@ -17,6 +17,7 @@ KLCCL 정적 사이트 생성 스크립트
 import html
 import json
 import re
+import hashlib
 import shutil
 import subprocess
 import sys
@@ -398,7 +399,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs')}}catch(e){{}}</script>
 <link rel="icon" href="{A}assets/icons/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
-<link rel="stylesheet" href="{A}assets/kccl.css"></head>
+<link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
 <body data-root="{R}" data-assets="{A}">
 <header class="top">
   {f'<button class="btn menu-btn" id="menuBtn" aria-label="{T("서가 열기", "Open shelf")}">{T("목차", "Contents")}</button>' if 서가 else ''}
@@ -409,10 +410,18 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 </header>
 {배치}
 <div class="pop" id="pop"></div><div class="toast" id="toast"></div>
-<script src="{A}assets/kccl.js"></script>
+<script src="{A}assets/kccl.js?v={판표("kccl.js")}"></script>
 <script data-goatcounter="https://klccl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
 """
+
+
+def 판표(이름: str) -> str:
+    """스타일·스크립트 파일 내용의 짧은 해시. 파일이 바뀌면 주소가 바뀌어 브라우저가 옛 파일을 쓰지 않는다"""
+    if 이름 not in 판표.기억:
+        판표.기억[이름] = hashlib.md5((뿌리 / "assets" / 이름).read_bytes()).hexdigest()[:8]
+    return 판표.기억[이름]
+판표.기억 = {}
 
 
 def 바닥(R: str) -> str:
