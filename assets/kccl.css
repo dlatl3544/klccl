@@ -350,3 +350,4 @@ html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1
 .chips[data-filter="bible"] .btn{font-size:12px;padding:3px 8px}
 .chips[data-filter="bible"] .btn.none{opacity:.45}
 .chips[data-filter="bible"] .btn.none.on{opacity:1}
+.foot .visits[hidden]{display:none}

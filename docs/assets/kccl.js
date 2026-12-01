@@ -221,3 +221,20 @@
     }
   });
 })();
+
+// 방문자 수(GoatCounter): 바닥글에 오늘과 전체를 보인다. 불러오지 못하면 자리를 감춘 채 둔다
+(function () {
+  const box = document.querySelectorAll('.foot .visits');
+  if (!box.length || !window.fetch) return;
+  const base = 'https://klccl.goatcounter.com/counter/TOTAL.json';
+  // 오늘은 한국 시각 기준 날짜(yyyy-mm-dd)로 묻는다
+  const kst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  const get = u => fetch(u).then(r => r.ok ? r.json() : Promise.reject()).then(j => j.count);
+  Promise.all([get(base + '?start=' + kst), get(base)]).then(([today, total]) => {
+    box.forEach(b => {
+      b.querySelector('[data-v="today"]').textContent = today;
+      b.querySelector('[data-v="total"]').textContent = total;
+      b.hidden = false;
+    });
+  }).catch(() => {});
+})();

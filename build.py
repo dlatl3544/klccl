@@ -410,15 +410,16 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 {배치}
 <div class="pop" id="pop"></div><div class="toast" id="toast"></div>
 <script src="{A}assets/kccl.js"></script>
+<script data-goatcounter="https://klccl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
 """
 
 
 def 바닥(R: str) -> str:
     return T(f'<footer class="foot">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 · AI 초벌 번역판 · 신학 감수 전 · '
-             f'<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> · 기준일 {기준일}</footer>',
+             f'<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> · 기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></footer>',
              f'<footer class="foot">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 · AI draft translation · not yet theologically reviewed · '
-             f'<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> · As of {기준일}</footer>')
+             f'<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> · As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></footer>')
 
 
 def 막대(items) -> str:
