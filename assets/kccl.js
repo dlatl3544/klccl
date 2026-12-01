@@ -27,6 +27,28 @@
   const menu = $('#menuBtn');
   if (menu) menu.onclick = () => $('#shelf').classList.toggle('open');
 
+  // 읽기 화면의 '목차 숨기기/보기' 단추: 넓은 화면은 왼쪽 서가를 접고 펴며(기억함), 좁은 화면은 목차를 위로 펼친다
+  const toc = $('#tocBtn'), shelf = $('#shelf');
+  if (toc && shelf) {
+    const root = document.documentElement;
+    const narrow = () => window.matchMedia('(max-width: 900px)').matches;
+    // 지금 보이는가: 고른 적이 있으면 그 선택, 없으면 리딩 모드에서는 접힘, 다른 모드에서는 펼침
+    const shown = () => narrow() ? shelf.classList.contains('open')
+      : root.classList.contains('side-on') || (!root.classList.contains('side-off') && root.dataset.theme !== 'reading');
+    const label = () => { const on = shown(); toc.textContent = on ? toc.dataset.on : toc.dataset.off; toc.setAttribute('aria-pressed', on) };
+    toc.onclick = () => {
+      if (narrow()) { shelf.classList.toggle('open') }
+      else {
+        const next = shown() ? 'off' : 'on';
+        root.classList.remove('side-on', 'side-off'); root.classList.add('side-' + next); store.set('side', next);
+      }
+      label();
+    };
+    label();
+    window.addEventListener('resize', label);
+    document.querySelectorAll('[data-theme-set]').forEach(b => b.addEventListener('click', label));
+  }
+
   // 서가: 갈래·시대·원어·저자 거르기
   const works = $('#works');
   if (works) {

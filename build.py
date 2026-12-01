@@ -396,7 +396,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <title>{e(쪽제목)}</title><meta name="description" content="{e(설명 or SITE['tagline'])}">{대체}{공유}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs')}}catch(e){{}}</script>
+<script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs');var sd=localStorage.getItem('side');if(sd)document.documentElement.classList.add('side-'+sd)}}catch(e){{}}</script>
 <link rel="icon" href="{A}assets/icons/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
@@ -1184,7 +1184,8 @@ def 읽기쪽(w, u):
     경로 = 단위주소(w, u["no"])
     a = 저자이름[w["author"]]
     원문있음 = bool(u["orig"])
-    h = (f'<div class="tools"><div class="seg" role="group" aria-label="{T("보기 방식", "View")}">'
+    h = (f'<div class="tools"><button class="btn toc-btn" id="tocBtn" aria-pressed="true" data-on="{T("목차 숨기기", "Hide contents")}" data-off="{T("목차 보기", "Show contents")}">{T("목차 숨기기", "Hide contents")}</button>'
+         f'<div class="seg" role="group" aria-label="{T("보기 방식", "View")}">'
          f'<button class="btn" data-mode="both">{T("대역", "Parallel")}</button><button class="btn" data-mode="ko">{T("한국어", "Korean")}</button>'
          f'<button class="btn" data-mode="fr">{T("원문", "Original")}</button></div>'
          f'<div class="seg" role="group" aria-label="{T("글자 크기", "Text size")}"><button class="btn" data-fs="-1">{T("가−", "A−")}</button><button class="btn" data-fs="1">{T("가+", "A+")}</button></div>'

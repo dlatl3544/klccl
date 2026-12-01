@@ -351,3 +351,15 @@ html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1
 .chips[data-filter="bible"] .btn.none{opacity:.45}
 .chips[data-filter="bible"] .btn.none.on{opacity:1}
 .foot .visits[hidden]{display:none}
+
+/* 읽기 화면의 목차 접기·펴기(side-off: 접음, side-on: 펼침. 고르지 않았으면 리딩 모드만 접힘) */
+.toc-btn{white-space:nowrap}
+@media (min-width: 901px){
+  :root.side-off .layout{grid-template-columns:1fr}
+  :root.side-off aside{display:none !important}
+  :root[data-theme="reading"].side-on .layout{grid-template-columns:270px 1fr}
+  :root[data-theme="reading"].side-on aside{display:block !important}
+}
+@media (max-width: 900px){
+  :root[data-theme="reading"] aside.open{display:block !important}
+}
