@@ -330,3 +330,17 @@ a.bkmini.on:hover{background:color-mix(in srgb,var(--gold) 28%,transparent)}
 .fake.c-calvin{--cb:#1f2a44}.fake.c-luther{--cb:#3b2a1a}.fake.c-schilder{--cb:#4a1e29}.fake.c-alexander{--cb:#283a52}
 .fake.c-bucer{--cb:#3d2a45}.fake.c-dickson{--cb:#2c3b24}.fake.c-musculus{--cb:#1f4040}
 @media (max-width:700px){.shelfgrid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:18px 12px}.bk h3{font-size:13.5px}}
+
+/* 전체화면 읽기(읽기 쪽에만 적용, :has(#fsBtn)): 머리줄·서가·경로·바닥글을 감추고 본문만 남긴다. 화면 가운데를 누르면 도구줄이 나타났다 사라진다 */
+.fs-btn{margin-left:auto}
+.fs-exit{display:none}
+html.fs:has(#fsBtn) header.top, html.fs:has(#fsBtn) aside, html.fs:has(#fsBtn) main>.crumb, html.fs:has(#fsBtn) .foot, html.fs:has(#fsBtn) footer{display:none !important}
+html.fs:has(#fsBtn) .layout{display:block;min-height:100vh}
+html.fs:has(#fsBtn) .tools{position:fixed;top:0;left:0;right:0;z-index:40;transform:translateY(-110%);transition:transform .2s;padding-top:calc(10px + env(safe-area-inset-top))}
+html.fs.fs-ui:has(#fsBtn) .tools{transform:none;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+html.fs:has(#fsBtn) .reader{padding-top:calc(34px + env(safe-area-inset-top));padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+html.fs:has(#fsBtn) .fs-exit{display:block;position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));z-index:41;
+  font:inherit;font-size:12px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--muted);
+  opacity:.55;cursor:pointer;transition:opacity .2s}
+html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1}
+@media (max-width:900px){ html.fs:has(#fsBtn) .reader{padding-left:18px;padding-right:18px} }

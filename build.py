@@ -395,7 +395,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <title>{e(쪽제목)}</title><meta name="description" content="{e(설명 or SITE['tagline'])}">{대체}{공유}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
+<script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs')}}catch(e){{}}</script>
 <link rel="icon" href="{A}assets/icons/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
 <link rel="stylesheet" href="{A}assets/kccl.css"></head>
@@ -1162,7 +1162,9 @@ def 읽기쪽(w, u):
          f'<button class="btn" data-mode="fr">{T("원문", "Original")}</button></div>'
          f'<div class="seg" role="group" aria-label="{T("글자 크기", "Text size")}"><button class="btn" data-fs="-1">{T("가−", "A−")}</button><button class="btn" data-fs="1">{T("가+", "A+")}</button></div>'
          f'<input class="search" id="q" type="search" placeholder="{T("이 글에서 찾기 (한국어·원문)", "Find in this text (Korean or original)")}"><span class="hits" id="hits"></span>'
-         f'<button class="btn" id="copyText">{T("본문 복사", "Copy Korean text")}</button></div>')
+         f'<button class="btn" id="copyText">{T("본문 복사", "Copy Korean text")}</button>'
+         f'<button class="btn fs-btn" id="fsBtn" aria-pressed="false" data-on="{T("전체화면", "Full screen")}" data-off="{T("전체화면 끝", "Exit full screen")}">{T("전체화면", "Full screen")}</button></div>'
+         f'<button class="fs-exit" id="fsExit" type="button" aria-label="{T("전체화면 끝", "Exit full screen")}">{T("전체화면 끝", "Exit")}</button>')
     h += (f'<article class="reader" id="reader" data-author="{e(a["name"])}" data-cite-title="{e(w["cite_title"])}" data-no="{u["no"]}" '
           f'data-unit="{e(w["unit"])}" data-label="{e(제(u["no"], w))}" data-vol="{u["vol"]}" data-cite-pre="{e(쪽앞뒤(w, u)[0])}" data-cite-post="{쪽앞뒤(w, u)[1]}" data-site="{e(SITE["name"])}">')
     h += (f'<div class="head"><div class="no">{e(제(u["no"], w))}</div><div class="sub" lang="ko">{e(u["title"])}{" (" + e(u["ref"]) + ")" if u["ref"] else ""}</div>'

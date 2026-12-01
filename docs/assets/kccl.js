@@ -150,3 +150,56 @@
     copy(parts.join('\n\n') + T(`\n\n— ${info.site} 한국어판, CC0 1.0`, `\n\n— ${info.site} Korean edition, CC0 1.0`), T('이 설교의 한국어 본문을 복사했습니다', 'Copied the Korean text'));
   };
 })();
+
+// 전체화면 읽기(이북처럼): 메뉴를 감추고 본문만. 같은 창에서 다음 편으로 넘어가도 유지한다
+(function () {
+  const btn = document.getElementById('fsBtn');
+  if (!btn) return;
+  const root = document.documentElement;
+  const exitBtn = document.getElementById('fsExit');
+  const ss = { get(k) { try { return sessionStorage.getItem(k) } catch (e) { return null } },
+               set(k, v) { try { v ? sessionStorage.setItem(k, v) : sessionStorage.removeItem(k) } catch (e) {} } };
+  let usedApi = false;   // 브라우저 전체화면(주소창까지 감춤)을 우리가 켰는지
+  function label(on) { btn.textContent = on ? btn.dataset.off : btn.dataset.on; btn.setAttribute('aria-pressed', on); btn.classList.toggle('on', on) }
+  function enter(withApi) {
+    root.classList.add('fs'); root.classList.remove('fs-ui'); ss.set('fs', '1'); label(true);
+    if (withApi) {   // 아이폰 사파리처럼 지원하지 않는 곳에서는 화면 안의 메뉴만 감춘다
+      const el = document.documentElement, req = el.requestFullscreen || el.webkitRequestFullscreen;
+      if (req && !(document.fullscreenElement || document.webkitFullscreenElement)) {
+        try { const r = req.call(el); usedApi = true; if (r && r.catch) r.catch(() => { usedApi = false }) } catch (e) {}
+      }
+    }
+  }
+  function leave() {
+    root.classList.remove('fs', 'fs-ui'); ss.set('fs', ''); label(false);
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      const ex = document.exitFullscreen || document.webkitExitFullscreen; if (ex) try { ex.call(document) } catch (e) {}
+    }
+    usedApi = false;
+  }
+  btn.addEventListener('click', () => root.classList.contains('fs') ? leave() : enter(true));
+  exitBtn.addEventListener('click', leave);
+  // Esc 등으로 브라우저 전체화면이 풀리면 읽기 모드도 함께 끝낸다
+  ['fullscreenchange', 'webkitfullscreenchange'].forEach(ev => document.addEventListener(ev, () => {
+    if (usedApi && !(document.fullscreenElement || document.webkitFullscreenElement)) leave();
+  }));
+  // 앞 쪽에서 전체화면이었으면 이어서 메뉴를 감춘 채로 연다(브라우저 전체화면은 누를 때만 다시 켤 수 있다)
+  if (ss.get('fs') === '1') enter(false);
+  // 본문을 누르면 도구줄을 보였다 감춘다. 링크, 단추, 각주, 글 고르기는 건드리지 않는다
+  const reader = document.getElementById('reader');
+  if (reader) reader.addEventListener('click', ev => {
+    if (!root.classList.contains('fs')) return;
+    if (ev.target.closest('a, button, input, select, sup, .fn, [data-note], .pop')) return;
+    const sel = window.getSelection && String(window.getSelection()); if (sel) return;
+    root.classList.toggle('fs-ui');
+  });
+  // 키보드: F 전체화면 켜고 끄기, 전체화면에서 ← → 로 이전·다음 편
+  document.addEventListener('keydown', ev => {
+    if (ev.target.closest && ev.target.closest('input, textarea, select') || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key === 'f' || ev.key === 'F') { root.classList.contains('fs') ? leave() : enter(true); ev.preventDefault() }
+    else if (root.classList.contains('fs') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight')) {
+      const a = ev.key === 'ArrowRight' ? document.querySelector('.pager a.next') : document.querySelector('.pager a:not(.next)');
+      if (a) location.href = a.href;
+    }
+  });
+})();
