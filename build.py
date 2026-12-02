@@ -943,14 +943,14 @@ def 절구성(글: str) -> dict:
 
 
 def 시편찬송쪽():
-    """시편찬송: 한국어 제네바 시편가 186장(악보 PDF, MusicXML, 가사)과 개역한글 시편"""
+    """시편찬송: 한국어 제네바 시편가 186장(악보 PDF, 가사)과 개역한글 시편"""
     시편 = next(b for b in BIBLE["books"] if b["abbr"] == "시")
     칸 = "".join(f'<a class="cell" href="{{R}}bible/{시편["code"]}/{n}.html" title="{T(f"시편 {n}편 (개역한글판)", f"Psalm {n} (Korean Revised Version)")}">{n}</a>' for n in range(1, 151))
     상태 = T("공개(AI 초벌 편역 · 신학 감수 전)", "Published (AI draft adaptation · not yet theologically reviewed)") if PSALTER else T("예정", "Planned")
     if LANG == "en":
         본문 = """<h1>Psalter</h1><p class="lead">The churches of the Reformation put the psalms into meter so that the whole congregation could sing them together. The Genevan Psalter (1562), completed in Calvin's church in Geneva, is the foremost example.</p>"""
         싣는것 = f"""<h2>Contents</h2><table class="t"><tr><th style="width:190px">Material</th><th>Description</th><th style="width:150px">Status</th></tr>
-<tr><td>Korean Genevan Psalter</td><td>All 150 psalms: the Genevan tunes (1539–1562) with Claude Goudimel's four-part harmonizations (1564), set to Korean lyrics adapted in meter from the psalms of the Korean Revised Version. A score PDF and MusicXML files (for printing and for accompaniment) can be downloaded for every tune</td><td>{상태}</td></tr>
+<tr><td>Korean Genevan Psalter</td><td>All 150 psalms: the Genevan tunes (1539–1562) with Claude Goudimel's four-part harmonizations (1564), set to Korean lyrics adapted in meter from the psalms of the Korean Revised Version. A score PDF can be downloaded for every tune</td><td>{상태}</td></tr>
 <tr><td>Original Genevan Psalter</td><td>The French metrical psalms of Marot and Beza (16th century, public domain)</td><td>Planned</td></tr>
 <tr><td>Calvin's preface</td><td>Calvin's preface to the psalter (1542, 1543)</td><td>Planned</td></tr>
 <tr><td>Psalm texts</td><td>The 150 psalms of the Korean Revised Version (read from each tune page or from the Bible menu)</td><td>Published</td></tr></table>
@@ -958,7 +958,7 @@ def 시편찬송쪽():
     else:
         본문 = f"""<h1>시편찬송</h1><p class="lead">종교개혁 교회는 시편을 운율로 옮겨 회중이 함께 불렀습니다. 칼빈의 제네바 교회에서 완성된 「제네바 시편가」(1562)가 그 대표입니다.</p>"""
         싣는것 = f"""<h2>싣는 것</h2><table class="t"><tr><th style="width:190px">자료</th><th>내용</th><th style="width:150px">상태</th></tr>
-<tr><td>한국어 제네바 시편가</td><td>제네바 곡조(1539–1562)와 클로드 구디멜의 4성부 화성(1564)에 개역한글판 시편을 운율에 맞게 편역한 가사를 붙인 186장(시편 150편). 곡마다 악보 PDF와 MusicXML(출력용·반주용)을 내려받을 수 있습니다</td><td>{상태}</td></tr>
+<tr><td>한국어 제네바 시편가</td><td>제네바 곡조(1539–1562)와 클로드 구디멜의 4성부 화성(1564)에 개역한글판 시편을 운율에 맞게 편역한 가사를 붙인 186장(시편 150편). 곡마다 악보 PDF를 내려받을 수 있습니다</td><td>{상태}</td></tr>
 <tr><td>제네바 시편가 원문</td><td>마로와 베자의 프랑스어 운율 시편(16세기, 공유 저작물)</td><td>예정</td></tr>
 <tr><td>칼빈의 서문</td><td>시편가에 붙인 칼빈의 서문(1542·1543)</td><td>예정</td></tr>
 <tr><td>시편 본문</td><td>개역한글판 시편 150편 (곡별 쪽과 성경 메뉴에서 읽기)</td><td>공개</td></tr></table>
@@ -1020,8 +1020,6 @@ def 시편찬송쪽():
         본문 = f"""<h1>{g["이름"]}</h1>
 {소개}{나눔}
 <p><a class="btn dl" href="{{A}}psalter/pdf/ps{gid}.pdf">{T("악보 PDF", "Score PDF")}</a>
-<a class="btn" href="{{A}}psalter/xml/ps{gid}.musicxml" download>{T("MusicXML(출력용)", "MusicXML (for printing)")}</a>
-<a class="btn" href="{{A}}psalter/xml/ps{gid}_accomp.musicxml" download>{T("MusicXML(반주용, 전주·반복 포함)", "MusicXML (for accompaniment, with prelude and repeats)")}</a>
 <a class="btn" href="{{R}}bible/{시편["code"]}/{n}.html">{T(f"개역한글 시편 {n}편 읽기", f"Read Psalm {n} (Korean Revised Version)")}</a></p>
 <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:28px 0 14px;padding-bottom:8px"><h2 style="margin:0;border:0;padding:0">{T("악보", "Score")}</h2>
 <span style="display:flex;gap:6px;flex-wrap:wrap">{앞}<a class="btn" href="./">{T("목록", "List")}</a>{반주}{뒤}</span></div>{악보}
@@ -1029,8 +1027,8 @@ def 시편찬송쪽():
 """
         쪽들[f"psalter/{gid}.html"] = 틀(f"psalter/{gid}.html", T(f'{g["이름"]} · 한국어 제네바 시편가', f'{g["이름"]} · Korean Genevan Psalter'), 본문, "psalter",
                                       [("", SITE["name"]), ("psalter/", T("시편찬송", "Psalter")), (None, g["이름"])],
-                                      설명=T(f'한국어 제네바 시편가 {g["이름"]}: {p["tune"]} 곡조의 악보 PDF, MusicXML, 가사',
-                                            f'Korean Genevan Psalter, {g["이름"]}: score PDF, MusicXML, and Korean lyrics for the tune {p["tune"]}'))
+                                      설명=T(f'한국어 제네바 시편가 {g["이름"]}: {p["tune"]} 곡조의 악보 PDF, 가사',
+                                            f'Korean Genevan Psalter, {g["이름"]}: score PDF and Korean lyrics for the tune {p["tune"]}'))
     # 나누기 전 주소(예: psalter/119.html)는 첫 곡으로 넘긴다
     for p in PSALTER:
         if p.get("parts"):
@@ -1264,7 +1262,7 @@ def 소개쪽들():
 <tr><td>성경</td><td>개역한글판 66권과, 책·장마다 이 도서관의 설교와 주석을 함께 봅니다.</td></tr>
 <tr><td>신조</td><td>신경과 신앙고백, 요리문답입니다.</td></tr>
 <tr><td>도서</td><td>이 도서관의 모든 저작입니다. 주석과 설교, 교리서, 서신, 경건 서적과 총서를 갈래, 시대, 원어로 골라 보고, 주석·설교는 성경 66권 차례로도 찾습니다.</td></tr>
-<tr><td>시편찬송</td><td>한국어 제네바 시편가 186장(악보 PDF·MusicXML·가사)과 개역한글판 시편 150편입니다.</td></tr>
+<tr><td>시편찬송</td><td>한국어 제네바 시편가 186장(악보 PDF·가사)과 개역한글판 시편 150편입니다.</td></tr>
 <tr><td>저자</td><td>시대 순으로 정리한 저자와 저자별 저작입니다.</td></tr>
 <tr><td>원전</td><td>번역의 저본인 원전 전집의 권별 지도입니다.</td></tr>
 <tr><td>찾기</td><td>저자, 저작, 제목, 성경 구절로 찾습니다.</td></tr></table>
@@ -1315,7 +1313,7 @@ def 소개쪽들_영():
 <tr><td>Bible</td><td>The 66 books of the Korean Revised Version, with this library's sermons and commentaries for each book and chapter.</td></tr>
 <tr><td>Creeds</td><td>The creeds, confessions, and catechisms.</td></tr>
 <tr><td>Books</td><td>All the works in the library. Commentaries, sermons, doctrinal works, letters, devotional books, and series, filtered by genre, era, and original language; commentaries and sermons can also be found by the 66 books of the Bible.</td></tr>
-<tr><td>Psalter</td><td>The 150 psalms of the Korean Genevan Psalter (score PDFs, MusicXML, lyrics) and the 150 psalms of the Korean Revised Version.</td></tr>
+<tr><td>Psalter</td><td>The 150 psalms of the Korean Genevan Psalter (score PDFs, lyrics) and the 150 psalms of the Korean Revised Version.</td></tr>
 <tr><td>Authors</td><td>Authors in chronological order, with their works.</td></tr>
 <tr><td>Search</td><td>Search by author, work, title, and Bible reference.</td></tr></table>
 <h2>Languages</h2><p>The library is a Korean library: the translations, the PDFs, and the psalter lyrics are in Korean, alongside the original Latin, French, or Dutch. These English pages translate the menus, descriptions, and guides so that readers who do not read Korean can find their way around and locate the original texts.</p>
@@ -1374,8 +1372,8 @@ def 쓰기():
         표지폴더 = 뿌리 / "content" / w["author"] / w["id"] / "cover"
         if 표지폴더.exists():
             shutil.copytree(표지폴더, 출력 / 저작주소(w) / "cover", dirs_exist_ok=True)
-    # 한국어 제네바 시편가: content/psalter/genevan/{pdf,xml} → docs/psalter/{pdf,xml}
-    for 하위 in ("pdf", "xml", "img", "mp3"):
+    # 한국어 제네바 시편가: content/psalter/genevan/{pdf,img,mp3} → docs/psalter/ (MusicXML은 공개하지 않음)
+    for 하위 in ("pdf", "img", "mp3"):
         if (PSALTER_DIR / 하위).exists():
             shutil.copytree(PSALTER_DIR / 하위, 출력 / "psalter" / 하위)
     # 책 모양 읽기용 성경 본문: data/<번역본>/<책코드>.json = {"name", "chapters": [[[절, 본문], …], …]}
