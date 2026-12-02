@@ -357,7 +357,7 @@ html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1
 @media (min-width: 901px){
   :root.side-off .layout{grid-template-columns:1fr}
   :root.side-off aside{display:none !important}
-  :root[data-theme="reading"].side-on .layout{grid-template-columns:270px 1fr}
+  :root[data-theme="reading"].side-on .layout:has(> aside){grid-template-columns:270px 1fr}
   :root[data-theme="reading"].side-on aside{display:block !important}
 }
 @media (max-width: 900px){
