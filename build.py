@@ -1184,7 +1184,7 @@ def 읽기쪽(w, u):
     경로 = 단위주소(w, u["no"])
     a = 저자이름[w["author"]]
     원문있음 = bool(u["orig"])
-    h = (f'<div class="tools"><button class="btn toc-btn" id="tocBtn" aria-pressed="true" data-on="{T("목차 숨기기", "Hide contents")}" data-off="{T("목차 보기", "Show contents")}">{T("목차 숨기기", "Hide contents")}</button>'
+    h = (f'<div class="tools"><button class="btn on toc-btn" id="tocBtn" aria-pressed="true" data-on="{T("목차 숨기기", "Hide contents")}" data-off="{T("목차 보기", "Show contents")}">{T("목차 숨기기", "Hide contents")}</button>'
          f'<div class="seg" role="group" aria-label="{T("보기 방식", "View")}">'
          f'<button class="btn" data-mode="both">{T("대역", "Parallel")}</button><button class="btn" data-mode="ko">{T("한국어", "Korean")}</button>'
          f'<button class="btn" data-mode="fr">{T("원문", "Original")}</button></div>'
