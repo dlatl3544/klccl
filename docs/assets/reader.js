@@ -70,11 +70,35 @@
 
   function pageW() { return $('#viewport').clientWidth; }
 
+  // 책 크기: 한 쪽만 펼쳐 보이고, 화면의 가로·세로에 맞춰 쪽 크기를 정한다.
+  // 넓은 화면에서는 세로를 꽉 채우고 가로는 책 비율(세로의 RATIO배)로, 좁은 화면에서는 가로를 꽉 채운다
+  const RATIO = 0.78;
+  function size() {
+    const wrap = document.querySelector('.bookwrap'), pages = document.querySelector('.pages');
+    const full = document.documentElement.classList.contains('bfs');
+    const narrow = innerWidth <= 820;
+    const cs = getComputedStyle(wrap);
+    const padX = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+    const padY = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+    const mX = narrow && !full ? 16 : 0;                       // 좁은 화면 기본 보기의 좌우 바깥 여백
+    const availW = (full ? innerWidth : wrap.parentElement.clientWidth) - mX;
+    // 기본 보기: 책 위쪽 끝부터 화면 아래까지(아래 여백 조금), 전체화면: 화면 높이 전부
+    const top = wrap.getBoundingClientRect().top + scrollY;
+    // 도구줄이 화면을 많이 차지하면(휴대폰 등) 책이 너무 작아지므로, 그때는 화면 높이에 맞추고 아래로 내려 읽게 한다
+    let availH = full ? innerHeight : innerHeight - top - (narrow ? 8 : 24);
+    if (!full && availH < innerHeight * 0.7) availH = innerHeight - 16;
+    const h = availH - padY;
+    const w = narrow ? availW - padX : Math.min(availW - padX, Math.round(h * RATIO));
+    pages.style.height = h + 'px';
+    pages.style.width = w + 'px';
+    wrap.style.width = (w + padX) + 'px';
+  }
+
   function layout(toEnd, dir) {
+    size();
     const flow = $('#flow'), vp = $('#viewport');
-    const two = innerWidth > 820;
-    const gap = two ? 64 : 0;
-    const colW = two ? (vp.clientWidth - gap) / 2 : vp.clientWidth;
+    const gap = 0;
+    const colW = vp.clientWidth;
     flow.style.transition = 'none';          // 새 장을 깔 때는 움직임 없이
     flow.style.columnWidth = colW + 'px';
     flow.style.columnGap = gap + 'px';
@@ -82,8 +106,10 @@
     flow.style.fontSize = fs + 'px';
     flow.style.transform = 'none';
     const total = Math.max(1, Math.round((flow.scrollWidth + gap) / (colW + gap)));
-    spreads = Math.max(1, Math.ceil(total / (two ? 2 : 1)));
-    spread = toEnd ? spreads - 1 : 0;
+    // 크기가 바뀌어도 읽던 자리(비율)를 지킨다
+    const keep = !toEnd && !dir && spreads > 1 ? spread / spreads : null;
+    spreads = total;
+    spread = toEnd ? spreads - 1 : keep !== null ? Math.min(spreads - 1, Math.round(keep * spreads)) : 0;
     const x = -spread * (vp.clientWidth + gap);
     if (dir) {
       // 장이 바뀔 때: 앞으로 가면 오른쪽에서 들어와 왼쪽으로, 뒤로 가면 왼쪽에서 들어온다
@@ -104,8 +130,8 @@
   }
 
   function move() {
-    const vp = $('#viewport'), two = innerWidth > 820, gap = two ? 64 : 0;
-    $('#flow').style.transform = `translateX(${-spread * (vp.clientWidth + gap)}px)`;
+    const vp = $('#viewport');
+    $('#flow').style.transform = `translateX(${-spread * vp.clientWidth}px)`;
     $('#pageno').textContent = `${spread + 1} / ${spreads}`;
   }
 

@@ -247,10 +247,11 @@
 .bookwrap[data-cover="green"]{--c1:#2f5340;--c2:#1f3a2c;--edge:#14261d}
 .bookwrap[data-cover="wine"]{--c1:#6a2232;--c2:#481522;--edge:#300d16}
 .bookwrap[data-cover="black"]{--c1:#2b2b2b;--c2:#161616;--edge:#0a0a0a}
-.pages{position:relative;background:#fbf6ea;border-radius:6px;padding:40px 48px 46px;height:min(78vh,860px);
+.pages{position:relative;background:#fbf6ea;border-radius:6px;padding:40px 44px 46px;height:min(78vh,860px);
   box-shadow:0 0 0 1px rgba(0,0,0,.12),0 2px 0 #efe6d2,0 4px 0 #e6dbc4,0 6px 0 #ddd0b6}
-.pages::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:70px;transform:translateX(-50%);pointer-events:none;
-  background:linear-gradient(90deg,transparent,rgba(120,95,60,.10) 40%,rgba(90,70,40,.22) 50%,rgba(120,95,60,.10) 60%,transparent)}
+/* 한 쪽 보기: 책 왼쪽(묶인 쪽)에만 살짝 그늘 */
+.pages::after{content:"";position:absolute;top:0;bottom:0;left:0;width:26px;pointer-events:none;border-radius:6px 0 0 6px;
+  background:linear-gradient(90deg,rgba(90,70,40,.16),transparent)}
 .runhead{position:absolute;top:14px;left:0;right:0;text-align:center;font-size:12px;color:#8a7a62;letter-spacing:.06em}
 .pageno{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:12px;color:#8a7a62}
 #viewport{overflow:hidden;height:100%}
@@ -279,8 +280,8 @@
 @media (max-width:820px){
   .bookwrap{padding:14px 8px 14px 40px;border-radius:10px;margin:8px}
   .tabs.nt{display:none}.tabs.ot{left:4px;width:32px;overflow-y:auto}
+  .tabs.ot button{flex:none;min-height:20px}
   .pages{padding:30px 18px 36px;height:76vh}
-  .pages::after{display:none}
   #flow p.bv{text-align:left}
   .turn{display:none}
 }
@@ -373,11 +374,9 @@ html.bfs header.top, html.bfs aside, html.bfs main>.crumb, html.bfs .foot, html.
 html.bfs .layout{display:block;min-height:0}
 html.bfs .reader-bar{position:fixed;top:0;left:0;right:0;z-index:40;transform:translateY(-110%);transition:transform .2s;padding-top:calc(12px + env(safe-area-inset-top))}
 html.bfs.bfs-ui .reader-bar{transform:none;box-shadow:0 2px 10px rgba(0,0,0,.15)}
-html.bfs .bookwrap{margin:0;max-width:none;border-radius:0;height:100vh;height:100dvh}
-html.bfs .pages{height:100%}
-html.bfs .fs-exit{display:block;position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));z-index:41;
+html.bfs .bookwrap{margin:0 auto;max-width:none;border-radius:0}
+html.bfs .fs-exit{display:block;position:absolute;right:12px;bottom:8px;z-index:4;
   font:inherit;font-size:12px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--muted);
   opacity:.55;cursor:pointer;transition:opacity .2s}
 html.bfs .fs-exit:hover, html.bfs.bfs-ui .fs-exit{opacity:1}
-/* 넓은 화면에서는 오른쪽 책 탭(신약)을 가리지 않도록 쪽 안쪽 아래 구석에 둔다 */
-@media (min-width:821px){ html.bfs .fs-exit{right:76px;bottom:18px} }
+/* 「전체화면 끝」 단추는 쪽 안 오른쪽 아래 구석에 둔다(책 탭을 가리지 않게) */

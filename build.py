@@ -864,10 +864,10 @@ def 성경책쪽():
           f'<select id="coverSel" aria-label="{T("표지 색", "Cover color")}"></select><button class="btn" id="markBtn">{T("책갈피로 가기", "Go to bookmark")}</button>'
           f'<span class="mini">{T("절을 누르면 책갈피, 키보드 ←→나 화면 밀기로 쪽을 넘깁니다.", "Click a verse to bookmark it; turn pages with the ← → keys or by swiping.")}</span>'
           f'<button class="btn fs-btn" id="bkFsBtn" aria-pressed="false" data-on="{T("전체화면", "Full screen")}" data-off="{T("전체화면 끝", "Exit full screen")}">{T("전체화면", "Full screen")}</button></div>'
-          f'<button class="fs-exit" id="bkFsExit" type="button" aria-label="{T("전체화면 끝", "Exit full screen")}">{T("전체화면 끝", "Exit")}</button>'
           f'<div class="bookwrap"><div class="tabs ot" id="tabsOT"></div><div class="tabs nt" id="tabsNT"></div>'
           f'<button class="turn prev" id="prevBtn" aria-label="{T("앞 쪽", "Previous page")}">‹</button><button class="turn next" id="nextBtn" aria-label="{T("다음 쪽", "Next page")}">›</button>'
-          f'<div class="pages"><div class="runhead" id="runhead"></div><div id="viewport"><div id="flow"></div></div><div class="pageno" id="pageno"></div></div></div>'
+          f'<div class="pages"><div class="runhead" id="runhead"></div><div id="viewport"><div id="flow"></div></div><div class="pageno" id="pageno"></div>'
+          f'<button class="fs-exit" id="bkFsExit" type="button" aria-label="{T("전체화면 끝", "Exit full screen")}">{T("전체화면 끝", "Exit")}</button></div></div>'
           f'<script>window.KLCCL_BOOKLIST={json.dumps(목록, ensure_ascii=False)};window.KLCCL_VERSIONS={json.dumps(VERSIONS, ensure_ascii=False)};'
           + ("window.KLCCL_DEFAULT_PAR='kjv';" if LANG == "en" else "") +
           f'</script><script src="{{A}}assets/reader.js" defer></script>')
