@@ -88,7 +88,8 @@
     let availH = full ? innerHeight : innerHeight - top - (narrow ? 8 : 24);
     if (!full && availH < innerHeight * 0.7) availH = innerHeight - 16;
     const h = availH - padY;
-    const w = narrow ? availW - padX : Math.min(availW - padX, Math.round(h * RATIO));
+    // 전체화면과 좁은 화면에서는 가로도 꽉 채우고, 넓은 화면의 기본 보기에서만 책 비율로 좁힌다
+    const w = narrow || full ? availW - padX : Math.min(availW - padX, Math.round(h * RATIO));
     pages.style.height = h + 'px';
     pages.style.width = w + 'px';
     wrap.style.width = (w + padX) + 'px';

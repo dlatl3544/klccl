@@ -870,7 +870,7 @@ def 성경책쪽():
           f'<button class="fs-exit" id="bkFsExit" type="button" aria-label="{T("전체화면 끝", "Exit full screen")}">{T("전체화면 끝", "Exit")}</button></div></div>'
           f'<script>window.KLCCL_BOOKLIST={json.dumps(목록, ensure_ascii=False)};window.KLCCL_VERSIONS={json.dumps(VERSIONS, ensure_ascii=False)};'
           + ("window.KLCCL_DEFAULT_PAR='kjv';" if LANG == "en" else "") +
-          f'</script><script src="{{A}}assets/reader.js" defer></script>')
+          f'</script><script src="{{A}}assets/reader.js?v={판표("reader.js")}" defer></script>')
     for 경로 in ("bible/index.html", "bible/read/index.html"):   # 예전 주소(bible/read/)도 그대로 열리게
         h = 틀(경로, T("성경", "Bible"), 본문, "bible")
         # 책 화면은 넓게 쓰도록 본문 여백 틀을 걷어 낸다
