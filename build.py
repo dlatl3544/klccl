@@ -487,6 +487,9 @@ def 쪽앞뒤(w, u) -> tuple:
     """인용 표기 앞뒤: CO 저작은 ('CO 34:', ''), 그 밖은 ('원서 ', '쪽')"""
     if w.get("source", "co") == "co":
         return f'CO {u["vol"]}:', ""
+    따로 = w.get("unit_page_labels", {}).get(str(u["no"]))
+    if 따로:   # 예: 서론만 인쇄 쪽으로 맞댄 단위
+        return T(따로[0], 따로[2]), T(따로[1], "")
     if "page_suffix" in w:   # 신조처럼 쪽이 아니라 조항 단위로 맞대는 저작: '제3항' / '§3'
         return T(w.get("page_prefix", ""), w.get("page_prefix_en", "§")), T(w["page_suffix"], "")
     return w.get("page_prefix", T("원서 ", "p. ")), T("쪽", "")
@@ -498,6 +501,9 @@ def 쪽범위(w, u) -> str:
         return f'CO {u["co"]}'
     if "range_prefix" in w:   # 예: 'Schaff 2:57–58'
         return f'{w["range_prefix"]}{u["co"]}'
+    if "page_suffix" in w or w.get("unit_page_labels", {}).get(str(u["no"])):
+        앞, 뒤 = 쪽앞뒤(w, u)
+        return f'{앞}{u["co"]}{뒤}'
     return T(f'{w.get("page_prefix", "원서 ")}{u["co"]}쪽', f'pp. {u["co"]}')
 
 
@@ -1216,7 +1222,7 @@ def 읽기쪽(w, u):
             f'<p class="{"note " if x["note"] else ""}{"cont" if x["cont"] else ""}">{각주표시(e(둥근따옴표(x["t"])))}</p>'
             for x in u["pages"][p])
         if 원문있음:
-            fr = "".join(f'<p lang="fr">{e(t)}</p>' for t in u["orig"].get(p, []))
+            fr = "".join((f'<p lang="he" dir="rtl" style="text-align:right">{e(t)}</p>' if w.get("orig_lang") == "he" else f'<p lang="fr">{e(t)}</p>') for t in u["orig"].get(p, []))
             오른쪽 = f'<div class="fr">{"<div class=lang>" + e(w["orig_label"]) + "</div>" if idx == 0 else ""}{fr}</div>'
         else:
             오른쪽 = f'<div class="fr-missing">{T("원문 대역은 준비 중입니다.", "The parallel original text is in preparation.")}</div>' if idx == 0 else "<div class=fr></div>"
