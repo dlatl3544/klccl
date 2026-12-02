@@ -38,33 +38,14 @@
       c.onclick = () => setDrawer(false); shelfEl.prepend(c);
     }
     shelfEl.classList.toggle('open', open); shade.classList.toggle('on', open);
-    const t = $('#tocBtn'); if (t) t.dispatchEvent(new Event('drawer'));
   }
   window.klcclDrawer = setDrawer;
   if (menu) menu.onclick = () => setDrawer(!shelfEl.classList.contains('open'));
 
-  // 읽기 화면의 '목차 숨기기/보기' 단추: 넓은 화면은 왼쪽 서가를 접고 펴며(기억함), 좁은 화면은 목차를 위로 펼친다
-  const toc = $('#tocBtn'), shelf = $('#shelf');
-  if (toc && shelf) {
-    const root = document.documentElement;
-    const narrow = () => window.matchMedia('(max-width: 900px)').matches;
-    // 지금 보이는가: 고른 적이 있으면 그 선택, 없으면 리딩 모드에서는 접힘, 다른 모드에서는 펼침
-    const shown = () => narrow() ? shelf.classList.contains('open')
-      : root.classList.contains('side-on') || (!root.classList.contains('side-off') && root.dataset.theme !== 'reading');
-    const label = () => { const on = shown(); toc.textContent = on ? toc.dataset.on : toc.dataset.off; toc.setAttribute('aria-pressed', on) };
-    toc.onclick = () => {
-      if (narrow()) { window.klcclDrawer(!shelf.classList.contains('open')) }
-      else {
-        const next = shown() ? 'off' : 'on';
-        root.classList.remove('side-on', 'side-off'); root.classList.add('side-' + next); store.set('side', next);
-      }
-      label();
-    };
-    label();
-    window.addEventListener('resize', label);
-    toc.addEventListener('drawer', label);
-    document.querySelectorAll('[data-theme-set]').forEach(b => b.addEventListener('click', label));
-  }
+  // 읽기 화면의 '목차 보기' 단추: 화면 폭과 관계없이 목차를 왼쪽 팝업(서랍)으로 연다. 본문은 움직이지 않는다
+  const toc = $('#tocBtn');
+  if (toc && shelfEl) toc.onclick = () => setDrawer(!shelfEl.classList.contains('open'));
+
 
   // 서가: 갈래·시대·원어·저자 거르기
   const works = $('#works');

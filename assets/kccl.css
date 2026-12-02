@@ -352,24 +352,16 @@ html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1
 .chips[data-filter="bible"] .btn.none.on{opacity:1}
 .foot .visits[hidden]{display:none}
 
-/* 읽기 화면의 목차 접기·펴기(side-off: 접음, side-on: 펼침. 고르지 않았으면 리딩 모드만 접힘) */
+/* 읽기 화면의 '목차 보기' 단추: 목차가 늘 보이는 넓은 라이트·다크 화면에서는 감춘다 */
 .toc-btn{white-space:nowrap}
-@media (min-width: 901px){
-  :root.side-off .layout{grid-template-columns:1fr}
-  :root.side-off aside{display:none !important}
-  :root[data-theme="reading"].side-on .layout:has(> aside){grid-template-columns:270px 1fr}
-  :root[data-theme="reading"].side-on aside{display:block !important}
-}
-@media (max-width: 900px){
-  :root[data-theme="reading"] aside.open{display:block !important}
-}
+@media (min-width: 901px){ :root:not([data-theme="reading"]) .toc-btn{display:none} }
 
-/* 좁은 화면의 목차: 왼쪽에서 밀려 나오는 서랍(머리줄·도구줄 위에 덮임), 바깥을 누르거나 '닫기'로 닫음 */
+/* 목차 팝업(서랍): 왼쪽에서 밀려 나와 머리줄·도구줄 위에 덮인다. 본문은 그대로 두고 어둡게. 바깥이나 닫기로 닫음 */
 .toc-shade, .toc-close{display:none}
-@media (max-width: 900px){
+
   aside.open, :root[data-theme="reading"] aside.open{display:block !important;position:fixed;top:0;left:0;bottom:0;right:auto;
     width:min(330px,86vw);height:100vh;max-height:none;overflow:auto;z-index:60;border-right:1px solid var(--line);
     border-bottom:0;box-shadow:4px 0 24px rgba(0,0,0,.25);padding-top:calc(14px + env(safe-area-inset-top))}
   aside.open .toc-close{display:block;margin:0 0 12px auto}
   .toc-shade.on{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:59}
-}
+
