@@ -42,6 +42,10 @@
   "luther": {
    "name": "Martin Luther",
    "desc": "Reformer of Wittenberg. His Ninety-five Theses of 1517 began the indulgence controversy, and he left treatises, sermons, biblical lectures, and letters in Latin and German. His collected works are the Weimar edition (WA, 1883–2009)."
+  },
+  "delitzsch": {
+   "name": "Franz Delitzsch",
+   "desc": "Lutheran Old Testament scholar and Hebraist at the University of Leipzig. With Keil he published a commentary series on the Old Testament, and he translated the New Testament into Hebrew."
   }
  },
  "eras": {
@@ -191,7 +195,8 @@
   "신조 탭에 스위스와 스코틀랜드 신앙고백 4종 공개: 제1 스위스 신앙고백 28조(라틴어·독일어), 스코틀랜드 신앙고백 머리말과 25조(스코트어), 제2 스위스 신앙고백 서문과 30장(라틴어, 31편), 스위스 일치 신조 머리말과 법규 26조(라틴어, Müller 판)를 원문과 조항 단위 대역으로": "Four Swiss and Scottish confessions on the Creeds tab: the First Helvetic Confession in 28 articles (Latin and German), the Scots Confession with its preface and 25 articles (Scots), the Second Helvetic Confession with its preface and 30 chapters (Latin, 31 parts), and the Helvetic Consensus Formula with its preface and 26 canons (Latin, Müller's edition), article by article alongside the original",
   "루터 저작 시작: 「종교개혁 고전 · 루터 저작」 총서를 열고, 첫 책으로 「면벌부의 효력을 밝히기 위한 논제」(95개조, 1517년)를 바이마르판(WA 1:233–238) 라틴어 원문과 쪽 단위 대역으로 공개, PDF": "Luther begins: the new series Reformation Classics · Works of Luther opens with the Disputation on the Power of Indulgences (the Ninety-five Theses, 1517), published page by page alongside the Latin text of the Weimar edition (WA 1:233–238), with a PDF",
   "칼빈의 시편 주석 1권(CO 31) 공개: 독자 서문과 시편 1–90편 주석을 라틴어 원문과 쪽 단위 대역으로, PDF": "Calvin's Commentary on the Psalms, vol. 1 (CO 31): the preface to the reader and the commentary on Psalms 1–90, published page by page alongside the Latin original, with PDF",
-  "칼빈의 시편 주석 2권(CO 32) 공개: 시편 91–150편 주석과, 시편 115·124편 설교, 시편 119편 설교 22편을 원문과 쪽 단위 대역으로, PDF. 1권은 문체를 통일한 새 판": "Calvin's Commentary on the Psalms, vol. 2 (CO 32): the commentary on Psalms 91–150, with the sermons on Psalms 115 and 124 and the 22 sermons on Psalm 119, published page by page alongside the original, with PDF. Vol. 1 reissued with a unified style"
+  "칼빈의 시편 주석 2권(CO 32) 공개: 시편 91–150편 주석과, 시편 115·124편 설교, 시편 119편 설교 22편을 원문과 쪽 단위 대역으로, PDF. 1권은 문체를 통일한 새 판": "Calvin's Commentary on the Psalms, vol. 2 (CO 32): the commentary on Psalms 91–150, with the sermons on Psalms 115 and 124 and the 22 sermons on Psalm 119, published page by page alongside the original, with PDF. Vol. 1 reissued with a unified style",
+  "개혁파 고전 시편 주해에 델리취 『시편 성경 주석』(1883년 제4판, 독일어) 150편 공개: 원문과 쪽 단위 대역, 권별 PDF 4권": "Delitzsch's Biblical Commentary on the Psalms (4th ed., 1883, German) added to the Reformed Classics psalm commentaries: all 150 psalms, page by page alongside the original, with four PDF volumes"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -410,6 +415,22 @@
    "units": "sermons",
    "volumes": {
     "5": "Sermons on the Psalms"
+   }
+  },
+  "delitzsch/psalms-commentary": {
+   "title": "Commentary on the Psalms",
+   "cite_title": "Commentary on the Psalms",
+   "summary": "Franz Delitzsch (1813–1890), Lutheran Old Testament scholar and Hebraist at Leipzig. His Biblical Commentary on the Psalms (4th ed., 1883) gives his own German translation of each psalm and works through it verse by verse, weighing Hebrew words, grammar, accents, the ancient versions, and the Jewish commentators.",
+   "orig_label": "Original (German, 4th ed., 1883)",
+   "source_short": "Leipzig, 4th ed., 1883",
+   "page_prefix": "p. ",
+   "unit": "Psalm",
+   "units": "psalms",
+   "volumes": {
+    "1": "Commentary on the Psalms 1 (Psalms 1–41)",
+    "2": "Commentary on the Psalms 2 (Psalms 42–72)",
+    "3": "Commentary on the Psalms 3 (Psalms 73–106)",
+    "4": "Commentary on the Psalms 4 (Psalms 107–150)"
    }
   }
  },

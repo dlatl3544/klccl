@@ -1224,7 +1224,7 @@ def 읽기쪽(w, u):
               f'<div class="ko" lang="ko">{"<div class=lang>" + T("한국어 번역", "Korean translation") + "</div>" if idx == 0 else ""}{ko}</div>{오른쪽}</section>')
     if u["notes"]:
         h += f'<div class="notes" lang="ko"><h4>{T("각주", "Notes")}</h4><ol>' + "".join(
-            f'<li id="fn{k}">{e(둥근따옴표(n))}</li>' for k, n in enumerate(u["notes"], 1)) + "</ol></div>"
+            f'<li id="fn{k}">{re.sub(r"\{CO (\d+|[IVXLC]+)\}", lambda m: "(" + 쪽앞뒤(w, u)[0] + m.group(1) + str(쪽앞뒤(w, u)[1]) + ")", e(둥근따옴표(n)))}</li>' for k, n in enumerate(u["notes"], 1)) + "</ol></div>"
     장들 = 단위장들(w, u)
     if 장들:
         h += f'<div class="notes"><h4>{T("성경 본문 전체 보기", "Full Bible text")}</h4>' + " · ".join(

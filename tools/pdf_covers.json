@@ -512,6 +512,86 @@
    "author_id": "musculus",
    "blurb": "볼프강 무스쿨루스(1497–1563)는 아우크스부르크와 베른에서 일한 개혁파 신학자입니다. 『다윗 시편 주해』(1551)는 편마다 표제와 논지, 여러 역본의 독법 비교(히브리어, 그리스어역, 라틴 통용역, 히에로니무스, 파그니누스, 펠릭스 프라텐시스 등), 풀이, '살필 점'으로 이어지는 큰 주해입니다. 권말에 맹세와 이자에 관한 두 부록이 있습니다.",
    "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/delitzsch/psalms-commentary/pdf/*_1권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1883년 라이프치히 제4판",
+   "badge_b": "1883년 라이프치히 제4판",
+   "title": "델리취의 시편 주석",
+   "title_b": [
+    "델리취의",
+    "시편 주석"
+   ],
+   "sub": [
+    "제1권 · 시편 1–41편"
+   ],
+   "latin": "Biblischer Commentar über die Psalmen (1883)",
+   "author": "프란츠 델리취 지음",
+   "source": "Franz Delitzsch, Biblischer Commentar über die Psalmen, 4. Aufl., Leipzig: Dörffling & Franke, 1883. 바이에른 주립도서관 스캔 기준.",
+   "author_id": "delitzsch",
+   "blurb": "프란츠 델리취(1813–1890)는 라이프치히 대학에서 구약을 가르친 루터교 성경학자이자 히브리어 학자입니다. 『시편 성경 주석』(제4판, 1883)은 시편마다 자기 독일어 번역을 싣고, 히브리어 낱말과 문법, 악센트, 옛 역본과 유대 주석가들의 읽기를 자세히 따지며 절마다 풀었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/delitzsch/psalms-commentary/pdf/*_2권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1883년 라이프치히 제4판",
+   "badge_b": "1883년 라이프치히 제4판",
+   "title": "델리취의 시편 주석",
+   "title_b": [
+    "델리취의",
+    "시편 주석"
+   ],
+   "sub": [
+    "제2권 · 시편 42–72편"
+   ],
+   "latin": "Biblischer Commentar über die Psalmen (1883)",
+   "author": "프란츠 델리취 지음",
+   "source": "Franz Delitzsch, Biblischer Commentar über die Psalmen, 4. Aufl., Leipzig: Dörffling & Franke, 1883. 바이에른 주립도서관 스캔 기준.",
+   "author_id": "delitzsch",
+   "blurb": "프란츠 델리취(1813–1890)는 라이프치히 대학에서 구약을 가르친 루터교 성경학자이자 히브리어 학자입니다. 『시편 성경 주석』(제4판, 1883)은 시편마다 자기 독일어 번역을 싣고, 히브리어 낱말과 문법, 악센트, 옛 역본과 유대 주석가들의 읽기를 자세히 따지며 절마다 풀었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/delitzsch/psalms-commentary/pdf/*_3권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1883년 라이프치히 제4판",
+   "badge_b": "1883년 라이프치히 제4판",
+   "title": "델리취의 시편 주석",
+   "title_b": [
+    "델리취의",
+    "시편 주석"
+   ],
+   "sub": [
+    "제3권 · 시편 73–106편"
+   ],
+   "latin": "Biblischer Commentar über die Psalmen (1883)",
+   "author": "프란츠 델리취 지음",
+   "source": "Franz Delitzsch, Biblischer Commentar über die Psalmen, 4. Aufl., Leipzig: Dörffling & Franke, 1883. 바이에른 주립도서관 스캔 기준.",
+   "author_id": "delitzsch",
+   "blurb": "프란츠 델리취(1813–1890)는 라이프치히 대학에서 구약을 가르친 루터교 성경학자이자 히브리어 학자입니다. 『시편 성경 주석』(제4판, 1883)은 시편마다 자기 독일어 번역을 싣고, 히브리어 낱말과 문법, 악센트, 옛 역본과 유대 주석가들의 읽기를 자세히 따지며 절마다 풀었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/delitzsch/psalms-commentary/pdf/*_4권_*.pdf",
+   "series": "개혁파 고전 · 시편 주해",
+   "badge": "1883년 라이프치히 제4판",
+   "badge_b": "1883년 라이프치히 제4판",
+   "title": "델리취의 시편 주석",
+   "title_b": [
+    "델리취의",
+    "시편 주석"
+   ],
+   "sub": [
+    "제4권 · 시편 107–150편"
+   ],
+   "latin": "Biblischer Commentar über die Psalmen (1883)",
+   "author": "프란츠 델리취 지음",
+   "source": "Franz Delitzsch, Biblischer Commentar über die Psalmen, 4. Aufl., Leipzig: Dörffling & Franke, 1883. 바이에른 주립도서관 스캔 기준.",
+   "author_id": "delitzsch",
+   "blurb": "프란츠 델리취(1813–1890)는 라이프치히 대학에서 구약을 가르친 루터교 성경학자이자 히브리어 학자입니다. 『시편 성경 주석』(제4판, 1883)은 시편마다 자기 독일어 번역을 싣고, 히브리어 낱말과 문법, 악센트, 옛 역본과 유대 주석가들의 읽기를 자세히 따지며 절마다 풀었습니다.",
+   "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 신학 감수 전"
   }
  ],
  "authors": {
@@ -549,6 +629,11 @@
    "name": "볼프강 무스쿨루스",
    "bg": "#1f4040",
    "line": "#5a7270"
+  },
+  "delitzsch": {
+   "name": "프란츠 델리취",
+   "bg": "#2b2d33",
+   "line": "#64666c"
   }
  }
 }
