@@ -1,0 +1,39 @@
+{
+  "id": "epistula-185",
+  "author": "augustine",
+  "series": "patristic",
+  "branch": "letters",
+  "title": "서신 185: 도나투스파의 교정에 관하여",
+  "cite_title": "서신 185",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "Augustinus.it 라틴어 전사",
+  "page_prefix": "",
+  "page_prefix_en": "§",
+  "page_suffix": "절",
+  "check_label": "라틴어 원문의 장·절",
+  "summary": "아우구스티누스가 417년 무렵 아프리카의 군사령관 보니파키우스에게 보낸 편지입니다. 도나투스파의 역사와 아리우스파와의 차이를 설명하고, 국가 권력으로 도나투스파를 교정하는 일을 변호합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "서신 185: 도나투스파의 교정에 관하여(보니파키우스에게)",
+      "from": 1,
+      "to": 1,
+      "co": null,
+      "labels": [
+        "전체"
+      ]
+    }
+  ],
+  "source_note": "라틴어: Augustinus.it 전사(www.augustinus.it/latino/lettere/). 바탕 자료: HEIMATSUCHE 블로그 「도나투스파의 교정에 관하여」(https://heimatsuche.tistory.com/141)"
+}

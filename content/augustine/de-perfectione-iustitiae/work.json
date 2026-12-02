@@ -1,0 +1,39 @@
+{
+  "id": "de-perfectione-iustitiae",
+  "author": "augustine",
+  "series": "patristic",
+  "branch": "treatises",
+  "title": "인간의 의의 완전함에 관하여",
+  "cite_title": "인간의 의의 완전함에 관하여",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "Augustinus.it 라틴어 전사",
+  "page_prefix": "",
+  "page_prefix_en": "§",
+  "page_suffix": "절",
+  "check_label": "라틴어 원문의 장·절",
+  "summary": "아우구스티누스가 415년 무렵 카일레스티우스의 것으로 알려진 『정의들』에 답해 쓴 글입니다. 사람이 이 세상에서 죄 없이 살 수 있다는 명제들을 하나씩 다룹니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "인간의 의의 완전함에 관하여",
+      "from": 1,
+      "to": 1,
+      "co": null,
+      "labels": [
+        "전체"
+      ]
+    }
+  ],
+  "source_note": "라틴어: Augustinus.it 전사(www.augustinus.it/latino/perfezione_giustizia/). 대조: CSEL 42 디지털 전사(Open Greek and Latin). 바탕 자료: HEIMATSUCHE 블로그 「인간의 의의 완전함에 관하여」(https://heimatsuche.tistory.com/121)"
+}

@@ -511,6 +511,8 @@ def 쪽범위(w, u) -> str:
 
 
 def 고지(w) -> str:
+    if "notice" in w:   # 바탕 자료를 밝혀야 하는 저작은 work.json 의 notice 로 고지문을 바꾼다
+        return T(w["notice"], w.get("notice_en", w["notice"]))
     co = w.get("source", "co") == "co"
     return T("AI로 옮긴 초벌 번역입니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문("
              + ("CO 권:쪽" if co else w.get("check_label", "원서 쪽")) + ")을 확인해 주십시오.",

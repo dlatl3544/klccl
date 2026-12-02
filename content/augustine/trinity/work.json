@@ -1,0 +1,60 @@
+{
+  "id": "trinity",
+  "author": "augustine",
+  "series": "patristic",
+  "branch": "treatises",
+  "title": "삼위일체론",
+  "cite_title": "삼위일체론",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "권",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "Augustinus.it 라틴어 전사",
+  "page_prefix": "",
+  "page_prefix_en": "§",
+  "page_suffix": "절",
+  "check_label": "라틴어 원문의 장·절",
+  "summary": "아우구스티누스가 400년 무렵부터 420년 무렵까지 쓴 15권입니다. 1–7권은 성경과 교회의 신앙에서 삼위일체를 밝히고 이단의 반론에 답하며, 8–15권은 사람의 정신 안에 있는 삼위일체의 형상을 따라 하나님을 아는 길을 찾습니다. 아우렐리우스 감독에게 보낸 서문 편지를 앞에 둡니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "삼위일체론 (서문과 제1–15권)",
+      "from": 0,
+      "to": 15,
+      "co": null,
+      "labels": [
+        "서문",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    }
+  ],
+  "source_note": "라틴어: Augustinus.it 전사(www.augustinus.it/latino/trinita/). 바탕 자료: HEIMATSUCHE 블로그 「아우구스티누스 삼위일체론」(https://heimatsuche.tistory.com/25)",
+  "names": {
+    "0": [
+      "서문",
+      "Prologue"
+    ]
+  }
+}

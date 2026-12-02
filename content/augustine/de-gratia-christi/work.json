@@ -1,0 +1,40 @@
+{
+  "id": "de-gratia-christi",
+  "author": "augustine",
+  "series": "patristic",
+  "branch": "treatises",
+  "title": "그리스도의 은혜와 원죄",
+  "cite_title": "그리스도의 은혜와 원죄",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "권",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "Augustinus.it 라틴어 전사",
+  "page_prefix": "",
+  "page_prefix_en": "§",
+  "page_suffix": "절",
+  "check_label": "라틴어 원문의 장·절",
+  "summary": "아우구스티누스가 418년 피니아누스와 알비나와 멜라니아에게 보낸 2권입니다. 제1권은 펠라기우스가 말하는 은혜를 살피고, 제2권은 원죄를 다룹니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "그리스도의 은혜와 원죄 (제1–2권)",
+      "from": 1,
+      "to": 2,
+      "co": null,
+      "labels": [
+        "1",
+        "2"
+      ]
+    }
+  ],
+  "source_note": "라틴어: Augustinus.it 전사(www.augustinus.it/latino/grazia_cristo/). 대조: 미뉴판(PL 44) Wikisource 전자본. 바탕 자료: HEIMATSUCHE 블로그 「그리스도의 은혜와 원죄」(https://heimatsuche.tistory.com/118)"
+}

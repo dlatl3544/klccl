@@ -1,0 +1,39 @@
+{
+  "id": "enchiridion",
+  "author": "augustine",
+  "series": "patristic",
+  "branch": "treatises",
+  "title": "엔키리디온: 믿음·소망·사랑",
+  "cite_title": "엔키리디온",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "Augustinus.it 라틴어 전사",
+  "page_prefix": "",
+  "page_prefix_en": "§",
+  "page_suffix": "절",
+  "check_label": "라틴어 원문의 장·절",
+  "summary": "아우구스티누스가 421년 무렵 라우렌티우스의 물음에 답해 쓴 신앙의 편람입니다. 사도신경을 따라 믿음을, 주기도문을 따라 소망을 설명하고 사랑으로 끝맺습니다. 라틴어 원문과 절 단위로 나란히 읽습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "엔키리디온: 라우렌티우스에게 보낸 믿음·소망·사랑의 편람",
+      "from": 1,
+      "to": 1,
+      "co": null,
+      "labels": [
+        "전체"
+      ]
+    }
+  ],
+  "source_note": "라틴어: Augustinus.it 전사(www.augustinus.it/latino/enchiridion/). 바탕 자료: HEIMATSUCHE 블로그 「믿음 소망 사랑의 편람 · 라우렌티우스에게 보내는 엔키리디온」(https://heimatsuche.tistory.com/132)"
+}
