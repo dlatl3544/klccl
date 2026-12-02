@@ -367,3 +367,17 @@ html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1
   aside.open .toc-close{display:block;margin:0 0 12px auto}
   .toc-shade.on{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:59}
 
+
+/* 성경 책 화면의 전체화면(html.bfs): 머리줄·경로·바닥글·도구줄을 감추고 책만 화면 가득. 책 둘레를 누르면 도구줄이 위에 나타났다 사라진다 */
+html.bfs header.top, html.bfs aside, html.bfs main>.crumb, html.bfs .foot, html.bfs footer{display:none !important}
+html.bfs .layout{display:block;min-height:0}
+html.bfs .reader-bar{position:fixed;top:0;left:0;right:0;z-index:40;transform:translateY(-110%);transition:transform .2s;padding-top:calc(12px + env(safe-area-inset-top))}
+html.bfs.bfs-ui .reader-bar{transform:none;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+html.bfs .bookwrap{margin:0;max-width:none;border-radius:0;height:100vh;height:100dvh}
+html.bfs .pages{height:100%}
+html.bfs .fs-exit{display:block;position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));z-index:41;
+  font:inherit;font-size:12px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--muted);
+  opacity:.55;cursor:pointer;transition:opacity .2s}
+html.bfs .fs-exit:hover, html.bfs.bfs-ui .fs-exit{opacity:1}
+/* 넓은 화면에서는 오른쪽 책 탭(신약)을 가리지 않도록 쪽 안쪽 아래 구석에 둔다 */
+@media (min-width:821px){ html.bfs .fs-exit{right:76px;bottom:18px} }

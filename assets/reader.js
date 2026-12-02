@@ -172,6 +172,47 @@
       if (Math.abs(dx) > 50) (dx < 0 ? next : prev)();
     });
     let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => layout(), 150) });
+    // 전체화면: 메뉴와 도구줄을 감추고 책만 화면 가득 펼친다. 같은 창에서는 다시 열어도 유지한다
+    (function () {
+      const btn = $('#bkFsBtn'), exitBtn = $('#bkFsExit'), html = document.documentElement;
+      if (!btn) return;
+      const ss = { get(k) { try { return sessionStorage.getItem(k) } catch (e) { return null } },
+                   set(k, v) { try { v ? sessionStorage.setItem(k, v) : sessionStorage.removeItem(k) } catch (e) {} } };
+      const isApi = () => document.fullscreenElement || document.webkitFullscreenElement;
+      let usedApi = false;   // 브라우저 전체화면(주소창까지 감춤)을 우리가 켰는지
+      const relayout = () => requestAnimationFrame(() => layout());
+      function label(on) { btn.textContent = on ? btn.dataset.off : btn.dataset.on; btn.setAttribute('aria-pressed', on); btn.classList.toggle('on', on) }
+      function enter(withApi) {
+        html.classList.add('bfs'); html.classList.remove('bfs-ui'); ss.set('bfs', '1'); label(true);
+        if (withApi) {   // 아이폰 사파리처럼 지원하지 않는 곳에서는 화면 안의 메뉴만 감춘다
+          const req = html.requestFullscreen || html.webkitRequestFullscreen;
+          if (req && !isApi()) { try { const r = req.call(html); usedApi = true; if (r && r.catch) r.catch(() => { usedApi = false }) } catch (e) {} }
+        }
+        relayout();
+      }
+      function leave() {
+        html.classList.remove('bfs', 'bfs-ui'); ss.set('bfs', ''); label(false);
+        if (isApi()) { const ex = document.exitFullscreen || document.webkitExitFullscreen; if (ex) try { ex.call(document) } catch (e) {} }
+        usedApi = false; relayout();
+      }
+      const toggle = () => html.classList.contains('bfs') ? leave() : enter(true);
+      btn.addEventListener('click', toggle);
+      exitBtn.addEventListener('click', leave);
+      // Esc 등으로 브라우저 전체화면이 풀리면 책 전체화면도 함께 끝낸다
+      ['fullscreenchange', 'webkitfullscreenchange'].forEach(ev => document.addEventListener(ev, () => { if (usedApi && !isApi()) leave() }));
+      // 전체화면에서 책 둘레나 쪽 여백을 누르면 도구줄을 보였다 감춘다. 절, 책 탭, 단추는 건드리지 않는다
+      $('.bookwrap').addEventListener('click', e => {
+        if (!html.classList.contains('bfs')) return;
+        if (e.target.closest('button, select, a, p.bv')) return;
+        html.classList.toggle('bfs-ui');
+      });
+      // 키보드 F: 전체화면 켜고 끄기
+      document.addEventListener('keydown', e => {
+        if (e.target.closest('select,input,textarea') || e.ctrlKey || e.metaKey || e.altKey) return;
+        if (e.key === 'f' || e.key === 'F') { toggle(); e.preventDefault() }
+      });
+      if (ss.get('bfs') === '1') enter(false);
+    })();
     addEventListener('hashchange', () => {
       const [c, ch] = location.hash.slice(1).split('/');
       if (c && (c !== code || +ch !== chap)) show(c, +ch || 1);
