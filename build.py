@@ -425,10 +425,13 @@ def 판표(이름: str) -> str:
 
 
 def 바닥(R: str) -> str:
-    return T(f'<footer class="foot">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 · AI 초벌 번역판 · 신학 감수 전 · '
-             f'<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> · 기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></footer>',
-             f'<footer class="foot">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 · AI draft translation · not yet theologically reviewed · '
-             f'<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> · As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></footer>')
+    # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
+    return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
+             f'<span class="fg">AI 초벌 번역판 · 신학 감수 전 · <a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> ·</span> '
+             f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span></footer>',
+             f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
+             f'<span class="fg">AI draft translation · not yet theologically reviewed · <a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> ·</span> '
+             f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span></footer>')
 
 
 def 막대(items) -> str:

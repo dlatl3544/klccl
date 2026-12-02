@@ -351,6 +351,8 @@ html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1
 .chips[data-filter="bible"] .btn.none{opacity:.45}
 .chips[data-filter="bible"] .btn.none.on{opacity:1}
 .foot .visits[hidden]{display:none}
+/* 바닥글 덩어리: 덩어리 단위로 줄을 바꾸고, 덩어리 하나가 화면보다 넓을 때만 그 안에서 줄을 바꾼다 */
+.foot .fg{display:inline-block;max-width:100%}
 
 /* 읽기 화면의 '목차 보기' 단추: 목차가 늘 보이는 넓은 라이트·다크 화면에서는 감춘다 */
 .toc-btn{white-space:nowrap}
