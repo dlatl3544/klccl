@@ -155,6 +155,16 @@
      "note": "WA Tischreden"
     }
    }
+  },
+  "lutheran": {
+   "name": "Lutheran Classics",
+   "desc": "Public-domain works of Lutheran theologians after Luther, translated from the original languages. The authors' theology is rendered as it stands, not adjusted toward Reformed positions.",
+   "branches": {
+    "commentaries": {
+     "name": "Lutheran Commentaries",
+     "note": "Biblical commentaries by Lutheran theologians, translated from the original languages in the formal Korean polite style."
+    }
+   }
   }
  },
  "sources": {
@@ -196,7 +206,7 @@
   "루터 저작 시작: 「종교개혁 고전 · 루터 저작」 총서를 열고, 첫 책으로 「면벌부의 효력을 밝히기 위한 논제」(95개조, 1517년)를 바이마르판(WA 1:233–238) 라틴어 원문과 쪽 단위 대역으로 공개, PDF": "Luther begins: the new series Reformation Classics · Works of Luther opens with the Disputation on the Power of Indulgences (the Ninety-five Theses, 1517), published page by page alongside the Latin text of the Weimar edition (WA 1:233–238), with a PDF",
   "칼빈의 시편 주석 1권(CO 31) 공개: 독자 서문과 시편 1–90편 주석을 라틴어 원문과 쪽 단위 대역으로, PDF": "Calvin's Commentary on the Psalms, vol. 1 (CO 31): the preface to the reader and the commentary on Psalms 1–90, published page by page alongside the Latin original, with PDF",
   "칼빈의 시편 주석 2권(CO 32) 공개: 시편 91–150편 주석과, 시편 115·124편 설교, 시편 119편 설교 22편을 원문과 쪽 단위 대역으로, PDF. 1권은 문체를 통일한 새 판": "Calvin's Commentary on the Psalms, vol. 2 (CO 32): the commentary on Psalms 91–150, with the sermons on Psalms 115 and 124 and the 22 sermons on Psalm 119, published page by page alongside the original, with PDF. Vol. 1 reissued with a unified style",
-  "개혁파 고전 시편 주해에 델리취 『시편 성경 주석』(1883년 제4판, 독일어) 150편 공개: 원문과 쪽 단위 대역, 권별 PDF 4권": "Delitzsch's Biblical Commentary on the Psalms (4th ed., 1883, German) added to the Reformed Classics psalm commentaries: all 150 psalms, page by page alongside the original, with four PDF volumes"
+  "새 총서 「루터교 고전」을 열고 첫 책으로 델리취 『시편 성경 주석』(1883년 제4판, 독일어) 150편 공개: 원문과 쪽 단위 대역, 권별 PDF 4권": "New series: Lutheran Classics. Its first work is Delitzsch's Biblical Commentary on the Psalms (4th ed., 1883, German): all 150 psalms, page by page alongside the original, with four PDF volumes"
  },
  "works": {
   "ecumenical/ancient-creeds": {
