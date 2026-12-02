@@ -25,7 +25,23 @@
 
   // 모바일 서가 열기
   const menu = $('#menuBtn');
-  if (menu) menu.onclick = () => $('#shelf').classList.toggle('open');
+  // 좁은 화면의 목차 서랍: 열고 닫기(어두운 바탕을 누르거나 '닫기' 단추로도 닫힘)
+  const shelfEl = $('#shelf');
+  let shade = null;
+  function setDrawer(open) {
+    if (!shelfEl) return;
+    if (!shade) {
+      shade = document.createElement('div'); shade.className = 'toc-shade'; document.body.appendChild(shade);
+      shade.onclick = () => setDrawer(false);
+      const c = document.createElement('button'); c.className = 'btn toc-close'; c.type = 'button';
+      c.textContent = document.documentElement.lang === 'en' ? 'Close' : '닫기';
+      c.onclick = () => setDrawer(false); shelfEl.prepend(c);
+    }
+    shelfEl.classList.toggle('open', open); shade.classList.toggle('on', open);
+    const t = $('#tocBtn'); if (t) t.dispatchEvent(new Event('drawer'));
+  }
+  window.klcclDrawer = setDrawer;
+  if (menu) menu.onclick = () => setDrawer(!shelfEl.classList.contains('open'));
 
   // 읽기 화면의 '목차 숨기기/보기' 단추: 넓은 화면은 왼쪽 서가를 접고 펴며(기억함), 좁은 화면은 목차를 위로 펼친다
   const toc = $('#tocBtn'), shelf = $('#shelf');
@@ -37,7 +53,7 @@
       : root.classList.contains('side-on') || (!root.classList.contains('side-off') && root.dataset.theme !== 'reading');
     const label = () => { const on = shown(); toc.textContent = on ? toc.dataset.on : toc.dataset.off; toc.setAttribute('aria-pressed', on) };
     toc.onclick = () => {
-      if (narrow()) { shelf.classList.toggle('open') }
+      if (narrow()) { window.klcclDrawer(!shelf.classList.contains('open')) }
       else {
         const next = shown() ? 'off' : 'on';
         root.classList.remove('side-on', 'side-off'); root.classList.add('side-' + next); store.set('side', next);
@@ -46,6 +62,7 @@
     };
     label();
     window.addEventListener('resize', label);
+    toc.addEventListener('drawer', label);
     document.querySelectorAll('[data-theme-set]').forEach(b => b.addEventListener('click', label));
   }
 

@@ -363,3 +363,13 @@ html.fs:has(#fsBtn) .fs-exit:hover, html.fs.fs-ui:has(#fsBtn) .fs-exit{opacity:1
 @media (max-width: 900px){
   :root[data-theme="reading"] aside.open{display:block !important}
 }
+
+/* 좁은 화면의 목차: 왼쪽에서 밀려 나오는 서랍(머리줄·도구줄 위에 덮임), 바깥을 누르거나 '닫기'로 닫음 */
+.toc-shade, .toc-close{display:none}
+@media (max-width: 900px){
+  aside.open, :root[data-theme="reading"] aside.open{display:block !important;position:fixed;top:0;left:0;bottom:0;right:auto;
+    width:min(330px,86vw);height:100vh;max-height:none;overflow:auto;z-index:60;border-right:1px solid var(--line);
+    border-bottom:0;box-shadow:4px 0 24px rgba(0,0,0,.25);padding-top:calc(14px + env(safe-area-inset-top))}
+  aside.open .toc-close{display:block;margin:0 0 12px auto}
+  .toc-shade.on{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:59}
+}
