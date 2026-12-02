@@ -20,12 +20,14 @@
   // KJV 의 [ ] 는 번역자가 보충한 말: 기울임으로 표시
   const fmt = t => esc(t).replace(/\[([^\]]+)\]/g, '<i>$1</i>');
 
-  // 양옆 책 탭: 왼쪽 구약, 오른쪽 신약
+  // 양옆 책 탭: 66권을 33권씩 나눈다. 왼쪽은 창세기~미가, 오른쪽은 나훔~말라기와 신약 27권
   function tabs() {
-    const mk = t => BOOKS.filter(b => b.t === t).map(b =>
-      `<button data-code="${b.code}" title="${esc(b.name)}">${esc(b.abbr)}</button>`).join('');
-    $('#tabsOT').innerHTML = mk('구약');
-    $('#tabsNT').innerHTML = mk('신약');
+    const mk = list => list.map(b =>
+      `<button data-code="${b.code}" title="${esc(b.name)}"${b === firstNT ? ' class="nt1"' : ''}>${esc(b.abbr)}</button>`).join('');
+    const half = Math.ceil(BOOKS.length / 2);
+    const firstNT = BOOKS.find(b => b.t === '신약');
+    $('#tabsOT').innerHTML = mk(BOOKS.slice(0, half));
+    $('#tabsNT').innerHTML = mk(BOOKS.slice(half));
   }
 
   function selects() {
