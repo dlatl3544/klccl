@@ -957,7 +957,7 @@ def 시편찬송쪽():
     """시편찬송: 한국어 제네바 시편가 186장(악보 PDF, 가사)과 개역한글 시편"""
     시편 = next(b for b in BIBLE["books"] if b["abbr"] == "시")
     칸 = "".join(f'<a class="cell" href="{{R}}bible/{시편["code"]}/{n}.html" title="{T(f"시편 {n}편 (개역한글판)", f"Psalm {n} (Korean Revised Version)")}">{n}</a>' for n in range(1, 151))
-    상태 = T("공개(AI 초벌 편역 · 신학 감수 전)", "Published (AI draft adaptation · not yet theologically reviewed)") if PSALTER else T("예정", "Planned")
+    상태 = T("공개(AI 편역)", "Published (AI adaptation)") if PSALTER else T("예정", "Planned")
     if LANG == "en":
         본문 = """<h1>Psalter</h1><p class="lead">The churches of the Reformation put the psalms into meter so that the whole congregation could sing them together. The Genevan Psalter (1562), completed in Calvin's church in Geneva, is the foremost example.</p>"""
         싣는것 = f"""<h2>Contents</h2><table class="t"><tr><th style="width:190px">Material</th><th>Description</th><th style="width:150px">Status</th></tr>
@@ -987,9 +987,9 @@ def 시편찬송쪽():
     if PSALTER:
         격자 = "".join(f'<a class="cell" href="{{R}}psalter/{g["id"]}.html" title="{g["이름"]} · {e(g["p"]["tune"])}">{g["표"]}</a>' for g in 곡들)
         본문 += T(f"""<h2>한국어 제네바 시편가 186장 (시편 150편)</h2>
-<p class="mini">번호를 누르면 악보와 가사가 열립니다. 절이 많은 긴 시편은 뜻의 단락을 따라 A, B, C …로 나누어 한 곡씩 실었습니다. 가사는 개역한글판(1961) 시편을 곡조의 음절 수에 맞게 옮긴 AI 초벌 편역판이며 신학 감수 전입니다. 악보에는 빠르기와 도돌이표를 표시하지 않았으니 가사 줄 수만큼 절을 되풀이해 부릅니다.</p>
+<p class="mini">번호를 누르면 악보와 가사가 열립니다. 절이 많은 긴 시편은 뜻의 단락을 따라 A, B, C …로 나누어 한 곡씩 실었습니다. 가사는 개역한글판(1961) 시편을 곡조의 음절 수에 맞게 옮긴 AI 편역판입니다. 악보에는 빠르기와 도돌이표를 표시하지 않았으니 가사 줄 수만큼 절을 되풀이해 부릅니다.</p>
 <div class="grid">{격자}</div>""", f"""<h2>Korean Genevan Psalter, 186 tunes (150 psalms)</h2>
-<p class="mini">Click a number to open the score and lyrics. Long psalms with many stanzas are divided into tunes A, B, C … following their sense units. The Korean lyrics are an AI draft adaptation of the psalms of the Korean Revised Version (1961), fitted to the syllable counts of the tunes, and have not yet been theologically reviewed. The scores show no tempo or repeat signs; repeat the tune for as many stanzas as there are lines of lyrics.</p>
+<p class="mini">Click a number to open the score and lyrics. Long psalms with many stanzas are divided into tunes A, B, C … following their sense units. The Korean lyrics are an AI adaptation of the psalms of the Korean Revised Version (1961), fitted to the syllable counts of the tunes. The scores show no tempo or repeat signs; repeat the tune for as many stanzas as there are lines of lyrics.</p>
 <div class="grid">{격자}</div>""")
     else:
         본문 += f"""<h2>{T("시편 150편 (개역한글판)", "The 150 Psalms (Korean Revised Version)")}</h2><div class="grid">{칸}</div>"""
@@ -1024,10 +1024,10 @@ def 시편찬송쪽():
             소개 = (f'<p class="lead">{e(p["tune"])} · {e(p["meter"])}</p>'
                   + (f'<p class="mini">English title: {e(re.sub(r"(?<![A-Za-z])L(?![A-Za-z])", "LORD", p["title_en"]))}</p>' if p.get("title_en") else "")
                   + f'<p class="mini">Tune: {e(p["music"])} · Harmony: {e(p["harm"])} · Lyrics: Korean adaptation of Psalm {n} from the Korean Revised Version '
-                  f'(AI draft adaptation · not yet theologically reviewed) · {len(g["절"])} stanza{"" if len(g["절"]) == 1 else "s"}</p>')
+                  f'(AI adaptation) · {len(g["절"])} stanza{"" if len(g["절"]) == 1 else "s"}</p>')
         else:
             소개 = (f'<p class="lead">{e(p["tune"])} · {e(p["meter"])}</p>'
-                  f'<p class="mini">곡조: {e(p["music"])} · 화성: {e(p["harm"])} · 가사: 개역한글판 시편 {n}편 편역(AI 초벌 편역판 · 신학 감수 전) · {len(g["절"])}절</p>')
+                  f'<p class="mini">곡조: {e(p["music"])} · 화성: {e(p["harm"])} · 가사: 개역한글판 시편 {n}편 편역(AI 편역판) · {len(g["절"])}절</p>')
         본문 = f"""<h1>{g["이름"]}</h1>
 {소개}{나눔}
 <p><a class="btn dl" href="{{A}}psalter/pdf/ps{gid}.pdf">{T("악보 PDF", "Score PDF")}</a>
