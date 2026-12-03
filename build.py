@@ -1071,7 +1071,7 @@ def 시편찬송쪽():
 # ------------------------------------------------------------------
 # 칼럼(게시판): content/columns/NNN.md
 #   머리 #번호/#제목/#분류/#글쓴이/#요약(/#고지). #날짜는 적어도 화면에 보이지 않는다, --- 아래 본문.
-#   본문은 간단한 마크다운: ## 소제목, ### 작은 소제목, > 인용 상자, - 목록, 1. 번호 목록, **굵게**, 빈 줄로 문단 나눔
+#   본문은 간단한 마크다운: ## 소제목, ### 작은 소제목, > 인용 상자, | 표 |, - 목록, 1. 번호 목록, **굵게**, 빈 줄로 문단 나눔
 # ------------------------------------------------------------------
 COLUMN_DIR = 뿌리 / "content" / "columns"
 
@@ -1117,7 +1117,13 @@ def 간단마크다운(글: str) -> str:
     결과 = []
     for 덩이 in [x.strip() for x in re.split(r"\n\s*\n", 글) if x.strip()]:
         줄들 = 덩이.splitlines()
-        if 덩이.startswith("> "):   # 인용 상자: 줄마다 한 문단
+        if all(x.strip().startswith("|") for x in 줄들) and len(줄들) >= 2:   # 표: 첫 줄은 머리, 구분선(|---|)은 건너뜀
+            칸 = lambda x: [c.strip() for c in x.strip().strip("|").split("|")]
+            행들 = [칸(x) for x in 줄들 if not re.match(r"^\|?\s*:?-{3,}", x.strip())]
+            머리줄 = "".join(f"<th>{줄글(c)}</th>" for c in 행들[0])
+            몸줄 = "".join("<tr>" + "".join(f"<td>{줄글(c)}</td>" for c in r) + "</tr>" for r in 행들[1:])
+            결과.append(f'<table class="t"><tr>{머리줄}</tr>{몸줄}</table>')
+        elif 덩이.startswith("> "):   # 인용 상자: 줄마다 한 문단
             결과.append('<div class="box">' + "".join(f"<p>{줄글(x[2:].strip())}</p>" for x in 줄들) + "</div>")
         elif 덩이.startswith("### "):
             결과.append(f"<h3>{줄글(덩이[4:])}</h3>")
