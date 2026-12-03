@@ -1066,7 +1066,7 @@ def 시편찬송쪽():
 
 # ------------------------------------------------------------------
 # 칼럼(게시판): content/columns/NNN.md
-#   머리 #번호/#제목/#분류/#날짜/#글쓴이/#요약(/#고지), --- 아래 본문.
+#   머리 #번호/#제목/#분류/#글쓴이/#요약(/#고지). #날짜는 적어도 화면에 보이지 않는다, --- 아래 본문.
 #   본문은 간단한 마크다운: ## 소제목, ### 작은 소제목, > 인용 상자, - 목록, 1. 번호 목록, **굵게**, 빈 줄로 문단 나눔
 # ------------------------------------------------------------------
 COLUMN_DIR = 뿌리 / "content" / "columns"
@@ -1134,13 +1134,13 @@ def 칼럼쪽():
     COLUMNS = 칼럼목록()
     줄 = "".join(f'<tr><td class="mini">{c["no"]}</td><td><a href="{{R}}columns/{c["no"]:03d}.html">{e(c["title"])}</a>'
                 + (f'<div class="mini">{e(c["summary"])}</div>' if c["summary"] else "")
-                + f'<div class="mini bm">{e(c["cat"])} · {e(c["date"])}</div>'
-                + f'</td><td class="mini bc">{e(c["cat"])}</td><td class="mini bc" style="white-space:nowrap">{e(c["date"])}</td></tr>'
+                + f'<div class="mini bm">{e(c["cat"])}</div>'
+                + f'</td><td class="mini bc">{e(c["cat"])}</td></tr>'
                 for c in reversed(COLUMNS))
     본문 = (T('<h1>칼럼</h1><p class="lead">개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 글입니다.</p>',
               '<h1>Columns</h1><p class="lead">Short essays on questions of life, family, and church from the Reformed faith.</p>')
           + (f'<table class="t board"><tr><th style="width:48px">{T("번호", "No.")}</th><th>{T("제목", "Title")}</th>'
-             f'<th class="bc" style="width:120px">{T("분류", "Category")}</th><th class="bc" style="width:100px">{T("날짜", "Date")}</th></tr>{줄}</table>'
+             f'<th class="bc" style="width:140px">{T("분류", "Category")}</th></tr>{줄}</table>'
              if COLUMNS else f'<p>{T("아직 올린 글이 없습니다.", "No columns yet.")}</p>'))
     쪽들["columns/index.html"] = 틀("columns/index.html", T("칼럼", "Columns"), 본문, "columns", [("", SITE["name"]), (None, T("칼럼", "Columns"))],
                                   설명=T("개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 칼럼", "Columns on life, family, and church from the Reformed faith"))
@@ -1153,7 +1153,7 @@ def 칼럼쪽():
               + (f'{T("다음 글", "Next")}: <a href="{{R}}columns/{뒤["no"]:03d}.html">{e(뒤["title"])}</a><br>' if 뒤 else "")
               + f'<a href="{{R}}columns/">{T("목록으로", "Back to the list")}</a></p>')
         글 = (f'<h1>{e(c["title"])}</h1>'
-             f'<p class="mini">{e(c["cat"])} · {e(c["date"])} · {e(c["by"])}</p>'
+             f'<p class="mini">{e(c["cat"])} · {e(c["by"])}</p>'
              + (f'<p class="notice" style="text-align:left;margin:4px 0 22px">{e(고지글)}</p>' if 고지글 else '<div style="height:14px"></div>')
              + f'<div class="column-body">{간단마크다운(c["body"])}</div>{이동}')
         경로 = f'columns/{c["no"]:03d}.html'
@@ -1173,7 +1173,7 @@ def 찾기쪽():
             색인.append({"t": T(f'「{w["title"]}」 {제(n, w)} {u["title"]}', f'{w["title"]}, {제(n, w)}: {u["title"]}'),
                        "s": f'{a} · {u["ref"]} · {쪽범위(w, u)}', "u": 단위주소(w, n)})
     for c in 칼럼목록():
-        색인.append({"t": c["title"], "s": T(f'칼럼 · {c["cat"]} · {c["date"]}', f'Column · {c["date"]}'),
+        색인.append({"t": c["title"], "s": T(f'칼럼 · {c["cat"]}', f'Column · {c["cat"]}'),
                    "u": f'columns/{c["no"]:03d}.html', "x": c["summary"]})
     for b in BIBLE["books"]:
         색인.append({"t": b["name"], "s": T("성경", "Bible"), "u": f'bible/{b["code"]}/', "x": b["abbr"] + " " + 원자료["BIBLE"]["books"][BIBLE["books"].index(b)]["name"]})
