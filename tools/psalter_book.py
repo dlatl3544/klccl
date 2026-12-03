@@ -11,7 +11,7 @@
   본문 곡마다 한 쪽     (content/psalter/genevan/pdf/psNNN[x].pdf 를 쪽에 맞게 줄여 얹는다)
   끝   공백 · 판권 · 공백 · 뒷표지
 
-  python tools/psalter_book.py [출력폴더]
+  python tools/psalter_book.py [출력폴더]   (기본: content/klccl/genevan-psalter/pdf, 도서 「제네바 시편가」)
 
 필요한 것: playwright(chromium), pymupdf, 글꼴 Noto Serif/Sans CJK KR(시스템)
 파일 이름 앞머리는 한국 시각 yymmddhhmm_ 이다.
@@ -120,7 +120,7 @@ def html로(브라우저, 쪽들, 출력: Path):
 
 def main():
     판 = datetime.now(KST).strftime("%y%m%d%H%M")
-    출력폴더 = Path(sys.argv[1]) if len(sys.argv) > 1 else 시편가 / "pdf"
+    출력폴더 = Path(sys.argv[1]) if len(sys.argv) > 1 else 뿌리 / "content" / "klccl" / "genevan-psalter" / "pdf"
     작업 = Path("/tmp/klccl_psalter")
     작업.mkdir(exist_ok=True)
     목록 = 곡목록()

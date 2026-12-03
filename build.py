@@ -984,11 +984,12 @@ def 시편찬송쪽():
         else:
             곡들.append({"p": p, "id": f'{p["n"]:03d}', "이름": T(f'시편 {p["n"]}편', f'Psalm {p["n"]}'), "표": str(p["n"]),
                        "시작": 0, "절": p["verses"], "형제": None})
-    # 전곡 합본 PDF(tools/psalter_book.py 로 만든 책 꼴): content/psalter/genevan/book/ 의 가장 새 파일
-    합본 = sorted((PSALTER_DIR / "book").glob("*.pdf"))[-1:] if (PSALTER_DIR / "book").exists() else []
-    if 합본:
-        본문 += (f'<p><a class="btn dl" href="{{A}}psalter/book/{합본[0].name}" download>'
-                 f'{T("전곡 합본 PDF 내려받기 (186장, 책 꼴)", "Complete psalter PDF (186 tunes, book format)")}</a></p>')
+    # 전곡 합본 PDF: 도서 「제네바 시편가」(content/klccl/genevan-psalter, tools/psalter_book.py 로 만든 책 꼴)
+    합본 = next((w for w in WORKS if w["author"] == "klccl" and w["id"] == "genevan-psalter"), None)
+    if 합본 and 합본["volumes"][0].get("pdf"):
+        본문 += (f'<p><a class="btn dl" href="{{A}}{저작주소(합본)}pdf/{합본["volumes"][0]["pdf"]}" download>'
+                 f'{T("전곡 합본 PDF 내려받기 (186장, 책 꼴)", "Complete psalter PDF (186 tunes, book format)")}</a> '
+                 f'<a class="btn" href="{{R}}{저작주소(합본)}">{T("도서로 읽기", "Read as a book")}</a></p>')
     if PSALTER:
         격자 = "".join(f'<a class="cell" href="{{R}}psalter/{g["id"]}.html" title="{g["이름"]} · {e(g["p"]["tune"])}">{g["표"]}</a>' for g in 곡들)
         본문 += T(f"""<h2>한국어 제네바 시편가 186장 (시편 150편)</h2>
@@ -1389,7 +1390,7 @@ def 쓰기():
         if 표지폴더.exists():
             shutil.copytree(표지폴더, 출력 / 저작주소(w) / "cover", dirs_exist_ok=True)
     # 한국어 제네바 시편가: content/psalter/genevan/{pdf,img,mp3} → docs/psalter/ (MusicXML은 공개하지 않음)
-    for 하위 in ("pdf", "img", "mp3", "book"):
+    for 하위 in ("pdf", "img", "mp3"):
         if (PSALTER_DIR / 하위).exists():
             shutil.copytree(PSALTER_DIR / 하위, 출력 / "psalter" / 하위)
     # 책 모양 읽기용 성경 본문: data/<번역본>/<책코드>.json = {"name", "chapters": [[[절, 본문], …], …]}

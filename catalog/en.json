@@ -50,6 +50,10 @@
   "kimhi": {
    "name": "David Kimhi (Radak)",
    "desc": "Jewish grammarian and biblical commentator of Narbonne in Provence. His grammar and commentaries were widely read by Christian Hebraists of the Reformation era."
+  },
+  "klccl": {
+   "name": "KLCCL",
+   "desc": "The Korean Library of Christian Classics. It sets newly made Korean texts to public-domain tunes and originals and releases them for the church to use without conditions."
   }
  },
  "eras": {
@@ -72,6 +76,10 @@
   "modern": {
    "name": "Modern",
    "range": "19th–20th c."
+  },
+  "jeongi": {
+   "name": "Jeongi",
+   "range": ""
   }
  },
  "genres": {
@@ -81,7 +89,8 @@
   "catechisms": "Creeds & Catechisms",
   "letters": "Letters",
   "devotional": "Devotion & Prayer",
-  "history": "History & Biography"
+  "history": "History & Biography",
+  "psalter": "Psalter"
  },
  "series": {
   "geneva": {
@@ -179,6 +188,16 @@
      "note": "Medieval Jewish biblical commentaries, translated from Hebrew in the formal Korean polite style."
     }
    }
+  },
+  "klccl-psalter": {
+   "name": "KLCCL Psalter",
+   "desc": "Korean metrical lyrics adapted from the psalms of the Korean Revised Version, set to public-domain psalm tunes such as those of the sixteenth-century Genevan Psalter.",
+   "branches": {
+    "psalter": {
+     "name": "Genevan Psalter",
+     "note": "Tunes 1539–1562, harmonies by Goudimel 1564; Korean lyrics adapted in meter from the Korean Revised Version."
+    }
+   }
   }
  },
  "sources": {
@@ -221,7 +240,8 @@
   "칼빈의 시편 주석 1권(CO 31) 공개: 독자 서문과 시편 1–90편 주석을 라틴어 원문과 쪽 단위 대역으로, PDF": "Calvin's Commentary on the Psalms, vol. 1 (CO 31): the preface to the reader and the commentary on Psalms 1–90, published page by page alongside the Latin original, with PDF",
   "칼빈의 시편 주석 2권(CO 32) 공개: 시편 91–150편 주석과, 시편 115·124편 설교, 시편 119편 설교 22편을 원문과 쪽 단위 대역으로, PDF. 1권은 문체를 통일한 새 판": "Calvin's Commentary on the Psalms, vol. 2 (CO 32): the commentary on Psalms 91–150, with the sermons on Psalms 115 and 124 and the 22 sermons on Psalm 119, published page by page alongside the original, with PDF. Vol. 1 reissued with a unified style",
   "새 총서 「루터교 고전」을 열고 첫 책으로 델리취 『시편 성경 주석』(1883년 제4판, 독일어) 150편 공개: 원문과 쪽 단위 대역, 권별 PDF 4권": "New series: Lutheran Classics. Its first work is Delitzsch's Biblical Commentary on the Psalms (4th ed., 1883, German): all 150 psalms, page by page alongside the original, with four PDF volumes",
-  "새 총서 「유대교 고전」을 열고 첫 책으로 킴히(라닥) 『시편 주석』 150편과 서론 공개: 히브리어 원문과 절 단위 대역, 권별 PDF 2권": "New series: Jewish Classics. Its first work is the Commentary on the Psalms by David Kimhi (Radak): all 150 psalms with the author's introduction, verse by verse alongside the Hebrew original, with two PDF volumes"
+  "새 총서 「유대교 고전」을 열고 첫 책으로 킴히(라닥) 『시편 주석』 150편과 서론 공개: 히브리어 원문과 절 단위 대역, 권별 PDF 2권": "New series: Jewish Classics. Its first work is the Commentary on the Psalms by David Kimhi (Radak): all 150 psalms with the author's introduction, verse by verse alongside the Hebrew original, with two PDF volumes",
+  "도서 「제네바 시편가」 공개: 제네바 곡조와 구디멜 화성에 개역한글판 시편 150편을 편역한 186장. 편마다 가사와 개역한글 본문 대역, 전곡 악보 PDF 한 권(198쪽)": "The Genevan Psalter published as a book: the Genevan tunes with Goudimel's harmonies, set to Korean lyrics adapted from the 150 psalms of the Korean Revised Version, 186 tunes. Lyrics alongside the Korean Revised Version for each psalm, and all scores in one PDF book (198 pages)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -470,6 +490,19 @@
    "volumes": {
     "1": "Commentary on the Psalms 1 (Poem, Introduction, Psalms 1–72)",
     "2": "Commentary on the Psalms 2 (Psalms 73–150)"
+   }
+  },
+  "klccl/genevan-psalter": {
+   "title": "The Genevan Psalter",
+   "cite_title": "The Genevan Psalter",
+   "summary": "The tunes of the Genevan Psalter completed in Calvin's church in Geneva in 1562, with Claude Goudimel's four-part harmonizations (1564), set to Korean lyrics adapted in meter from the 150 psalms of the Korean Revised Version. Long psalms are divided by sense units into 186 tunes in all. Each psalm's lyrics can be read alongside the Korean Revised Version, and the complete scores are available as one PDF book.",
+   "orig_label": "Psalms, Korean Revised Version (1961)",
+   "source_short": "KLCCL adaptation, 2026",
+   "page_prefix": "Ps. ",
+   "unit": "Psalm",
+   "units": "psalms",
+   "volumes": {
+    "1": "The Genevan Psalter (150 Psalms, 186 tunes)"
    }
   }
  },
