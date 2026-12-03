@@ -1,0 +1,45 @@
+{
+  "id": "katholiciteit",
+  "author": "bavinck",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "기독교와 교회의 보편성",
+  "cite_title": "기독교와 교회의 보편성",
+  "orig_lang": "nl",
+  "orig_label": "원문 (네덜란드어, 1888년판)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1888년판",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "네덜란드어 원문의 쪽",
+  "summary": "바빙크가 1888년 캄펀 신학교 학장직을 넘기며 한 연설입니다. 성경과 교회 역사에서 기독교와 교회의 보편성을 살피고, 오늘의 의무를 말합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "네덜란드어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "기독교와 교회의 보편성",
+      "from": 1,
+      "to": 5,
+      "co": null,
+      "labels": [
+        "서론",
+        "I",
+        "II",
+        "III",
+        "판본과 인용 주"
+      ],
+      "pdf": "2612031244_바빙크의_기독교와교회의보편성_초벌번역판.pdf",
+      "pdf_pages": 61
+    }
+  ],
+  "source_note": "네덜란드어: sources.neocalvinism.org 전사본과 원서 PDF(1888년판). 바탕 자료: HEIMATSUCHE 블로그 「기독교와 교회의 보편성」(https://heimatsuche.tistory.com/)"
+}

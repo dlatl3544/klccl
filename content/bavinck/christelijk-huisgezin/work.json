@@ -1,0 +1,51 @@
+{
+  "id": "christelijk-huisgezin",
+  "author": "bavinck",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "기독교 가정",
+  "cite_title": "기독교 가정",
+  "orig_lang": "nl",
+  "orig_label": "원문 (네덜란드어, 제3판(1930))",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1930년판(원서 스캔 OCR)",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "네덜란드어 원문의 쪽",
+  "summary": "가정의 기원과 파괴, 여러 민족과 이스라엘과 신약성경의 가정, 가정을 위협하는 위험, 결혼, 교육, 사회, 가정의 미래를 다룬 책(1908, 제3판 1930)입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "네덜란드어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "기독교 가정",
+      "from": 1,
+      "to": 11,
+      "co": null,
+      "labels": [
+        "차례",
+        "제1장 가정의 기원",
+        "제2장 가정의 파괴",
+        "제3장 여러 민족의 가정",
+        "제4장 이스라엘의 가정",
+        "제5장 신약성경의 가정",
+        "제6장 가정을 위협하는 위험",
+        "제7장 결혼과 가정",
+        "제8장 가정과 교육",
+        "제9장 가정과 사회",
+        "제10장 가정의 미래"
+      ],
+      "pdf": "2612031244_바빙크의_기독교가정_초벌번역판.pdf",
+      "pdf_pages": 175
+    }
+  ],
+  "source_note": "네덜란드어: sources.neocalvinism.org 전사본과 원서 PDF(제3판(1930)). 바탕 자료: HEIMATSUCHE 블로그 「기독교 가정」(https://heimatsuche.tistory.com/)"
+}

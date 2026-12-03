@@ -1,0 +1,41 @@
+{
+  "id": "johannes-calvijn",
+  "author": "bavinck",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "요하네스 칼빈",
+  "cite_title": "요하네스 칼빈",
+  "orig_lang": "nl",
+  "orig_label": "원문 (네덜란드어, 1909년판)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1909년판",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "네덜란드어 원문의 쪽",
+  "summary": "칼빈 탄생 400주년(1909)을 맞아 바빙크가 한 강연입니다. 칼빈의 교육과 회심, 『기독교 강요』, 제네바의 개혁, 그 국제적 사역과 교회·국가·사회에 남긴 영향을 그립니다. KLCCL이 네덜란드어 원문에서 새로 옮겼습니다.",
+  "notice": "AI로 옮긴 초벌 번역입니다. KLCCL이 네덜란드어 원문에서 새로 옮겼습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI draft translation, made by KLCCL directly from the Dutch original. It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "네덜란드어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "요하네스 칼빈",
+      "from": 1,
+      "to": 1,
+      "co": null,
+      "labels": [
+        "요하네스 칼빈: 탄생 400주년 기념 강연"
+      ],
+      "pdf": "2612031244_바빙크의_요하네스칼빈_초벌번역판.pdf",
+      "pdf_pages": 40
+    }
+  ],
+  "source_note": "네덜란드어: sources.neocalvinism.org 전사본과 원서 PDF(1909년판)"
+}

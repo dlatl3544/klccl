@@ -54,6 +54,10 @@
   "augustine": {
    "name": "Augustine of Hippo",
    "desc": "Bishop of Hippo in North Africa. Through The City of God, On the Trinity, the Confessions, and his works against the Pelagians and Donatists he shaped the theology of the Western church; he is the church father the Reformers quoted most."
+  },
+  "bavinck": {
+   "name": "Herman Bavinck",
+   "desc": "Dutch Reformed theologian, professor at Kampen and the Free University of Amsterdam. Author of the four-volume Reformed Dogmatics and of works on common grace, the Christian worldview, education, psychology, the family and society; a leading figure of Neo-Calvinism."
   }
  },
  "eras": {
@@ -240,7 +244,8 @@
   "칼빈의 시편 주석 2권(CO 32) 공개: 시편 91–150편 주석과, 시편 115·124편 설교, 시편 119편 설교 22편을 원문과 쪽 단위 대역으로, PDF. 1권은 문체를 통일한 새 판": "Calvin's Commentary on the Psalms, vol. 2 (CO 32): the commentary on Psalms 91–150, with the sermons on Psalms 115 and 124 and the 22 sermons on Psalm 119, published page by page alongside the original, with PDF. Vol. 1 reissued with a unified style",
   "새 총서 「루터교 고전」을 열고 첫 책으로 델리취 『시편 성경 주석』(1883년 제4판, 독일어) 150편 공개: 원문과 쪽 단위 대역, 권별 PDF 4권": "New series: Lutheran Classics. Its first work is Delitzsch's Biblical Commentary on the Psalms (4th ed., 1883, German): all 150 psalms, page by page alongside the original, with four PDF volumes",
   "새 총서 「유대교 고전」을 열고 첫 책으로 킴히(라닥) 『시편 주석』 150편과 서론 공개: 히브리어 원문과 절 단위 대역, 권별 PDF 2권": "New series: Jewish Classics. Its first work is the Commentary on the Psalms by David Kimhi (Radak): all 150 psalms with the author's introduction, verse by verse alongside the Hebrew original, with two PDF volumes",
-  "새 총서 「교부 고전」을 열고 아우구스티누스 저작 13편 공개: 『하나님의 도성』 22권, 『삼위일체론』 15권, 『믿음·소망·사랑 편람』, 『재고록』, 펠라기우스 논쟁 저작 8편, 서신 185. 라틴어 원문과 장·절 단위 대역": "New series: Patristic Classics, opening with 13 works of Augustine: The City of God (22 books), On the Trinity (15 books), the Enchiridion, the Retractations, eight works from the Pelagian controversy, and Letter 185, chapter by chapter alongside the Latin"
+  "새 총서 「교부 고전」을 열고 아우구스티누스 저작 13편 공개: 『하나님의 도성』 22권, 『삼위일체론』 15권, 『믿음·소망·사랑 편람』, 『재고록』, 펠라기우스 논쟁 저작 8편, 서신 185. 라틴어 원문과 장·절 단위 대역": "New series: Patristic Classics, opening with 13 works of Augustine: The City of God (22 books), On the Trinity (15 books), the Enchiridion, the Retractations, eight works from the Pelagian controversy, and Letter 185, chapter by chapter alongside the Latin",
+  "헤르만 바빙크 16편 공개: 『개혁교의학』 네 권(제4권 원주 1,448개 포함), 『하나님의 큰 일』, 『계시 철학』, 『종교와 학문에 관한 논문집』, 『기독교 세계관』, 『일반은총』, 『요하네스 칼빈』(새 번역) 등. 네덜란드어 원문과 나란히": "Sixteen works of Herman Bavinck: the four volumes of the Reformed Dogmatics (vol. 4 with all 1,448 notes), Magnalia Dei, The Philosophy of Revelation, Collected Essays, Christian Worldview, Common Grace, John Calvin (new translation) and more, alongside the Dutch"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -555,6 +560,86 @@
    "title": "Letter 185: On the Correction of the Donatists",
    "cite_title": "Letter 185: On the Correction of the Donatists",
    "summary": "A letter of about 417 from Augustine to Boniface, military commander in Africa, explaining the history of the Donatists and their difference from the Arians, and defending their correction by the civil power. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/gereformeerde-dogmatiek-1": {
+   "title": "Reformed Dogmatics, vol. 1",
+   "cite_title": "Reformed Dogmatics, vol. 1",
+   "summary": "Volume 1 of the second edition of Bavinck's Reformed Dogmatics: the concept and method of dogmatics, its history, and the principles of theology (revelation, Scripture, faith), §§1–160, alongside the Dutch. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/gereformeerde-dogmatiek-2": {
+   "title": "Reformed Dogmatics, vol. 2",
+   "cite_title": "Reformed Dogmatics, vol. 2",
+   "summary": "Volume 2: God (incomprehensibility, knowability, names and attributes, Trinity), the decrees, creation and providence, human nature and destiny, §§161–306. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/gereformeerde-dogmatiek-3": {
+   "title": "Reformed Dogmatics, vol. 3",
+   "cite_title": "Reformed Dogmatics, vol. 3",
+   "summary": "Volume 3: the origin, nature and punishment of sin, the covenant of grace, the person and work of Christ, and the order of salvation, §§307–432. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/gereformeerde-dogmatiek-4": {
+   "title": "Reformed Dogmatics, vol. 4",
+   "cite_title": "Reformed Dogmatics, vol. 4",
+   "summary": "Volume 4: calling and regeneration, faith and conversion, justification, sanctification and perseverance, the church, the means of grace, and the last things, with all 1,448 original notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/magnalia-dei": {
+   "title": "Magnalia Dei",
+   "cite_title": "Magnalia Dei",
+   "summary": "Bavinck's instruction in the Christian religion according to the Reformed confession (1909; 2nd ed. 1931), written for church members and young people, in 25 chapters. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/verzamelde-opstellen": {
+   "title": "Collected Essays on Religion and Science",
+   "cite_title": "Collected Essays on Religion and Science",
+   "summary": "Fifteen essays chosen by Bavinck and published after his death by his brother C. B. Bavinck (1921): philosophy of faith, the essence of Christianity, psychology of religion, evolution, inequality, classical education, aesthetics, ethics and politics. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/wijsbegeerte-der-openbaring": {
+   "title": "The Philosophy of Revelation",
+   "cite_title": "The Philosophy of Revelation",
+   "summary": "Bavinck's Stone Lectures at Princeton Theological Seminary (1908): ten lectures on revelation in relation to philosophy, nature, history, religion, Christianity, religious experience, culture and the future, with the author's notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/opvoeding-rijpere-jeugd": {
+   "title": "The Education of Adolescents",
+   "cite_title": "The Education of Adolescents",
+   "summary": "Bavinck on the education of young people (1916; 2nd ed. 1932): Part 1 traces its history; Part 2 treats its task, principles, educators, psychology, religious, social and political education, method and organization. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/beginselen-der-psychologie": {
+   "title": "Principles of Psychology",
+   "cite_title": "Principles of Psychology",
+   "summary": "Bavinck's textbook of psychology (1897) in the second edition revised by V. Hepp from the author's papers (1923): concept, method and history of psychology, the soul and its faculties, cognition and desire. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/christelijk-huisgezin": {
+   "title": "The Christian Family",
+   "cite_title": "The Christian Family",
+   "summary": "Bavinck on the family (1908; 3rd ed. 1930): its origin and corruption, the family among the nations, in Israel and in the New Testament, its dangers, marriage, education, society and the future of the family. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/christelijke-wereldbeschouwing": {
+   "title": "Christian Worldview",
+   "cite_title": "Christian Worldview",
+   "summary": "Bavinck's rectoral address of 1904, revised: thinking and being, being and becoming, becoming and acting, treated from the Christian worldview. Text of the 2nd ed. (1913) as reprinted in 1929. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/katholiciteit": {
+   "title": "The Catholicity of Christianity and the Church",
+   "cite_title": "The Catholicity of Christianity and the Church",
+   "summary": "Bavinck's address on leaving the rectorate of the Theological School at Kampen (1888): the catholicity of Christianity and the church in Scripture and history, and our duty today. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/algemeene-genade": {
+   "title": "Common Grace",
+   "cite_title": "Common Grace",
+   "summary": "Bavinck's rectoral address at Kampen (1894) on the doctrine of common grace as set out by Calvin: grounded in Scripture, absent from Rome's system, and of great importance today. With the 38 original notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/hedendaagsche-moraal": {
+   "title": "Modern Morality",
+   "cite_title": "Modern Morality",
+   "summary": "Bavinck's lecture of 1902 examining modern ethical thought that has abandoned Christian morality, and its consequences. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/modernisme-en-orthodoxie": {
+   "title": "Modernism and Orthodoxy",
+   "cite_title": "Modernism and Orthodoxy",
+   "summary": "Bavinck's rectoral address at the Free University (1911), answering the charge that orthodoxy is behind the times and discussing the relation of modernist theology and orthodoxy. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+  },
+  "bavinck/johannes-calvijn": {
+   "title": "John Calvin",
+   "cite_title": "John Calvin",
+   "summary": "Bavinck's lecture for the 400th anniversary of Calvin's birth (1909): Calvin's education and conversion, the Institutes, the reformation of Geneva, his international work, and his influence on church, state and society. Translated by KLCCL directly from the Dutch."
   }
  },
  "bible_books": {

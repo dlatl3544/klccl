@@ -896,6 +896,310 @@
    "author_id": "augustine",
    "blurb": "아우구스티누스가 417년 무렵 아프리카의 군사령관 보니파키우스에게 보낸 편지입니다. 도나투스파의 역사와 아리우스파와의 차이를 설명하고, 국가 권력으로 도나투스파를 교정하는 일을 변호합니다.",
    "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/algemeene-genade/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 1894년판",
+   "title": "일반은총",
+   "title_b": [
+    "일반은총"
+   ],
+   "sub": [
+    "1894년판"
+   ],
+   "latin": "De Algemeene Genade",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: De Algemeene Genade, 1894년판.",
+   "author_id": "bavinck",
+   "blurb": "바빙크가 1894년 캄펀 신학교 총장직을 넘기며 한 연설입니다. 칼빈이 밝힌 일반은총 교리가 성경에 근거하고 로마의 체계와 다르며 오늘에도 중요함을 논합니다. 원주 38개를 실었습니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/beginselen-der-psychologie/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제2판(1923",
+   "title": "심리학의 원리",
+   "title_b": [
+    "심리학의 원리"
+   ],
+   "sub": [
+    "제2판(1923"
+   ],
+   "latin": "Beginselen der Psychologie",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Beginselen der Psychologie, 제2판(1923.",
+   "author_id": "bavinck",
+   "blurb": "바빙크의 심리학 교본(1897)을 V. 헤프가 저자의 유고를 반영해 고쳐 펴낸 제2판(1923)입니다. 심리학의 개념과 방법과 역사, 영혼의 본질과 능력, 인식 능력과 욕구 능력을 다룹니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/christelijk-huisgezin/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제3판(1930",
+   "title": "기독교 가정",
+   "title_b": [
+    "기독교 가정"
+   ],
+   "sub": [
+    "제3판(1930"
+   ],
+   "latin": "Het Christelijk Huisgezin",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Het Christelijk Huisgezin, 제3판(1930.",
+   "author_id": "bavinck",
+   "blurb": "가정의 기원과 파괴, 여러 민족과 이스라엘과 신약성경의 가정, 가정을 위협하는 위험, 결혼, 교육, 사회, 가정의 미래를 다룬 책(1908, 제3판 1930)입니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/christelijke-wereldbeschouwing/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제3판(1929",
+   "title": "기독교 세계관",
+   "title_b": [
+    "기독교 세계관"
+   ],
+   "sub": [
+    "제3판(1929"
+   ],
+   "latin": "Christelijke Wereldbeschouwing",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Christelijke Wereldbeschouwing, 제3판(1929.",
+   "author_id": "bavinck",
+   "blurb": "1904년 자유대학교 총장 이임 연설을 고쳐 펴낸 책입니다. 사유와 존재, 존재와 생성, 생성과 행위의 관계를 기독교 세계관에서 다룹니다. 제2판(1913) 본문을 찍은 제3판(1929)에 따랐습니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-1/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제2판(1906",
+   "title": "개혁교의학 제1권",
+   "title_b": [
+    "개혁교의학 제1권"
+   ],
+   "sub": [
+    "제2판(1906"
+   ],
+   "latin": "Gereformeerde Dogmatiek I",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek I, 제2판(1906.",
+   "author_id": "bavinck",
+   "blurb": "바빙크의 주저 『개혁교의학』 제2판 제1권입니다. 교의학의 개념과 방법, 교의학의 역사, 신학의 원리(계시와 성경, 신앙)를 다룹니다(1–160항). 네덜란드어 원문과 항 단위로 나란히 읽습니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-2/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제2판(1908",
+   "title": "개혁교의학 제2권",
+   "title_b": [
+    "개혁교의학 제2권"
+   ],
+   "sub": [
+    "제2판(1908"
+   ],
+   "latin": "Gereformeerde Dogmatiek II",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek II, 제2판(1908.",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제2권입니다. 하나님에 관하여(불가해성, 인식 가능성, 이름과 속성, 삼위일체), 작정, 창조와 섭리, 사람의 본성과 목적을 다룹니다(161–306항).",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-3/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제2판(1910",
+   "title": "개혁교의학 제3권",
+   "title_b": [
+    "개혁교의학 제3권"
+   ],
+   "sub": [
+    "제2판(1910"
+   ],
+   "latin": "Gereformeerde Dogmatiek III",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek III, 제2판(1910.",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제3권입니다. 죄의 기원과 본질과 형벌, 은혜언약, 그리스도의 인격과 사역, 구원의 서정의 시작을 다룹니다(307–432항).",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-4/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제2판(1911",
+   "title": "개혁교의학 제4권",
+   "title_b": [
+    "개혁교의학 제4권"
+   ],
+   "sub": [
+    "제2판(1911"
+   ],
+   "latin": "Gereformeerde Dogmatiek IV",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek IV, 제2판(1911.",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제4권입니다. 소명과 중생, 믿음과 회심, 칭의, 성화와 견인, 교회, 은혜의 방편(말씀과 성례), 마지막 일들을 다룹니다. 원주 1,448개를 모두 실었습니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/hedendaagsche-moraal/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 1902년판",
+   "title": "현대의 도덕",
+   "title_b": [
+    "현대의 도덕"
+   ],
+   "sub": [
+    "1902년판"
+   ],
+   "latin": "Hedendaagsche Moraal",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Hedendaagsche Moraal, 1902년판.",
+   "author_id": "bavinck",
+   "blurb": "바빙크가 1902년에 펴낸 강연으로, 기독교 도덕을 버린 근대 윤리 사상들을 살피고 그 귀결을 논합니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/johannes-calvijn/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 1909년판",
+   "title": "요하네스 칼빈",
+   "title_b": [
+    "요하네스 칼빈"
+   ],
+   "sub": [
+    "1909년판"
+   ],
+   "latin": "Johannes Calvijn",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Johannes Calvijn, 1909년판.",
+   "author_id": "bavinck",
+   "blurb": "칼빈 탄생 400주년(1909)을 맞아 바빙크가 한 강연입니다. 칼빈의 교육과 회심, 『기독교 강요』, 제네바의 개혁, 그 국제적 사역과 교회·국가·사회에 남긴 영향을 그립니다.",
+   "translator": "AI 초벌 번역(KLCCL 새 번역) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/katholiciteit/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 1888년판",
+   "title": "기독교와 교회의 보편성",
+   "title_b": [
+    "기독교와 교회의 보편성"
+   ],
+   "sub": [
+    "1888년판"
+   ],
+   "latin": "De Katholiciteit van Christendom en Kerk",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: De Katholiciteit van Christendom en Kerk, 1888년판.",
+   "author_id": "bavinck",
+   "blurb": "바빙크가 1888년 캄펀 신학교 학장직을 넘기며 한 연설입니다. 성경과 교회 역사에서 기독교와 교회의 보편성을 살피고, 오늘의 의무를 말합니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/magnalia-dei/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제2판(1931",
+   "title": "하나님의 큰 일",
+   "title_b": [
+    "하나님의 큰 일"
+   ],
+   "sub": [
+    "제2판(1931"
+   ],
+   "latin": "Magnalia Dei",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Magnalia Dei, 제2판(1931.",
+   "author_id": "bavinck",
+   "blurb": "개혁파 신앙고백에 따라 기독교 신앙을 평신도와 젊은이를 위해 풀어 쓴 교본(1909, 제2판 1931)입니다. 최고선에서 영원한 생명까지 25장입니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/modernisme-en-orthodoxie/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 1911년판",
+   "title": "모더니즘과 정통주의",
+   "title_b": [
+    "모더니즘과 정통주의"
+   ],
+   "sub": [
+    "1911년판"
+   ],
+   "latin": "Modernisme en Orthodoxie",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Modernisme en Orthodoxie, 1911년판.",
+   "author_id": "bavinck",
+   "blurb": "바빙크가 1911년 자유대학교 총장직을 넘기며 한 연설입니다. 정통주의가 시대에 뒤졌다는 비난에 답하며 모더니즘 신학과 정통주의의 관계를 논합니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/opvoeding-rijpere-jeugd/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 제2판(1932",
+   "title": "청소년 교육",
+   "title_b": [
+    "청소년 교육"
+   ],
+   "sub": [
+    "제2판(1932"
+   ],
+   "latin": "De Opvoeding der Rijpere Jeugd",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: De Opvoeding der Rijpere Jeugd, 제2판(1932.",
+   "author_id": "bavinck",
+   "blurb": "청소년(rijpere jeugd)의 교육을 다룬 책(1916, 제2판 1932)입니다. 제1부는 청소년 교육의 역사를, 제2부는 그 과제와 원리, 교육자, 심리, 종교적·사회적·정치적 교육, 방법과 조직을 다룹니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/verzamelde-opstellen/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 1921년판",
+   "title": "종교와 학문에 관한 논문집",
+   "title_b": [
+    "종교와 학문에 관한 논문집"
+   ],
+   "sub": [
+    "1921년판"
+   ],
+   "latin": "Verzamelde Opstellen",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Verzamelde Opstellen, 1921년판.",
+   "author_id": "bavinck",
+   "blurb": "바빙크가 직접 고른 논문 15편을 그가 세상을 떠난 뒤 동생 C. B. 바빙크가 펴낸 책(1921)입니다. 믿음의 철학, 기독교의 본질, 종교심리학, 진화, 불평등, 고전 교육, 미학, 윤리와 정치 등을 다룹니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/bavinck/wijsbegeerte-der-openbaring/pdf/*.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조",
+   "badge_b": "네덜란드어, 초판(1908",
+   "title": "계시 철학",
+   "title_b": [
+    "계시 철학"
+   ],
+   "sub": [
+    "초판(1908"
+   ],
+   "latin": "Wijsbegeerte der Openbaring",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Wijsbegeerte der Openbaring, 초판(1908.",
+   "author_id": "bavinck",
+   "blurb": "바빙크가 1908년 프린스턴 신학교에서 한 스톤 강연입니다. 계시와 철학, 자연, 역사, 종교, 기독교, 종교적 경험, 문화, 미래의 관계를 다룬 강연 10편과 저자 주석입니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
@@ -948,6 +1252,11 @@
    "name": "아우구스티누스",
    "bg": "#4f2a1d",
    "line": "#7d5d4f"
+  },
+  "bavinck": {
+   "name": "헤르만 바빙크",
+   "bg": "#5c3d12",
+   "line": "#8a6f4a"
   }
  }
 }
