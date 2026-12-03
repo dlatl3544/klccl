@@ -9,6 +9,7 @@ KLCCL 정적 사이트 생성 스크립트
   1. content/<저자>/<저작>/ko/NNN.txt 에 한국어 원고를 둔다(머리 #번호/#제목/#구절/#CO/#본문, --- , 본문 {CO n})
   2. 원문이 있으면 content/<저자>/<저작>/orig/NNN.txt 에 둔다(⟦n⟧ 쪽 표시)
   3. python build.py 를 실행하고, 바뀐 docs/ 를 GitHub에 올린다
+  칼럼(게시판) 글은 content/columns/NNN.md 에 둔다(머리 #번호/#제목/#분류/#날짜/#글쓴이/#요약, --- , 본문).
   서가, 저자, 총서, 성경, 원전 지도, 진행 현황, 찾기 색인, 홈 숫자는 파일을 보고 자동으로 다시 계산된다.
 
 새 저작을 더하는 법
@@ -245,10 +246,10 @@ def 모든항목():
 # ------------------------------------------------------------------
 # 2. 공통 틀
 #    위쪽 탭은 저자나 원전 하나에 묶이지 않게 도서관 전체 기준으로 나눈다.
-#    홈 · 성경 · 신조 · 도서(전체 도서, 주석·설교, 총서) · 시편찬송 · 저자 · 찾기 · 소개
+#    홈 · 성경 · 신조 · 도서(전체 도서, 주석·설교, 총서) · 시편찬송 · 저자 · 칼럼 · 찾기 · 소개
 # ------------------------------------------------------------------
 메뉴 = [("", "홈", "home"), ("bible/", "성경", "bible"), ("creeds/", "신조", "creeds"), ("books/", "도서", "books"),
-       ("psalter/", "시편찬송", "psalter"), ("authors/", "저자", "authors"),
+       ("psalter/", "시편찬송", "psalter"), ("authors/", "저자", "authors"), ("columns/", "칼럼", "columns"),
        ("search/", "찾기", "search"), ("about/", "소개", "about")]
 도서하위 = [("books/", "전체 도서", "books"), ("expositions/", "주석·설교", "expositions"), ("series/", "총서", "series")]
 소개하위 = [("about/", "도서관 소개", "about"), ("about/principles/", "원칙", "principles"), ("about/progress/", "진행 현황", "progress"),
@@ -281,7 +282,7 @@ def 언어설정(lang: str):
     if lang == "ko":
         SITE, LIB, CO, BIBLE, WORKS, VERSIONS = o["SITE"], o["LIB"], o["CO"], o["BIBLE"], o["WORKS"], o["VERSIONS"]
         메뉴 = [("", "홈", "home"), ("bible/", "성경", "bible"), ("creeds/", "신조", "creeds"), ("books/", "도서", "books"),
-              ("psalter/", "시편찬송", "psalter"), ("authors/", "저자", "authors"),
+              ("psalter/", "시편찬송", "psalter"), ("authors/", "저자", "authors"), ("columns/", "칼럼", "columns"),
               ("search/", "찾기", "search"), ("about/", "소개", "about")]
         도서하위 = [("books/", "전체 도서", "books"), ("expositions/", "주석·설교", "expositions"), ("series/", "총서", "series")]
         소개하위 = [("about/", "도서관 소개", "about"), ("about/principles/", "원칙", "principles"), ("about/progress/", "진행 현황", "progress"),
@@ -313,7 +314,7 @@ def 언어설정(lang: str):
         VERSIONS = [dict(v, **EN["versions"].get(v["id"], {})) for v in o["VERSIONS"]]
         메뉴 = [("", "Home", "home"), ("bible/", "Bible", "bible"), ("creeds/", "Creeds", "creeds"),
               ("books/", "Books", "books"), ("psalter/", "Psalter", "psalter"), ("authors/", "Authors", "authors"),
-              ("search/", "Search", "search"), ("about/", "About", "about")]
+              ("columns/", "Columns", "columns"), ("search/", "Search", "search"), ("about/", "About", "about")]
         도서하위 = [("books/", "All books", "books"), ("expositions/", "Commentaries & Sermons", "expositions"), ("series/", "Series", "series")]
         소개하위 = [("about/", "About the library", "about"), ("about/principles/", "Principles", "principles"),
                 ("about/progress/", "Progress", "progress"), ("about/news/", "News", "news"),
@@ -1063,6 +1064,85 @@ def 시편찬송쪽():
                 f'<body><a href="{첫}.html">{이동}</a></body></html>')
 
 
+# ------------------------------------------------------------------
+# 칼럼(게시판): content/columns/NNN.md
+#   머리 #번호/#제목/#분류/#날짜/#글쓴이/#요약(/#고지), --- 아래 본문.
+#   본문은 간단한 마크다운: ## 소제목, ### 작은 소제목, - 목록, 1. 번호 목록, **굵게**, 빈 줄로 문단 나눔
+# ------------------------------------------------------------------
+COLUMN_DIR = 뿌리 / "content" / "columns"
+
+
+def 칼럼읽기() -> list:
+    글들 = []
+    for f in sorted(COLUMN_DIR.glob("*.md")) if COLUMN_DIR.exists() else []:
+        머리, 몸 = f.read_text(encoding="utf-8").split("\n---\n", 1)
+        정보 = {}
+        for 줄 in 머리.splitlines():
+            if 줄.startswith("#") and ":" in 줄:
+                k, v = 줄[1:].split(":", 1)
+                정보[k.strip()] = v.strip()
+        글들.append({"no": int(정보.get("번호", f.stem)), "title": 정보["제목"], "cat": 정보.get("분류", ""),
+                    "date": 정보.get("날짜", ""), "by": 정보.get("글쓴이", SITE["name"]), "summary": 정보.get("요약", ""),
+                    "notice": 정보.get("고지", ""), "body": 몸.strip()})
+    return sorted(글들, key=lambda c: c["no"])
+
+
+COLUMNS = 칼럼읽기()
+
+
+def 간단마크다운(글: str) -> str:
+    """칼럼 본문을 HTML로: 소제목, 목록, 굵게, 문단. 곧은 따옴표는 둥근 따옴표로 바꾼다"""
+    def 줄글(t):
+        t = html.escape(둥근따옴표(t), quote=False)
+        return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    결과 = []
+    for 덩이 in [x.strip() for x in re.split(r"\n\s*\n", 글) if x.strip()]:
+        줄들 = 덩이.splitlines()
+        if 덩이.startswith("### "):
+            결과.append(f"<h3>{줄글(덩이[4:])}</h3>")
+        elif 덩이.startswith("## "):
+            결과.append(f"<h2>{줄글(덩이[3:])}</h2>")
+        elif all(x.startswith("- ") for x in 줄들):
+            결과.append("<ul>" + "".join(f"<li>{줄글(x[2:])}</li>" for x in 줄들) + "</ul>")
+        elif all(re.match(r"^\d+\. ", x) for x in 줄들):
+            결과.append("<ol>" + "".join(f"<li>{줄글(re.sub(r'^\d+\. ', '', x))}</li>" for x in 줄들) + "</ol>")
+        else:
+            결과.append(f"<p>{줄글(' '.join(줄들))}</p>")
+    return "\n".join(결과)
+
+
+def 칼럼쪽():
+    """칼럼 게시판: 목록(columns/index.html)과 글마다 한 쪽(columns/NNN.html). 글은 한국어로만 싣는다"""
+    빵 = [("", SITE["name"]), ("columns/", T("칼럼", "Columns"))]
+    줄 = "".join(f'<tr><td class="mini">{c["no"]}</td><td><a href="{{R}}columns/{c["no"]:03d}.html">{e(c["title"])}</a>'
+                + (f'<div class="mini">{e(c["summary"])}</div>' if c["summary"] else "")
+                + f'<div class="mini bm">{e(c["cat"])} · {e(c["date"])}</div>'
+                + f'</td><td class="mini bc">{e(c["cat"])}</td><td class="mini bc" style="white-space:nowrap">{e(c["date"])}</td></tr>'
+                for c in reversed(COLUMNS))
+    본문 = (T('<h1>칼럼</h1><p class="lead">개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 글입니다.</p>',
+              '<h1>Columns</h1><p class="lead">Short essays on questions of life, family, and church from the Reformed faith. The essays are in Korean.</p>')
+          + (f'<table class="t board"><tr><th style="width:48px">{T("번호", "No.")}</th><th>{T("제목", "Title")}</th>'
+             f'<th class="bc" style="width:120px">{T("분류", "Category")}</th><th class="bc" style="width:100px">{T("날짜", "Date")}</th></tr>{줄}</table>'
+             if COLUMNS else f'<p>{T("아직 올린 글이 없습니다.", "No columns yet.")}</p>'))
+    쪽들["columns/index.html"] = 틀("columns/index.html", T("칼럼", "Columns"), 본문, "columns", [("", SITE["name"]), (None, T("칼럼", "Columns"))],
+                                  설명=T("개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 칼럼", "Columns on life, family, and church from the Reformed faith"))
+    for i, c in enumerate(COLUMNS):
+        앞 = COLUMNS[i - 1] if i > 0 else None
+        뒤 = COLUMNS[i + 1] if i + 1 < len(COLUMNS) else None
+        고지글 = c["notice"] or T("AI(Claude)의 도움으로 쓴 글입니다. 신학 감수를 거치지 않았으니, 인용할 때는 고백서와 성경 본문을 확인해 주십시오.",
+                                 "This essay was written with the help of AI (Claude) and has not been theologically reviewed. Please check the confessions and Scripture when quoting.")
+        이동 = ('<p class="mini" style="margin-top:28px;border-top:1px solid var(--line);padding-top:12px">'
+              + (f'{T("이전 글", "Previous")}: <a href="{{R}}columns/{앞["no"]:03d}.html">{e(앞["title"])}</a><br>' if 앞 else "")
+              + (f'{T("다음 글", "Next")}: <a href="{{R}}columns/{뒤["no"]:03d}.html">{e(뒤["title"])}</a><br>' if 뒤 else "")
+              + f'<a href="{{R}}columns/">{T("목록으로", "Back to the list")}</a></p>')
+        글 = (f'<h1>{e(c["title"])}</h1>'
+             f'<p class="mini">{e(c["cat"])} · {e(c["date"])} · {e(c["by"])}</p>'
+             f'<p class="notice" style="text-align:left;margin:4px 0 22px">{e(고지글)}</p>'
+             f'<div class="column-body">{간단마크다운(c["body"])}</div>{이동}')
+        경로 = f'columns/{c["no"]:03d}.html'
+        쪽들[경로] = 틀(경로, c["title"], 글, "columns", 빵 + [(None, c["title"])], 설명=c["summary"])
+
+
 def 찾기쪽():
     """정적 사이트용 찾기: 저작·설교 제목·구절 색인(search.json)을 브라우저에서 거른다"""
     색인 = []
@@ -1075,6 +1155,9 @@ def 찾기쪽():
         for n, u in sorted(w["units"].items()):
             색인.append({"t": T(f'「{w["title"]}」 {제(n, w)} {u["title"]}', f'{w["title"]}, {제(n, w)}: {u["title"]}'),
                        "s": f'{a} · {u["ref"]} · {쪽범위(w, u)}', "u": 단위주소(w, n)})
+    for c in COLUMNS:
+        색인.append({"t": c["title"], "s": T(f'칼럼 · {c["cat"]} · {c["date"]}', f'Column · {c["date"]}'),
+                   "u": f'columns/{c["no"]:03d}.html', "x": c["summary"]})
     for b in BIBLE["books"]:
         색인.append({"t": b["name"], "s": T("성경", "Bible"), "u": f'bible/{b["code"]}/', "x": b["abbr"] + " " + 원자료["BIBLE"]["books"][BIBLE["books"].index(b)]["name"]})
     # 구절 바로 가기용 책 이름표: 한국어 약칭·이름은 늘 받고, 영문판은 영어 이름과 코드(예: job, 1sa)도 받는다
@@ -1287,6 +1370,7 @@ def 소개쪽들():
 <tr><td>도서</td><td>이 도서관의 모든 저작입니다. 주석과 설교, 교리서, 서신, 경건 서적과 총서를 갈래, 시대, 원어로 골라 보고, 주석·설교는 성경 66권 차례로도 찾습니다.</td></tr>
 <tr><td>시편찬송</td><td>한국어 제네바 시편가 186장(악보 PDF·가사)과 개역한글판 시편 150편입니다.</td></tr>
 <tr><td>저자</td><td>시대 순으로 정리한 저자와 저자별 저작입니다.</td></tr>
+<tr><td>칼럼</td><td>개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 글을 게시판으로 모았습니다.</td></tr>
 <tr><td>원전</td><td>번역의 저본인 원전 전집의 권별 지도입니다.</td></tr>
 <tr><td>찾기</td><td>저자, 저작, 제목, 성경 구절로 찾습니다.</td></tr></table>
 <h2>어떻게 운영하는가</h2><p>회원 가입, 광고, 후원 결제가 없는 정적 사이트입니다. 무료 호스팅에 파일만 올려 운영하므로 운영비가 들지 않습니다. 원고와 사이트 파일은 공개 저장소에 두어, 누구나 내려받아 보관하거나 다른 곳에 다시 올릴 수 있습니다.</p>
@@ -1338,6 +1422,7 @@ def 소개쪽들_영():
 <tr><td>Books</td><td>All the works in the library. Commentaries, sermons, doctrinal works, letters, devotional books, and series, filtered by genre, era, and original language; commentaries and sermons can also be found by the 66 books of the Bible.</td></tr>
 <tr><td>Psalter</td><td>The 150 psalms of the Korean Genevan Psalter (score PDFs, lyrics) and the 150 psalms of the Korean Revised Version.</td></tr>
 <tr><td>Authors</td><td>Authors in chronological order, with their works.</td></tr>
+<tr><td>Columns</td><td>Short essays (in Korean) on questions of life, family, and church from the Reformed faith, arranged as a board.</td></tr>
 <tr><td>Search</td><td>Search by author, work, title, and Bible reference.</td></tr></table>
 <h2>Languages</h2><p>The library is a Korean library: the translations, the PDFs, and the psalter lyrics are in Korean, alongside the original Latin, French, or Dutch. These English pages translate the menus, descriptions, and guides so that readers who do not read Korean can find their way around and locate the original texts.</p>
 <h2>How it is run</h2><p>It is a static site with no sign-up, no advertising, and no donation payments. It runs simply by placing files on free hosting, so there are no operating costs. The manuscripts and site files are kept in a public repository, so anyone can download and keep them or republish them elsewhere.</p>
@@ -1473,7 +1558,7 @@ show(location.hash.slice(1) || 'index.html');
 
 
 def 모든쪽():
-    홈(); 서가쪽(); 저자쪽(); 총서(); 성경쪽(); 강해쪽(); 신조쪽(); 성경책쪽(); 시편찬송쪽(); 찾기쪽(); 진행(); 소개쪽들()
+    홈(); 서가쪽(); 저자쪽(); 총서(); 성경쪽(); 강해쪽(); 신조쪽(); 성경책쪽(); 시편찬송쪽(); 칼럼쪽(); 찾기쪽(); 진행(); 소개쪽들()
     for w in WORKS:
         저작쪽(w)
         for n in sorted(w["units"]):
