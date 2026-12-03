@@ -1,0 +1,38 @@
+{
+  "id": "genevan-psalter",
+  "author": "klccl",
+  "series": "klccl-psalter",
+  "branch": "psalter",
+  "title": "제네바 시편가",
+  "cite_title": "제네바 시편가",
+  "orig_lang": "ko",
+  "orig_label": "개역한글판 시편 (1961)",
+  "unit": "편",
+  "co": [],
+  "bible": [
+    "시"
+  ],
+  "source": "book",
+  "source_short": "2026년 KLCCL 편역판",
+  "page_prefix": "시편 ",
+  "page_prefix_en": "Ps. ",
+  "page_suffix": "편",
+  "check_label": "개역한글판 시편 본문",
+  "summary": "칼빈의 제네바 교회가 1562년에 완성한 제네바 시편가의 곡조와 클로드 구디멜의 4성부 화성(1564)에, 개역한글판 시편 150편을 곡의 음절과 숨에 맞게 한국어로 편역한 가사를 붙였습니다. 긴 시편은 뜻의 단락에 따라 나누어 모두 186장이며, 편마다 가사를 개역한글판 본문과 나란히 읽고 전곡 악보를 책 한 권의 PDF로 내려받을 수 있습니다.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "psalter",
+  "lang": "한국어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "제네바 시편가 (시편 150편 · 186장)",
+      "from": 1,
+      "to": 150,
+      "co": null,
+      "labels": null,
+      "pdf": "2612031210_제네바시편가_전곡.pdf",
+      "pdf_pages": 198
+    }
+  ]
+}

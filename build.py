@@ -363,8 +363,8 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
             f'<a href="{R}{h}"{" class=on" if k == 하위 else ""}>{t}</a>' for h, t, k in (하위목록 or 소개하위)) + "</nav>") + 본문
     본문 = 본문.replace("{R}", R).replace("{A}", A)
     서가 = 서가.replace("{R}", R).replace("{A}", A)
-    배치 = (f'<div class="layout"><aside id="shelf">{서가}</aside><main>{빵글}{본문}{바닥(R)}</main></div>' if 서가
-          else f'<div class="layout single"><main>{빵글}<div class="page{' wide' if 넓게 else ''}">{본문}</div>{바닥(R)}</main></div>')
+    배치 = (f'<div class="layout"><aside id="shelf">{서가}</aside><main>{빵글}{본문}{바닥(R, 경로)}</main></div>' if 서가
+          else f'<div class="layout single"><main>{빵글}<div class="page{' wide' if 넓게 else ''}">{본문}</div>{바닥(R, 경로)}</main></div>')
     쪽제목 = f"{제목} · {SITE['name']} {SITE['full']}" if 제목 else f"{SITE['name']} {SITE['full']}"
     # 언어 전환: 한국어판 쪽과 영문판(en/) 쪽은 경로가 1:1로 맞는다
     p = 경로[:-len("index.html")] if 경로.endswith("index.html") else 경로
@@ -424,13 +424,14 @@ def 판표(이름: str) -> str:
 판표.기억 = {}
 
 
-def 바닥(R: str) -> str:
+def 바닥(R: str, 경로: str = "") -> str:
+    시편쪽 = 경로.startswith(("psalter/", "klccl/genevan-psalter/"))   # 시편찬송은 CC0만 적는다
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
     return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
-             f'<span class="fg">AI 초벌 번역판 · 신학 감수 전 · <a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI 초벌 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> ·</span> '
              f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
-             f'<span class="fg">AI draft translation · not yet theologically reviewed · <a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI draft translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> ·</span> '
              f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span></footer>')
 
 
@@ -476,7 +477,7 @@ def PDF링크(w, v, 꼴="btn") -> str:
     if 꼴 == "mini":
         return f'<a class="dl mini" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download")}</a>'
     return (f'<p><a class="btn dl" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download (Korean)")}</a> '
-            f'<span class="mini">{T("AI 초벌 번역판 · 신학 감수 전", "AI draft translation · not yet theologically reviewed")} · {쪽}{크기} · CC0</span></p>')
+            f'<span class="mini">{"" if w.get("genre") == "psalter" else T("AI 초벌 번역판 · 신학 감수 전 · ", "AI draft translation · not yet theologically reviewed · ")}{쪽}{크기} · CC0</span></p>')
 
 
 def 원전권(w, v) -> str:
@@ -511,6 +512,9 @@ def 쪽범위(w, u) -> str:
 
 
 def 고지(w) -> str:
+    if w.get("genre") == "psalter":   # 시편찬송은 '초벌', '신학 감수 전'을 쓰지 않고 CC0만 적는다
+        return T("가사는 개역한글판 시편을 곡의 운율에 맞게 편역한 것입니다. CC0 1.0으로 공개합니다.",
+                 "The lyrics are adapted from the psalms of the Korean Revised Version to fit the tunes. Released under CC0 1.0.")
     if "notice" in w:   # 바탕 자료를 밝혀야 하는 저작은 work.json 의 notice 로 고지문을 바꾼다
         return T(w["notice"], w.get("notice_en", w["notice"]))
     co = w.get("source", "co") == "co"
@@ -959,7 +963,7 @@ def 시편찬송쪽():
     """시편찬송: 한국어 제네바 시편가 186장(악보 PDF, 가사)과 개역한글 시편"""
     시편 = next(b for b in BIBLE["books"] if b["abbr"] == "시")
     칸 = "".join(f'<a class="cell" href="{{R}}bible/{시편["code"]}/{n}.html" title="{T(f"시편 {n}편 (개역한글판)", f"Psalm {n} (Korean Revised Version)")}">{n}</a>' for n in range(1, 151))
-    상태 = T("공개(AI 초벌 편역 · 신학 감수 전)", "Published (AI draft adaptation · not yet theologically reviewed)") if PSALTER else T("예정", "Planned")
+    상태 = T("공개(CC0)", "Published (CC0)") if PSALTER else T("예정", "Planned")
     if LANG == "en":
         본문 = """<h1>Psalter</h1><p class="lead">The churches of the Reformation put the psalms into meter so that the whole congregation could sing them together. The Genevan Psalter (1562), completed in Calvin's church in Geneva, is the foremost example.</p>"""
         싣는것 = f"""<h2>Contents</h2><table class="t"><tr><th style="width:190px">Material</th><th>Description</th><th style="width:150px">Status</th></tr>
@@ -986,12 +990,18 @@ def 시편찬송쪽():
         else:
             곡들.append({"p": p, "id": f'{p["n"]:03d}', "이름": T(f'시편 {p["n"]}편', f'Psalm {p["n"]}'), "표": str(p["n"]),
                        "시작": 0, "절": p["verses"], "형제": None})
+    # 전곡 합본 PDF: 도서 「제네바 시편가」(content/klccl/genevan-psalter, tools/psalter_book.py 로 만든 책 꼴)
+    합본 = next((w for w in WORKS if w["author"] == "klccl" and w["id"] == "genevan-psalter"), None)
+    if 합본 and 합본["volumes"][0].get("pdf"):
+        본문 += (f'<p><a class="btn dl" href="{{A}}{저작주소(합본)}pdf/{합본["volumes"][0]["pdf"]}" download>'
+                 f'{T("전곡 합본 PDF 내려받기 (186장, 책 꼴)", "Complete psalter PDF (186 tunes, book format)")}</a> '
+                 f'<a class="btn" href="{{R}}{저작주소(합본)}">{T("도서로 읽기", "Read as a book")}</a></p>')
     if PSALTER:
         격자 = "".join(f'<a class="cell" href="{{R}}psalter/{g["id"]}.html" title="{g["이름"]} · {e(g["p"]["tune"])}">{g["표"]}</a>' for g in 곡들)
         본문 += T(f"""<h2>한국어 제네바 시편가 186장 (시편 150편)</h2>
-<p class="mini">번호를 누르면 악보와 가사가 열립니다. 절이 많은 긴 시편은 뜻의 단락을 따라 A, B, C …로 나누어 한 곡씩 실었습니다. 가사는 개역한글판(1961) 시편을 곡조의 음절 수에 맞게 옮긴 AI 초벌 편역판이며 신학 감수 전입니다. 악보에는 빠르기와 도돌이표를 표시하지 않았으니 가사 줄 수만큼 절을 되풀이해 부릅니다.</p>
+<p class="mini">번호를 누르면 악보와 가사가 열립니다. 절이 많은 긴 시편은 뜻의 단락을 따라 A, B, C …로 나누어 한 곡씩 실었습니다. 가사는 개역한글판(1961) 시편을 곡조의 음절 수에 맞게 옮긴 편역입니다(CC0). 악보에는 빠르기와 도돌이표를 표시하지 않았으니 가사 줄 수만큼 절을 되풀이해 부릅니다.</p>
 <div class="grid">{격자}</div>""", f"""<h2>Korean Genevan Psalter, 186 tunes (150 psalms)</h2>
-<p class="mini">Click a number to open the score and lyrics. Long psalms with many stanzas are divided into tunes A, B, C … following their sense units. The Korean lyrics are an AI draft adaptation of the psalms of the Korean Revised Version (1961), fitted to the syllable counts of the tunes, and have not yet been theologically reviewed. The scores show no tempo or repeat signs; repeat the tune for as many stanzas as there are lines of lyrics.</p>
+<p class="mini">Click a number to open the score and lyrics. Long psalms with many stanzas are divided into tunes A, B, C … following their sense units. The Korean lyrics (CC0) are an adaptation of the psalms of the Korean Revised Version (1961), fitted to the syllable counts of the tunes. The scores show no tempo or repeat signs; repeat the tune for as many stanzas as there are lines of lyrics.</p>
 <div class="grid">{격자}</div>""")
     else:
         본문 += f"""<h2>{T("시편 150편 (개역한글판)", "The 150 Psalms (Korean Revised Version)")}</h2><div class="grid">{칸}</div>"""
@@ -1026,10 +1036,10 @@ def 시편찬송쪽():
             소개 = (f'<p class="lead">{e(p["tune"])} · {e(p["meter"])}</p>'
                   + (f'<p class="mini">English title: {e(re.sub(r"(?<![A-Za-z])L(?![A-Za-z])", "LORD", p["title_en"]))}</p>' if p.get("title_en") else "")
                   + f'<p class="mini">Tune: {e(p["music"])} · Harmony: {e(p["harm"])} · Lyrics: Korean adaptation of Psalm {n} from the Korean Revised Version '
-                  f'(AI draft adaptation · not yet theologically reviewed) · {len(g["절"])} stanza{"" if len(g["절"]) == 1 else "s"}</p>')
+                  f'(CC0) · {len(g["절"])} stanza{"" if len(g["절"]) == 1 else "s"}</p>')
         else:
             소개 = (f'<p class="lead">{e(p["tune"])} · {e(p["meter"])}</p>'
-                  f'<p class="mini">곡조: {e(p["music"])} · 화성: {e(p["harm"])} · 가사: 개역한글판 시편 {n}편 편역(AI 초벌 편역판 · 신학 감수 전) · {len(g["절"])}절</p>')
+                  f'<p class="mini">곡조: {e(p["music"])} · 화성: {e(p["harm"])} · 가사: 개역한글판 시편 {n}편 편역(CC0) · {len(g["절"])}절</p>')
         본문 = f"""<h1>{g["이름"]}</h1>
 {소개}{나눔}
 <p><a class="btn dl" href="{{A}}psalter/pdf/ps{gid}.pdf">{T("악보 PDF", "Score PDF")}</a>
