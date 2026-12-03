@@ -71,31 +71,28 @@ C = {
 ]
 
 
-def 겉표지(v=2):
-    """겉표지: 큰 숫자 150 시안(2026-12-03). v=2 전체 쪽빛·금색(채택), v=1 미색 위 + 쪽빛 띠"""
-    if v==1:   # 미색 위 + 쪽빛 띠
-        bg,fg,num,sub,lat,acc,lab='#fffdf8','#2b2620','#163a4a','#4a4036','#6b5f52','#a67c3d','#8a6430'
-        band,bfg,bsub='#163a4a','#f3ead8','#c9bfae'
-    else:      # 전체 쪽빛 + 짙은 띠
-        bg,fg,num,sub,lat,acc,lab='#163a4a','#f3ead8','#c9a96a','#e2d8c4','#cfc6b4','#c9a96a','#d8c08e'
-        band,bfg,bsub='#0e2a36','#e5cd97','#c9bfae'
+def 겉표지() -> str:
+    """겉표지(2026-12-03 확정, B안): 쪽빛 바탕·금색 테두리, 제목 '제네바 / 시편가' 두 줄로 크게"""
+    bg, fg, sub, lat, acc, lab = '#163a4a', '#f3ead8', '#e2d8c4', '#cfc6b4', '#c9a96a', '#d8c08e'
+    band, bsub = '#0e2a36', '#c9bfae'
     return f'''<div class="pg serif" style="background:{bg};display:flex;flex-direction:column">
-<div style="flex:1;padding:44px 40px 0;display:flex;flex-direction:column;{"border:1px solid #c9a96a;margin:14px 14px 0;border-bottom:0" if v==2 else ""}">
+<div style="flex:1;padding:44px 40px 0;display:flex;flex-direction:column;border:1px solid #c9a96a;margin:14px 14px 0;border-bottom:0">
 <div class="sans" style="display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;color:{lab}"><span>KLCCL 시편찬송</span><span class="lat" style="letter-spacing:.22em">GENEVAN PSALTER · 1562</span></div>
-<div style="width:56px;height:1px;background:{acc};margin:30px 0 0"></div>
-<div class="lat" style="margin-top:6px;font-size:132px;line-height:1;font-weight:600;color:{num};letter-spacing:-.02em">150</div>
-<div style="margin-top:18px;font-size:44px;font-weight:700;color:{fg};letter-spacing:-.02em;line-height:1.2">제네바 시편가</div>
-<div style="margin-top:12px;font-size:17px;color:{sub}">시편 150편 · 186장</div>
-<div class="lat" style="margin-top:14px;font-style:italic;font-size:14.5px;color:{lat}">Les Pseaumes mis en rime françoise, Genève 1562</div>
 <div style="flex:1"></div>
+<div style="width:56px;height:1px;background:{acc};margin-bottom:22px"></div>
+<div style="font-size:86px;font-weight:700;color:{fg};letter-spacing:-.03em;line-height:1.12">제네바<br>시편가</div>
+<div style="margin-top:20px;font-size:18px;color:{sub}">시편 150편 · 186장</div>
+<div class="lat" style="margin-top:14px;font-style:italic;font-size:14.5px;color:{lat}">Les Pseaumes mis en rime françoise, Genève 1562</div>
+<div style="flex:1.3"></div>
 <div style="font-size:15px;color:{fg}">KLCCL 편역</div>
 <div class="sans" style="margin:6px 0 26px;font-size:11.5px;letter-spacing:.04em;color:{lab}">CC0</div>
 </div>
-<div style="background:{band};padding:22px 40px 22px;{"margin:0 14px 14px;border:1px solid #c9a96a;border-top:0" if v==2 else ""}">
+<div style="background:{band};padding:22px 40px 22px;margin:0 14px 14px;border:1px solid #c9a96a;border-top:0">
 <div class="sans" style="font-size:11.5px;color:{bsub};letter-spacing:.04em">제네바 곡조 · 구디멜 4성부 화성 · 개역한글판 시편 편역</div>
 <div style="height:1px;background:#c9a96a;opacity:.6;margin:14px 0 12px"></div>
-<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:22px;font-weight:700;letter-spacing:.34em;color:{"#e5cd97" if v==2 else "#e5cd97"}">KLCCL</span>
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:22px;font-weight:700;letter-spacing:.34em;color:#e5cd97">KLCCL</span>
 <span class="sans" style="font-size:11px;color:{bsub};letter-spacing:.06em">한국어 기독교 고전 도서관 · klccl.org</span></div></div></div>'''
+
 
 def 이름(pid: str) -> str:
     n, L = int(pid[:3]), pid[3:].upper()
