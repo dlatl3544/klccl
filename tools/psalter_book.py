@@ -5,7 +5,7 @@
   1면  겉표지          (tools/pdf_covers.py 의 겉표지 꼴)
   2면  공백
   3면  내표지          (같은 꼴)
-  4면  초벌판 안내
+  4면  편역판 안내
   5면  일러두기
   6면~ 차례           (곡명을 누르면 그 곡으로 간다)
   본문 곡마다 한 쪽     (content/psalter/genevan/pdf/psNNN[x].pdf 를 쪽에 맞게 줄여 얹는다)
@@ -35,19 +35,20 @@ e = lambda s: html.escape(str(s), quote=True)
 W, H = 419.53, 595.28   # 148×210mm (pt)
 
 # 표지 자료: pdf_covers.json 과 같은 항목. 바탕색은 시편가 전용 색을 더한다
-표지틀.저자색["psalter"] = {"name": "곡조 제네바 시편가(1539–1562) · 화성 클로드 구디멜(1564)",
-                         "bg": "#2a2440", "line": "#655d7a"}
+표지틀.저자색["psalter"] = {"name": "KLCCL 편역 (곡조 제네바 시편가 1539–1562 · 화성 클로드 구디멜 1564)",
+                         "bg": "#163a4a", "line": "#557684"}
+표시 = "AI 편역 · CC0"   # 시편찬송은 '초벌', '신학 감수 전'을 쓰지 않는다(2026-12-03)
 C = {
     "series": "KLCCL 시편찬송",
     "badge": "Genevan Psalter 1562",
     "badge_b": "GENEVAN PSALTER · 1562",
-    "title": "한국어 제네바 시편가",
-    "title_b": ["한국어", "제네바 시편가"],
+    "title": "제네바 시편가",
+    "title_b": ["제네바", "시편가"],
     "sub": ["시편 150편 · 186장"],
     "latin": "Les Pseaumes mis en rime françoise, Genève 1562",
-    "author": "곡조 제네바 시편가 · 화성 클로드 구디멜",
+    "author": "KLCCL 편역",
     "author_id": "psalter",
-    "translator": "가사 편역 KLCCL(AI 초벌 편역, Claude) · 감수 전",
+    "translator": "가사 편역 KLCCL (AI 편역, Claude)",
     "source": "선율은 제네바 시편가(1539–1562), 화성은 클로드 구디멜(Claude Goudimel, 1564). "
               "genevanpsalter.com에 공개된 악보를 옮겼고, 가사는 개역한글판 시편을 곡의 운율에 맞게 편역했습니다.",
     "blurb": "칼빈의 제네바 교회가 1562년에 완성한 제네바 시편가 125곡조에 구디멜의 4성부 화성을 얹고, "
@@ -56,8 +57,8 @@ C = {
 }
 
 안내 = """<div class="pg serif" style="padding:0 46px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:90px;text-align:center;color:#2b2620">
-<div style="font-size:13px;font-weight:700">AI 초벌 번역판 · 신학 감수 전</div>
-<div style="margin-top:14px;font-size:11px;line-height:1.9;color:#4a4036">이 책의 한국어 가사는 AI로 옮긴 초벌 편역입니다.<br>감수를 거치지 않았으므로, 부르거나 인용할 때는<br>개역한글판 시편 본문과 견주어 주십시오.</div>
+<div style="font-size:13px;font-weight:700">AI 편역판</div>
+<div style="margin-top:14px;font-size:11px;line-height:1.9;color:#4a4036">이 책의 한국어 가사는 개역한글판 시편을<br>AI로 곡의 운율에 맞게 편역한 것입니다.<br>인용할 때는 개역한글판 시편 본문과 견주어 주십시오.</div>
 <div style="margin-top:14px;font-size:11px;color:#4a4036">가사와 편집 악보는 CC0 1.0 퍼블릭 도메인으로 공개합니다.</div></div>"""
 
 일러두기항목 = [
@@ -70,6 +71,32 @@ C = {
     "곡마다 낱장 악보 PDF, 반주용 악보(MusicXML), 개역한글판 시편 본문을 klccl.org 시편찬송 쪽에서 볼 수 있습니다.",
 ]
 
+
+def 겉표지(v=2):
+    """겉표지: 큰 숫자 150 시안(2026-12-03). v=2 전체 쪽빛·금색(채택), v=1 미색 위 + 쪽빛 띠"""
+    if v==1:   # 미색 위 + 쪽빛 띠
+        bg,fg,num,sub,lat,acc,lab='#fffdf8','#2b2620','#163a4a','#4a4036','#6b5f52','#a67c3d','#8a6430'
+        band,bfg,bsub='#163a4a','#f3ead8','#c9bfae'
+    else:      # 전체 쪽빛 + 짙은 띠
+        bg,fg,num,sub,lat,acc,lab='#163a4a','#f3ead8','#c9a96a','#e2d8c4','#cfc6b4','#c9a96a','#d8c08e'
+        band,bfg,bsub='#0e2a36','#e5cd97','#c9bfae'
+    return f'''<div class="pg serif" style="background:{bg};display:flex;flex-direction:column">
+<div style="flex:1;padding:44px 40px 0;display:flex;flex-direction:column;{"border:1px solid #c9a96a;margin:14px 14px 0;border-bottom:0" if v==2 else ""}">
+<div class="sans" style="display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;color:{lab}"><span>KLCCL 시편찬송</span><span class="lat" style="letter-spacing:.22em">GENEVAN PSALTER · 1562</span></div>
+<div style="width:56px;height:1px;background:{acc};margin:30px 0 0"></div>
+<div class="lat" style="margin-top:6px;font-size:132px;line-height:1;font-weight:600;color:{num};letter-spacing:-.02em">150</div>
+<div style="margin-top:18px;font-size:44px;font-weight:700;color:{fg};letter-spacing:-.02em;line-height:1.2">제네바 시편가</div>
+<div style="margin-top:12px;font-size:17px;color:{sub}">시편 150편 · 186장</div>
+<div class="lat" style="margin-top:14px;font-style:italic;font-size:14.5px;color:{lat}">Les Pseaumes mis en rime françoise, Genève 1562</div>
+<div style="flex:1"></div>
+<div style="font-size:15px;color:{fg}">KLCCL 편역</div>
+<div class="sans" style="margin:6px 0 26px;font-size:11.5px;letter-spacing:.04em;color:{lab}">AI 편역 · CC0</div>
+</div>
+<div style="background:{band};padding:22px 40px 22px;{"margin:0 14px 14px;border:1px solid #c9a96a;border-top:0" if v==2 else ""}">
+<div class="sans" style="font-size:11.5px;color:{bsub};letter-spacing:.04em">제네바 곡조 · 구디멜 4성부 화성 · 개역한글판 시편 편역</div>
+<div style="height:1px;background:#c9a96a;opacity:.6;margin:14px 0 12px"></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:22px;font-weight:700;letter-spacing:.34em;color:{"#e5cd97" if v==2 else "#e5cd97"}">KLCCL</span>
+<span class="sans" style="font-size:11px;color:{bsub};letter-spacing:.06em">한국어 기독교 고전 도서관 · klccl.org</span></div></div></div>'''
 
 def 이름(pid: str) -> str:
     n, L = int(pid[:3]), pid[3:].upper()
@@ -133,8 +160,9 @@ def main():
     본문첫쪽 = 5 + 차례수 + 1
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        html로(b, [표지틀.겉표지(C), '<div class="pg"></div>', 표지틀.내표지(C), 안내, 일러두기] + 차례html(목록, 본문첫쪽), 작업 / "앞.pdf")
-        html로(b, ['<div class="pg"></div>', 표지틀.판권(C, 펴낸날), '<div class="pg"></div>', 표지틀.뒷표지(C)], 작업 / "뒤.pdf")
+        html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 초벌 번역판 · 신학 감수 전", 표시), 안내, 일러두기] + 차례html(목록, 본문첫쪽), 작업 / "앞.pdf")
+        html로(b, ['<div class="pg"></div>', 표지틀.판권(C, 펴낸날).replace("AI 초벌 번역판 · 신학 감수 전", 표시), '<div class="pg"></div>',
+                   표지틀.뒷표지(C).replace("AI 초벌 번역판 · 신학 감수 전", 표시).replace("번역문 CC0 1.0", "가사·악보 CC0 1.0")], 작업 / "뒤.pdf")
         b.close()
 
     책 = pymupdf.open()
@@ -163,9 +191,9 @@ def main():
     책.set_toc([[1, "표지", 1], [1, "일러두기", 5], [1, "차례", 6]]
                + [[1, 이름(pid), 본문첫쪽 + i] for i, (pid, _) in enumerate(목록)]
                + [[1, "판권", 책.page_count - 2]])
-    책.set_metadata({"title": "한국어 제네바 시편가", "author": "KLCCL", "subject": "시편 150편 · 186장"})
+    책.set_metadata({"title": "제네바 시편가", "author": "KLCCL", "subject": "시편 150편 · 186장"})
     출력폴더.mkdir(parents=True, exist_ok=True)
-    파일 = 출력폴더 / f"{판}_한국어_제네바시편가_전곡.pdf"
+    파일 = 출력폴더 / f"{판}_제네바시편가_전곡.pdf"
     책.save(파일, garbage=4, deflate=True)
     print(파일, 책.page_count, "쪽")
 

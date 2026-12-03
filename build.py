@@ -476,7 +476,7 @@ def PDF링크(w, v, 꼴="btn") -> str:
     if 꼴 == "mini":
         return f'<a class="dl mini" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download")}</a>'
     return (f'<p><a class="btn dl" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download (Korean)")}</a> '
-            f'<span class="mini">{T("AI 초벌 번역판 · 신학 감수 전", "AI draft translation · not yet theologically reviewed")} · {쪽}{크기} · CC0</span></p>')
+            f'<span class="mini">{T("AI 편역", "AI adaptation") if w.get("genre") == "psalter" else T("AI 초벌 번역판 · 신학 감수 전", "AI draft translation · not yet theologically reviewed")} · {쪽}{크기} · CC0</span></p>')
 
 
 def 원전권(w, v) -> str:
@@ -511,6 +511,9 @@ def 쪽범위(w, u) -> str:
 
 
 def 고지(w) -> str:
+    if w.get("genre") == "psalter":   # 시편찬송은 '초벌', '신학 감수 전'을 쓰지 않는다
+        return T("개역한글판 시편을 곡의 운율에 맞게 AI로 편역한 가사입니다. 인용할 때는 개역한글판 본문을 확인해 주십시오.",
+                 "Korean lyrics adapted with AI from the psalms of the Korean Revised Version to fit the tunes. When quoting, please check the Korean Revised Version.")
     co = w.get("source", "co") == "co"
     return T("AI로 옮긴 초벌 번역입니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문("
              + ("CO 권:쪽" if co else w.get("check_label", "원서 쪽")) + ")을 확인해 주십시오.",
