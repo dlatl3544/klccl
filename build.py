@@ -1142,15 +1142,49 @@ def 칼럼쪽():
     """칼럼 게시판: 목록(columns/index.html)과 글마다 한 쪽(columns/NNN.html). 글은 한국어로만 싣는다"""
     빵 = [("", SITE["name"]), ("columns/", T("칼럼", "Columns"))]
     COLUMNS = 칼럼목록()
-    줄 = "".join(f'<tr><td class="mini">{c["no"]}</td><td><a href="{{R}}columns/{c["no"]:03d}.html">{e(c["title"])}</a>'
+    # 목록: 분류 버튼(제목 옆), 제목·내용 찾기, 한 쪽에 10개씩 나누어 보기(쪽 번호는 아래). 자바스크립트가 없으면 전체 목록이 그대로 보인다
+    분류들 = []
+    for c in reversed(COLUMNS):
+        if c["cat"] and c["cat"] not in 분류들:
+            분류들.append(c["cat"])
+    줄 = "".join(f'<tr class="crow" data-no="{c["no"]}" data-cat="{e(c["cat"])}"><td class="mini">{c["no"]}</td><td><a href="{{R}}columns/{c["no"]:03d}.html">{e(c["title"])}</a>'
                 + (f'<div class="mini">{e(c["summary"])}</div>' if c["summary"] else "")
                 + f'<div class="mini bm">{e(c["cat"])}</div>'
                 + f'</td><td class="mini bc">{e(c["cat"])}</td></tr>'
                 for c in reversed(COLUMNS))
-    본문 = (T('<h1>칼럼</h1><p class="lead">개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 글입니다.</p>',
-              '<h1>Columns</h1><p class="lead">Short essays on questions of life, family, and church from the Reformed faith.</p>')
+
+    def 찾기글(c):
+        """제목·요약·본문(끝의 인용 부록은 뺌)을 찾기용 평문으로"""
+        몸 = re.split(r"\n## (인용한|The Confessions)", c["body"])[0]
+        몸 = re.sub(r"[#>*|`\-]+", " ", 몸)
+        return re.sub(r"\s+", " ", f'{c["title"]} {c["summary"]} {몸}').strip().lower()
+    찾기자료 = {c["no"]: 찾기글(c) for c in COLUMNS}
+    분류단추 = (f'<button type="button" class="btn on" data-cat="">{T("전체", "All")}</button>'
+              + "".join(f'<button type="button" class="btn" data-cat="{e(k)}">{e(k)}</button>' for k in 분류들))
+    머리 = (f'<div class="colhead"><h1>{T("칼럼", "Columns")}</h1><div class="chips colcats">{분류단추}</div></div>'
+          + T('<p class="lead">개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 글입니다.</p>',
+              '<p class="lead">Short essays on questions of life, family, and church from the Reformed faith.</p>')
+          + f'<div class="colsearch"><input type="search" id="colq" placeholder="{T("제목이나 내용으로 찾기", "Search titles and text")}" '
+            f'aria-label="{T("칼럼 찾기", "Search columns")}"><span class="mini" id="colcount"></span></div>')
+    스크립트 = (f'<script>window.KLCCL_COLTEXT={json.dumps(찾기자료, ensure_ascii=False)};</script>'
+             '<script>(function(){var rows=[].slice.call(document.querySelectorAll("tr.crow")),T=window.KLCCL_COLTEXT||{},'
+             'q=document.getElementById("colq"),cnt=document.getElementById("colcount"),pg=document.getElementById("colpages"),'
+             'btns=[].slice.call(document.querySelectorAll(".colcats .btn")),cat="",page=1,N=10;'
+             'function hit(r){var t=(T[r.dataset.no]||"");if(cat&&r.dataset.cat!==cat)return false;'
+             'var w=(q.value||"").toLowerCase().trim().split(/\s+/).filter(Boolean);for(var i=0;i<w.length;i++){if(t.indexOf(w[i])<0)return false}return true}'
+             'function draw(){var ok=rows.filter(hit),n=Math.max(1,Math.ceil(ok.length/N));if(page>n)page=n;'
+             'rows.forEach(function(r){r.style.display="none"});ok.slice((page-1)*N,page*N).forEach(function(r){r.style.display=""});'
+             + T('cnt.textContent=ok.length+"편";', 'cnt.textContent=ok.length+(ok.length===1?" essay":" essays");') +
+             'var h="";if(n>1){for(var i=1;i<=n;i++)h+=\'<button type="button" class="btn\'+(i===page?" on":"")+\'" data-p="\'+i+\'">\'+i+"</button>"}'
+             'pg.innerHTML=h;document.getElementById("colnone").style.display=ok.length?"none":""}'
+             'btns.forEach(function(b){b.addEventListener("click",function(){cat=b.dataset.cat;page=1;btns.forEach(function(x){x.classList.toggle("on",x===b)});draw()})});'
+             'q.addEventListener("input",function(){page=1;draw()});'
+             'pg.addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;page=+b.dataset.p;draw();window.scrollTo(0,0)});draw()})();</script>')
+    본문 = (머리
           + (f'<table class="t board"><tr><th style="width:48px">{T("번호", "No.")}</th><th>{T("제목", "Title")}</th>'
              f'<th class="bc" style="width:140px">{T("분류", "Category")}</th></tr>{줄}</table>'
+             f'<p class="mini" id="colnone" style="display:none">{T("찾는 글이 없습니다.", "No matching essays.")}</p>'
+             f'<div class="chips colpages" id="colpages"></div>{스크립트}'
              if COLUMNS else f'<p>{T("아직 올린 글이 없습니다.", "No columns yet.")}</p>'))
     쪽들["columns/index.html"] = 틀("columns/index.html", T("칼럼", "Columns"), 본문, "columns", [("", SITE["name"]), (None, T("칼럼", "Columns"))],
                                   설명=T("개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 칼럼", "Columns on life, family, and church from the Reformed faith"))

@@ -230,6 +230,12 @@
   .foot{text-align:center;font-size:12px;color:var(--muted);padding:24px 16px 34px;border-top:1px solid var(--line)}
   .page a:not(.card):not(.btn):not(.cell){color:var(--gold)}
   main>.crumb a{color:var(--muted)}
+  /* 칼럼 목록: 제목 옆 분류 단추, 찾기 칸, 아래 쪽 번호 */
+  .colhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+  .colhead h1{margin-bottom:0}
+  .colsearch{display:flex;align-items:center;gap:10px;margin:4px 0 14px}
+  .colsearch input{flex:1;max-width:420px;font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+  .colpages{justify-content:center;margin:18px 0 6px}
   /* 칼럼 게시판: 좁은 화면에서는 분류·날짜 칸을 감추고 제목 아래에 한 줄로 */
   table.board .bm{display:none}
   @media (max-width: 640px){table.board .bc{display:none}table.board .bm{display:block}}
