@@ -685,7 +685,7 @@ def 서가쪽():
         그림 = 표지그림(w, v)
         제목, 덧 = 권이름(v)
         if 그림:
-            표지 = f'<img src="{{R}}{저작주소(w)}cover/{e(그림)}" alt="" loading="lazy" width="360" height="510">'
+            표지 = f'<img src="{{A}}{저작주소(w)}cover/{e(그림)}" alt="" loading="lazy" width="360" height="510">'
         else:   # 표지 그림이 없으면 PDF 겉표지 꼴(저자 색, 금색 이중 테두리)을 CSS로 그린다
             표지 = (f'<div class="fake c-{w["author"]}"><span>{e(a["name"])}</span><b>{e(제목)}</b><i>KLCCL</i></div>')
         칸 += (f'<a class="bk wk" {속성} title="{e(w["summary"])}">{머리}<div class="cv">{표지}</div>'
@@ -1171,7 +1171,7 @@ def 칼럼쪽():
              'q=document.getElementById("colq"),cnt=document.getElementById("colcount"),pg=document.getElementById("colpages"),'
              'btns=[].slice.call(document.querySelectorAll(".colcats .btn")),cat="",page=1,N=10;'
              'function hit(r){var t=(T[r.dataset.no]||"");if(cat&&r.dataset.cat!==cat)return false;'
-             'var w=(q.value||"").toLowerCase().trim().split(/\s+/).filter(Boolean);for(var i=0;i<w.length;i++){if(t.indexOf(w[i])<0)return false}return true}'
+             'var w=(q.value||"").toLowerCase().trim().split(/\\s+/).filter(Boolean);for(var i=0;i<w.length;i++){if(t.indexOf(w[i])<0)return false}return true}'
              'function draw(){var ok=rows.filter(hit),n=Math.max(1,Math.ceil(ok.length/N));if(page>n)page=n;'
              'rows.forEach(function(r){r.style.display="none"});ok.slice((page-1)*N,page*N).forEach(function(r){r.style.display=""});'
              + T('cnt.textContent=ok.length+"편";', 'cnt.textContent=ok.length+(ok.length===1?" essay":" essays");') +

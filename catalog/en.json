@@ -62,6 +62,23 @@
   "bavinck": {
    "name": "Herman Bavinck",
    "desc": "Dutch Reformed theologian, professor at Kampen and the Free University of Amsterdam. Author of the four-volume Reformed Dogmatics and of works on common grace, the Christian worldview, education, psychology, the family and society; a leading figure of Neo-Calvinism."
+  },
+  "alexander": {
+   "name": "Joseph Addison Alexander",
+   "desc": "Presbyterian biblical scholar at Princeton Theological Seminary. Learned in Hebrew and the Oriental languages, he wrote commentaries on the Psalms, Isaiah, Mark, and Acts."
+  },
+  "bucer": {
+   "name": "Martin Bucer",
+   "desc": "Reformer of Strasbourg. He worked with Calvin during Calvin’s stay in Strasbourg and taught at Cambridge in his last years. He wrote commentaries on the Gospels, Romans, and the Psalms."
+  },
+  "dickson": {
+   "name": "David Dickson",
+   "desc": "Scottish Covenanter minister and professor of divinity at the universities of Glasgow and Edinburgh. He wrote expositions of the Psalms, Matthew, and Hebrews, and Therapeutica Sacra.",
+   "life": "c. 1583–1663"
+  },
+  "musculus": {
+   "name": "Wolfgang Musculus",
+   "desc": "Reformed theologian who served in Augsburg and Bern. He wrote the Loci communes and commentaries on the Psalms, Genesis, Isaiah, and the Pauline epistles."
   }
  },
  "eras": {
@@ -86,7 +103,7 @@
    "range": "19th–20th c."
   },
   "jeongi": {
-   "name": "Jeongi",
+   "name": "Contemporary",
    "range": ""
   }
  },
@@ -543,152 +560,333 @@
   "augustine/city-of-god": {
    "title": "The City of God",
    "cite_title": "The City of God",
-   "summary": "Written by Augustine in 413–426 to answer pagan charges after the sack of Rome in 410. Books 1–10 refute the worship of Rome's gods and the philosophers' religion; Books 11–22 treat the origin, course, and ends of the city of God and the earthly city. Read chapter by chapter alongside the Latin. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Written by Augustine in 413–426 to answer pagan charges after the sack of Rome in 410. Books 1–10 refute the worship of Rome's gods and the philosophers' religion; Books 11–22 treat the origin, course, and ends of the city of God and the earthly city. Read chapter by chapter alongside the Latin. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "The City of God 1 (Books 1–10)",
+    "2": "The City of God 2 (Books 11–22)"
+   },
+   "source_short": "Augustinus.it Latin transcription (Book 12 from The Latin Library transcription)"
   },
   "augustine/trinity": {
    "title": "On the Trinity",
    "cite_title": "On the Trinity",
-   "summary": "Fifteen books written by Augustine from about 400 to about 420. Books 1–7 set out the Trinity from Scripture and the faith of the church and answer objections; Books 8–15 seek to know God through the image of the Trinity in the human mind. The prefatory letter to Bishop Aurelius comes first. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Fifteen books written by Augustine from about 400 to about 420. Books 1–7 set out the Trinity from Scripture and the faith of the church and answer objections; Books 8–15 seek to know God through the image of the Trinity in the human mind. The prefatory letter to Bishop Aurelius comes first. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On the Trinity (Prologue and Books 1–15)"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/enchiridion": {
    "title": "Enchiridion on Faith, Hope, and Love",
    "cite_title": "Enchiridion on Faith, Hope, and Love",
-   "summary": "A handbook of the faith written by Augustine around 421 in answer to Laurentius. It explains faith following the Apostles' Creed and hope following the Lord's Prayer, and ends with love. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "A handbook of the faith written by Augustine around 421 in answer to Laurentius. It explains faith following the Apostles' Creed and hope following the Lord's Prayer, and ends with love. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Enchiridion on Faith, Hope, and Love: To Laurentius"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/retractationes": {
    "title": "Retractations",
    "cite_title": "Retractations",
-   "summary": "Two books written in 426–427 in which Augustine reviewed 93 of his works in the order of writing, correcting or clarifying them. Each chapter treats one work; chapter numbers follow CSEL 36. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Two books written in 426–427 in which Augustine reviewed 93 of his works in the order of writing, correcting or clarifying them. Each chapter treats one work; chapter numbers follow CSEL 36. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Retractations (Prologue and Books 1–2)"
+   },
+   "source_short": "Augustinus.it Latin transcription; prologue from the Migne transcription (chapter numbers per CSEL 36)"
   },
   "augustine/contra-duas-epistulas": {
    "title": "Against Two Letters of the Pelagians",
    "cite_title": "Against Two Letters of the Pelagians",
-   "summary": "Four books sent by Augustine around 420–421 to Pope Boniface, answering the letter of Julian of Eclanum to Rome and the letter of Pelagian bishops to Thessalonica. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Four books sent by Augustine around 420–421 to Pope Boniface, answering the letter of Julian of Eclanum to Rome and the letter of Pelagian bishops to Thessalonica. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Against Two Letters of the Pelagians (Books 1–4)"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/de-gratia-christi": {
    "title": "On the Grace of Christ and Original Sin",
    "cite_title": "On the Grace of Christ and Original Sin",
-   "summary": "Two books sent by Augustine in 418 to Pinianus, Albina, and Melania. Book 1 examines what Pelagius calls grace; Book 2 treats original sin. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Two books sent by Augustine in 418 to Pinianus, Albina, and Melania. Book 1 examines what Pelagius calls grace; Book 2 treats original sin. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On the Grace of Christ and Original Sin (Books 1–2)"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/de-natura-et-gratia": {
    "title": "On Nature and Grace",
    "cite_title": "On Nature and Grace",
-   "summary": "Written by Augustine around 415 against Pelagius's On Nature, answering the claim that human nature can live without sin apart from grace. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Written by Augustine around 415 against Pelagius's On Nature, answering the claim that human nature can live without sin apart from grace. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On Nature and Grace"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/de-gestis-pelagii": {
    "title": "On the Proceedings of Pelagius",
    "cite_title": "On the Proceedings of Pelagius",
-   "summary": "After the synod of Diospolis in Palestine acquitted Pelagius in 415, Augustine examined its record in this work of about 417. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "After the synod of Diospolis in Palestine acquitted Pelagius in 415, Augustine examined its record in this work of about 417. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On the Proceedings of Pelagius"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/de-perfectione-iustitiae": {
    "title": "On the Perfection of Human Righteousness",
    "cite_title": "On the Perfection of Human Righteousness",
-   "summary": "Written by Augustine around 415 in reply to the Definitions attributed to Caelestius, taking up one by one the propositions that a person can live without sin in this life. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Written by Augustine around 415 in reply to the Definitions attributed to Caelestius, taking up one by one the propositions that a person can live without sin in this life. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On the Perfection of Human Righteousness"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/de-gratia-et-libero-arbitrio": {
    "title": "On Grace and Free Will",
    "cite_title": "On Grace and Free Will",
-   "summary": "Sent by Augustine around 426–427 to Valentinus and the monks of Hadrumetum, setting out from Scripture the relation of grace and free will. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Sent by Augustine around 426–427 to Valentinus and the monks of Hadrumetum, setting out from Scripture the relation of grace and free will. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On Grace and Free Will"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/de-praedestinatione-sanctorum": {
    "title": "On the Predestination of the Saints",
    "cite_title": "On the Predestination of the Saints",
-   "summary": "Sent by Augustine around 428–429 to Prosper and Hilary, treating the beginning of faith as God's gift and the predestination of the saints. It forms a pair with On the Gift of Perseverance. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Sent by Augustine around 428–429 to Prosper and Hilary, treating the beginning of faith as God's gift and the predestination of the saints. It forms a pair with On the Gift of Perseverance. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On the Predestination of the Saints"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/de-dono-perseverantiae": {
    "title": "On the Gift of Perseverance",
    "cite_title": "On the Gift of Perseverance",
-   "summary": "The second work sent by Augustine around 428–429 to Prosper and Hilary, showing that perseverance to the end is also God's gift. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "The second work sent by Augustine around 428–429 to Prosper and Hilary, showing that perseverance to the end is also God's gift. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On the Gift of Perseverance"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "augustine/epistula-185": {
    "title": "Letter 185: On the Correction of the Donatists",
    "cite_title": "Letter 185: On the Correction of the Donatists",
-   "summary": "A letter of about 417 from Augustine to Boniface, military commander in Africa, explaining the history of the Donatists and their difference from the Arians, and defending their correction by the civil power. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "A letter of about 417 from Augustine to Boniface, military commander in Africa, explaining the history of the Donatists and their difference from the Arians, and defending their correction by the civil power. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Letter 185: On the Correction of the Donatists (to Boniface)"
+   },
+   "source_short": "Augustinus.it Latin transcription"
   },
   "bavinck/gereformeerde-dogmatiek-1": {
    "title": "Reformed Dogmatics, vol. 1",
    "cite_title": "Reformed Dogmatics, vol. 1",
-   "summary": "Volume 1 of the second edition of Bavinck's Reformed Dogmatics: the concept and method of dogmatics, its history, and the principles of theology (revelation, Scripture, faith), §§1–160, alongside the Dutch. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Volume 1 of the second edition of Bavinck's Reformed Dogmatics: the concept and method of dogmatics, its history, and the principles of theology (revelation, Scripture, faith), §§1–160, alongside the Dutch. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Reformed Dogmatics, vol. 1"
+   },
+   "source_short": "1906 edition"
   },
   "bavinck/gereformeerde-dogmatiek-2": {
    "title": "Reformed Dogmatics, vol. 2",
    "cite_title": "Reformed Dogmatics, vol. 2",
-   "summary": "Volume 2: God (incomprehensibility, knowability, names and attributes, Trinity), the decrees, creation and providence, human nature and destiny, §§161–306. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Volume 2: God (incomprehensibility, knowability, names and attributes, Trinity), the decrees, creation and providence, human nature and destiny, §§161–306. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Reformed Dogmatics, vol. 2"
+   },
+   "source_short": "1908 edition"
   },
   "bavinck/gereformeerde-dogmatiek-3": {
    "title": "Reformed Dogmatics, vol. 3",
    "cite_title": "Reformed Dogmatics, vol. 3",
-   "summary": "Volume 3: the origin, nature and punishment of sin, the covenant of grace, the person and work of Christ, and the order of salvation, §§307–432. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Volume 3: the origin, nature and punishment of sin, the covenant of grace, the person and work of Christ, and the order of salvation, §§307–432. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Reformed Dogmatics, vol. 3"
+   },
+   "source_short": "1910 edition"
   },
   "bavinck/gereformeerde-dogmatiek-4": {
    "title": "Reformed Dogmatics, vol. 4",
    "cite_title": "Reformed Dogmatics, vol. 4",
-   "summary": "Volume 4: calling and regeneration, faith and conversion, justification, sanctification and perseverance, the church, the means of grace, and the last things, with all 1,448 original notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Volume 4: calling and regeneration, faith and conversion, justification, sanctification and perseverance, the church, the means of grace, and the last things, with all 1,448 original notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Reformed Dogmatics, vol. 4"
+   },
+   "source_short": "1911 edition (OCR of original scan)"
   },
   "bavinck/magnalia-dei": {
    "title": "Magnalia Dei",
    "cite_title": "Magnalia Dei",
-   "summary": "Bavinck's instruction in the Christian religion according to the Reformed confession (1909; 2nd ed. 1931), written for church members and young people, in 25 chapters. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's instruction in the Christian religion according to the Reformed confession (1909; 2nd ed. 1931), written for church members and young people, in 25 chapters. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Magnalia Dei"
+   },
+   "source_short": "1931 edition"
   },
   "bavinck/verzamelde-opstellen": {
    "title": "Collected Essays on Religion and Science",
    "cite_title": "Collected Essays on Religion and Science",
-   "summary": "Fifteen essays chosen by Bavinck and published after his death by his brother C. B. Bavinck (1921): philosophy of faith, the essence of Christianity, psychology of religion, evolution, inequality, classical education, aesthetics, ethics and politics. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Fifteen essays chosen by Bavinck and published after his death by his brother C. B. Bavinck (1921): philosophy of faith, the essence of Christianity, psychology of religion, evolution, inequality, classical education, aesthetics, ethics and politics. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Collected Essays on Religion and Science"
+   },
+   "source_short": "1921 edition"
   },
   "bavinck/wijsbegeerte-der-openbaring": {
    "title": "The Philosophy of Revelation",
    "cite_title": "The Philosophy of Revelation",
-   "summary": "Bavinck's Stone Lectures at Princeton Theological Seminary (1908): ten lectures on revelation in relation to philosophy, nature, history, religion, Christianity, religious experience, culture and the future, with the author's notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's Stone Lectures at Princeton Theological Seminary (1908): ten lectures on revelation in relation to philosophy, nature, history, religion, Christianity, religious experience, culture and the future, with the author's notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "The Philosophy of Revelation"
+   },
+   "source_short": "1908 edition"
   },
   "bavinck/opvoeding-rijpere-jeugd": {
    "title": "The Education of Adolescents",
    "cite_title": "The Education of Adolescents",
-   "summary": "Bavinck on the education of young people (1916; 2nd ed. 1932): Part 1 traces its history; Part 2 treats its task, principles, educators, psychology, religious, social and political education, method and organization. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck on the education of young people (1916; 2nd ed. 1932): Part 1 traces its history; Part 2 treats its task, principles, educators, psychology, religious, social and political education, method and organization. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "The Education of Adolescents"
+   },
+   "source_short": "1932 edition (OCR of original scan)"
   },
   "bavinck/beginselen-der-psychologie": {
    "title": "Principles of Psychology",
    "cite_title": "Principles of Psychology",
-   "summary": "Bavinck's textbook of psychology (1897) in the second edition revised by V. Hepp from the author's papers (1923): concept, method and history of psychology, the soul and its faculties, cognition and desire. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's textbook of psychology (1897) in the second edition revised by V. Hepp from the author's papers (1923): concept, method and history of psychology, the soul and its faculties, cognition and desire. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Principles of Psychology"
+   },
+   "source_short": "1923 edition (OCR of original scan)"
   },
   "bavinck/christelijk-huisgezin": {
    "title": "The Christian Family",
    "cite_title": "The Christian Family",
-   "summary": "Bavinck on the family (1908; 3rd ed. 1930): its origin and corruption, the family among the nations, in Israel and in the New Testament, its dangers, marriage, education, society and the future of the family. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck on the family (1908; 3rd ed. 1930): its origin and corruption, the family among the nations, in Israel and in the New Testament, its dangers, marriage, education, society and the future of the family. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "The Christian Family"
+   },
+   "source_short": "1930 edition (OCR of original scan)"
   },
   "bavinck/christelijke-wereldbeschouwing": {
    "title": "Christian Worldview",
    "cite_title": "Christian Worldview",
-   "summary": "Bavinck's rectoral address of 1904, revised: thinking and being, being and becoming, becoming and acting, treated from the Christian worldview. Text of the 2nd ed. (1913) as reprinted in 1929. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's rectoral address of 1904, revised: thinking and being, being and becoming, becoming and acting, treated from the Christian worldview. Text of the 2nd ed. (1913) as reprinted in 1929. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Christian Worldview"
+   },
+   "source_short": "1929 edition (OCR of original scan)"
   },
   "bavinck/katholiciteit": {
    "title": "The Catholicity of Christianity and the Church",
    "cite_title": "The Catholicity of Christianity and the Church",
-   "summary": "Bavinck's address on leaving the rectorate of the Theological School at Kampen (1888): the catholicity of Christianity and the church in Scripture and history, and our duty today. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's address on leaving the rectorate of the Theological School at Kampen (1888): the catholicity of Christianity and the church in Scripture and history, and our duty today. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "The Catholicity of Christianity and the Church"
+   },
+   "source_short": "1888 edition"
   },
   "bavinck/algemeene-genade": {
    "title": "Common Grace",
    "cite_title": "Common Grace",
-   "summary": "Bavinck's rectoral address at Kampen (1894) on the doctrine of common grace as set out by Calvin: grounded in Scripture, absent from Rome's system, and of great importance today. With the 38 original notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's rectoral address at Kampen (1894) on the doctrine of common grace as set out by Calvin: grounded in Scripture, absent from Rome's system, and of great importance today. With the 38 original notes. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Common Grace"
+   },
+   "source_short": "1894 edition"
   },
   "bavinck/hedendaagsche-moraal": {
    "title": "Modern Morality",
    "cite_title": "Modern Morality",
-   "summary": "Bavinck's lecture of 1902 examining modern ethical thought that has abandoned Christian morality, and its consequences. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's lecture of 1902 examining modern ethical thought that has abandoned Christian morality, and its consequences. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Modern Morality"
+   },
+   "source_short": "1902 edition"
   },
   "bavinck/modernisme-en-orthodoxie": {
    "title": "Modernism and Orthodoxy",
    "cite_title": "Modernism and Orthodoxy",
-   "summary": "Bavinck's rectoral address at the Free University (1911), answering the charge that orthodoxy is behind the times and discussing the relation of modernist theology and orthodoxy. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog."
+   "summary": "Bavinck's rectoral address at the Free University (1911), answering the charge that orthodoxy is behind the times and discussing the relation of modernist theology and orthodoxy. Re-edited by KLCCL against the Dutch from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "Modernism and Orthodoxy"
+   },
+   "source_short": "1911 edition"
   },
   "bavinck/johannes-calvijn": {
    "title": "John Calvin",
    "cite_title": "John Calvin",
-   "summary": "Bavinck's lecture for the 400th anniversary of Calvin's birth (1909): Calvin's education and conversion, the Institutes, the reformation of Geneva, his international work, and his influence on church, state and society. Translated by KLCCL directly from the Dutch."
+   "summary": "Bavinck's lecture for the 400th anniversary of Calvin's birth (1909): Calvin's education and conversion, the Institutes, the reformation of Geneva, his international work, and his influence on church, state and society. Translated by KLCCL directly from the Dutch.",
+   "volumes": {
+    "1": "John Calvin"
+   },
+   "source_short": "1909 edition"
   },
   "klccl/psalms-study": {
    "title": "Psalms Study",
    "cite_title": "Psalms Study",
-   "summary": "A study that explains, verse by verse, why the KLCCL translation of the Psalms from the Leningrad Codex reads as it does. Every verse is set beside the Septuagint, Jerome's Psalter from the Hebrew, Calvin's Latin text, the KJV, the ASV, and the Korean Revised Version, and the commentaries of Calvin, Bucer, Musculus, Kimhi, Dickson, Alexander, and Delitzsch are compared to assess the reading closest to the original and how certain it is. Volume 2 (Psalms 1–20) is published first as a PDF, with the revised translation (v2.1), its change log, and indexes of Scripture references and names."
+   "summary": "A study that explains, verse by verse, why the KLCCL translation of the Psalms from the Leningrad Codex reads as it does. Every verse is set beside the Septuagint, Jerome's Psalter from the Hebrew, Calvin's Latin text, the KJV, the ASV, and the Korean Revised Version, and the commentaries of Calvin, Bucer, Musculus, Kimhi, Dickson, Alexander, and Delitzsch are compared to assess the reading closest to the original and how certain it is. Volume 2 (Psalms 1–20) is published first as a PDF, with the revised translation (v2.1), its change log, and indexes of Scripture references and names.",
+   "volumes": {
+    "2": "Psalms Study, vol. 2 (Psalms 1–20)"
+   },
+   "source_short": "Study against the Leningrad Codex"
+  },
+  "alexander/psalms-commentary": {
+   "title": "Commentary on the Psalms",
+   "cite_title": "Commentary on the Psalms",
+   "summary": "Joseph Addison Alexander (1809–1860) was a Presbyterian biblical scholar who taught Old and New Testament at Princeton Theological Seminary. His The Psalms Translated and Explained (1850) renders the Hebrew text in his own words and briefly explains each verse’s words, grammar, and context.",
+   "orig_label": "Original (English, 1850)",
+   "source_short": "New York, 1850 (3 vols.)",
+   "page_prefix": "p. ",
+   "unit": "Psalm",
+   "units": "psalms",
+   "volumes": {
+    "1": "Commentary on the Psalms 1 (Psalms 1–50)",
+    "2": "Commentary on the Psalms 2 (Psalms 51–100)",
+    "3": "Commentary on the Psalms 3 (Psalms 101–150)"
+   }
+  },
+  "bucer/psalms-commentary": {
+   "title": "Commentary on the Psalms",
+   "cite_title": "Commentary on the Psalms",
+   "summary": "Martin Bucer (1491–1551) was the reformer of Strasbourg. In 1529 he published a commentary on the Psalms under the pen name Aretius Felinus, translating the Hebrew into Latin and explaining each verse by comparing paraphrase, literal rendering, and the Jewish commentators (Kimhi, Ibn Ezra).",
+   "orig_label": "Original (Latin, 1547)",
+   "source_short": "Basel, 1547",
+   "page_prefix": "p. ",
+   "unit": "Psalm",
+   "units": "psalms",
+   "volumes": {
+    "1": "Commentary on the Psalms 1 (Preface and Psalms 1–41)",
+    "2": "Commentary on the Psalms 2 (Psalms 42–150)"
+   }
+  },
+  "dickson/psalms-commentary": {
+   "title": "Explication of the Psalms",
+   "cite_title": "Explication of the Psalms",
+   "summary": "David Dickson (c. 1583–1663) was a Scottish Covenanter minister and professor of divinity at Glasgow and Edinburgh. His Brief Explication of the Psalms (1653–1655) briefly sets out the scope of each psalm and the sense of each verse, and lists the lessons to be learned from it in numbered points.",
+   "orig_label": "Original (English, 1653–1655, EEBO-TCP)",
+   "source_short": "London, 1653–1655 (3 vols.)",
+   "page_prefix": "p. ",
+   "unit": "Psalm",
+   "units": "psalms",
+   "volumes": {
+    "1": "Explication of the Psalms 1 (Preface and Psalms 1–50)",
+    "2": "Explication of the Psalms 2 (Psalms 51–100)",
+    "3": "Explication of the Psalms 3 (Psalms 101–150)"
+   }
+  },
+  "musculus/psalms-commentary": {
+   "title": "Commentary on the Psalms",
+   "cite_title": "Commentary on the Psalms",
+   "summary": "Wolfgang Musculus (1497–1563) was a Reformed theologian who served in Augsburg and Bern. His Commentary on the Psalms of David (1551) is a large work that treats each psalm by title and argument, a comparison of readings across versions (Hebrew, Greek, Latin Vulgate, Jerome, Pagninus, Felix Pratensis, and others), exposition, and points to observe. Two appendices on oaths and on usury close the book.",
+   "orig_label": "Original (Latin, 1551)",
+   "source_short": "Basel, 1551",
+   "page_prefix": "p. ",
+   "unit": "Psalm",
+   "units": "psalms",
+   "volumes": {
+    "1": "Commentary on the Psalms 1 (Preface and Psalms 1–21)",
+    "2": "Commentary on the Psalms 2 (Psalms 22–72)",
+    "3": "Commentary on the Psalms 3 (Psalms 73–100)",
+    "4": "Commentary on the Psalms 4 (Psalms 101–150 and appendices)"
+   }
   }
  },
  "bible_books": {
@@ -824,6 +1022,14 @@
   "칼빈에게 온 편지도 함께 실림": "Includes letters written to Calvin",
   "번역보다 참고 자료로 활용": "Used as reference material rather than translated",
   "사이트 색인 자료로 활용": "Used as index data for the site",
-  "참고 자료": "Reference"
+  "참고 자료": "Reference",
+  "독일어": "German",
+  "영어": "English",
+  "한국어": "Korean",
+  "히브리어": "Hebrew",
+  "스코트어": "Scots",
+  "라틴어·그리스어": "Latin · Greek",
+  "라틴어·독일어": "Latin · German",
+  "그리스어": "Greek"
  }
 }
