@@ -1072,22 +1072,37 @@ def 시편찬송쪽():
 COLUMN_DIR = 뿌리 / "content" / "columns"
 
 
+def 칼럼파일(f: Path) -> dict:
+    머리, 몸 = f.read_text(encoding="utf-8").split("\n---\n", 1)
+    정보 = {}
+    for 줄 in 머리.splitlines():
+        if 줄.startswith("#") and ":" in 줄:
+            k, v = 줄[1:].split(":", 1)
+            정보[k.strip()] = v.strip()
+    return {"no": int(정보.get("번호", f.name.split(".")[0])), "title": 정보["제목"], "cat": 정보.get("분류", ""),
+            "date": 정보.get("날짜", ""), "by": 정보.get("글쓴이", SITE["name"]), "summary": 정보.get("요약", ""),
+            "notice": 정보.get("고지", ""), "body": 몸.strip()}
+
+
 def 칼럼읽기() -> list:
+    """NNN.md 는 한국어판, 같은 번호의 NNN.en.md 가 있으면 영문판(/en/)에 그 글을 쓴다"""
     글들 = []
     for f in sorted(COLUMN_DIR.glob("*.md")) if COLUMN_DIR.exists() else []:
-        머리, 몸 = f.read_text(encoding="utf-8").split("\n---\n", 1)
-        정보 = {}
-        for 줄 in 머리.splitlines():
-            if 줄.startswith("#") and ":" in 줄:
-                k, v = 줄[1:].split(":", 1)
-                정보[k.strip()] = v.strip()
-        글들.append({"no": int(정보.get("번호", f.stem)), "title": 정보["제목"], "cat": 정보.get("분류", ""),
-                    "date": 정보.get("날짜", ""), "by": 정보.get("글쓴이", SITE["name"]), "summary": 정보.get("요약", ""),
-                    "notice": 정보.get("고지", ""), "body": 몸.strip()})
+        if f.name.endswith(".en.md"):
+            continue
+        c = 칼럼파일(f)
+        영문 = f.with_name(f.name[:-3] + ".en.md")
+        c["en"] = 칼럼파일(영문) if 영문.exists() else None
+        글들.append(c)
     return sorted(글들, key=lambda c: c["no"])
 
 
 COLUMNS = 칼럼읽기()
+
+
+def 칼럼목록() -> list:
+    """지금 만드는 언어의 칼럼 목록. 영문판에 영어 글이 없으면 한국어 글을 그대로 쓴다"""
+    return [(c["en"] or c) if LANG == "en" else c for c in COLUMNS]
 
 
 def 간단마크다운(글: str) -> str:
@@ -1114,13 +1129,14 @@ def 간단마크다운(글: str) -> str:
 def 칼럼쪽():
     """칼럼 게시판: 목록(columns/index.html)과 글마다 한 쪽(columns/NNN.html). 글은 한국어로만 싣는다"""
     빵 = [("", SITE["name"]), ("columns/", T("칼럼", "Columns"))]
+    COLUMNS = 칼럼목록()
     줄 = "".join(f'<tr><td class="mini">{c["no"]}</td><td><a href="{{R}}columns/{c["no"]:03d}.html">{e(c["title"])}</a>'
                 + (f'<div class="mini">{e(c["summary"])}</div>' if c["summary"] else "")
                 + f'<div class="mini bm">{e(c["cat"])} · {e(c["date"])}</div>'
                 + f'</td><td class="mini bc">{e(c["cat"])}</td><td class="mini bc" style="white-space:nowrap">{e(c["date"])}</td></tr>'
                 for c in reversed(COLUMNS))
     본문 = (T('<h1>칼럼</h1><p class="lead">개혁파 신앙으로 삶과 가정, 교회 생활의 물음을 다루는 글입니다.</p>',
-              '<h1>Columns</h1><p class="lead">Short essays on questions of life, family, and church from the Reformed faith. The essays are in Korean.</p>')
+              '<h1>Columns</h1><p class="lead">Short essays on questions of life, family, and church from the Reformed faith.</p>')
           + (f'<table class="t board"><tr><th style="width:48px">{T("번호", "No.")}</th><th>{T("제목", "Title")}</th>'
              f'<th class="bc" style="width:120px">{T("분류", "Category")}</th><th class="bc" style="width:100px">{T("날짜", "Date")}</th></tr>{줄}</table>'
              if COLUMNS else f'<p>{T("아직 올린 글이 없습니다.", "No columns yet.")}</p>'))
@@ -1154,7 +1170,7 @@ def 찾기쪽():
         for n, u in sorted(w["units"].items()):
             색인.append({"t": T(f'「{w["title"]}」 {제(n, w)} {u["title"]}', f'{w["title"]}, {제(n, w)}: {u["title"]}'),
                        "s": f'{a} · {u["ref"]} · {쪽범위(w, u)}', "u": 단위주소(w, n)})
-    for c in COLUMNS:
+    for c in 칼럼목록():
         색인.append({"t": c["title"], "s": T(f'칼럼 · {c["cat"]} · {c["date"]}', f'Column · {c["date"]}'),
                    "u": f'columns/{c["no"]:03d}.html', "x": c["summary"]})
     for b in BIBLE["books"]:
@@ -1421,7 +1437,7 @@ def 소개쪽들_영():
 <tr><td>Books</td><td>All the works in the library. Commentaries, sermons, doctrinal works, letters, devotional books, and series, filtered by genre, era, and original language; commentaries and sermons can also be found by the 66 books of the Bible.</td></tr>
 <tr><td>Psalter</td><td>The 150 psalms of the Korean Genevan Psalter (score PDFs, lyrics) and the 150 psalms of the Korean Revised Version.</td></tr>
 <tr><td>Authors</td><td>Authors in chronological order, with their works.</td></tr>
-<tr><td>Columns</td><td>Short essays (in Korean) on questions of life, family, and church from the Reformed faith, arranged as a board.</td></tr>
+<tr><td>Columns</td><td>Short essays on questions of life, family, and church from the Reformed faith, arranged as a board.</td></tr>
 <tr><td>Search</td><td>Search by author, work, title, and Bible reference.</td></tr></table>
 <h2>Languages</h2><p>The library is a Korean library: the translations, the PDFs, and the psalter lyrics are in Korean, alongside the original Latin, French, or Dutch. These English pages translate the menus, descriptions, and guides so that readers who do not read Korean can find their way around and locate the original texts.</p>
 <h2>How it is run</h2><p>It is a static site with no sign-up, no advertising, and no donation payments. It runs simply by placing files on free hosting, so there are no operating costs. The manuscripts and site files are kept in a public repository, so anyone can download and keep them or republish them elsewhere.</p>
