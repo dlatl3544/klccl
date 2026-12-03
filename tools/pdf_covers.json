@@ -632,6 +632,269 @@
    "author_id": "kimhi",
    "blurb": "다비드 킴히(라닥, 1160년 무렵–1235년 무렵)는 프로방스 나르본의 유대 문법학자이자 성경 주석가입니다. 그의 『시편 주석』은 히브리어 문법과 낱말의 뜻, 역사적 문맥을 따라 절마다 시편을 풀고, 시편을 그리스도에 관한 예언으로 읽는 해석을 반박하는 대목도 담고 있습니다. 종교개혁기 그리스도인 히브리어 학자들이 널리 읽었습니다.",
    "translator": "AI 초벌 번역(ChatGPT 초벌 · Claude 검수) · 감수 전"
+  },
+  {
+   "pdf": "content/augustine/city-of-god/pdf/*_하나님의도성_1권_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "하나님의 도성",
+   "title_b": [
+    "하나님의",
+    "도성"
+   ],
+   "sub": [
+    "제1권 · 제1–10권"
+   ],
+   "latin": "De civitate Dei, I–X",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/cdd/), 제12권은 The Latin Library 전사. 일부 대목은 미뉴판(PL 41) Wikisource 전자본과 대조.",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 410년 로마 함락 뒤 이교도의 비난에 답하려고 413–426년에 쓴 22권입니다. 1–10권은 로마의 신들과 철학자들의 종교를 논박하고, 11–22권은 하나님의 도성과 땅의 도성의 기원과 전개와 종말을 다룹니다. 라틴어 원문과 장 단위로 나란히 읽습니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/city-of-god/pdf/*_하나님의도성_2권_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "하나님의 도성",
+   "title_b": [
+    "하나님의",
+    "도성"
+   ],
+   "sub": [
+    "제2권 · 제11–22권"
+   ],
+   "latin": "De civitate Dei, XI–XXII",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/cdd/), 제12권은 The Latin Library 전사. 일부 대목은 미뉴판(PL 41) Wikisource 전자본과 대조.",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 410년 로마 함락 뒤 이교도의 비난에 답하려고 413–426년에 쓴 22권입니다. 1–10권은 로마의 신들과 철학자들의 종교를 논박하고, 11–22권은 하나님의 도성과 땅의 도성의 기원과 전개와 종말을 다룹니다. 라틴어 원문과 장 단위로 나란히 읽습니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/trinity/pdf/*_삼위일체론_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "삼위일체론",
+   "title_b": [
+    "삼위일체론"
+   ],
+   "sub": [
+    "서문과 제1–15권"
+   ],
+   "latin": "De Trinitate",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/trinita/).",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 400년 무렵부터 420년 무렵까지 쓴 15권입니다. 1–7권은 성경과 교회의 신앙에서 삼위일체를 밝히고 이단의 반론에 답하며, 8–15권은 사람의 정신 안에 있는 삼위일체의 형상을 따라 하나님을 아는 길을 찾습니다. 아우렐리우스 감독에게 보낸 서문 편지를 앞에 둡니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/enchiridion/pdf/*_엔키리디온_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "엔키리디온",
+   "title_b": [
+    "엔키리디온"
+   ],
+   "sub": [
+    "믿음·소망·사랑의 편람"
+   ],
+   "latin": "Enchiridion ad Laurentium",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/enchiridion/).",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 421년 무렵 라우렌티우스의 물음에 답해 쓴 신앙의 편람입니다. 사도신경을 따라 믿음을, 주기도문을 따라 소망을 설명하고 사랑으로 끝맺습니다. 라틴어 원문과 절 단위로 나란히 읽습니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/retractationes/pdf/*_재고록_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "재고록",
+   "title_b": [
+    "재고록"
+   ],
+   "sub": [
+    "서문과 제1–2권"
+   ],
+   "latin": "Retractationes",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: 서문은 미뉴판 Wikisource 전사, 본문은 Augustinus.it 전사(www.augustinus.it/latino/ritrattazioni/). 장 번호와 대조 독법은 CSEL 36 디지털 전사(Open Greek and Latin).",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 426–427년에 자기 저작 93편을 쓴 차례대로 다시 살피며 고치거나 밝혀 둘 점을 적은 2권입니다. 장마다 한 저작을 다룹니다. 장 번호는 CSEL 36을 따릅니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/contra-duas-epistulas/pdf/*_펠라기우스파의두편지반박_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "펠라기우스파의 두 편지 반박",
+   "title_b": [
+    "펠라기우스파의",
+    "두 편지 반박"
+   ],
+   "sub": [
+    "제1–4권"
+   ],
+   "latin": "Contra duas epistulas Pelagianorum",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/contro_lettere_pelagiani/). 대조: 미뉴판(PL 44) Wikisource 전자본, CSEL 60.",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 420–421년 무렵 교황 보니파키우스에게 보낸 4권입니다. 에클라눔의 율리아누스가 로마로 보낸 편지와 펠라기우스파 감독들이 데살로니가로 보낸 편지를 반박합니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/de-gratia-christi/pdf/*_그리스도의은혜와원죄_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "그리스도의 은혜와 원죄",
+   "title_b": [
+    "그리스도의 은혜와",
+    "원죄"
+   ],
+   "sub": [
+    "제1–2권"
+   ],
+   "latin": "De gratia Christi et de peccato originali",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/grazia_cristo/). 대조: 미뉴판(PL 44) Wikisource 전자본.",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 418년 피니아누스와 알비나와 멜라니아에게 보낸 2권입니다. 제1권은 펠라기우스가 말하는 은혜를 살피고, 제2권은 원죄를 다룹니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/de-natura-et-gratia/pdf/*_본성과은혜_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "본성과 은혜",
+   "title_b": [
+    "본성과 은혜"
+   ],
+   "sub": [],
+   "latin": "De natura et gratia",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/natura_grazia/). 대조: CSEL 60.",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 415년 무렵 펠라기우스의 『본성에 관하여』를 반박해 쓴 글입니다. 사람의 본성이 은혜 없이도 죄 없이 살 수 있다는 주장에 답합니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/de-gestis-pelagii/pdf/*_펠라기우스재판기록_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "펠라기우스 재판 기록에 관하여",
+   "title_b": [
+    "펠라기우스",
+    "재판 기록에 관하여"
+   ],
+   "sub": [],
+   "latin": "De gestis Pelagii",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/atti_pelagio/).",
+   "author_id": "augustine",
+   "blurb": "415년 팔레스타인 디오스폴리스 교회 회의가 펠라기우스를 무죄로 선언한 뒤, 아우구스티누스가 417년 무렵 그 회의록을 살펴 쓴 글입니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/de-perfectione-iustitiae/pdf/*_인간의의의완전함_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "인간의 의의 완전함에 관하여",
+   "title_b": [
+    "인간의 의의",
+    "완전함에 관하여"
+   ],
+   "sub": [],
+   "latin": "De perfectione iustitiae hominis",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/perfezione_giustizia/). 대조: CSEL 42 디지털 전사(Open Greek and Latin).",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 415년 무렵 카일레스티우스의 것으로 알려진 『정의들』에 답해 쓴 글입니다. 사람이 이 세상에서 죄 없이 살 수 있다는 명제들을 하나씩 다룹니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/de-gratia-et-libero-arbitrio/pdf/*_은혜와자유의지_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "은혜와 자유의지",
+   "title_b": [
+    "은혜와",
+    "자유의지"
+   ],
+   "sub": [],
+   "latin": "De gratia et libero arbitrio",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/grazia_libero_arbitrio/). 대조: 미뉴판 Wikisource 전사.",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 426–427년 무렵 하드루메툼의 수도자 발렌티누스와 그 형제들에게 보낸 글입니다. 은혜와 자유의지의 관계를 성경에서 밝힙니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/de-praedestinatione-sanctorum/pdf/*_성도의예정_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "성도의 예정에 관하여",
+   "title_b": [
+    "성도의 예정에",
+    "관하여"
+   ],
+   "sub": [],
+   "latin": "De praedestinatione sanctorum",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/predestinazione_santi/).",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 428–429년 무렵 프로스페르와 힐라리우스에게 보낸 글입니다. 믿음의 시작도 하나님의 선물이라는 것과 성도의 예정을 다룹니다. 『견인의 선물』과 짝을 이룹니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/de-dono-perseverantiae/pdf/*_견인의선물_*.pdf",
+   "series": "교부 고전 · 교부 논고",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "견인의 선물",
+   "title_b": [
+    "견인의 선물"
+   ],
+   "sub": [],
+   "latin": "De dono perseverantiae",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/dono_perseveranza/). 대조: 미뉴판 Wikisource 전사.",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 428–429년 무렵 프로스페르와 힐라리우스에게 보낸 두 번째 글입니다. 끝까지 견디는 것도 하나님의 선물임을 밝힙니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/augustine/epistula-185/pdf/*_서신185_*.pdf",
+   "series": "교부 고전 · 교부 서신",
+   "badge": "라틴어 원문 대역",
+   "badge_b": "Augustinus.it 라틴어 전사",
+   "title": "서신 185",
+   "title_b": [
+    "서신 185"
+   ],
+   "sub": [
+    "도나투스파의 교정에 관하여",
+    "보니파키우스에게"
+   ],
+   "latin": "Epistula 185",
+   "author": "아우구스티누스 지음",
+   "source": "라틴어 저본: Augustinus.it 전사(www.augustinus.it/latino/lettere/).",
+   "author_id": "augustine",
+   "blurb": "아우구스티누스가 417년 무렵 아프리카의 군사령관 보니파키우스에게 보낸 편지입니다. 도나투스파의 역사와 아리우스파와의 차이를 설명하고, 국가 권력으로 도나투스파를 교정하는 일을 변호합니다.",
+   "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
@@ -679,6 +942,11 @@
    "name": "다비드 킴히",
    "bg": "#3b3326",
    "line": "#7a6d58"
+  },
+  "augustine": {
+   "name": "아우구스티누스",
+   "bg": "#4f2a1d",
+   "line": "#7d5d4f"
   }
  }
 }
