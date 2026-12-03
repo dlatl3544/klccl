@@ -3,8 +3,8 @@
   "author": "augustine",
   "series": "patristic",
   "branch": "treatises",
-  "title": "엔키리디온: 믿음·소망·사랑",
-  "cite_title": "엔키리디온",
+  "title": "믿음·소망·사랑 편람",
+  "cite_title": "믿음·소망·사랑 편람",
   "orig_lang": "la",
   "orig_label": "원문 (라틴어)",
   "unit": "편",
@@ -26,14 +26,14 @@
   "volumes": [
     {
       "no": 1,
-      "title": "엔키리디온: 라우렌티우스에게 보낸 믿음·소망·사랑의 편람",
+      "title": "믿음·소망·사랑 편람: 라우렌티우스에게 보낸 엔키리디온",
       "from": 1,
       "to": 1,
       "co": null,
       "labels": [
         "전체"
       ],
-      "pdf": "2612031101_아우구스티누스의_엔키리디온_초벌번역판.pdf",
+      "pdf": "2612031105_아우구스티누스의_믿음소망사랑편람_초벌번역판.pdf",
       "pdf_pages": 120
     }
   ],

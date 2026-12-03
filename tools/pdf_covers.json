@@ -693,16 +693,17 @@
    "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   },
   {
-   "pdf": "content/augustine/enchiridion/pdf/*_엔키리디온_*.pdf",
+   "pdf": "content/augustine/enchiridion/pdf/*_믿음소망사랑편람_*.pdf",
    "series": "교부 고전 · 교부 논고",
    "badge": "라틴어 원문 대역",
    "badge_b": "Augustinus.it 라틴어 전사",
-   "title": "엔키리디온",
+   "title": "믿음·소망·사랑 편람",
    "title_b": [
-    "엔키리디온"
+    "믿음·소망·사랑",
+    "편람"
    ],
    "sub": [
-    "믿음·소망·사랑의 편람"
+    "라우렌티우스에게 보낸 엔키리디온"
    ],
    "latin": "Enchiridion ad Laurentium",
    "author": "아우구스티누스 지음",
