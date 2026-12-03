@@ -5,7 +5,7 @@
   1면  겉표지          (tools/pdf_covers.py 의 겉표지 꼴)
   2면  공백
   3면  내표지          (같은 꼴)
-  4면  편역판 안내
+  4면  CC0 안내
   5면  일러두기
   6면~ 차례           (곡명을 누르면 그 곡으로 간다)
   본문 곡마다 한 쪽     (content/psalter/genevan/pdf/psNNN[x].pdf 를 쪽에 맞게 줄여 얹는다)
@@ -37,7 +37,7 @@ W, H = 419.53, 595.28   # 148×210mm (pt)
 # 표지 자료: pdf_covers.json 과 같은 항목. 바탕색은 시편가 전용 색을 더한다
 표지틀.저자색["psalter"] = {"name": "KLCCL 편역 (곡조 제네바 시편가 1539–1562 · 화성 클로드 구디멜 1564)",
                          "bg": "#163a4a", "line": "#557684"}
-표시 = "AI 편역 · CC0"   # 시편찬송은 '초벌', '신학 감수 전'을 쓰지 않는다(2026-12-03)
+표시 = "CC0"   # 시편찬송은 '초벌', '신학 감수 전', 'AI 편역'을 쓰지 않고 CC0만 적는다(2026-12-03)
 C = {
     "series": "KLCCL 시편찬송",
     "badge": "Genevan Psalter 1562",
@@ -48,7 +48,7 @@ C = {
     "latin": "Les Pseaumes mis en rime françoise, Genève 1562",
     "author": "KLCCL 편역",
     "author_id": "psalter",
-    "translator": "가사 편역 KLCCL (AI 편역, Claude)",
+    "translator": "가사 편역 KLCCL",
     "source": "선율은 제네바 시편가(1539–1562), 화성은 클로드 구디멜(Claude Goudimel, 1564). "
               "genevanpsalter.com에 공개된 악보를 옮겼고, 가사는 개역한글판 시편을 곡의 운율에 맞게 편역했습니다.",
     "blurb": "칼빈의 제네바 교회가 1562년에 완성한 제네바 시편가 125곡조에 구디멜의 4성부 화성을 얹고, "
@@ -57,9 +57,8 @@ C = {
 }
 
 안내 = """<div class="pg serif" style="padding:0 46px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:90px;text-align:center;color:#2b2620">
-<div style="font-size:13px;font-weight:700">AI 편역판</div>
-<div style="margin-top:14px;font-size:11px;line-height:1.9;color:#4a4036">이 책의 한국어 가사는 개역한글판 시편을<br>AI로 곡의 운율에 맞게 편역한 것입니다.<br>인용할 때는 개역한글판 시편 본문과 견주어 주십시오.</div>
-<div style="margin-top:14px;font-size:11px;color:#4a4036">가사와 편집 악보는 CC0 1.0 퍼블릭 도메인으로 공개합니다.</div></div>"""
+<div style="font-size:13px;font-weight:700">CC0 1.0</div>
+<div style="margin-top:14px;font-size:11px;line-height:1.9;color:#4a4036">이 책의 가사와 편집 악보는 CC0 1.0 퍼블릭 도메인으로 공개합니다.<br>누구나 허락 없이 복제, 배포, 수정, 출판할 수 있습니다.</div></div>"""
 
 일러두기항목 = [
     "선율은 제네바 시편가(1539–1562)의 곡조이고, 화성은 클로드 구디멜이 1564년에 펴낸 4성부 화성입니다. 악보는 genevanpsalter.com에 공개된 악보를 옮겼습니다.",
@@ -90,7 +89,7 @@ def 겉표지(v=2):
 <div class="lat" style="margin-top:14px;font-style:italic;font-size:14.5px;color:{lat}">Les Pseaumes mis en rime françoise, Genève 1562</div>
 <div style="flex:1"></div>
 <div style="font-size:15px;color:{fg}">KLCCL 편역</div>
-<div class="sans" style="margin:6px 0 26px;font-size:11.5px;letter-spacing:.04em;color:{lab}">AI 편역 · CC0</div>
+<div class="sans" style="margin:6px 0 26px;font-size:11.5px;letter-spacing:.04em;color:{lab}">CC0</div>
 </div>
 <div style="background:{band};padding:22px 40px 22px;{"margin:0 14px 14px;border:1px solid #c9a96a;border-top:0" if v==2 else ""}">
 <div class="sans" style="font-size:11.5px;color:{bsub};letter-spacing:.04em">제네바 곡조 · 구디멜 4성부 화성 · 개역한글판 시편 편역</div>
@@ -162,7 +161,7 @@ def main():
         b = pw.chromium.launch()
         html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 초벌 번역판 · 신학 감수 전", 표시), 안내, 일러두기] + 차례html(목록, 본문첫쪽), 작업 / "앞.pdf")
         html로(b, ['<div class="pg"></div>', 표지틀.판권(C, 펴낸날).replace("AI 초벌 번역판 · 신학 감수 전", 표시), '<div class="pg"></div>',
-                   표지틀.뒷표지(C).replace("AI 초벌 번역판 · 신학 감수 전", 표시).replace("번역문 CC0 1.0", "가사·악보 CC0 1.0")], 작업 / "뒤.pdf")
+                   표지틀.뒷표지(C).replace("AI 초벌 번역판 · 신학 감수 전", 표시).replace("번역문 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다", "가사·악보 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다")], 작업 / "뒤.pdf")
         b.close()
 
     책 = pymupdf.open()
