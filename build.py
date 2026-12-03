@@ -575,7 +575,9 @@ def 홈():
             ("psalter/", T("시편찬송", "Psalter"), T("한국어 제네바 시편가 186장(시편 150편)의 악보와 가사, 개역한글판 시편 150편입니다.",
                                                  "Scores and lyrics of the 186 tunes (150 psalms) of the Korean Genevan Psalter, and the 150 psalms of the Korean Revised Version.")),
             ("authors/", T("저자", "Authors"), T("교부부터 종교개혁자, 청교도까지 저자별로 봅니다.",
-                                               "Browse by author, from the Church Fathers to the Reformers and the Puritans."))]
+                                               "Browse by author, from the Church Fathers to the Reformers and the Puritans.")),
+            ("columns/", T("칼럼", "Columns"), T("개혁파 신앙으로 삶과 가정, 예배와 교회 생활의 물음을 다루는 글입니다.",
+                                               "Essays on questions of life, family, worship, and church from the Reformed faith."))]
     카드 = "".join(f'<a class="card" href="{{R}}{h}"><h3>{t}</h3><p>{d}</p></a>' for h, t, d in 둘러보기)
     소식 = "".join(f"<tr><td>{e(d)}</td><td>{e(t)}</td></tr>" for d, t in LIB["news"][:4])
     if LANG == "en":
@@ -586,6 +588,7 @@ def 홈():
 <div class="stat"><b>{len([a for a in LIB['authors'] if a['ready']])}</b><span>authors in the library</span></div>
 <div class="stat"><b>{공개권}</b><span>volumes published on the web</span></div>
 <div class="stat"><b>{공개신조}</b><span>creeds published on the web</span></div>
+<div class="stat"><b>{len(COLUMNS)}</b><span>columns published on the web</span></div>
 <div class="stat"><b>{공개시편}</b><span>psalter tunes published on the web</span></div></div></div>
 <div class="box">The English pages are for finding your way around the library. The translations themselves, the PDFs, and the psalter lyrics are in Korean, shown next to the original Latin, French, or Dutch text.</div>
 <h2>Explore</h2><div class="cards">{카드}</div>
@@ -607,6 +610,7 @@ def 홈():
 <div class="stat"><b>{len([a for a in LIB['authors'] if a['ready']])}</b><span>도서관에 오른 저자</span></div>
 <div class="stat"><b>{공개권}</b><span>웹에 공개된 도서 권수</span></div>
 <div class="stat"><b>{공개신조}</b><span>웹에 공개된 신조 편수</span></div>
+<div class="stat"><b>{len(COLUMNS)}</b><span>웹에 공개된 칼럼 수</span></div>
 <div class="stat"><b>{공개시편}</b><span>웹에 공개된 시편찬송 곡수</span></div></div></div>
 <h2>둘러보기</h2><div class="cards">{카드}</div>
 <h2>지금의 목표: 칼빈 전집 59권</h2>
