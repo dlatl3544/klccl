@@ -1263,6 +1263,23 @@ def 총서():
                                 [("", SITE["name"]), ("books/", T("도서", "Books")), (None, T("총서", "Series"))], 하위="series", 하위목록=도서하위)
 
 
+def 칸표(짧, 번호) -> str:
+    """진행 현황 칸의 짧은 이름. 영문판에서는 한글 이름을 영어 약칭이나 번호로 바꾼다"""
+    if LANG != "en" or not re.search("[가-힣]", 짧):
+        return 짧
+    고정 = {"전체": "All", "머리말": "Pref.", "서문": "Pref.", "서론": "Intro.", "결론": "Concl.", "색인": "Index",
+          "차례": "Contents", "95개조": "95 Theses"}
+    if 짧 in 고정:
+        return 고정[짧]
+    m = re.fullmatch(r"(\d+)(조|문|장)", 짧)
+    if m:
+        return {"조": "Art. ", "문": "Q. ", "장": "Ch. "}[m.group(2)] + m.group(1)
+    m = re.fullmatch(r"부록 ?(\d+)", 짧)
+    if m:
+        return "App. " + m.group(1)
+    return str(번호)
+
+
 def 진행():
     it = 모든항목()
     c = 집계(it)
@@ -1276,6 +1293,7 @@ def 진행():
             본문 += f'{막대(v["items"])}<div class="mini">{요약(v["items"])}</div><div class="grid">'
             for x in v["items"]:
                 제목 = f'{제(x["no"], w)} {x["title"]} · {상태이름[x["s"]]}'
+                x = dict(x, short=칸표(x["short"], x["no"]))
                 if x["s"] in (2, 3):
                     본문 += f'<a class="cell s{x["s"]}" href="{{R}}{단위주소(w, x["no"])}" title="{e(제목)}">{e(x["short"])}</a>'
                 else:
