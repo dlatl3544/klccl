@@ -7,7 +7,8 @@
  "authors": {
   "ecumenical": {
    "name": "The Ancient Church",
-   "desc": "The ecumenical creeds left by the councils of Nicaea, Constantinople, and Chalcedon and by the Western church. These are not the work of a single author but documents the church has confessed together."
+   "desc": "The ecumenical creeds left by the councils of Nicaea, Constantinople, and Chalcedon and by the Western church. These are not the work of a single author but documents the church has confessed together.",
+   "life": "4th–6th c."
   },
   "calvin": {
    "name": "John Calvin",
@@ -37,7 +38,8 @@
   },
   "reformed": {
    "name": "The Reformed Churches",
-   "desc": "Confessions and catechisms publicly adopted by the Reformed churches through their synods and assemblies after the Reformation. These are not the work of a single author but documents the church has confessed together."
+   "desc": "Confessions and catechisms publicly adopted by the Reformed churches through their synods and assemblies after the Reformation. These are not the work of a single author but documents the church has confessed together.",
+   "life": "16th–17th c."
   },
   "luther": {
    "name": "Martin Luther",
@@ -49,7 +51,8 @@
   },
   "kimhi": {
    "name": "David Kimhi (Radak)",
-   "desc": "Jewish grammarian and biblical commentator of Narbonne in Provence. His grammar and commentaries were widely read by Christian Hebraists of the Reformation era."
+   "desc": "Jewish grammarian and biblical commentator of Narbonne in Provence. His grammar and commentaries were widely read by Christian Hebraists of the Reformation era.",
+   "life": "c. 1160–c. 1235"
   },
   "klccl": {
    "name": "KLCCL",
@@ -147,6 +150,10 @@
     "treatises": {
      "name": "Doctrine & Treatises",
      "note": "Translated from the original languages in the formal Korean polite style."
+    },
+    "commentaries": {
+     "name": "Commentaries",
+     "note": "Biblical commentaries by Reformed theologians, translated from the original languages in the formal Korean polite style."
     }
    }
   },
@@ -293,7 +300,8 @@
   "도서 「제네바 시편가」 공개: 제네바 곡조와 구디멜 화성에 개역한글판 시편 150편을 편역한 186장. 편마다 가사와 개역한글 본문 대역, 전곡 악보 PDF 한 권(198쪽)": "The Genevan Psalter published as a book: the Genevan tunes with Goudimel's harmonies, set to Korean lyrics adapted from the 150 psalms of the Korean Revised Version, 186 tunes. Lyrics alongside the Korean Revised Version for each psalm, and all scores in one PDF book (198 pages)",
   "새 총서 「교부 고전」을 열고 아우구스티누스 저작 13편 공개: 『하나님의 도성』 22권, 『삼위일체론』 15권, 『믿음·소망·사랑 편람』, 『재고록』, 펠라기우스 논쟁 저작 8편, 서신 185. 라틴어 원문과 장·절 단위 대역": "New series: Patristic Classics, opening with 13 works of Augustine: The City of God (22 books), On the Trinity (15 books), the Enchiridion, the Retractations, eight works from the Pelagian controversy, and Letter 185, chapter by chapter alongside the Latin",
   "헤르만 바빙크 16편 공개: 『개혁교의학』 네 권(제4권 원주 1,448개 포함), 『하나님의 큰 일』, 『계시 철학』, 『종교와 학문에 관한 논문집』, 『기독교 세계관』, 『일반은총』, 『요하네스 칼빈』(새 번역) 등. 네덜란드어 원문과 나란히": "Sixteen works of Herman Bavinck: the four volumes of the Reformed Dogmatics (vol. 4 with all 1,448 notes), Magnalia Dei, The Philosophy of Revelation, Collected Essays, Christian Worldview, Common Grace, John Calvin (new translation) and more, alongside the Dutch",
-  "도서 「시편 연구」 제2권 공개: 시편 1–20편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 866쪽, 번역 본문 v2.1과 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 2: a verse-by-verse analysis of Psalms 1–20 comparing the Hebrew text with the ancient versions and seven commentaries (866-page PDF with the revised translation v2.1, its change log, and indexes of Scripture references and names)"
+  "도서 「시편 연구」 제2권 공개: 시편 1–20편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 866쪽, 번역 본문 v2.1과 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 2: a verse-by-verse analysis of Psalms 1–20 comparing the Hebrew text with the ancient versions and seven commentaries (866-page PDF with the revised translation v2.1, its change log, and indexes of Scripture references and names)",
+  "개혁파 고전에 시편 주해 네 권 공개: 부처(1547, 라틴어), 무스쿨루스(1551, 라틴어), 딕슨(1653–1655, 영어), 알렉산더(1850, 영어)의 시편 150편 주해를 한국어로, 권별 PDF와 함께. 딕슨은 EEBO-TCP 원문과 쪽 단위 대역": "Four Reformed commentaries on the Psalms published: Bucer (1547, Latin), Musculus (1551, Latin), Dickson (1653–1655, English), and Alexander (1850, English), covering all 150 psalms in Korean, with PDFs by volume. Dickson is set page by page alongside the EEBO-TCP original"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -565,7 +573,9 @@
     "1": "The City of God 1 (Books 1–10)",
     "2": "The City of God 2 (Books 11–22)"
    },
-   "source_short": "Augustinus.it Latin transcription (Book 12 from The Latin Library transcription)"
+   "source_short": "Augustinus.it Latin transcription (Book 12 from The Latin Library transcription)",
+   "unit": "Book",
+   "units": "books"
   },
   "augustine/trinity": {
    "title": "On the Trinity",
@@ -574,7 +584,9 @@
    "volumes": {
     "1": "On the Trinity (Prologue and Books 1–15)"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Book",
+   "units": "books"
   },
   "augustine/enchiridion": {
    "title": "Enchiridion on Faith, Hope, and Love",
@@ -583,7 +595,9 @@
    "volumes": {
     "1": "Enchiridion on Faith, Hope, and Love: To Laurentius"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "augustine/retractationes": {
    "title": "Retractations",
@@ -592,7 +606,9 @@
    "volumes": {
     "1": "Retractations (Prologue and Books 1–2)"
    },
-   "source_short": "Augustinus.it Latin transcription; prologue from the Migne transcription (chapter numbers per CSEL 36)"
+   "source_short": "Augustinus.it Latin transcription; prologue from the Migne transcription (chapter numbers per CSEL 36)",
+   "unit": "Book",
+   "units": "books"
   },
   "augustine/contra-duas-epistulas": {
    "title": "Against Two Letters of the Pelagians",
@@ -601,7 +617,9 @@
    "volumes": {
     "1": "Against Two Letters of the Pelagians (Books 1–4)"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Book",
+   "units": "books"
   },
   "augustine/de-gratia-christi": {
    "title": "On the Grace of Christ and Original Sin",
@@ -610,7 +628,9 @@
    "volumes": {
     "1": "On the Grace of Christ and Original Sin (Books 1–2)"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Book",
+   "units": "books"
   },
   "augustine/de-natura-et-gratia": {
    "title": "On Nature and Grace",
@@ -619,7 +639,9 @@
    "volumes": {
     "1": "On Nature and Grace"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "augustine/de-gestis-pelagii": {
    "title": "On the Proceedings of Pelagius",
@@ -628,7 +650,9 @@
    "volumes": {
     "1": "On the Proceedings of Pelagius"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "augustine/de-perfectione-iustitiae": {
    "title": "On the Perfection of Human Righteousness",
@@ -637,7 +661,9 @@
    "volumes": {
     "1": "On the Perfection of Human Righteousness"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "augustine/de-gratia-et-libero-arbitrio": {
    "title": "On Grace and Free Will",
@@ -646,7 +672,9 @@
    "volumes": {
     "1": "On Grace and Free Will"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "augustine/de-praedestinatione-sanctorum": {
    "title": "On the Predestination of the Saints",
@@ -655,7 +683,9 @@
    "volumes": {
     "1": "On the Predestination of the Saints"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "augustine/de-dono-perseverantiae": {
    "title": "On the Gift of Perseverance",
@@ -664,7 +694,9 @@
    "volumes": {
     "1": "On the Gift of Perseverance"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "augustine/epistula-185": {
    "title": "Letter 185: On the Correction of the Donatists",
@@ -673,7 +705,9 @@
    "volumes": {
     "1": "Letter 185: On the Correction of the Donatists (to Boniface)"
    },
-   "source_short": "Augustinus.it Latin transcription"
+   "source_short": "Augustinus.it Latin transcription",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/gereformeerde-dogmatiek-1": {
    "title": "Reformed Dogmatics, vol. 1",
@@ -682,7 +716,9 @@
    "volumes": {
     "1": "Reformed Dogmatics, vol. 1"
    },
-   "source_short": "1906 edition"
+   "source_short": "1906 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/gereformeerde-dogmatiek-2": {
    "title": "Reformed Dogmatics, vol. 2",
@@ -691,7 +727,9 @@
    "volumes": {
     "1": "Reformed Dogmatics, vol. 2"
    },
-   "source_short": "1908 edition"
+   "source_short": "1908 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/gereformeerde-dogmatiek-3": {
    "title": "Reformed Dogmatics, vol. 3",
@@ -700,7 +738,9 @@
    "volumes": {
     "1": "Reformed Dogmatics, vol. 3"
    },
-   "source_short": "1910 edition"
+   "source_short": "1910 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/gereformeerde-dogmatiek-4": {
    "title": "Reformed Dogmatics, vol. 4",
@@ -709,7 +749,9 @@
    "volumes": {
     "1": "Reformed Dogmatics, vol. 4"
    },
-   "source_short": "1911 edition (OCR of original scan)"
+   "source_short": "1911 edition (OCR of original scan)",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/magnalia-dei": {
    "title": "Magnalia Dei",
@@ -718,7 +760,9 @@
    "volumes": {
     "1": "Magnalia Dei"
    },
-   "source_short": "1931 edition"
+   "source_short": "1931 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/verzamelde-opstellen": {
    "title": "Collected Essays on Religion and Science",
@@ -727,7 +771,9 @@
    "volumes": {
     "1": "Collected Essays on Religion and Science"
    },
-   "source_short": "1921 edition"
+   "source_short": "1921 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/wijsbegeerte-der-openbaring": {
    "title": "The Philosophy of Revelation",
@@ -736,7 +782,9 @@
    "volumes": {
     "1": "The Philosophy of Revelation"
    },
-   "source_short": "1908 edition"
+   "source_short": "1908 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/opvoeding-rijpere-jeugd": {
    "title": "The Education of Adolescents",
@@ -745,7 +793,9 @@
    "volumes": {
     "1": "The Education of Adolescents"
    },
-   "source_short": "1932 edition (OCR of original scan)"
+   "source_short": "1932 edition (OCR of original scan)",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/beginselen-der-psychologie": {
    "title": "Principles of Psychology",
@@ -754,7 +804,9 @@
    "volumes": {
     "1": "Principles of Psychology"
    },
-   "source_short": "1923 edition (OCR of original scan)"
+   "source_short": "1923 edition (OCR of original scan)",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/christelijk-huisgezin": {
    "title": "The Christian Family",
@@ -763,7 +815,9 @@
    "volumes": {
     "1": "The Christian Family"
    },
-   "source_short": "1930 edition (OCR of original scan)"
+   "source_short": "1930 edition (OCR of original scan)",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/christelijke-wereldbeschouwing": {
    "title": "Christian Worldview",
@@ -772,7 +826,9 @@
    "volumes": {
     "1": "Christian Worldview"
    },
-   "source_short": "1929 edition (OCR of original scan)"
+   "source_short": "1929 edition (OCR of original scan)",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/katholiciteit": {
    "title": "The Catholicity of Christianity and the Church",
@@ -781,7 +837,9 @@
    "volumes": {
     "1": "The Catholicity of Christianity and the Church"
    },
-   "source_short": "1888 edition"
+   "source_short": "1888 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/algemeene-genade": {
    "title": "Common Grace",
@@ -790,7 +848,9 @@
    "volumes": {
     "1": "Common Grace"
    },
-   "source_short": "1894 edition"
+   "source_short": "1894 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/hedendaagsche-moraal": {
    "title": "Modern Morality",
@@ -799,7 +859,9 @@
    "volumes": {
     "1": "Modern Morality"
    },
-   "source_short": "1902 edition"
+   "source_short": "1902 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/modernisme-en-orthodoxie": {
    "title": "Modernism and Orthodoxy",
@@ -808,7 +870,9 @@
    "volumes": {
     "1": "Modernism and Orthodoxy"
    },
-   "source_short": "1911 edition"
+   "source_short": "1911 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "bavinck/johannes-calvijn": {
    "title": "John Calvin",
@@ -817,7 +881,9 @@
    "volumes": {
     "1": "John Calvin"
    },
-   "source_short": "1909 edition"
+   "source_short": "1909 edition",
+   "unit": "Part",
+   "units": "parts"
   },
   "klccl/psalms-study": {
    "title": "Psalms Study",
@@ -826,7 +892,9 @@
    "volumes": {
     "2": "Psalms Study, vol. 2 (Psalms 1–20)"
    },
-   "source_short": "Study against the Leningrad Codex"
+   "source_short": "Study against the Leningrad Codex",
+   "unit": "Part",
+   "units": "parts"
   },
   "alexander/psalms-commentary": {
    "title": "Commentary on the Psalms",
