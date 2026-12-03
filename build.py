@@ -1129,16 +1129,15 @@ def 칼럼쪽():
     for i, c in enumerate(COLUMNS):
         앞 = COLUMNS[i - 1] if i > 0 else None
         뒤 = COLUMNS[i + 1] if i + 1 < len(COLUMNS) else None
-        고지글 = c["notice"] or T("AI(Claude)의 도움으로 쓴 글입니다. 신학 감수를 거치지 않았으니, 인용할 때는 고백서와 성경 본문을 확인해 주십시오.",
-                                 "This essay was written with the help of AI (Claude) and has not been theologically reviewed. Please check the confessions and Scripture when quoting.")
+        고지글 = c["notice"]   # 기본 고지는 달지 않는다. 글 머리에 #고지: 가 있을 때만 보인다
         이동 = ('<p class="mini" style="margin-top:28px;border-top:1px solid var(--line);padding-top:12px">'
               + (f'{T("이전 글", "Previous")}: <a href="{{R}}columns/{앞["no"]:03d}.html">{e(앞["title"])}</a><br>' if 앞 else "")
               + (f'{T("다음 글", "Next")}: <a href="{{R}}columns/{뒤["no"]:03d}.html">{e(뒤["title"])}</a><br>' if 뒤 else "")
               + f'<a href="{{R}}columns/">{T("목록으로", "Back to the list")}</a></p>')
         글 = (f'<h1>{e(c["title"])}</h1>'
              f'<p class="mini">{e(c["cat"])} · {e(c["date"])} · {e(c["by"])}</p>'
-             f'<p class="notice" style="text-align:left;margin:4px 0 22px">{e(고지글)}</p>'
-             f'<div class="column-body">{간단마크다운(c["body"])}</div>{이동}')
+             + (f'<p class="notice" style="text-align:left;margin:4px 0 22px">{e(고지글)}</p>' if 고지글 else '<div style="height:14px"></div>')
+             + f'<div class="column-body">{간단마크다운(c["body"])}</div>{이동}')
         경로 = f'columns/{c["no"]:03d}.html'
         쪽들[경로] = 틀(경로, c["title"], 글, "columns", 빵 + [(None, c["title"])], 설명=c["summary"])
 
