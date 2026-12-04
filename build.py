@@ -1209,7 +1209,17 @@ def 칼럼쪽():
               + (f'{T("이전 글", "Previous")}: <a href="{{R}}columns/{앞["no"]:03d}.html">{e(앞["title"])}</a><br>' if 앞 else "")
               + (f'{T("다음 글", "Next")}: <a href="{{R}}columns/{뒤["no"]:03d}.html">{e(뒤["title"])}</a><br>' if 뒤 else "")
               + f'<a href="{{R}}columns/">{T("목록으로", "Back to the list")}</a></p>')
-        글 = (f'<h1>{e(c["title"])}</h1>'
+        # 세부 쪽 제목은 부제 앞에서 한 번 줄을 바꾼다(부제가 어중간하게 끊기지 않도록). 목록·빵·<title>은 그대로
+        # 한국어 제목은 첫 ':' 앞에서 바꾸어 ':'가 둘째 줄 머리에 오게 하고, 영문 제목은 첫 '? ' 뒤에서 바꾼다(영문은 "물음? 부제" 꼴)
+        나눔 = re.match(r"^(.+?)\s*:\s*(\S.*)$", c["title"])
+        물음 = re.match(r"^(.+?\?)\s+(\S.*)$", c["title"])
+        if 나눔:
+            제목칸 = f'{e(나눔.group(1))}<br>: {e(나눔.group(2))}'
+        elif 물음:
+            제목칸 = f'{e(물음.group(1))}<br>{e(물음.group(2))}'
+        else:
+            제목칸 = e(c["title"])
+        글 = (f'<h1>{제목칸}</h1>'
              f'<p class="mini">{e(c["cat"])} · {e(c["by"])}</p>'
              + (f'<p class="notice" style="text-align:left;margin:4px 0 22px">{e(고지글)}</p>' if 고지글 else '<div style="height:14px"></div>')
              + f'<div class="column-body">{간단마크다운(c["body"])}</div>{이동}')
