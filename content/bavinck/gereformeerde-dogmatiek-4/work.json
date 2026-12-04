@@ -17,8 +17,8 @@
   "page_suffix": "쪽",
   "check_label": "네덜란드어 원문의 쪽",
   "summary": "『개혁교의학』 제2판 제4권입니다. 소명과 중생, 믿음과 회심, 칭의, 성화와 견인, 교회, 은혜의 방편(말씀과 성례), 마지막 일들을 다룹니다. 원주 1,448개를 모두 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -49,7 +49,7 @@
         "인명 색인",
         "주제 색인"
       ],
-      "pdf": "2612031257_바빙크의_개혁교의학제4권_초벌번역판.pdf",
+      "pdf": "2612041422_바빙크의_개혁교의학제4권_AI번역판.pdf",
       "pdf_pages": 1041
     }
   ],

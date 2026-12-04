@@ -319,7 +319,7 @@ def 언어설정(lang: str):
         소개하위 = [("about/", "About the library", "about"), ("about/principles/", "Principles", "principles"),
                 ("about/progress/", "Progress", "progress"), ("about/news/", "News", "news"),
                 ("about/contribute/", "Contribute & report errors", "contribute")]
-        상태이름 = {3: "Parallel original linked", 2: "On the web (Korean)", 1: "Translation draft done", "0x": "Source text needed", 0: "Planned"}
+        상태이름 = {3: "Parallel original linked", 2: "On the web (Korean)", 1: "Translation done", "0x": "Source text needed", 0: "Planned"}
     저자이름 = {a["id"]: a for a in LIB["authors"]}
     갈래이름 = {g["id"]: g["name"] for g in LIB["genres"]}
     시대이름 = {x["id"]: x for x in LIB["eras"]}
@@ -429,10 +429,10 @@ def 바닥(R: str, 경로: str = "") -> str:
     시편쪽 = 경로.startswith(("psalter/", "klccl/genevan-psalter/"))   # 시편찬송은 CC0만 적는다
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
     return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI 초벌 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> ·</span> '
              f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI draft translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> ·</span> '
              f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span></footer>')
 
 
@@ -465,7 +465,7 @@ def 권표(v) -> str:
 
 
 def PDF링크(w, v, 꼴="btn") -> str:
-    """권별 AI 초벌 번역판 PDF 내려받기 링크. work.json 의 volumes[].pdf 에 파일 이름을 적는다"""
+    """권별 AI 번역판 PDF 내려받기 링크. work.json 의 volumes[].pdf 에 파일 이름을 적는다"""
     f = v.get("pdf")
     if not isinstance(f, str):
         return ""
@@ -478,7 +478,7 @@ def PDF링크(w, v, 꼴="btn") -> str:
     if 꼴 == "mini":
         return f'<a class="dl mini" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download")}</a>'
     return (f'<p><a class="btn dl" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download (Korean)")}</a> '
-            f'<span class="mini">{"" if w.get("genre") == "psalter" else T("AI 초벌 번역판 · 신학 감수 전 · ", "AI draft translation · not yet theologically reviewed · ")}{쪽}{크기} · CC0</span></p>')
+            f'<span class="mini">{"" if w.get("genre") == "psalter" else T("AI 번역판 · 신학 감수 전 · ", "AI translation · not yet theologically reviewed · ")}{쪽}{크기} · CC0</span></p>')
 
 
 def 원전권(w, v) -> str:
@@ -513,15 +513,15 @@ def 쪽범위(w, u) -> str:
 
 
 def 고지(w) -> str:
-    if w.get("genre") == "psalter":   # 시편찬송은 '초벌', '신학 감수 전'을 쓰지 않고 CC0만 적는다
+    if w.get("genre") == "psalter":   # 시편찬송은 'AI 번역판', '신학 감수 전'을 쓰지 않고 CC0만 적는다
         return T("가사는 개역한글판 시편을 곡의 운율에 맞게 편역한 것입니다. CC0 1.0으로 공개합니다.",
                  "The lyrics are adapted from the psalms of the Korean Revised Version to fit the tunes. Released under CC0 1.0.")
     if "notice" in w:   # 바탕 자료를 밝혀야 하는 저작은 work.json 의 notice 로 고지문을 바꾼다
         return T(w["notice"], w.get("notice_en", w["notice"]))
     co = w.get("source", "co") == "co"
-    return T("AI로 옮긴 초벌 번역입니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문("
+    return T("AI로 옮긴 번역입니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문("
              + ("CO 권:쪽" if co else w.get("check_label", "원서 쪽")) + ")을 확인해 주십시오.",
-             "This is a draft translation made with AI and has not been theologically reviewed. When quoting, please check the original ("
+             "This is a translation made with AI and has not been theologically reviewed. When quoting, please check the original ("
              + ("CO volume:page" if co else ("the original text and the page of the source edition" if "check_label" in w else "page of the original edition")) + ").")
 
 
@@ -598,7 +598,7 @@ def 홈():
 <h2>Three commitments of this library</h2><div class="cards">
 <div class="card"><h3>Side by side with the original</h3><p>Every translation is aligned with the original and its page in the source edition (e.g. CO 34:1), so anyone can check the original text.</p></div>
 <div class="card"><h3>Open without conditions</h3><p>Only public-domain sources are used, and the translations are released under CC0 1.0. Copying, distributing, modifying, and publishing are all free.</p></div>
-<div class="card"><h3>A transparent draft translation</h3><p>The draft translation was made with AI and has not yet been theologically reviewed. Error reports are received and corrected, and the corrections are recorded.</p></div></div>
+<div class="card"><h3>An objective AI translation</h3><p>The translation was made with AI and has not yet been theologically reviewed. Error reports are received and corrected, and the corrections are recorded.</p></div></div>
 <h2>News</h2><table class="t"><tr><th style="width:120px">Date</th><th>Item</th></tr>{소식}</table>
 <p><a href="{{R}}about/news/">All news</a></p>"""
         쪽들["index.html"] = 틀("index.html", "", 본문, "home")
@@ -619,7 +619,7 @@ def 홈():
 <h2>이 도서관이 지키는 세 가지</h2><div class="cards">
 <div class="card"><h3>원문과 나란히</h3><p>모든 번역은 원문과 원전 쪽수(예: CO 34:1)로 맞대어 놓아, 누구나 원문을 확인할 수 있습니다.</p></div>
 <div class="card"><h3>조건 없는 공개</h3><p>원전은 공유 저작물만, 번역문은 CC0 1.0으로 공개합니다. 복제, 배포, 수정, 출판 모두 자유입니다.</p></div>
-<div class="card"><h3>투명한 초벌 번역</h3><p>AI로 초벌 번역했고 신학 감수 전입니다. 오류 제보를 받아 고치고, 고친 이력을 남깁니다.</p></div></div>
+<div class="card"><h3>객관적인 AI 번역</h3><p>AI로 번역했고 신학 감수 전입니다. 오류 제보를 받아 고치고, 고친 이력을 남깁니다.</p></div></div>
 <h2>소식</h2><table class="t"><tr><th style="width:120px">날짜</th><th>내용</th></tr>{소식}</table>
 <p><a href="{{R}}about/news/">소식 전체 보기</a></p>"""
     쪽들["index.html"] = 틀("index.html", "", 본문, "home")
@@ -1503,7 +1503,7 @@ def 소개쪽들():
 <dt>문체</dt><dd>설교는 합쇼체로 옮깁니다. 성경 본문은 저작재산권이 소멸한 『성경전서 개역한글판』(1961)으로 통일합니다.</dd>
 <dt>설교 첫머리 본문 상자</dt><dd>개역한글판 본문과, 칼빈이 설교 때 읽은 프랑스어 성경 본문을 옮긴 문장을 나란히 둡니다. 칼빈은 자기가 읽은 본문의 낱말을 짚어 설교하므로 두 본문을 함께 보아야 설교가 잘 이해됩니다. 칼빈 본문의 번역은 Claude가 프랑스어에서 옮긴 것이며, 원문은 그 아래에 그대로 둡니다.</dd>
 <dt>함께 싣는 성경 번역본</dt><dd>개역한글판 외에 제네바 성경(1599), 흠정역(KJV), World English Bible, Berean Standard Bible을 함께 싣습니다. 모두 저작권이 없는 퍼블릭 도메인 본문이며, 외국어 번역본은 대조용 참고 자료입니다. 외경(제2경전)은 싣지 않습니다.</dd>
-<dt>AI 초벌 번역판</dt><dd>초벌 번역에 생성형 AI(Claude)를 썼고, 신학 전문가의 감수는 거치지 않았습니다. 그래서 모든 번역은 「AI 초벌 번역판 · 신학 감수 전」입니다. 인용할 때는 원문(CO 권:쪽)을 확인해 주십시오.</dd></dl>
+<dt>AI 번역판</dt><dd>번역에 생성형 AI(Claude)를 썼고, 신학 전문가의 감수는 거치지 않았습니다. 그래서 모든 번역은 「AI 번역판 · 신학 감수 전」입니다. 인용할 때는 원문(CO 권:쪽)을 확인해 주십시오.</dd></dl>
 <h2>이용 조건</h2><div class="box">번역문은 CC0 1.0 퍼블릭 도메인 기증으로 공개합니다. 누구나 허락 없이 복제, 배포, 수정, 출판할 수 있습니다. 출처를 밝혀 주시면 고맙지만 의무는 아닙니다.</div>
 <h2>고침과 기록</h2><p>오류 제보는 <a href="{R}about/contribute/">참여와 오류 제보</a> 쪽의 방법으로 받습니다. 고친 내용은 판 번호와 함께 기록해, 어느 판을 인용했는지 알 수 있게 합니다.</p>"""
     gh, em = SITE["contact"].get("github"), SITE["contact"].get("email")
@@ -1555,7 +1555,7 @@ def 소개쪽들_영():
 <dt>Style</dt><dd>Sermons are rendered in the formal Korean polite style. Bible quotations follow the Korean Revised Version (1961), whose copyright has expired.</dd>
 <dt>The Scripture box at the start of a sermon</dt><dd>The Korean Revised Version text is set beside a translation of the French Bible text Calvin read when preaching. Since Calvin preaches by working through the words of the text he read, the two are best read together. The translation of Calvin's text is by Claude from the French, and the original is kept below it.</dd>
 <dt>Bible versions included</dt><dd>Besides the Korean Revised Version, the Geneva Bible (1599), the King James Version, the World English Bible, and the Berean Standard Bible are included. All are public-domain texts, and the foreign-language versions are reference material for comparison. The Apocrypha (deuterocanonical books) are not included.</dd>
-<dt>AI draft translation</dt><dd>Generative AI (Claude) was used for the draft translation, and it has not been reviewed by theological experts. Every translation is therefore marked "AI draft translation · not yet theologically reviewed." When quoting, please check the original (CO volume:page).</dd></dl>
+<dt>AI translation</dt><dd>Generative AI (Claude) was used for the translation, and it has not been reviewed by theological experts. Every translation is therefore marked "AI translation · not yet theologically reviewed." When quoting, please check the original (CO volume:page).</dd></dl>
 <h2>Terms of use</h2><div class="box">The translations are released as a CC0 1.0 public-domain dedication. Anyone may copy, distribute, modify, and publish them without permission. Crediting the source is appreciated but not required.</div>
 <h2>Corrections and records</h2><p>Error reports are received as described on the <a href="{R}about/contribute/">Contribute &amp; report errors</a> page. Corrections are recorded with edition numbers so that it is clear which edition was cited.</p>"""
     gh, em = SITE["contact"].get("github"), SITE["contact"].get("email")

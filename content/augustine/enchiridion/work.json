@@ -17,8 +17,8 @@
   "page_suffix": "절",
   "check_label": "라틴어 원문의 장·절",
   "summary": "아우구스티누스가 421년 무렵 라우렌티우스의 물음에 답해 쓴 신앙의 편람입니다. 사도신경을 따라 믿음을, 주기도문을 따라 소망을 설명하고 사랑으로 끝맺습니다. 라틴어 원문과 절 단위로 나란히 읽습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -33,7 +33,7 @@
       "labels": [
         "전체"
       ],
-      "pdf": "2612031105_아우구스티누스의_믿음소망사랑편람_초벌번역판.pdf",
+      "pdf": "2612041422_아우구스티누스의_믿음소망사랑편람_AI번역판.pdf",
       "pdf_pages": 120
     }
   ],

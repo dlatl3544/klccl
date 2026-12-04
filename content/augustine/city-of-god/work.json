@@ -17,8 +17,8 @@
   "page_suffix": "장",
   "check_label": "라틴어 원문의 장·절",
   "summary": "아우구스티누스가 410년 로마 함락 뒤 이교도의 비난에 답하려고 413–426년에 쓴 22권입니다. 1–10권은 로마의 신들과 철학자들의 종교를 논박하고, 11–22권은 하나님의 도성과 땅의 도성의 기원과 전개와 종말을 다룹니다. 라틴어 원문과 장 단위로 나란히 읽습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -42,7 +42,7 @@
         "9",
         "10"
       ],
-      "pdf": "2612031101_아우구스티누스의_하나님의도성_1권_초벌번역판.pdf",
+      "pdf": "2612041422_아우구스티누스의_하나님의도성_1권_AI번역판.pdf",
       "pdf_pages": 502
     },
     {
@@ -65,7 +65,7 @@
         "21",
         "22"
       ],
-      "pdf": "2612031101_아우구스티누스의_하나님의도성_2권_초벌번역판.pdf",
+      "pdf": "2612041422_아우구스티누스의_하나님의도성_2권_AI번역판.pdf",
       "pdf_pages": 697
     }
   ],

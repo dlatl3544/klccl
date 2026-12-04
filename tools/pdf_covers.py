@@ -76,7 +76,7 @@ def 겉표지(c) -> str:
 <div style="width:56px;height:1px;background:#c9a96a;margin:26px 0 22px"></div>
 <div class="lat" style="font-style:italic;font-size:16px;color:#cfc6b4">{e(c["latin"])}</div>
 <div style="margin-top:26px;font-size:15px;color:#f3ead8">{e(c["author"])}</div>
-<div class="sans" style="margin-top:10px;font-size:12px;color:#d8c08e;letter-spacing:.04em">AI 초벌 번역판 · 신학 감수 전</div>
+<div class="sans" style="margin-top:10px;font-size:12px;color:#d8c08e;letter-spacing:.04em">AI 번역판 · 신학 감수 전</div>
 </div>
 <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
 <div style="font-size:22px;font-weight:700;letter-spacing:.34em;padding-left:.34em;color:#e5cd97">KLCCL</div>
@@ -96,7 +96,7 @@ def 내표지(c) -> str:
 <div style="margin-top:14px;font-size:{16 if len(c["sub"]) > 1 else 17}px;line-height:1.6;color:#4a4036">{부제}</div>
 <div class="lat" style="margin-top:22px;font-style:italic;font-size:16px;color:#6b5f52">{e(c["latin"])}</div>
 <div style="margin-top:30px;font-size:15px">{e(c["author"])}</div>
-<div class="sans" style="margin-top:10px;font-size:12px;color:#8a6430;letter-spacing:.04em">AI 초벌 번역판 · 신학 감수 전</div>
+<div class="sans" style="margin-top:10px;font-size:12px;color:#8a6430;letter-spacing:.04em">AI 번역판 · 신학 감수 전</div>
 </div>
 <div style="width:100%;font-size:10.5px;line-height:1.6;color:#6b5f52;text-align:center;margin-bottom:16px">저본 · {e(c["source"])}</div>
 <div style="width:100%;border-top:1px solid #e6ddcc;padding-top:18px;display:flex;flex-direction:column;align-items:center;gap:6px">
@@ -108,7 +108,7 @@ def 내표지(c) -> str:
 def 판권(c, 펴낸날: str) -> str:
     """펴낸 곳 정보 쪽(판권면). 아래쪽에 모아 둔다"""
     줄 = [("총서", c["series"]), ("지은이", 저자색[c["author_id"]]["name"]),
-         ("옮김", c.get("translator", "AI 초벌 번역(Claude) · 신학 감수 전")), ("저본", c["source"]),
+         ("옮김", c.get("translator", "AI 번역(Claude) · 신학 감수 전")), ("저본", c["source"]),
          ("펴낸 날", f"{펴낸날} (이 판)"), ("펴낸 곳", "KLCCL 한국어 기독교 고전 도서관"),
          ("누리집", "https://klccl.org"), ("오류 제보", "klccl.org@gmail.com"),
          ("이용 조건", "번역문은 CC0 1.0 퍼블릭 도메인으로 공개합니다. 누구나 허락 없이 복제, 배포, 수정, 출판할 수 있습니다.")]
@@ -122,7 +122,7 @@ def 판권(c, 펴낸날: str) -> str:
 <table style="border-collapse:collapse;font-size:11.5px;line-height:1.6">{표}</table>
 <div style="margin-top:16px;border-top:1px solid #e6ddcc;padding-top:14px;display:flex;justify-content:space-between;align-items:baseline">
 <span style="font-size:16px;font-weight:700;letter-spacing:.3em">KLCCL</span>
-<span class="sans" style="font-size:10.5px;color:#7a6a52">AI 초벌 번역판 · 신학 감수 전</span></div>
+<span class="sans" style="font-size:10.5px;color:#7a6a52">AI 번역판 · 신학 감수 전</span></div>
 </div>"""
 
 
@@ -137,7 +137,7 @@ def 뒷표지(c) -> str:
 <div style="width:56px;height:1px;background:#c9a96a;margin:20px 0 22px"></div>
 <div style="font-size:14px;line-height:1.95;color:#e9e0cd;text-align:left;max-width:360px">{e(c["blurb"])}</div>
 <div style="width:56px;height:1px;background:#c9a96a;margin:24px 0 18px"></div>
-<div class="sans" style="font-size:11.5px;line-height:1.8;color:#d8c08e">AI 초벌 번역판 · 신학 감수 전<br>번역문 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다</div>
+<div class="sans" style="font-size:11.5px;line-height:1.8;color:#d8c08e">AI 번역판 · 신학 감수 전<br>번역문 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다</div>
 </div>
 <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
 <div style="font-size:22px;font-weight:700;letter-spacing:.34em;padding-left:.34em;color:#e5cd97">KLCCL</div>

@@ -17,8 +17,8 @@
   "page_suffix": "절",
   "check_label": "라틴어 원문의 장·절",
   "summary": "아우구스티누스가 400년 무렵부터 420년 무렵까지 쓴 15권입니다. 1–7권은 성경과 교회의 신앙에서 삼위일체를 밝히고 이단의 반론에 답하며, 8–15권은 사람의 정신 안에 있는 삼위일체의 형상을 따라 하나님을 아는 길을 찾습니다. 아우렐리우스 감독에게 보낸 서문 편지를 앞에 둡니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -48,7 +48,7 @@
         "14",
         "15"
       ],
-      "pdf": "2612031101_아우구스티누스의_삼위일체론_초벌번역판.pdf",
+      "pdf": "2612041422_아우구스티누스의_삼위일체론_AI번역판.pdf",
       "pdf_pages": 475
     }
   ],

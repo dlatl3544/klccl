@@ -17,8 +17,8 @@
   "page_suffix": "번",
   "check_label": "네덜란드어 원문의 쪽",
   "summary": "바빙크가 1908년 프린스턴 신학교에서 한 스톤 강연입니다. 계시와 철학, 자연, 역사, 종교, 기독교, 종교적 경험, 문화, 미래의 관계를 다룬 강연 10편과 저자 주석입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -54,7 +54,7 @@
         "제9강 계시와 문화 주석",
         "제10강 계시와 미래 주석"
       ],
-      "pdf": "2612031257_바빙크의_계시철학_초벌번역판.pdf",
+      "pdf": "2612041422_바빙크의_계시철학_AI번역판.pdf",
       "pdf_pages": 325
     }
   ],

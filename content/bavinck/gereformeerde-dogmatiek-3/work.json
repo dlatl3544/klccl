@@ -17,8 +17,8 @@
   "page_suffix": "항",
   "check_label": "네덜란드어 원문의 쪽",
   "summary": "『개혁교의학』 제2판 제3권입니다. 죄의 기원과 본질과 형벌, 은혜언약, 그리스도의 인격과 사역, 구원의 서정의 시작을 다룹니다(307–432항). HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -41,7 +41,7 @@
         "제47절 승귀 상태의 그리스도의 사역",
         "제48절 구원의 서정"
       ],
-      "pdf": "2612031257_바빙크의_개혁교의학제3권_초벌번역판.pdf",
+      "pdf": "2612041422_바빙크의_개혁교의학제3권_AI번역판.pdf",
       "pdf_pages": 920
     }
   ],

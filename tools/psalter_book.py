@@ -37,7 +37,7 @@ W, H = 419.53, 595.28   # 148×210mm (pt)
 # 표지 자료: pdf_covers.json 과 같은 항목. 바탕색은 시편가 전용 색을 더한다
 표지틀.저자색["psalter"] = {"name": "KLCCL 편역 (곡조 제네바 시편가 1539–1562 · 화성 클로드 구디멜 1564)",
                          "bg": "#163a4a", "line": "#557684"}
-표시 = "CC0"   # 시편찬송은 '초벌', '신학 감수 전', 'AI 편역'을 쓰지 않고 CC0만 적는다(2026-12-03)
+표시 = "CC0"   # 시편찬송은 'AI 번역판', '신학 감수 전', 'AI 편역'을 쓰지 않고 CC0만 적는다(2026-12-03)
 C = {
     "series": "KLCCL 시편찬송",
     "badge": "Genevan Psalter 1562",
@@ -156,9 +156,9 @@ def main():
     본문첫쪽 = 5 + 차례수 + 1
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 초벌 번역판 · 신학 감수 전", 표시), 안내, 일러두기] + 차례html(목록, 본문첫쪽), 작업 / "앞.pdf")
-        html로(b, ['<div class="pg"></div>', 표지틀.판권(C, 펴낸날).replace("AI 초벌 번역판 · 신학 감수 전", 표시), '<div class="pg"></div>',
-                   표지틀.뒷표지(C).replace("AI 초벌 번역판 · 신학 감수 전", 표시).replace("번역문 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다", "가사·악보 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다")], 작업 / "뒤.pdf")
+        html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 번역판 · 신학 감수 전", 표시), 안내, 일러두기] + 차례html(목록, 본문첫쪽), 작업 / "앞.pdf")
+        html로(b, ['<div class="pg"></div>', 표지틀.판권(C, 펴낸날).replace("AI 번역판 · 신학 감수 전", 표시), '<div class="pg"></div>',
+                   표지틀.뒷표지(C).replace("AI 번역판 · 신학 감수 전", 표시).replace("번역문 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다", "가사·악보 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다")], 작업 / "뒤.pdf")
         b.close()
 
     책 = pymupdf.open()

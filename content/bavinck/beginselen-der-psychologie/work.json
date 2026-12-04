@@ -17,8 +17,8 @@
   "page_suffix": "쪽",
   "check_label": "네덜란드어 원문의 쪽",
   "summary": "바빙크의 심리학 교본(1897)을 V. 헤프가 저자의 유고를 반영해 고쳐 펴낸 제2판(1923)입니다. 심리학의 개념과 방법과 역사, 영혼의 본질과 능력, 인식 능력과 욕구 능력을 다룹니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -57,7 +57,7 @@
         "제8절 욕구 능력 · G 의지의 자유",
         "출판사 광고"
       ],
-      "pdf": "2612031257_바빙크의_심리학의원리_초벌번역판.pdf",
+      "pdf": "2612041422_바빙크의_심리학의원리_AI번역판.pdf",
       "pdf_pages": 224
     }
   ],

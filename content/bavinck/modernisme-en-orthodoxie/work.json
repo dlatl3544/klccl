@@ -17,8 +17,8 @@
   "page_suffix": "쪽",
   "check_label": "네덜란드어 원문의 쪽",
   "summary": "바빙크가 1911년 자유대학교 총장직을 넘기며 한 연설입니다. 정통주의가 시대에 뒤졌다는 비난에 답하며 모더니즘 신학과 정통주의의 관계를 논합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -35,7 +35,7 @@
         "자유대학교 연례 보고",
         "권말 출판 광고"
       ],
-      "pdf": "2612031257_바빙크의_모더니즘과정통주의_초벌번역판.pdf",
+      "pdf": "2612041422_바빙크의_모더니즘과정통주의_AI번역판.pdf",
       "pdf_pages": 61
     }
   ],

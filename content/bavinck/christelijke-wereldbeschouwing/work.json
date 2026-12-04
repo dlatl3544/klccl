@@ -17,8 +17,8 @@
   "page_suffix": "쪽",
   "check_label": "네덜란드어 원문의 쪽",
   "summary": "1904년 자유대학교 총장 이임 연설을 고쳐 펴낸 책입니다. 사유와 존재, 존재와 생성, 생성과 행위의 관계를 기독교 세계관에서 다룹니다. 제2판(1913) 본문을 찍은 제3판(1929)에 따랐습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 초벌 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
-  "notice_en": "This is an AI draft translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 네덜란드어 원문의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Dutch original.",
   "translated_offline": "",
   "missing": "",
   "genre": "treatises",
@@ -40,7 +40,7 @@
         "주석",
         "색인"
       ],
-      "pdf": "2612031257_바빙크의_기독교세계관_초벌번역판.pdf",
+      "pdf": "2612041422_바빙크의_기독교세계관_AI번역판.pdf",
       "pdf_pages": 103
     }
   ],

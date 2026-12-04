@@ -49,7 +49,7 @@
         "119-21",
         "119-22"
       ],
-      "pdf": "2611301609_칼빈의_시편주석_2권_CO32_시편설교합본_초벌번역판.pdf",
+      "pdf": "2612041422_칼빈의_시편주석_2권_CO32_시편설교합본_AI번역판.pdf",
       "pdf_pages": 1172
     }
   ],
@@ -58,6 +58,6 @@
   "krv_book": "시",
   "genre": "sermons",
   "lang": "프랑스어",
-  "box_translator": "Claude 번역. 115·124편은 ChatGPT 초벌 · Claude 검수",
-  "box_translator_en": "by Claude; Psalms 115 and 124: ChatGPT draft, reviewed by Claude"
+  "box_translator": "Claude 번역. 115·124편은 ChatGPT 번역 · Claude 검수",
+  "box_translator_en": "by Claude; Psalms 115 and 124: ChatGPT translation, reviewed by Claude"
 }
