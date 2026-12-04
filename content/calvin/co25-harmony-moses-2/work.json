@@ -1,0 +1,68 @@
+{
+  "id": "co25-harmony-moses-2",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "모세오경 조화 주석 2권 (CO 25)",
+  "cite_title": "모세오경 조화 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 25)",
+  "unit": "편",
+  "co": [
+    25
+  ],
+  "bible": [
+    "레",
+    "민"
+  ],
+  "summary": "칼빈이 모세의 마지막 네 책(출애굽기~신명기)을 조화 형식으로 엮은 라틴어 주석의 둘째 권(칼빈 전집 25권)으로, 율법의 제재(약속과 위협)와 출애굽기 후반에서 신명기 끝(모세의 죽음)까지의 역사를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 25 (Corpus Reformatorum 53), Brunsvigae 1882. Internet Archive operaquaesupersu0053calv 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 25 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "모세오경 조화 주석 2권 (CO 25)",
+      "from": 1,
+      "to": 20,
+      "co": 25,
+      "labels": [
+        "제재1",
+        "제재2",
+        "제재3",
+        "출31–39",
+        "금송아지1",
+        "금송아지2",
+        "성막봉헌",
+        "민1–10",
+        "민11",
+        "민12–13",
+        "민14",
+        "민15–19",
+        "민20",
+        "민21",
+        "민22–23",
+        "민24–27",
+        "민31–36",
+        "민33·신31",
+        "신32",
+        "신33–34"
+      ],
+      "pdf": "2612050118_칼빈의_모세오경조화주석_2권_CO25_AI번역판.pdf",
+      "pdf_pages": 657
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 25권(인터넷 아카이브 스캔본). 바탕 자료: HEIMATSUCHE 블로그 「칼빈 모세오경 마지막 4권 조화 주석」(https://heimatsuche.tistory.com/73)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 20,
+      "title": "칼빈 모세오경 마지막 4권 조화 주석",
+      "url": "https://heimatsuche.tistory.com/73"
+    }
+  ]
+}
