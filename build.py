@@ -915,10 +915,18 @@ def 강해쪽():
 def 신조쪽():
     """신조: 공개된 신조 저작 카드 + catalog/creeds.json 의 실을 문서 목록(공개된 편은 링크, 나머지는 예정)"""
     글들 = [w for w in WORKS if w.get("genre") == "catechisms"]
-    카드 = "".join(
-        f'<a class="card" href="{{R}}{저작주소(w)}"><h3>{T("「" + e(w["title"]) + "」", "<i>" + e(w["title"]) + "</i>")}</h3>'
-        f'<p>{e(w["summary"])}</p>'
-        f'{막대(저작항목(w))}<span class="mini">{요약(저작항목(w))}</span></a>' for w in 글들)
+    # 신조마다 표지 그림(content/<저자>/<저작>/cover/creed.jpg) 카드. PDF 단추는 아직 링크 없이 둔다(준비 중)
+    def 신조카드(w):
+        a = 저자이름[w["author"]]
+        그림 = 뿌리 / "content" / w["author"] / w["id"] / "cover" / "creed.jpg"
+        표지 = (f'<img src="{{A}}{저작주소(w)}cover/creed.jpg" alt="" loading="lazy" width="360" height="510">' if 그림.exists()
+              else f'<div class="fake c-{w["author"]}"><span>{e(a["name"])}</span><b>{e(w["title"])}</b><i>KLCCL</i></div>')
+        return (f'<div class="bk cr"><a href="{{R}}{저작주소(w)}" title="{e(w["summary"])}">'
+                f'<div class="g">{e(a["name"])} · {e(w.get("lang", ""))}</div><div class="cv">{표지}</div>'
+                f'<div class="vb">{e(w.get("source_short", ""))}</div>'
+                f'<h3>{T("「" + e(w["title"]) + "」", "<i>" + e(w["title"]) + "</i>")}</h3></a>'
+                f'<span class="btn pdfx" aria-disabled="true" title="{T("PDF 준비 중", "PDF coming soon")}">PDF</span></div>')
+    카드 = "".join(신조카드(w) for w in 글들)
     본문 = T('<h1>신조</h1><p class="lead">교회가 고백해 온 신경과 신앙고백, 요리문답입니다. 공유 저작물 판본의 원문과 AI 번역을 조항 단위로 나란히 놓아, 누구나 원문을 확인할 수 있게 합니다. 번역문은 CC0입니다.</p>',
              '<h1>Creeds</h1><p class="lead">The creeds, confessions, and catechisms the church has confessed. The AI translation is set article by article beside the original text from public-domain editions, so that anyone can check the original. The translations are released under CC0.</p>')
     for 책 in [w for w in WORKS if w.get("collection")]:
@@ -927,7 +935,7 @@ def 신조쪽():
                  f'<br><span class="mini">{e(책["summary"])}</span>'
                  + (f'<br>{PDF링크(책, pdf)}' if pdf else "") + '</div>')
     if 카드:
-        본문 += f'<div class="cards">{카드}</div>'
+        본문 += f'<div class="shelfgrid">{카드}</div>'
     저작별 = {f'{w["author_dir"]}/{w["id"]}': w for w in WORKS}
     목록 = json.loads((뿌리 / "catalog" / "creeds.json").read_text(encoding="utf-8"))["groups"]
     본문 += f'<h2>{T("실을 문서", "Documents in this collection")}</h2>'

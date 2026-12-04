@@ -393,3 +393,8 @@ html.bfs .fs-exit{display:block;position:absolute;right:12px;bottom:8px;z-index:
   opacity:.55;cursor:pointer;transition:opacity .2s}
 html.bfs .fs-exit:hover, html.bfs.bfs-ui .fs-exit{opacity:1}
 /* 「전체화면 끝」 단추는 쪽 안 오른쪽 아래 구석에 둔다(책 탭을 가리지 않게) */
+
+.bk.cr>a{color:inherit;text-decoration:none;display:flex;flex-direction:column}
+.bk.cr:hover .cv{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.2),0 10px 22px rgba(0,0,0,.18)}
+.bk .pdfx{align-self:flex-start;margin-top:8px;font-size:12px;padding:3px 10px;opacity:.5;cursor:default}
+.bk .pdfx:hover{border-color:var(--line)}
