@@ -352,7 +352,8 @@
   "개혁파 고전에 시편 주해 네 권 공개: 부처(1547, 라틴어), 무스쿨루스(1551, 라틴어), 딕슨(1653–1655, 영어), 알렉산더(1850, 영어)의 시편 150편 주해를 한국어로, 권별 PDF와 함께. 딕슨은 EEBO-TCP 원문과 쪽 단위 대역": "Four Reformed commentaries on the Psalms published: Bucer (1547, Latin), Musculus (1551, Latin), Dickson (1653–1655, English), and Alexander (1850, English), covering all 150 psalms in Korean, with PDFs by volume. Dickson is set page by page alongside the EEBO-TCP original",
   "신조 탭에 Schaff 『기독교 신조집』 3권의 나머지 신조 32편 공개: 루터교회 4편(아우크스부르크 신앙고백, 소교리문답, 일치신조 요약, 작센 시찰 조항), 개혁교회 13편(츠빙글리 67개 조항, 베른 논제, 프랑스 신앙고백, 제2 스코틀랜드 신앙고백, 39개 신조, 성공회 교리문답, 램버스 조항, 아일랜드 신조, 다섯 항론파 조항, 웨스트민스터 신앙고백 33장과 소요리문답 107문 등), 근대 개신교회 17편(사보이 선언, 침례교·감리교·회중교회 신앙고백, 발도파 신앙고백 등)을 원문과 조항 단위 대역으로. 이미 공개한 6편과 함께 38편 전체를 한 권으로 묶은 도서 「기독교 신조집 3권」 PDF(1,021쪽, 부록 4종)": "Creeds tab: the remaining 32 creeds of Schaff's Creeds of Christendom, vol. 3 published with the original text, article by article—4 Lutheran (Augsburg Confession, Small Catechism, Epitome of the Formula of Concord, Saxon Visitation Articles), 13 Reformed (Zwingli's Sixty-seven Articles, Ten Theses of Bern, French Confession, Second Scots Confession, Thirty-nine Articles, Anglican Catechism, Lambeth Articles, Irish Articles, the Remonstrance, the Westminster Confession in 33 chapters and Shorter Catechism in 107 questions, and others), and 17 modern Protestant (Savoy Declaration, Baptist, Methodist, and Congregational confessions, Waldensian Confession, and others). With the 6 published earlier, all 38 are gathered in the book The Creeds of Christendom, vol. 3, as a PDF (1,021 pages, four appendices)",
   "도서 「칼빈의 바울서신 주석」(CO 52) 공개: 빌립보서·골로새서·데살로니가전후서·디모데전후서·디도서·빌레몬서 주석 30장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 662쪽, 부록 4종)": "Calvin's Commentaries on the Pauline Epistles (CO 52) published: 30 chapters on Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, and Philemon alongside the Latin. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF, 662 pages, four appendices)",
-  "도서 「칼빈의 히브리서·공동서신 주석」(CO 55) 공개: 히브리서·베드로전서·요한일서·야고보서·베드로후서·유다서 주석 32장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 804쪽, 부록 4종)": "Calvin's Commentaries on Hebrews and the Catholic Epistles (CO 55) published: 32 chapters on Hebrews, 1 Peter, 1 John, James, 2 Peter, and Jude alongside the Latin. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF, 804 pages, four appendices)"
+  "도서 「칼빈의 히브리서·공동서신 주석」(CO 55) 공개: 히브리서·베드로전서·요한일서·야고보서·베드로후서·유다서 주석 32장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 804쪽, 부록 4종)": "Calvin's Commentaries on Hebrews and the Catholic Epistles (CO 55) published: 32 chapters on Hebrews, 1 Peter, 1 John, James, 2 Peter, and Jude alongside the Latin. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF, 804 pages, four appendices)",
+  "도서 「칼빈의 창세기 주석」(CO 23) 공개: 논지와 1–50장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1053쪽, 부록 4종)": "Calvin's Commentary on Genesis (CO 23) published: the argument and chapters 1–50 alongside the Latin. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF, 1053 pages, four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1423,6 +1424,17 @@
    "units": "chapters",
    "volumes": {
     "1": "Commentaries on Hebrews and the Catholic Epistles (CO 55)"
+   }
+  },
+  "calvin/co23-genesis-commentary": {
+   "title": "Commentary on Genesis (CO 23)",
+   "cite_title": "Commentary on Genesis",
+   "summary": "Calvin's Latin commentary on Genesis (1554) in volume 23 of his collected works, with the argument and chapters 1–50. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 23)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "volumes": {
+    "1": "Commentary on Genesis (CO 23)"
    }
   }
  },
