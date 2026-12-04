@@ -1449,6 +1449,11 @@ def 읽기쪽(w, u):
     if u["notes"]:
         h += f'<div class="notes" lang="ko"><h4>{T("각주", "Notes")}</h4><ol>' + "".join(
             f'<li id="fn{k}">{re.sub(r"\{CO (\d+|[IVXLC]+)\}", lambda m: "(" + 쪽앞뒤(w, u)[0] + m.group(1) + str(쪽앞뒤(w, u)[1]) + ")", e(둥근따옴표(n)))}</li>' for k, n in enumerate(u["notes"], 1)) + "</ol></div>"
+    # 바탕 자료를 밝혀야 하는 저작: work.json 의 base_sources([{"from","to","title","url"}])로 글마다 바닥에 출처를 적는다
+    for 바탕 in w.get("base_sources", []):
+        if 바탕["from"] <= u["no"] <= 바탕["to"]:
+            h += (f'<p class="mini" style="margin:18px 0 0">' + T("바탕 자료: HEIMATSUCHE 블로그, ", "Base material: HEIMATSUCHE blog, ")
+                  + f'「{e(바탕["title"])}」(<a href="{e(바탕["url"])}" rel="nofollow">{e(바탕["url"])}</a>)</p>')
     장들 = 단위장들(w, u)
     if 장들:
         h += f'<div class="notes"><h4>{T("성경 본문 전체 보기", "Full Bible text")}</h4>' + " · ".join(
