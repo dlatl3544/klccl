@@ -1220,6 +1220,27 @@
    "author_id": "schaff",
    "blurb": "필립 샤프의 『기독교 신조집』 제3권에 실린 신조 38편을 원어 본문에서 옮겨 한 권에 모았습니다. 아우크스부르크 신앙고백과 일치신조 요약, 하이델베르크 요리문답과 도르트 신조, 39개 신조와 웨스트민스터 신앙고백·소요리문답, 사보이 선언과 감리교 신앙 조항까지, 루터교회와 개혁교회와 근대 개신교회의 고백을 Schaff의 차례대로 담았습니다.",
    "translator": "AI 번역(Claude) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/calvin/co36-isaiah-commentary-1/pdf/*이사야주석_1권*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 8",
+   "badge": "CR 64 (CO 36)",
+   "badge_b": "CR 64 · CO 36",
+   "title": "칼빈의 이사야 주석 1",
+   "title_b": [
+    "칼빈의",
+    "이사야 주석 1"
+   ],
+   "sub": [
+    "예언자 이사야에 관한 서문",
+    "이사야 1–39장"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 36",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 36 (Corpus Reformatorum 64), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0064calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 라틴어 이사야 주석(1559년판) 가운데 서문과 1–39장입니다. 각 장마다 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 칼빈 전집(CO) 36권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {
