@@ -1,0 +1,40 @@
+{
+  "id": "baptist-confession-1688",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "1688년 침례교 신앙고백",
+  "cite_title": "1688년 침례교 신앙고백",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1677년 런던에서 처음 나오고 1688·1689년에 다시 펴낸 정규 침례교, 곧 칼빈주의 침례교의 신앙고백으로, 필라델피아 침례교 연합회가 채택하여 필라델피아 신앙고백이라고도 합니다. Schaff가 웨스트민스터 신앙고백과 다른 부분으로 실은 국가 위정자, 교회, 세례와 성찬, 세례의 장들을 Schaff 판의 영어 본문과 절 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "1688년 침례교 신앙고백",
+      "from": 1,
+      "to": 4,
+      "labels": [
+        "제24장",
+        "제26장",
+        "제28장",
+        "제29장"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.ii.i) 텍스트, Schaff 3권 738–741쪽. Schaff는 웨스트민스터 신앙고백과 다른 장·절만 실었으며, 그 차이를 알리는 Schaff의 연결 설명은 옮기지 않음. 제30장(복음과 그 은혜의 범위)은 Schaff가 본문을 싣지 않아 옮기지 않음"
+}

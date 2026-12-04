@@ -1,0 +1,90 @@
+{
+  "id": "creeds-of-christendom-3",
+  "author": "schaff",
+  "series": "creeds",
+  "branch": "collections",
+  "title": "기독교 신조집 3권: 복음적 개신교 신조",
+  "cite_title": "기독교 신조집 3권",
+  "orig_lang": "en",
+  "orig_label": "원문",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "필립 샤프가 엮은 『기독교 신조집』(The Creeds of Christendom) 제3권에 실린 신조 38편(루터교회 4편, 개혁교회 17편, 근대 개신교회 17편)을 Schaff의 차례대로 한 권에 모았습니다. 각 신조는 Schaff가 실은 원어 본문에서 옮겼고, 신조 탭에서 신조마다 원문과 조항 단위로 나란히 읽을 수 있습니다.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "creedbook",
+  "lang": "라틴어·독일어·프랑스어·영어 외",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "collection": [
+    {
+      "part": "제1부 복음적 루터교회의 신조",
+      "en": "Part I. Creeds of the Evangelical Lutheran Church",
+      "works": [
+        "lutheran/augsburg-confession",
+        "lutheran/small-catechism",
+        "lutheran/formula-of-concord-epitome",
+        "lutheran/saxon-visitation-articles"
+      ]
+    },
+    {
+      "part": "제2부 복음적 개혁교회의 신조",
+      "en": "Part II. Creeds of the Evangelical Reformed Churches",
+      "works": [
+        "reformed/zwingli-67-articles",
+        "reformed/ten-theses-of-bern",
+        "reformed/first-helvetic-confession",
+        "reformed/second-helvetic-confession",
+        "reformed/heidelberg-catechism",
+        "reformed/french-confession",
+        "reformed/belgic-confession",
+        "reformed/scots-confession",
+        "reformed/second-scots-confession",
+        "reformed/thirty-nine-articles",
+        "reformed/anglican-catechism",
+        "reformed/lambeth-articles",
+        "reformed/irish-articles",
+        "reformed/remonstrance",
+        "reformed/canons-of-dort",
+        "reformed/westminster-confession",
+        "reformed/westminster-shorter-catechism"
+      ]
+    },
+    {
+      "part": "제3부 근대 개신교 신조",
+      "en": "Part III. Modern Protestant Creeds",
+      "works": [
+        "protestant/savoy-declaration",
+        "protestant/congregational-union-1833",
+        "protestant/boston-declaration-1865",
+        "protestant/oberlin-declaration-1871",
+        "protestant/baptist-confession-1688",
+        "protestant/new-hampshire-confession",
+        "protestant/free-will-baptist-confession",
+        "protestant/waldensian-confession",
+        "protestant/cumberland-presbyterian-confession",
+        "protestant/auburn-declaration",
+        "protestant/geneva-free-church-confession",
+        "protestant/italian-free-church-creed",
+        "protestant/quaker-theses",
+        "protestant/moravian-easter-litany",
+        "protestant/methodist-articles",
+        "protestant/reformed-episcopal-articles",
+        "protestant/evangelical-alliance"
+      ]
+    }
+  ],
+  "volumes": [
+    {
+      "no": 1,
+      "title": "기독교 신조집 3권 (복음적 개신교 신조)",
+      "from": 1,
+      "to": 0,
+      "co": null,
+      "labels": null,
+      "pdf": "2612040955_샤프의_기독교신조집3_초벌번역판.pdf",
+      "pdf_pages": 1021
+    }
+  ]
+}

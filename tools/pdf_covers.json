@@ -1200,6 +1200,26 @@
    "author_id": "bavinck",
    "blurb": "바빙크가 1908년 프린스턴 신학교에서 한 스톤 강연입니다. 계시와 철학, 자연, 역사, 종교, 기독교, 종교적 경험, 문화, 미래의 관계를 다룬 강연 10편과 저자 주석입니다.",
    "translator": "AI 초벌 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/schaff/creeds-of-christendom-3/pdf/*.pdf",
+   "series": "신조 · 샤프 기독교 신조집",
+   "badge": "Schaff 3권",
+   "badge_b": "The Creeds of Christendom · Vol. III",
+   "title": "기독교 신조집 3권",
+   "title_b": [
+    "기독교 신조집",
+    "3권"
+   ],
+   "sub": [
+    "복음적 개신교 신조"
+   ],
+   "latin": "The Evangelical Protestant Creeds",
+   "author": "필립 샤프 엮음",
+   "source": "Philip Schaff, The Creeds of Christendom, Vol. III, 4th ed. (1919).",
+   "author_id": "schaff",
+   "blurb": "필립 샤프의 『기독교 신조집』 제3권에 실린 신조 38편을 원어 본문에서 옮겨 한 권에 모았습니다. 아우크스부르크 신앙고백과 일치신조 요약, 하이델베르크 요리문답과 도르트 신조, 39개 신조와 웨스트민스터 신앙고백·소요리문답, 사보이 선언과 감리교 신앙 조항까지, 루터교회와 개혁교회와 근대 개신교회의 고백을 Schaff의 차례대로 담았습니다.",
+   "translator": "AI 초벌 번역(Claude) · 신학 감수 전"
   }
  ],
  "authors": {
@@ -1257,6 +1277,11 @@
    "name": "헤르만 바빙크",
    "bg": "#5c3d12",
    "line": "#8a6f4a"
+  },
+  "schaff": {
+   "name": "필립 샤프",
+   "bg": "#3a2433",
+   "line": "#6c5866"
   }
  }
 }

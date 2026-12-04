@@ -1,0 +1,37 @@
+{
+  "id": "ten-theses-of-bern",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "early-reformation",
+  "title": "베른 논제",
+  "cite_title": "베른 논제",
+  "orig_lang": "de",
+  "orig_label": "원문 (독일어·라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1528년 1월 베른 종교 토론을 위해 베른의 설교자 프란츠 콜프와 베르히톨트 할러가 내건 10개 결론. Schaff 판의 독일어 본문에서 옮기고 라틴어 역을 원문 칸에 함께 실어, 머리말과 논제와 끝맺음을 조항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "베른 논제",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "10개 논제"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "독일어·라틴어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.iii) 텍스트, Schaff 3권 208–210쪽. 편집자 서론과 Schaff 각주의 옛 스위스 독일어 읽기는 옮기지 않음"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "italian-free-church-creed",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "이탈리아 자유 그리스도교회 신조",
+  "cite_title": "이탈리아 자유 그리스도교회 신조",
+  "orig_lang": "it",
+  "orig_label": "원문 (이탈리아어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1870년 6월 밀라노 총회에서 만장일치로 채택된 이탈리아 자유 그리스도교회의 원칙 선언 8조와 맺음말. Schaff 판의 이탈리아어 본문과 조항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "이탈리아 자유 그리스도교회 신조",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "8조"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "이탈리아어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.iii.v) 텍스트, Schaff 3권 786–788쪽. Schaff의 출처 설명과 영어 역은 옮기지 않음"
+}

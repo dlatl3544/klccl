@@ -82,6 +82,21 @@
   "musculus": {
    "name": "Wolfgang Musculus",
    "desc": "Reformed theologian who served in Augsburg and Bern. He wrote the Loci communes and commentaries on the Psalms, Genesis, Isaiah, and the Pauline epistles."
+  },
+  "lutheran": {
+   "name": "The Lutheran Church",
+   "desc": "Confessions and catechisms publicly received by the Lutheran churches after the Reformation. These are not the work of a single author but documents the church has confessed together. Lutheran theology is translated as it stands, not adjusted toward Reformed theology.",
+   "life": "16th c."
+  },
+  "protestant": {
+   "name": "Modern Protestant Churches",
+   "desc": "Confessions and declarations of modern Protestant churches—Congregational, Baptist, Methodist, Waldensian, Quaker, Moravian, and others—following the order of Part III of Schaff's Creeds of Christendom, vol. 3. Each church's theology is translated as it stands.",
+   "life": "17th–19th c."
+  },
+  "schaff": {
+   "name": "Philip Schaff",
+   "desc": "Swiss-born American church historian. His Creeds of Christendom (1877, 3 vols.) gathered the creeds and confessions from the ancient church to the nineteenth century with their original texts. It is the main source edition for the KLCCL Creeds tab.",
+   "life": "1819–1893"
   }
  },
  "eras": {
@@ -118,7 +133,8 @@
   "letters": "Letters",
   "devotional": "Devotion & Prayer",
   "history": "History & Biography",
-  "psalter": "Psalter"
+  "psalter": "Psalter",
+  "creedbook": "Creed Collections"
  },
  "series": {
   "geneva": {
@@ -172,6 +188,38 @@
     "swiss-scots": {
      "name": "Swiss and Scottish Confessions",
      "note": "The First and Second Helvetic Confessions (Latin) and the Scots Confession (Scots) from Schaff, vol. 3; the Helvetic Consensus Formula (Latin) from Müller's edition."
+    },
+    "early-reformation": {
+     "name": "Early Reformation Confessions",
+     "note": "Zwingli's Sixty-seven Articles and the Ten Theses of Bern (German and Latin), from Schaff, vol. 3."
+    },
+    "lutheran": {
+     "name": "Lutheran Confessions",
+     "note": "The Augsburg Confession and the Epitome of the Formula of Concord (Latin), Luther's Small Catechism and the Saxon Visitation Articles (German), from Schaff, vol. 3."
+    },
+    "geneva": {
+     "name": "Calvin and Geneva",
+     "note": "The French Confession (French), from Schaff, vol. 3."
+    },
+    "remonstrant": {
+     "name": "The Remonstrant Controversy",
+     "note": "The Five Arminian Articles (Dutch and Latin), from Schaff, vol. 3."
+    },
+    "england-ireland": {
+     "name": "England and Ireland",
+     "note": "The Thirty-nine Articles (English and Latin), the Anglican Catechism, the Lambeth Articles (Latin), and the Irish Articles, from Schaff, vol. 3."
+    },
+    "westminster": {
+     "name": "The Westminster Standards",
+     "note": "The Westminster Confession of Faith and Shorter Catechism (English), from Schaff, vol. 3."
+    },
+    "modern": {
+     "name": "Modern Protestant Creeds",
+     "note": "Part III of Schaff, vol. 3: confessions and declarations of Congregational, Baptist, Methodist, Waldensian, Quaker, Moravian, and other churches."
+    },
+    "collections": {
+     "name": "Creed Collections",
+     "note": "Books that gather many creeds into one volume, such as Schaff's Creeds of Christendom. Each creed can also be read separately."
     }
    }
   },
@@ -301,7 +349,8 @@
   "새 총서 「교부 고전」을 열고 아우구스티누스 저작 13편 공개: 『하나님의 도성』 22권, 『삼위일체론』 15권, 『믿음·소망·사랑 편람』, 『재고록』, 펠라기우스 논쟁 저작 8편, 서신 185. 라틴어 원문과 장·절 단위 대역": "New series: Patristic Classics, opening with 13 works of Augustine: The City of God (22 books), On the Trinity (15 books), the Enchiridion, the Retractations, eight works from the Pelagian controversy, and Letter 185, chapter by chapter alongside the Latin",
   "헤르만 바빙크 16편 공개: 『개혁교의학』 네 권(제4권 원주 1,448개 포함), 『하나님의 큰 일』, 『계시 철학』, 『종교와 학문에 관한 논문집』, 『기독교 세계관』, 『일반은총』, 『요하네스 칼빈』(새 번역) 등. 네덜란드어 원문과 나란히": "Sixteen works of Herman Bavinck: the four volumes of the Reformed Dogmatics (vol. 4 with all 1,448 notes), Magnalia Dei, The Philosophy of Revelation, Collected Essays, Christian Worldview, Common Grace, John Calvin (new translation) and more, alongside the Dutch",
   "도서 「시편 연구」 제2권 공개: 시편 1–20편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 866쪽, 번역 본문 v2.1과 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 2: a verse-by-verse analysis of Psalms 1–20 comparing the Hebrew text with the ancient versions and seven commentaries (866-page PDF with the revised translation v2.1, its change log, and indexes of Scripture references and names)",
-  "개혁파 고전에 시편 주해 네 권 공개: 부처(1547, 라틴어), 무스쿨루스(1551, 라틴어), 딕슨(1653–1655, 영어), 알렉산더(1850, 영어)의 시편 150편 주해를 한국어로, 권별 PDF와 함께. 딕슨은 EEBO-TCP 원문과 쪽 단위 대역": "Four Reformed commentaries on the Psalms published: Bucer (1547, Latin), Musculus (1551, Latin), Dickson (1653–1655, English), and Alexander (1850, English), covering all 150 psalms in Korean, with PDFs by volume. Dickson is set page by page alongside the EEBO-TCP original"
+  "개혁파 고전에 시편 주해 네 권 공개: 부처(1547, 라틴어), 무스쿨루스(1551, 라틴어), 딕슨(1653–1655, 영어), 알렉산더(1850, 영어)의 시편 150편 주해를 한국어로, 권별 PDF와 함께. 딕슨은 EEBO-TCP 원문과 쪽 단위 대역": "Four Reformed commentaries on the Psalms published: Bucer (1547, Latin), Musculus (1551, Latin), Dickson (1653–1655, English), and Alexander (1850, English), covering all 150 psalms in Korean, with PDFs by volume. Dickson is set page by page alongside the EEBO-TCP original",
+  "신조 탭에 Schaff 『기독교 신조집』 3권의 나머지 신조 32편 공개: 루터교회 4편(아우크스부르크 신앙고백, 소교리문답, 일치신조 요약, 작센 시찰 조항), 개혁교회 13편(츠빙글리 67개 조항, 베른 논제, 프랑스 신앙고백, 제2 스코틀랜드 신앙고백, 39개 신조, 성공회 교리문답, 램버스 조항, 아일랜드 신조, 다섯 항론파 조항, 웨스트민스터 신앙고백 33장과 소요리문답 107문 등), 근대 개신교회 17편(사보이 선언, 침례교·감리교·회중교회 신앙고백, 발도파 신앙고백 등)을 원문과 조항 단위 대역으로. 이미 공개한 6편과 함께 38편 전체를 한 권으로 묶은 도서 「기독교 신조집 3권」 PDF(1,021쪽, 부록 4종)": "Creeds tab: the remaining 32 creeds of Schaff's Creeds of Christendom, vol. 3 published with the original text, article by article—4 Lutheran (Augsburg Confession, Small Catechism, Epitome of the Formula of Concord, Saxon Visitation Articles), 13 Reformed (Zwingli's Sixty-seven Articles, Ten Theses of Bern, French Confession, Second Scots Confession, Thirty-nine Articles, Anglican Catechism, Lambeth Articles, Irish Articles, the Remonstrance, the Westminster Confession in 33 chapters and Shorter Catechism in 107 questions, and others), and 17 modern Protestant (Savoy Declaration, Baptist, Methodist, and Congregational confessions, Waldensian Confession, and others). With the 6 published earlier, all 38 are gathered in the book The Creeds of Christendom, vol. 3, as a PDF (1,021 pages, four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -954,6 +1003,402 @@
     "2": "Commentary on the Psalms 2 (Psalms 22–72)",
     "3": "Commentary on the Psalms 3 (Psalms 73–100)",
     "4": "Commentary on the Psalms 4 (Psalms 101–150 and appendices)"
+   }
+  },
+  "lutheran/augsburg-confession": {
+   "title": "The Augsburg Confession",
+   "cite_title": "The Augsburg Confession",
+   "summary": "The confession presented to Emperor Charles V at the Diet of Augsburg in 1530 by the Elector of Saxony and other princes and cities, read section by section alongside Schaff's Latin text of the 1531 editio princeps.",
+   "orig_label": "Original (Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Augsburg Confession"
+   }
+  },
+  "lutheran/small-catechism": {
+   "title": "Luther's Small Catechism",
+   "cite_title": "Luther's Small Catechism",
+   "summary": "Luther's 1529 catechism for heads of households—the Ten Commandments, the Creed, the Lord's Prayer, Baptism, Confession, and the Sacrament of the Altar—read side by side with the German text of the 1531 third edition as printed by Schaff.",
+   "orig_label": "Original (German)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Luther's Small Catechism"
+   }
+  },
+  "lutheran/formula-of-concord-epitome": {
+   "title": "The Formula of Concord: Epitome",
+   "cite_title": "The Formula of Concord: Epitome",
+   "summary": "The Epitome of the Formula of Concord (German 1576, Latin 1584): the rule and norm of doctrine and twelve articles disputed among the theologians of the Augsburg Confession, read clause by clause alongside the Latin text of Schaff's edition.",
+   "orig_label": "Original (Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Formula of Concord: Epitome"
+   }
+  },
+  "lutheran/saxon-visitation-articles": {
+   "title": "The Saxon Visitation Articles",
+   "cite_title": "The Saxon Visitation Articles",
+   "summary": "Articles published in 1592 for Electoral and Upper Saxony setting the Lutheran doctrine of the Lord's Supper, the Person of Christ, Baptism, and Predestination against the teaching of the Calvinists, translated from the German with the Latin alongside, as printed by Schaff.",
+   "orig_label": "Original (German and Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Saxon Visitation Articles"
+   }
+  },
+  "reformed/zwingli-67-articles": {
+   "title": "The Sixty-seven Articles of Ulrich Zwingli",
+   "cite_title": "The Sixty-seven Articles of Ulrich Zwingli",
+   "summary": "The sixty-seven theses Zwingli defended at the First Zurich Disputation in January 1523, translated from Schaff's High German text with the Latin version alongside.",
+   "orig_label": "Original (German and Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Sixty-seven Articles of Ulrich Zwingli"
+   }
+  },
+  "reformed/ten-theses-of-bern": {
+   "title": "The Ten Theses of Bern",
+   "cite_title": "The Ten Theses of Bern",
+   "summary": "The ten conclusions prepared by Berchtold Haller and Francis Kolb for the Bern Disputation of January 1528, translated from Schaff's German text with the Latin version alongside.",
+   "orig_label": "Original (German and Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Ten Theses of Bern"
+   }
+  },
+  "reformed/french-confession": {
+   "title": "The French Confession of Faith",
+   "cite_title": "The French Confession of Faith",
+   "summary": "The forty-article confession of the Reformed churches of France adopted by the Synod of Paris in 1559, with its preface to the King, translated from Schaff's French text.",
+   "orig_label": "Original (French)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The French Confession of Faith"
+   }
+  },
+  "reformed/second-scots-confession": {
+   "title": "The Second Scots Confession (National Covenant)",
+   "cite_title": "The Second Scots Confession (National Covenant)",
+   "summary": "The confession of the Kirk of Scotland of 1580, also called the National Covenant, which affirms the Scots Confession and renounces the errors of the papacy one by one, read alongside Schaff's old Scots text.",
+   "orig_label": "Original (Scots)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Second Scots Confession (National Covenant)"
+   }
+  },
+  "reformed/thirty-nine-articles": {
+   "title": "The Thirty-nine Articles",
+   "cite_title": "The Thirty-nine Articles",
+   "summary": "The Thirty-nine Articles of the Church of England (1562, English 1571), read article by article alongside Schaff's 1571 English text with the 1563 Latin and the American revision of 1801 where it differs.",
+   "orig_label": "Original (English and Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Thirty-nine Articles"
+   }
+  },
+  "reformed/anglican-catechism": {
+   "title": "The Anglican Catechism",
+   "cite_title": "The Anglican Catechism",
+   "summary": "The Catechism of the Book of Common Prayer (1549, revised to 1662) with its closing rubrics, read question by question alongside Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Anglican Catechism"
+   }
+  },
+  "reformed/lambeth-articles": {
+   "title": "The Lambeth Articles",
+   "cite_title": "The Lambeth Articles",
+   "summary": "Nine articles on predestination and grace approved at Lambeth in November 1595 by Archbishop Whitgift and other divines, read alongside Schaff's Latin text.",
+   "orig_label": "Original (Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Lambeth Articles"
+   }
+  },
+  "reformed/irish-articles": {
+   "title": "The Irish Articles of Religion",
+   "cite_title": "The Irish Articles of Religion",
+   "summary": "The 104 articles agreed upon by the archbishops, bishops, and clergy of Ireland in the Dublin Convocation of 1615, read article by article alongside the English text of Schaff's edition.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Irish Articles of Religion"
+   }
+  },
+  "reformed/remonstrance": {
+   "title": "The Five Arminian Articles (Remonstrance)",
+   "cite_title": "The Five Arminian Articles (Remonstrance)",
+   "summary": "The five articles of the Remonstrance of 1610, to which the Canons of Dort reply, read article by article alongside Schaff's official Dutch text of 1612 with the Latin translation.",
+   "orig_label": "Original (Dutch and Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Five Arminian Articles (Remonstrance)"
+   }
+  },
+  "reformed/westminster-confession": {
+   "title": "The Westminster Confession of Faith",
+   "cite_title": "The Westminster Confession of Faith",
+   "summary": "The thirty-three chapters of the confession drawn up by the Westminster Assembly, read section by section against the English text of the 1647 second edition with its Scripture proofs and the American Presbyterian revisions, as printed in Schaff.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Westminster Confession of Faith"
+   }
+  },
+  "reformed/westminster-shorter-catechism": {
+   "title": "The Westminster Shorter Catechism",
+   "cite_title": "The Westminster Shorter Catechism",
+   "summary": "The Westminster Assembly's catechism of 107 questions and answers, with the appended Decalogue, Lord's Prayer, and Apostles' Creed, read side by side with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Westminster Shorter Catechism"
+   }
+  },
+  "protestant/savoy-declaration": {
+   "title": "The Savoy Declaration",
+   "cite_title": "The Savoy Declaration",
+   "summary": "The 1658 declaration of the English Congregational churches: the Preface, the chapters and sections that differ from the Westminster Confession, and the Platform of Church Order in thirty articles, read side by side with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Savoy Declaration"
+   }
+  },
+  "protestant/congregational-union-1833": {
+   "title": "Declaration of the Congregational Union of England and Wales",
+   "cite_title": "Declaration of the Congregational Union of England and Wales",
+   "summary": "The Congregational Union's 1833 declaration of faith, church order, and discipline, read side by side with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Declaration of the Congregational Union of England and Wales"
+   }
+  },
+  "protestant/boston-declaration-1865": {
+   "title": "Declaration of Faith of the National Council (Boston)",
+   "cite_title": "Declaration of Faith of the National Council (Boston)",
+   "summary": "The confession adopted at Plymouth by the National Council of Congregational Churches meeting at Boston in 1865, read side by side with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Declaration of Faith of the National Council (Boston)"
+   }
+  },
+  "protestant/oberlin-declaration-1871": {
+   "title": "The Oberlin Declaration",
+   "cite_title": "The Oberlin Declaration",
+   "summary": "The principles of faith and church polity in the constitution of the National Council of Congregational Churches organized at Oberlin in 1871, read side by side with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Oberlin Declaration"
+   }
+  },
+  "protestant/baptist-confession-1688": {
+   "title": "The Baptist Confession of 1688 (Philadelphia Confession)",
+   "cite_title": "The Baptist Confession of 1688 (Philadelphia Confession)",
+   "summary": "The Particular Baptist revision of the Westminster Confession, printed by Schaff only in the chapters where it differs, read side by side with his English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Baptist Confession of 1688 (Philadelphia Confession)"
+   }
+  },
+  "protestant/new-hampshire-confession": {
+   "title": "The New Hampshire Baptist Confession",
+   "cite_title": "The New Hampshire Baptist Confession",
+   "summary": "The eighteen-article Baptist declaration of faith drawn up by John Newton Brown about 1833, with its Scripture proofs, read side by side with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The New Hampshire Baptist Confession"
+   }
+  },
+  "protestant/free-will-baptist-confession": {
+   "title": "Confession of the Free-will Baptists",
+   "cite_title": "Confession of the Free-will Baptists",
+   "summary": "The confession of the Free-will Baptist General Conference, adopted in 1834 and revised through 1868, read side by side with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Confession of the Free-will Baptists"
+   }
+  },
+  "protestant/waldensian-confession": {
+   "title": "The Confession of the Waldenses",
+   "cite_title": "The Confession of the Waldenses",
+   "summary": "The brief confession issued by the Reformed churches of Piedmont after the massacres of 1655, with its additions, read article by article with Schaff's French text.",
+   "orig_label": "Original (French)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Confession of the Waldenses"
+   }
+  },
+  "protestant/cumberland-presbyterian-confession": {
+   "title": "Confession of the Cumberland Presbyterian Church",
+   "cite_title": "Confession of the Cumberland Presbyterian Church",
+   "summary": "The revision of the Westminster Confession adopted in 1813 and revised in 1829, of which Schaff prints the differing chapters, read with his English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Confession of the Cumberland Presbyterian Church"
+   }
+  },
+  "protestant/auburn-declaration": {
+   "title": "The Auburn Declaration",
+   "cite_title": "The Auburn Declaration",
+   "summary": "The sixteen true doctrines set forth by the New School Presbyterians at the Auburn convention of 1837, read with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Auburn Declaration"
+   }
+  },
+  "protestant/geneva-free-church-confession": {
+   "title": "Confession of the Evangelical Free Church of Geneva",
+   "cite_title": "Confession of the Evangelical Free Church of Geneva",
+   "summary": "The seventeen-article confession of the Free Church that seceded from Geneva's established church in 1848, read article by article with Schaff's French text.",
+   "orig_label": "Original (French)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Confession of the Evangelical Free Church of Geneva"
+   }
+  },
+  "protestant/italian-free-church-creed": {
+   "title": "Creed of the Free Christian Church in Italy",
+   "cite_title": "Creed of the Free Christian Church in Italy",
+   "summary": "The declaration of principles adopted by the General Assembly at Milan in June 1870, read with Schaff's Italian text.",
+   "orig_label": "Original (Italian)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Creed of the Free Christian Church in Italy"
+   }
+  },
+  "protestant/quaker-theses": {
+   "title": "The Confession of the Society of Friends (Barclay's Theses)",
+   "cite_title": "The Confession of the Society of Friends (Barclay's Theses)",
+   "summary": "Robert Barclay's fifteen theological propositions (1675) with his address to the clergy, read side by side with the English text in Schaff.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Confession of the Society of Friends (Barclay's Theses)"
+   }
+  },
+  "protestant/moravian-easter-litany": {
+   "title": "Easter Litany of the Moravian Church",
+   "cite_title": "Easter Litany of the Moravian Church",
+   "summary": "The Easter morning litany that serves as the chief confession of the Moravian Church (1749), read response by response with the German text in Schaff.",
+   "orig_label": "Original (German)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Easter Litany of the Moravian Church"
+   }
+  },
+  "protestant/methodist-articles": {
+   "title": "Methodist Articles of Religion",
+   "cite_title": "Methodist Articles of Religion",
+   "summary": "John Wesley's twenty-five articles for the American Methodists, adopted in 1784, read article by article with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Methodist Articles of Religion"
+   }
+  },
+  "protestant/reformed-episcopal-articles": {
+   "title": "Articles of Religion of the Reformed Episcopal Church",
+   "cite_title": "Articles of Religion of the Reformed Episcopal Church",
+   "summary": "The thirty-five articles adopted by the Reformed Episcopal Church in America in 1875, read article by article with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Articles of Religion of the Reformed Episcopal Church"
+   }
+  },
+  "protestant/evangelical-alliance": {
+   "title": "Doctrinal Basis of the Evangelical Alliance",
+   "cite_title": "Doctrinal Basis of the Evangelical Alliance",
+   "summary": "The nine doctrinal articles of the Evangelical Alliance (London, 1846) with the preamble of the American Branch (1867), read with Schaff's English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "Doctrinal Basis of the Evangelical Alliance"
+   }
+  },
+  "schaff/creeds-of-christendom-3": {
+   "title": "The Creeds of Christendom, Vol. 3: The Evangelical Protestant Creeds",
+   "cite_title": "The Creeds of Christendom, vol. 3",
+   "summary": "The 38 creeds of the third volume of Philip Schaff's Creeds of Christendom (4 Lutheran, 17 Reformed, 17 modern Protestant), translated from the original texts printed by Schaff and gathered in Schaff's order into one volume. Each creed can also be read separately on the Creeds tab alongside its original text.",
+   "orig_label": "Original",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Schaff, The Creeds of Christendom, vol. 3 (4th ed., 1919)",
+   "volumes": {
+    "1": "The Creeds of Christendom, vol. 3"
    }
   }
  },

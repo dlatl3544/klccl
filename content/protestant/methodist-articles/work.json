@@ -1,0 +1,37 @@
+{
+  "id": "methodist-articles",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "감리교 신앙 조항",
+  "cite_title": "감리교 신앙 조항",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "존 웨슬리가 영국 국교회의 39개 신조를 줄여 미국 감리교인들을 위해 만들고 1784년 총회가 채택한 25개 신앙 조항. 미합중국 통치자들에 관한 제23조는 1804년 감리교 감독교회가 채택하였습니다. 25조를 Schaff 판의 영어 본문과 조 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "감리교 신앙 조항",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "25조"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.vi) 텍스트, Schaff 3권 807–813쪽. 제23조에 각주로 붙은 교범의 주는 본문 뒤 문단으로 실음"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "augsburg-confession",
+  "author": "lutheran",
+  "series": "creeds",
+  "branch": "lutheran",
+  "title": "아우크스부르크 신앙고백",
+  "cite_title": "아우크스부르크 신앙고백",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1530년 아우크스부르크 제국 의회에서 작센 선제후를 비롯한 제후들과 뉘른베르크·로이틀링겐 시가 황제 카를 5세에게 제출한 신앙고백. 황제에게 드리는 머리말, 신앙과 교리의 주요 조항 21조, 고쳐진 폐습에 관한 7조, 맺는말과 서명을 Schaff 판의 라틴어 본문(1531년 초판)과 항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "아우크스부르크 신앙고백",
+      "from": 1,
+      "to": 4,
+      "labels": [
+        "머리말",
+        "제1부 1–21조",
+        "제2부 폐습 7조",
+        "결론"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "라틴어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iii.ii) 텍스트, Schaff 3권 3–73쪽. Schaff의 편집자 서론과 영어 번역, 1540년 개정판의 변경을 적은 각주는 옮기지 않음"
+}

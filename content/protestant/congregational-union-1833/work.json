@@ -1,0 +1,37 @@
+{
+  "id": "congregational-union-1833",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "잉글랜드·웨일스 회중교회 연합 선언",
+  "cite_title": "잉글랜드·웨일스 회중교회 연합 선언",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1833년 5월 회중교회 연합 연차 총회가 채택한 잉글랜드와 웨일스 회중교회(독립교회)의 신앙과 교회 질서와 권징에 관한 선언. 머리말, 머리 주의 사항 7개, 신앙의 원리 20조, 교회 질서와 권징의 원리 13조를 Schaff 판의 영어 본문과 조항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "잉글랜드·웨일스 회중교회 연합 선언",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "41항"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.i.ii) 텍스트, Schaff 3권 730–734쪽. Schaff의 머리 안내 문단은 옮기지 않음"
+}

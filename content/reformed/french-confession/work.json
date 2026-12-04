@@ -1,0 +1,38 @@
+{
+  "id": "french-confession",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "geneva",
+  "title": "프랑스 신앙고백",
+  "cite_title": "프랑스 신앙고백(갈리아 신앙고백)",
+  "orig_lang": "fr",
+  "orig_label": "원문 (프랑스어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1559년 파리 총회가 승인한 프랑스 개혁교회의 신앙고백 40조로, 국왕에게 드리는 머리말이 붙어 있습니다. Schaff 판의 프랑스어 본문(머리말은 옛 철자, 본문은 1864년 툴루즈 판)과 조 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "프랑스 신앙고백",
+      "from": 1,
+      "to": 2,
+      "labels": [
+        "국왕에게 드리는 머리말",
+        "40조"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "프랑스어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.vii) 텍스트, Schaff 3권 356–382쪽. 편집자 서론과 Schaff가 나란히 실은 영어 번역은 싣지도 옮기지도 않음"
+}

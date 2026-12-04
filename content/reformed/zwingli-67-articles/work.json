@@ -1,0 +1,37 @@
+{
+  "id": "zwingli-67-articles",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "early-reformation",
+  "title": "츠빙글리의 67개 조항",
+  "cite_title": "츠빙글리의 67개 조항",
+  "orig_lang": "de",
+  "orig_label": "원문 (독일어·라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1523년 1월 29일 취리히 첫 번째 토론에서 훌드리히 츠빙글리가 변호한 67개 조항. Schaff 판의 고지독일어 본문에서 옮기고 라틴어 역을 원문 칸에 함께 실어, 머리말과 조항과 끝맺음을 조항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "츠빙글리의 67개 조항",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "67개 조항"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "독일어·라틴어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.ii) 텍스트, Schaff 3권 197–207쪽. 편집자 서론과 Schaff 각주의 옛 스위스 독일어 읽기는 옮기지 않음"
+}

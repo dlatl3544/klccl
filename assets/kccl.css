@@ -342,7 +342,7 @@ a.bkmini.on:hover{background:color-mix(in srgb,var(--gold) 28%,transparent)}
 .bk .fake::before{content:"";position:absolute;inset:7%;border:3px double #b8955a;pointer-events:none}
 .bk .fake span{font-size:10.5px;opacity:.85}.bk .fake b{font-size:15px;line-height:1.35}.bk .fake i{font-style:normal;font-size:9.5px;letter-spacing:.2em;opacity:.75;margin-top:auto}
 .fake.c-calvin{--cb:#1f2a44}.fake.c-luther{--cb:#3b2a1a}.fake.c-schilder{--cb:#4a1e29}.fake.c-alexander{--cb:#283a52}
-.fake.c-bucer{--cb:#3d2a45}.fake.c-dickson{--cb:#2c3b24}.fake.c-musculus{--cb:#1f4040}
+.fake.c-bucer{--cb:#3d2a45}.fake.c-dickson{--cb:#2c3b24}.fake.c-musculus{--cb:#1f4040}.fake.c-schaff{--cb:#3a2433}
 @media (max-width:700px){.shelfgrid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:18px 12px}.bk h3{font-size:13.5px}}
 
 /* 전체화면 읽기(읽기 쪽에만 적용, :has(#fsBtn)): 머리줄·서가·경로·바닥글을 감추고 본문만 남긴다. 화면 가운데를 누르면 도구줄이 나타났다 사라진다 */

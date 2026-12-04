@@ -9,39 +9,70 @@
    {"title": "아타나시우스 신경", "en": "The Athanasian Creed", "year": "5–6세기", "lang": "라틴어", "source": "Schaff 2권", "work": "ecumenical/ancient-creeds", "no": 5, "en_year": "5th–6th c.", "en_lang": "Latin", "en_source": "Schaff vol. 2"}
   ]},
   {"id": "early-reformation", "name": "종교개혁 초기 신앙고백", "en": "Early Reformation Confessions", "items": [
-   {"title": "츠빙글리 67개 조항", "en": "Zwingli's Sixty-seven Articles", "year": "1523", "lang": "독일어", "source": "Schaff 3권", "en_year": "1523", "en_lang": "German", "en_source": "Schaff vol. 3"},
-   {"title": "베른 논제", "en": "The Ten Theses of Bern", "year": "1528", "lang": "독일어·라틴어", "source": "Schaff 3권, Müller", "en_year": "1528", "en_lang": "German & Latin", "en_source": "Schaff vol. 3, Müller"},
+   {"title": "츠빙글리 67개 조항", "en": "Zwingli's Sixty-seven Articles", "year": "1523", "lang": "독일어·라틴어", "source": "Schaff 3권", "en_year": "1523", "en_lang": "German & Latin", "en_source": "Schaff vol. 3", "work": "reformed/zwingli-67-articles", "no": 1},
+   {"title": "베른 논제", "en": "The Ten Theses of Bern", "year": "1528", "lang": "독일어·라틴어", "source": "Schaff 3권", "en_year": "1528", "en_lang": "German & Latin", "en_source": "Schaff vol. 3", "work": "reformed/ten-theses-of-bern", "no": 1},
    {"title": "테트라폴리탄 신앙고백", "en": "Tetrapolitan Confession", "year": "1530", "lang": "독일어·라틴어", "source": "Niemeyer, Müller", "en_year": "1530", "en_lang": "German & Latin", "en_source": "Niemeyer, Müller"},
    {"title": "제1 바젤 신앙고백", "en": "First Confession of Basel", "year": "1534", "lang": "독일어", "source": "Müller", "en_year": "1534", "en_lang": "German", "en_source": "Müller"},
    {"title": "아우크스부르크 신앙고백 변경판", "en": "Augsburg Confession (Variata)", "year": "1540", "lang": "라틴어", "source": "CR 26 (멜란히톤 전집)", "en_year": "1540", "en_lang": "Latin", "en_source": "CR 26 (Melanchthon)"}
   ]},
-  {"id": "geneva","name": "칼빈과 제네바", "en": "Calvin and Geneva", "items": [
+  {"id": "lutheran", "name": "루터교 신앙고백", "en": "Lutheran Confessions", "items": [
+   {"title": "아우크스부르크 신앙고백", "en": "The Augsburg Confession", "year": "1530", "lang": "라틴어", "source": "Schaff 3권", "en_year": "1530", "en_lang": "Latin", "en_source": "Schaff vol. 3", "work": "lutheran/augsburg-confession", "no": 1},
+   {"title": "루터의 소교리문답", "en": "Luther's Small Catechism", "year": "1529", "lang": "독일어", "source": "Schaff 3권", "en_year": "1529", "en_lang": "German", "en_source": "Schaff vol. 3", "work": "lutheran/small-catechism", "no": 1},
+   {"title": "일치신조 요약", "en": "The Formula of Concord (Epitome)", "year": "1576/1584", "lang": "라틴어", "source": "Schaff 3권", "en_year": "1576/1584", "en_lang": "Latin", "en_source": "Schaff vol. 3", "work": "lutheran/formula-of-concord-epitome", "no": 1},
+   {"title": "작센 시찰 조항", "en": "The Saxon Visitation Articles", "year": "1592", "lang": "독일어·라틴어", "source": "Schaff 3권", "en_year": "1592", "en_lang": "German & Latin", "en_source": "Schaff vol. 3", "work": "lutheran/saxon-visitation-articles", "no": 1}
+  ]},
+  {"id": "geneva", "name": "칼빈과 제네바", "en": "Calvin and Geneva", "items": [
    {"title": "제네바 교리 교육과 신앙고백", "en": "Geneva Instruction and Confession of Faith", "year": "1537", "lang": "프랑스어", "source": "CO 22", "en_year": "1537", "en_lang": "French", "en_source": "CO 22"},
    {"title": "제네바 교리문답", "en": "Geneva Catechism", "year": "1542/1545", "lang": "프랑스어·라틴어", "source": "CO 6", "en_year": "1542/1545", "en_lang": "French & Latin", "en_source": "CO 6"},
    {"title": "취리히 합의", "en": "Consensus Tigurinus", "year": "1549", "lang": "라틴어", "source": "CO 7", "en_year": "1549", "en_lang": "Latin", "en_source": "CO 7"},
-   {"title": "프랑스 신앙고백", "en": "French Confession", "year": "1559", "lang": "프랑스어", "source": "CO 9, Schaff 3권", "en_year": "1559", "en_lang": "French", "en_source": "CO 9, Schaff vol. 3"}
+   {"title": "프랑스 신앙고백", "en": "French Confession", "year": "1559", "lang": "프랑스어", "source": "Schaff 3권", "en_year": "1559", "en_lang": "French", "en_source": "Schaff vol. 3", "work": "reformed/french-confession", "no": 1}
   ]},
   {"id": "three-forms", "name": "세 일치 신조", "en": "The Three Forms of Unity", "items": [
    {"title": "벨기에 신앙고백", "en": "Belgic Confession", "year": "1561", "lang": "프랑스어", "source": "Schaff 3권", "work": "reformed/belgic-confession", "no": 1, "en_year": "1561", "en_lang": "French", "en_source": "Schaff vol. 3"},
    {"title": "하이델베르크 요리문답", "en": "Heidelberg Catechism", "year": "1563", "lang": "독일어", "source": "Schaff 3권", "work": "reformed/heidelberg-catechism", "no": 1, "en_year": "1563", "en_lang": "German", "en_source": "Schaff vol. 3"},
    {"title": "도르트 신조", "en": "Canons of Dort", "year": "1619", "lang": "라틴어", "source": "Schaff 3권", "work": "reformed/canons-of-dort", "no": 1, "en_year": "1619", "en_lang": "Latin", "en_source": "Schaff vol. 3"}
   ]},
+  {"id": "remonstrant", "name": "항론파 논쟁", "en": "The Remonstrant Controversy", "items": [
+   {"title": "다섯 항론파 조항", "en": "The Five Arminian Articles (Remonstrance)", "year": "1610", "lang": "네덜란드어·라틴어", "source": "Schaff 3권", "en_year": "1610", "en_lang": "Dutch & Latin", "en_source": "Schaff vol. 3", "work": "reformed/remonstrance", "no": 1}
+  ]},
   {"id": "swiss-scots", "name": "스위스와 스코틀랜드", "en": "Swiss and Scottish Confessions", "items": [
    {"title": "제1 스위스 신앙고백", "en": "First Helvetic Confession", "year": "1536", "lang": "라틴어·독일어", "source": "Schaff 3권", "work": "reformed/first-helvetic-confession", "no": 1, "en_year": "1536", "en_lang": "Latin & German", "en_source": "Schaff vol. 3"},
    {"title": "스코틀랜드 신앙고백", "en": "Scots Confession", "year": "1560", "lang": "스코트어", "source": "Schaff 3권", "work": "reformed/scots-confession", "no": 1, "en_year": "1560", "en_lang": "Scots", "en_source": "Schaff vol. 3"},
+   {"title": "제2 스코틀랜드 신앙고백 (국민 언약)", "en": "Second Scots Confession (National Covenant)", "year": "1580", "lang": "스코트어", "source": "Schaff 3권", "en_year": "1580", "en_lang": "Scots", "en_source": "Schaff vol. 3", "work": "reformed/second-scots-confession", "no": 1},
    {"title": "제2 스위스 신앙고백", "en": "Second Helvetic Confession", "year": "1566", "lang": "라틴어", "source": "Schaff 3권", "work": "reformed/second-helvetic-confession", "no": 1, "en_year": "1566", "en_lang": "Latin", "en_source": "Schaff vol. 3"},
    {"title": "스위스 일치 신조", "en": "Helvetic Consensus Formula", "year": "1675", "lang": "라틴어", "source": "Müller", "work": "reformed/helvetic-consensus", "no": 1, "en_year": "1675", "en_lang": "Latin", "en_source": "Müller"}
   ]},
   {"id": "england-ireland", "name": "잉글랜드와 아일랜드", "en": "English and Irish Articles", "items": [
-   {"title": "39개 신조", "en": "The Thirty-nine Articles", "year": "1563/1571", "lang": "라틴어·영어", "source": "Schaff 3권", "en_year": "1563/1571", "en_lang": "Latin & English", "en_source": "Schaff vol. 3"},
-   {"title": "아일랜드 신조", "en": "The Irish Articles", "year": "1615", "lang": "영어", "source": "Schaff 3권", "en_year": "1615", "en_lang": "English", "en_source": "Schaff vol. 3"}
+   {"title": "39개 신조", "en": "The Thirty-nine Articles", "year": "1563/1571", "lang": "영어·라틴어", "source": "Schaff 3권", "en_year": "1563/1571", "en_lang": "English & Latin", "en_source": "Schaff vol. 3", "work": "reformed/thirty-nine-articles", "no": 1},
+   {"title": "성공회 교리문답", "en": "The Anglican Catechism", "year": "1549/1662", "lang": "영어", "source": "Schaff 3권", "en_year": "1549/1662", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "reformed/anglican-catechism", "no": 1},
+   {"title": "램버스 조항", "en": "The Lambeth Articles", "year": "1595", "lang": "라틴어", "source": "Schaff 3권", "en_year": "1595", "en_lang": "Latin", "en_source": "Schaff vol. 3", "work": "reformed/lambeth-articles", "no": 1},
+   {"title": "아일랜드 신조", "en": "The Irish Articles", "year": "1615", "lang": "영어", "source": "Schaff 3권", "en_year": "1615", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "reformed/irish-articles", "no": 1}
   ]},
   {"id": "westminster", "name": "웨스트민스터 표준문서", "en": "The Westminster Standards", "items": [
-   {"title": "웨스트민스터 신앙고백", "en": "Westminster Confession of Faith", "year": "1646/47", "lang": "영어", "source": "초판, Schaff 3권", "en_year": "1646/47", "en_lang": "English", "en_source": "first ed., Schaff vol. 3"},
+   {"title": "웨스트민스터 신앙고백", "en": "Westminster Confession of Faith", "year": "1646/47", "lang": "영어", "source": "Schaff 3권", "en_year": "1646/47", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "reformed/westminster-confession", "no": 1},
    {"title": "웨스트민스터 대요리문답", "en": "Westminster Larger Catechism", "year": "1648", "lang": "영어", "source": "초판, Müller", "en_year": "1648", "en_lang": "English", "en_source": "first ed., Müller"},
-   {"title": "웨스트민스터 소요리문답", "en": "Westminster Shorter Catechism", "year": "1648", "lang": "영어", "source": "초판, Schaff 3권", "en_year": "1648", "en_lang": "English", "en_source": "first ed., Schaff vol. 3"},
+   {"title": "웨스트민스터 소요리문답", "en": "Westminster Shorter Catechism", "year": "1648", "lang": "영어", "source": "Schaff 3권", "en_year": "1648", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "reformed/westminster-shorter-catechism", "no": 1},
    {"title": "웨스트민스터 공예배 모범", "en": "Directory for the Public Worship of God", "year": "1645", "lang": "영어", "source": "초판", "en_year": "1645", "en_lang": "English", "en_source": "first ed."},
    {"title": "웨스트민스터 장로교회 정치 형태", "en": "Form of Presbyterial Church-Government", "year": "1645", "lang": "영어", "source": "초판", "en_year": "1645", "en_lang": "English", "en_source": "first ed."}
+  ]},
+  {"id": "modern", "name": "근대 개신교 신조", "en": "Modern Protestant Creeds", "items": [
+   {"title": "사보이 선언", "en": "The Savoy Declaration", "year": "1658", "lang": "영어", "source": "Schaff 3권", "en_year": "1658", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/savoy-declaration", "no": 1},
+   {"title": "잉글랜드·웨일스 회중교회 연합 선언", "en": "Declaration of the Congregational Union of England and Wales", "year": "1833", "lang": "영어", "source": "Schaff 3권", "en_year": "1833", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/congregational-union-1833", "no": 1},
+   {"title": "보스턴 회중교회 협의회 신앙 선언", "en": "Declaration of Faith of the National Council (Boston)", "year": "1865", "lang": "영어", "source": "Schaff 3권", "en_year": "1865", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/boston-declaration-1865", "no": 1},
+   {"title": "오벌린 선언", "en": "The Oberlin Declaration", "year": "1871", "lang": "영어", "source": "Schaff 3권", "en_year": "1871", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/oberlin-declaration-1871", "no": 1},
+   {"title": "1688년 침례교 신앙고백 (필라델피아 신앙고백)", "en": "The Baptist Confession of 1688 (Philadelphia Confession)", "year": "1688", "lang": "영어", "source": "Schaff 3권", "en_year": "1688", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/baptist-confession-1688", "no": 1},
+   {"title": "뉴햄프셔 침례교 신앙고백", "en": "The New Hampshire Baptist Confession", "year": "1833", "lang": "영어", "source": "Schaff 3권", "en_year": "1833", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/new-hampshire-confession", "no": 1},
+   {"title": "자유의지 침례교 신앙고백", "en": "Confession of the Free-will Baptists", "year": "1834/1868", "lang": "영어", "source": "Schaff 3권", "en_year": "1834/1868", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/free-will-baptist-confession", "no": 1},
+   {"title": "발도파 신앙고백", "en": "The Confession of the Waldenses", "year": "1655", "lang": "프랑스어", "source": "Schaff 3권", "en_year": "1655", "en_lang": "French", "en_source": "Schaff vol. 3", "work": "protestant/waldensian-confession", "no": 1},
+   {"title": "컴벌랜드 장로교회 신앙고백", "en": "Confession of the Cumberland Presbyterian Church", "year": "1829", "lang": "영어", "source": "Schaff 3권", "en_year": "1829", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/cumberland-presbyterian-confession", "no": 1},
+   {"title": "오번 선언", "en": "The Auburn Declaration", "year": "1837", "lang": "영어", "source": "Schaff 3권", "en_year": "1837", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/auburn-declaration", "no": 1},
+   {"title": "제네바 복음적 자유교회 신앙고백", "en": "Confession of the Evangelical Free Church of Geneva", "year": "1848", "lang": "프랑스어", "source": "Schaff 3권", "en_year": "1848", "en_lang": "French", "en_source": "Schaff vol. 3", "work": "protestant/geneva-free-church-confession", "no": 1},
+   {"title": "이탈리아 자유 그리스도교회 신조", "en": "Creed of the Free Christian Church in Italy", "year": "1870", "lang": "이탈리아어", "source": "Schaff 3권", "en_year": "1870", "en_lang": "Italian", "en_source": "Schaff vol. 3", "work": "protestant/italian-free-church-creed", "no": 1},
+   {"title": "퀘이커 신앙고백 (바클리의 신학 명제)", "en": "The Confession of the Society of Friends (Barclay's Theses)", "year": "1675", "lang": "영어", "source": "Schaff 3권", "en_year": "1675", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/quaker-theses", "no": 1},
+   {"title": "모라비아 교회 부활절 연도", "en": "Easter Litany of the Moravian Church", "year": "1749", "lang": "독일어", "source": "Schaff 3권", "en_year": "1749", "en_lang": "German", "en_source": "Schaff vol. 3", "work": "protestant/moravian-easter-litany", "no": 1},
+   {"title": "감리교 신앙 조항", "en": "Methodist Articles of Religion", "year": "1784", "lang": "영어", "source": "Schaff 3권", "en_year": "1784", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/methodist-articles", "no": 1},
+   {"title": "미국 개혁성공회 신앙 조항", "en": "Articles of the Reformed Episcopal Church", "year": "1875", "lang": "영어", "source": "Schaff 3권", "en_year": "1875", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/reformed-episcopal-articles", "no": 1},
+   {"title": "복음주의 연맹 교리 기초", "en": "Doctrinal Basis of the Evangelical Alliance", "year": "1846", "lang": "영어", "source": "Schaff 3권", "en_year": "1846", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "protestant/evangelical-alliance", "no": 1}
   ]}
  ]
 }

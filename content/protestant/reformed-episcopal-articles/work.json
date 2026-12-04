@@ -1,0 +1,37 @@
+{
+  "id": "reformed-episcopal-articles",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "미국 개혁성공회 신앙 조항",
+  "cite_title": "개혁성공회 신앙 조항",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1875년 5월 시카고에서 열린 미국 개혁성공회 제3차 총회가 미국 성공회의 39개 조항을 바탕으로 채택한 35개 신앙 조항. Schaff 판의 영어 본문과 조 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "미국 개혁성공회 신앙 조항",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "35조"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.vii) 텍스트, Schaff 3권 814–826쪽"
+}

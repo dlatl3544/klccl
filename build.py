@@ -921,6 +921,11 @@ def 신조쪽():
         f'{막대(저작항목(w))}<span class="mini">{요약(저작항목(w))}</span></a>' for w in 글들)
     본문 = T('<h1>신조</h1><p class="lead">교회가 고백해 온 신경과 신앙고백, 요리문답입니다. 공유 저작물 판본의 원문과 AI 번역을 조항 단위로 나란히 놓아, 누구나 원문을 확인할 수 있게 합니다. 번역문은 CC0입니다.</p>',
              '<h1>Creeds</h1><p class="lead">The creeds, confessions, and catechisms the church has confessed. The AI translation is set article by article beside the original text from public-domain editions, so that anyone can check the original. The translations are released under CC0.</p>')
+    for 책 in [w for w in WORKS if w.get("collection")]:
+        pdf = next((v for v in 책["volumes"] if isinstance(v.get("pdf"), str)), None)
+        본문 += (f'<div class="box"><b>{T("한 권으로 읽기", "Read as one volume")}: <a href="{{R}}{저작주소(책)}">{T("「" + e(책["title"]) + "」", "<i>" + e(책["title"]) + "</i>")}</a></b>'
+                 f'<br><span class="mini">{e(책["summary"])}</span>'
+                 + (f'<br>{PDF링크(책, pdf)}' if pdf else "") + '</div>')
     if 카드:
         본문 += f'<div class="cards">{카드}</div>'
     저작별 = {f'{w["author_dir"]}/{w["id"]}': w for w in WORKS}
@@ -1310,7 +1315,10 @@ def 저작쪽(w):
     본문 = f'<h1>{e(a["name"])}, {제목}</h1><p class="lead">{e(w["summary"])}</p>'
     if LANG == "en":
         본문 += '<p class="mini">The texts below are Korean translations, shown side by side with the original.</p>'
-    for v in w["volumes"]:
+    if w.get("collection"):   # 여러 신조를 한 권으로 묶은 책(Schaff 3권 등): PDF와, 신조마다 따로 읽는 차례
+        본문 += "".join(PDF링크(w, v) for v in w["volumes"])
+        본문 += 묶음차례(w)
+    for v in ([] if w.get("collection") else w["volumes"]):
         본문 += f'<h2>{권표(v)} {T("『" + e(v["title"]) + "』", "<i>" + e(v["title"]) + "</i>")} <span class="mini">{e(원전권(w, v))}</span></h2>'
         본문 += f'{막대(v["items"])}<div class="mini" style="margin-bottom:8px">{요약(v["items"])}</div>'
         본문 += PDF링크(w, v)
@@ -1330,6 +1338,29 @@ def 저작쪽(w):
     쪽들[경로] = 틀(경로, T(f'「{w["title"]}」', w["title"]), 본문, "creeds" if 신조 else "books",
                   [("", SITE["name"]), ("creeds/", T("신조", "Creeds")) if 신조 else ("books/", T("도서", "Books")),
                    (f'{a["id"]}/', a["name"]), (None, w["title"])])
+
+
+def 묶음차례(w) -> str:
+    """신조집 work.json 의 collection(부마다 저작 경로 목록)을 차례 표로. 공개된 신조는 그 저작 쪽으로 링크한다"""
+    저작별 = {f'{x["author_dir"]}/{x["id"]}': x for x in WORKS}
+    h = ""
+    for 부 in w["collection"]:
+        h += f'<h2>{e(T(부["part"], 부.get("en", 부["part"])))}</h2><table class="t"><tr><th>{T("신조", "Creed")}</th><th style="width:120px">{T("Schaff 쪽", "Schaff pp.")}</th><th style="width:90px">{T("상태", "Status")}</th></tr>'
+        for 길 in 부["works"]:
+            x = 저작별.get(길)
+            if x is None:
+                h += f'<tr><td>{e(길)}</td><td></td><td><span class="mini">{T("예정", "Planned")}</span></td></tr>'
+                continue
+            쪽 = [x["units"][n]["co"] for n in sorted(x["units"]) if x["units"][n].get("co")]
+            범위 = ""
+            if 쪽:
+                처음, 끝 = str(쪽[0]).split(":")[-1].split("–")[0], str(쪽[-1]).split(":")[-1].split("–")[-1]
+                범위 = 처음 if 처음 == 끝 else f"{처음}–{끝}"
+            h += (f'<tr><td><a href="{{R}}{저작주소(x)}">{T("「" + e(x["title"]) + "」", "<i>" + e(x["title"]) + "</i>")}</a>'
+                  f'<br><span class="mini">{e(x.get("lang", ""))}</span></td><td class="mini">{e(범위)}</td>'
+                  f'<td><span class="tag">{T("대역", "Parallel") if x["units"] else T("예정", "Planned")}</span></td></tr>')
+        h += "</table>"
+    return h
 
 
 def 서가(w, 현재번호: int) -> str:

@@ -1,0 +1,37 @@
+{
+  "id": "thirty-nine-articles",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "england-ireland",
+  "title": "39개 신조",
+  "cite_title": "39개 신조",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어·라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1562년 런던 성직자 회의가 합의하고 1571년 영어판으로 다시 확정한 잉글랜드 교회의 신앙 조항 39조와 비준문. Schaff 판의 1571년 영어 본문에서 옮기고, 1563년 라틴어 본문을 원문 칸에 함께 실었으며, 미국 감독교회의 1801년 개정은 달라진 자리에 표시하여 조 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "39개 신조",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "39조와 비준문"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어·라틴어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.xi) 텍스트, Schaff 3권 486–516쪽. 앞에 실린 로드 대주교의 왕의 선언(1628)은 옮기지 않음"
+}
