@@ -361,7 +361,9 @@
   "도서 「칼빈의 이사야 주석 1」(CO 36) 공개: 칼빈의 서문과 이사야 1–39장의 본문과 주석 40편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1121쪽, 부록 4종)": "Book: Calvin's Commentary on Isaiah, vol. 1 (CO 36) published: Calvin's preface and the text and commentary of Isaiah 1–39 in 40 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,121 pages, four appendices)",
   "도서 「칼빈의 예레미야 강해 1」(CO 37) 공개: 서론과 예레미야 1–7장의 강해 8편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 417쪽, 부록 4종)": "Book: Calvin's Lectures on Jeremiah, vol. 1 (CO 37) published: the introduction and Jeremiah 1–7 in 8 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 417 pages, four appendices)",
   "도서 「칼빈의 예레미야 강해 2」(CO 38) 공개: 예레미야 8–31장의 강해 24편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1,217쪽, 부록 4종)": "Book: Calvin's Lectures on Jeremiah, vol. 2 (CO 38) published: Jeremiah 8–31 in 24 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,217 pages, four appendices)",
-  "도서 「칼빈의 예레미야 강해 3」(CO 39) 공개: 예레미야 32–52장과 예레미야애가의 강해 27편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1,106쪽, 부록 4종)": "Book: Calvin's Lectures on Jeremiah, vol. 3 (CO 39) published: Jeremiah 32–52 and Lamentations in 27 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,106 pages, four appendices)"
+  "도서 「칼빈의 예레미야 강해 3」(CO 39) 공개: 예레미야 32–52장과 예레미야애가의 강해 27편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1,106쪽, 부록 4종)": "Book: Calvin's Lectures on Jeremiah, vol. 3 (CO 39) published: Jeremiah 32–52 and Lamentations in 27 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,106 pages, four appendices)",
+  "도서 「칼빈의 다니엘 강해 1」(CO 40) 공개: 서론과 다니엘 1–5장의 강해 6편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 333쪽, 부록 4종)": "Book: Calvin's Lectures on Daniel, vol. 1 (CO 40) published: the introduction and Daniel 1–5 in 6 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 333 pages, four appendices)",
+  "도서 「칼빈의 다니엘 강해 2」(CO 41) 공개: 다니엘 6–12장의 강해 7편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 514쪽, 부록 4종)": "Book: Calvin's Lectures on Daniel, vol. 2 (CO 41) published: Daniel 6–12 in 7 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 514 pages, four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1521,6 +1523,28 @@
    "units": "chapters",
    "volumes": {
     "1": "Lectures on Jeremiah, vol. 3 (CO 39)"
+   }
+  },
+  "calvin/co40-daniel-lectures-1": {
+   "title": "Lectures on Daniel, vol. 1 (CO 40)",
+   "cite_title": "Lectures on Daniel",
+   "summary": "Volume 1 of Calvin's Latin lectures on Daniel (1561; CO 40, cols. 529–722): the introduction and Daniel 1–5. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 40)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "volumes": {
+    "1": "Lectures on Daniel, vol. 1 (CO 40)"
+   }
+  },
+  "calvin/co41-daniel-lectures-2": {
+   "title": "Lectures on Daniel, vol. 2 (CO 41)",
+   "cite_title": "Lectures on Daniel",
+   "summary": "Volume 2 of Calvin's Latin lectures on Daniel (1561; CO 41, cols. 1–304): Daniel 6–12. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 41)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "volumes": {
+    "1": "Lectures on Daniel, vol. 2 (CO 41)"
    }
   }
  },

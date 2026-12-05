@@ -1321,6 +1321,46 @@
    "author_id": "calvin",
    "blurb": "칼빈이 제네바에서 한 라틴어 예레미야 강의(1563년 간행) 가운데 예레미야 32–52장과 예레미야애가입니다. 칼빈 전집(CO) 39권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/calvin/co40-daniel-lectures-1/pdf/*다니엘강해_1권*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 13",
+   "badge": "CR 68 (CO 40)",
+   "badge_b": "CR 68 · CO 40",
+   "title": "칼빈의 다니엘 강해 1",
+   "title_b": [
+    "칼빈의",
+    "다니엘 강해 1"
+   ],
+   "sub": [
+    "서론과 다니엘 1–5장"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 40",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 40 (Corpus Reformatorum 68), Brunsvigae 1889. 인터넷 아카이브 공개 스캔본(operaquaesupersu0068calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈이 제네바에서 한 라틴어 다니엘 강의(1561년 간행) 가운데 서론과 다니엘 1–5장입니다. 칼빈 전집(CO) 40권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/calvin/co41-daniel-lectures-2/pdf/*다니엘강해_2권*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 14",
+   "badge": "CR 69 (CO 41)",
+   "badge_b": "CR 69 · CO 41",
+   "title": "칼빈의 다니엘 강해 2",
+   "title_b": [
+    "칼빈의",
+    "다니엘 강해 2"
+   ],
+   "sub": [
+    "다니엘 6–12장"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 41",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 41 (Corpus Reformatorum 69), Brunsvigae 1889. 인터넷 아카이브 공개 스캔본(operaquaesupersu0069calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈이 제네바에서 한 라틴어 다니엘 강의(1561년 간행) 가운데 다니엘 6–12장입니다. 칼빈 전집(CO) 41권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {
