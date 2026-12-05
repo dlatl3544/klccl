@@ -1,0 +1,74 @@
+{
+  "id": "co37-isaiah-commentary-2",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "이사야 주석 2권 (CO 37)",
+  "cite_title": "이사야 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 37)",
+  "unit": "장",
+  "co": [
+    37
+  ],
+  "bible": [
+    "사"
+  ],
+  "summary": "칼빈의 라틴어 이사야 주석(1559년판)의 둘째 권(칼빈 전집 37권 1–454단)으로, 이사야 40–66장의 본문과 주석을 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 37 (Corpus Reformatorum 65), Brunsvigae 1888. Internet Archive operaquaesupersu0065calv 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 37 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "이사야 주석 2권 (CO 37)",
+      "from": 1,
+      "to": 27,
+      "co": 37,
+      "labels": [
+        "40장",
+        "41장",
+        "42장",
+        "43장",
+        "44장",
+        "45장",
+        "46장",
+        "47장",
+        "48장",
+        "49장",
+        "50장",
+        "51장",
+        "52장",
+        "53장",
+        "54장",
+        "55장",
+        "56장",
+        "57장",
+        "58장",
+        "59장",
+        "60장",
+        "61장",
+        "62장",
+        "63장",
+        "64장",
+        "65장",
+        "66장"
+      ],
+      "pdf": "2612051218_칼빈의_이사야주석_2권_CO37_AI번역판.pdf",
+      "pdf_pages": 801
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 37권(인터넷 아카이브 스캔본). 바탕 자료: HEIMATSUCHE 블로그 「칼빈 이사야서 주석」(https://heimatsuche.tistory.com/69)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 27,
+      "title": "칼빈 이사야서 주석",
+      "url": "https://heimatsuche.tistory.com/69"
+    }
+  ]
+}

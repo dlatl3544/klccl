@@ -1241,6 +1241,26 @@
    "author_id": "calvin",
    "blurb": "칼빈의 라틴어 이사야 주석(1559년판) 가운데 서문과 1–39장입니다. 각 장마다 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 칼빈 전집(CO) 36권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/calvin/co37-isaiah-commentary-2/pdf/*이사야주석_2권*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 9",
+   "badge": "CR 65 (CO 37)",
+   "badge_b": "CR 65 · CO 37",
+   "title": "칼빈의 이사야 주석 2",
+   "title_b": [
+    "칼빈의",
+    "이사야 주석 2"
+   ],
+   "sub": [
+    "이사야 40–66장"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 37",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 37 (Corpus Reformatorum 65), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0065calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 라틴어 이사야 주석(1559년판) 가운데 40–66장입니다. 각 장마다 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 칼빈 전집(CO) 37권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {
