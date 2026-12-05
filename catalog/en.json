@@ -358,7 +358,10 @@
   "도서 「칼빈의 모세오경 조화 주석 1」(CO 24) 공개: 서문, 출애굽기 1–19장의 역사, 율법 서론과 십계명 및 그 부록 49편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1165쪽, 부록 4종)": "Calvin's Harmony of the Last Four Books of Moses, vol. 1 (CO 24) published: the preface, the history of Exodus 1–19, the introduction to the Law, and the Ten Commandments with their supplements (49 sections) alongside the Latin. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF, 1165 pages, four appendices)",
   "도서 「칼빈의 모세오경 조화 주석 2」(CO 25) 공개: 율법의 제재(약속과 위협)와 성막 제작에서 모세의 죽음까지 광야의 역사 20편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 657쪽, 부록 4종)": "Calvin's Harmony of the Last Four Books of Moses, vol. 2 (CO 25) published: the sanctions of the Law (promises and threats) and the history in the wilderness from the making of the tabernacle to the death of Moses (20 sections) alongside the Latin. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF, 657 pages, four appendices)",
   "도서 「칼빈의 이사야 주석 2」(CO 37) 공개: 이사야 40–66장의 본문과 주석 27장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 801쪽, 부록 4종)": "Book: Calvin's Commentary on Isaiah, vol. 2 (CO 37) published: the text and commentary of Isaiah 40–66 in 27 chapters, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 801 pages, four appendices)",
-  "도서 「칼빈의 이사야 주석 1」(CO 36) 공개: 칼빈의 서문과 이사야 1–39장의 본문과 주석 40편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1121쪽, 부록 4종)": "Book: Calvin's Commentary on Isaiah, vol. 1 (CO 36) published: Calvin's preface and the text and commentary of Isaiah 1–39 in 40 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,121 pages, four appendices)"
+  "도서 「칼빈의 이사야 주석 1」(CO 36) 공개: 칼빈의 서문과 이사야 1–39장의 본문과 주석 40편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1121쪽, 부록 4종)": "Book: Calvin's Commentary on Isaiah, vol. 1 (CO 36) published: Calvin's preface and the text and commentary of Isaiah 1–39 in 40 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,121 pages, four appendices)",
+  "도서 「칼빈의 예레미야 강해 1」(CO 37) 공개: 서론과 예레미야 1–7장의 강해 8편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 417쪽, 부록 4종)": "Book: Calvin's Lectures on Jeremiah, vol. 1 (CO 37) published: the introduction and Jeremiah 1–7 in 8 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 417 pages, four appendices)",
+  "도서 「칼빈의 예레미야 강해 2」(CO 38) 공개: 예레미야 8–31장의 강해 24편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1,217쪽, 부록 4종)": "Book: Calvin's Lectures on Jeremiah, vol. 2 (CO 38) published: Jeremiah 8–31 in 24 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,217 pages, four appendices)",
+  "도서 「칼빈의 예레미야 강해 3」(CO 39) 공개: 예레미야 32–52장과 예레미야애가의 강해 27편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1,106쪽, 부록 4종)": "Book: Calvin's Lectures on Jeremiah, vol. 3 (CO 39) published: Jeremiah 32–52 and Lamentations in 27 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,106 pages, four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1485,6 +1488,39 @@
    "units": "chapters",
    "volumes": {
     "1": "Commentary on Isaiah, vol. 1 (CO 36)"
+   }
+  },
+  "calvin/co37-jeremiah-lectures-1": {
+   "title": "Lectures on Jeremiah, vol. 1 (CO 37)",
+   "cite_title": "Lectures on Jeremiah",
+   "summary": "Volume 1 of Calvin's Latin lectures on Jeremiah (1563; CO 37, cols. 469–706): the introduction and Jeremiah 1–7. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 37)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "volumes": {
+    "1": "Lectures on Jeremiah, vol. 1 (CO 37)"
+   }
+  },
+  "calvin/co38-jeremiah-lectures-2": {
+   "title": "Lectures on Jeremiah, vol. 2 (CO 38)",
+   "cite_title": "Lectures on Jeremiah",
+   "summary": "Volume 2 of Calvin's Latin lectures on Jeremiah (1563; CO 38, cols. 1–704): Jeremiah 8–31. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 38)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "volumes": {
+    "1": "Lectures on Jeremiah, vol. 2 (CO 38)"
+   }
+  },
+  "calvin/co39-jeremiah-lectures-3": {
+   "title": "Lectures on Jeremiah, vol. 3 (CO 39)",
+   "cite_title": "Lectures on Jeremiah",
+   "summary": "Volume 3 of Calvin's Latin lectures on Jeremiah (1563; CO 39, cols. 1–646): Jeremiah 32–52 and Lamentations. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 39)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "volumes": {
+    "1": "Lectures on Jeremiah, vol. 3 (CO 39)"
    }
   }
  },
