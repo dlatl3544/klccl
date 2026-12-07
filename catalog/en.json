@@ -398,7 +398,8 @@
   "도서 「청교도 역사 1」(닐, 1732) 공개: 종교개혁부터 엘리자베스 여왕의 죽음까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 1 (Neal, 1732) — from the Reformation to the death of Queen Elizabeth, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「청교도 역사 2」(닐, 1733) 공개: 엘리자베스 여왕의 죽음부터 1642년 내전의 시작까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 2 (Neal, 1733) — from the death of Queen Elizabeth to the beginning of the Civil War in 1642, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「칼빈의 요한복음 주석」(CO 47) 공개: 21장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 823쪽, 부록 4종)": "Book: Calvin's Commentary on the Gospel of John (CO 47) published: 21 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 823 pages, four appendices)",
-  "도서 「칼빈의 사도행전 주석」(CO 48) 공개: 28장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 994쪽, 부록 4종)": "Book: Calvin's Commentary on the Acts of the Apostles (CO 48) published: 28 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 994 pages, four appendices)"
+  "도서 「칼빈의 사도행전 주석」(CO 48) 공개: 28장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 994쪽, 부록 4종)": "Book: Calvin's Commentary on the Acts of the Apostles (CO 48) published: 28 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 994 pages, four appendices)",
+  "도서 「논박신학 강요 2」(투레티누스) 공개: 헌정사·서문과 제11–17주제 107문항을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Institutes of Elenctic Theology, Part 2 — dedication, preface and topics 11–17 (107 questions) side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1782,6 +1783,18 @@
    "units": "chapters",
    "volumes": {
     "1": "Commentary on the Acts of the Apostles (CO 48)"
+   }
+  },
+  "turretin/institutio-elencticae-2": {
+   "title": "Institutes of Elenctic Theology, Part 2",
+   "cite_title": "Institutes of Elenctic Theology",
+   "summary": "Part Two of Turretin's Institutio Theologiae Elencticae: topics 11–17 (the law of God, the covenant of grace, the person and state of Christ, the mediatorial office, calling and faith, justification, sanctification and good works), 107 questions.",
+   "orig_label": "Original (Latin, 1847)",
+   "unit": "Question",
+   "units": "questions",
+   "source_short": "1847 edition",
+   "volumes": {
+    "1": "Institutes of Elenctic Theology, Part 2"
    }
   }
  },

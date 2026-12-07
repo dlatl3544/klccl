@@ -1680,6 +1680,25 @@
    "author_id": "calvin",
    "blurb": "칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 칼빈 전집(CO) 48권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-2/pdf/*투레티누스의_논박신학강요_2권*.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "2부 · 제11–17주제",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 2",
+   "title_b": [
+    "논박신학 강요 2"
+   ],
+   "sub": [
+    "율법·은혜언약·그리스도·중보직·소명과 믿음·칭의·성화"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Secunda",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제2권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제2부입니다. 하나님의 율법, 은혜언약과 그 두 경륜, 그리스도의 위격과 상태와 중보직, 소명과 믿음, 칭의, 성화와 선행을 107문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
