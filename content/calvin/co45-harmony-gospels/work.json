@@ -1,0 +1,83 @@
+{
+  "id": "co45-harmony-gospels",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "공관복음 조화 주석 (CO 45)",
+  "cite_title": "공관복음 조화 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 45)",
+  "unit": "편",
+  "co": [
+    45
+  ],
+  "bible": [
+    "마",
+    "막",
+    "눅"
+  ],
+  "summary": "칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. Internet Archive ioanniscalviniop0045vari 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 45 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "공관복음 조화 주석 (CO 45)",
+      "from": 1,
+      "to": 32,
+      "co": 45,
+      "labels": [
+        "1편 (논지, 눅 1:1 이하)",
+        "2편 (눅 1:34 이하)",
+        "3편 (마 1:1 이하)",
+        "4편 (눅 2:15 이하)",
+        "5편 (마 2:19 이하)",
+        "6편 (마 3:13 이하)",
+        "7편 (막 1:21 이하)",
+        "8편 (마 5:23 이하)",
+        "9편 (마 6:14 이하)",
+        "10편 (마 7:21 이하)",
+        "11편 (마 9:14 이하)",
+        "12편 (마 10:9 이하)",
+        "13편 (마 11:7 이하)",
+        "14편 (마 12:9 이하)",
+        "15편 (마 12:38 이하)",
+        "16편 (마 13:44 이하)",
+        "17편 (눅 16:1 이하)",
+        "18편 (마 14:1 이하)",
+        "19편 (마 15:21 이하)",
+        "20편 (마 17:1 이하)",
+        "21편 (눅 15:25 이하)",
+        "22편 (마 19:13 이하)",
+        "23편 (마 20:29 이하)",
+        "24편 (마 21:23 이하)",
+        "25편 (마 22:41 이하)",
+        "26편 (막 12:41 이하)",
+        "27편 (마 24:32 이하)",
+        "28편 (마 26:14 이하)",
+        "29편 (마 26:45 이하)",
+        "30편 (마 27:15 이하)",
+        "31편 (마 27:57 이하)",
+        "32편 (눅 24:41 이하)"
+      ],
+      "pdf": "2612071626_칼빈의_공관복음조화주석_CO45_AI번역판.pdf",
+      "pdf_pages": 1415,
+      "pdf_url": "https://www.dropbox.com/scl/fi/y5zlfgp7ydgh0ccivyxiu/0078_-_-_CO45.pdf?rlkey=kqmf6zfbd50k00p6vavlp0juj&raw=1",
+      "pdf_size": 4531242
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 45권. 바탕 자료: HEIMATSUCHE 블로그 「칼빈 공관복음 주석」(https://heimatsuche.tistory.com/70)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 32,
+      "title": "칼빈 공관복음 주석",
+      "url": "https://heimatsuche.tistory.com/70"
+    }
+  ]
+}

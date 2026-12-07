@@ -385,7 +385,8 @@
   "도서 「칼빈의 에베소서 주석」(CO 51) 공개: 논지와 1–6장 주석을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Calvin's Commentary on Ephesians (CO 51) published: the argument and chapters 1–6 alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)",
   "도서 「그리스도의 속상에 관한 논쟁집」(투레티누스) 공개: 저자의 머리말과 열두 신학 논쟁을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Disputations on the Satisfaction of Christ — preface and twelve disputations side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog",
   "도서 「기독교와 자유주의」(메이첸, 1923) 공개: 머리말과 일곱 장, 원주 29개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Christianity and Liberalism (Machen, 1923) — preface, seven chapters and 29 notes, side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「그리스도의 동정녀 탄생」(메이첸, 1930) 공개: 머리말과 서론, 열다섯 장, 원주 776개를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집하고 원주는 초판에서 직접 옮김": "Book: The Virgin Birth of Christ (Machen, 1930) — preface, introduction, fifteen chapters and 776 notes, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog; the notes translated directly from the first edition"
+  "도서 「그리스도의 동정녀 탄생」(메이첸, 1930) 공개: 머리말과 서론, 열다섯 장, 원주 776개를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집하고 원주는 초판에서 직접 옮김": "Book: The Virgin Birth of Christ (Machen, 1930) — preface, introduction, fifteen chapters and 776 notes, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog; the notes translated directly from the first edition",
+  "도서 「칼빈의 공관복음 조화 주석」(CO 45) 공개: 32편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,409쪽, 부록 4종)": "Book: Calvin's Commentary on a Harmony of the Gospels (CO 45) published: 32 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,409 pages, four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1686,6 +1687,17 @@
    "source_short": "1930 edition",
    "volumes": {
     "1": "The Virgin Birth of Christ"
+   }
+  },
+  "calvin/co45-harmony-gospels": {
+   "title": "Commentary on a Harmony of the Gospels (CO 45)",
+   "cite_title": "Harmony of the Gospels",
+   "summary": "Calvin's Latin commentary on a harmony of Matthew, Mark and Luke (1555; CO 45, cols. 1–830). Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 45)",
+   "unit": "Part",
+   "units": "parts",
+   "volumes": {
+    "1": "Commentary on a Harmony of the Gospels (CO 45)"
    }
   }
  },

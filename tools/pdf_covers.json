@@ -1541,6 +1541,26 @@
    "blurb": "메이첸이 1930년에 펴낸 책입니다. 그리스도의 동정녀 탄생에 대한 교회의 믿음이 어디서 왔는지를 따져, 2세기 교회의 증언과 누가복음·마태복음의 탄생 기사를 살피고 유대교 기원설과 이교 기원설을 검토한 끝에, 그 믿음이 사실에 근거한다고 논증합니다. 원주 776개를 실었습니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/machen/virgin-birth-of-christ/pdf/*.pdf"
+  },
+  {
+   "pdf": "content/calvin/co45-harmony-gospels/pdf/*공관복음조화주석_CO45*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 18",
+   "badge": "CR 73 (CO 45)",
+   "badge_b": "CR 73 · CO 45",
+   "title": "칼빈의 공관복음 조화 주석",
+   "title_b": [
+    "칼빈의",
+    "공관복음 조화 주석"
+   ],
+   "sub": [
+    "마태·마가·누가복음"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 45",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. 인터넷 아카이브 공개 스캔본(ioanniscalviniop0045vari) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 칼빈 전집(CO) 45권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {
