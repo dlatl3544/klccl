@@ -1462,6 +1462,46 @@
    "author_id": "beza",
    "blurb": "테오도르 베자(1519–1605)는 칼빈의 뒤를 이어 제네바 교회와 아카데미를 이끈 종교개혁자입니다. 이 논고는 교회의 출교와 장로회가 하나님의 말씀에 근거한 제도임을 밝히며, 교회의 권징을 국가 통치자에게 맡기려 한 토마스 에라스투스의 논제를 하나씩 반박합니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "series": "종교개혁 고전 · 루터 저작 · 루터 논고 2",
+   "badge": "WA 18",
+   "badge_b": "WA 18 · 600–787쪽",
+   "title": "노예의지론",
+   "title_b": [
+    "루터의",
+    "노예의지론"
+   ],
+   "sub": [
+    "De servo arbitrio · 1525년"
+   ],
+   "latin": "De servo arbitrio · Wittenberg 1525",
+   "author": "마르틴 루터 지음",
+   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 18. Band, Weimar 1908, 600–787쪽(WA 18:600–787) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege18luthuoft).",
+   "author_id": "luther",
+   "blurb": "마르틴 루터가 1525년 에라스뮈스의 『자유의지론』에 답하여 쓴 라틴어 논고입니다. 바이마르판 루터 전집 18권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "pdf": "content/luther/bondage-of-the-will/pdf/*.pdf"
+  },
+  {
+   "series": "열린 제네바 총서 · 칼빈 주석 18",
+   "badge": "CR 79 (CO 51)",
+   "badge_b": "CR 79 · CO 51",
+   "title": "칼빈의 에베소서 주석",
+   "title_b": [
+    "칼빈의",
+    "에베소서 주석"
+   ],
+   "sub": [
+    "Commentarius in Epistolam Pauli ad Ephesios"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 51",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 51 (Corpus Reformatorum 79), Brunsvigae 1895. 제네바 대학 아카이브(unige:650) 공개 PDF 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 라틴어 에베소서 주석입니다. 칼빈 전집(CO) 51권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "pdf": "content/calvin/co51-ephesians-commentary/pdf/*.pdf"
   }
  ],
  "authors": {

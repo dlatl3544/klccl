@@ -1,0 +1,57 @@
+{
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "에베소서 주석 (CO 51)",
+  "cite_title": "에베소서 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 51)",
+  "unit": "장",
+  "co": [
+    51
+  ],
+  "bible": [
+    "엡"
+  ],
+  "summary": "칼빈 전집 51권 141–240단에 실린 라틴어 에베소서 주석으로, 논지와 1–6장의 풀이를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 51 (Corpus Reformatorum 79), Brunsvigae 1895. 제네바 대학 아카이브(unige:650) 공개 PDF.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 51 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "source_note": "라틴어: 칼빈 전집 51권(제네바 대학 아카이브 PDF, archive.org 스캔본은 30단가량이 빠져 쓰지 않음). 바탕 자료: HEIMATSUCHE 블로그 「칼빈 에베소서 주석」(https://heimatsuche.tistory.com/93)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 8,
+      "title": "칼빈 에베소서 주석",
+      "url": "https://heimatsuche.tistory.com/93"
+    }
+  ],
+  "id": "co51-ephesians-commentary",
+  "author": "calvin",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "에베소서 주석 (CO 51)",
+      "from": 1,
+      "to": 8,
+      "co": 51,
+      "labels": [
+        "서론",
+        "엡1",
+        "엡2",
+        "엡3",
+        "엡4(1)",
+        "엡4(2)",
+        "엡5",
+        "엡6"
+      ],
+      "pdf": "2612071615_칼빈의_에베소서주석_CO51_AI번역판.pdf",
+      "pdf_pages": 188,
+      "pdf_url": "https://www.dropbox.com/scl/fi/8g7mbvba61oit1dwrbguv/0083_-_-_CO51.pdf?rlkey=99uahtpaimty9ahpc4v7jljju&raw=1",
+      "pdf_size": 997980
+    }
+  ]
+}

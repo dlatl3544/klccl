@@ -1,0 +1,67 @@
+{
+  "series": "luther",
+  "branch": "treatises",
+  "title": "노예의지론",
+  "cite_title": "노예의지론",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, WA 18, 1908)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "마르틴 루터(1483–1546)가 1525년 에라스뮈스의 『자유의지론』(1524)에 답하여 쓴 라틴어 논고입니다. 사람의 의지는 구원에 관하여 스스로 아무것도 할 수 없고 오직 하나님의 은혜로만 구원받는다는 것을 성경으로 논증합니다. 바이마르판 루터 전집(WA) 18권 600–787쪽의 본문과 나란히 읽습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "source": "wa",
+  "source_short": "WA 18 (1908)",
+  "page_prefix": "WA 18:",
+  "page_prefix_en": "WA 18:",
+  "page_suffix": "",
+  "range_prefix": "WA 18:",
+  "check_label": "WA 권:쪽",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(WA 18 쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (WA 18 page).",
+  "source_note": "라틴어: archive.org werkekritischege18luthuoft(WA 18, 1908, 토론토 대학 소장본) 글자층. 바탕 자료: HEIMATSUCHE 블로그 「마르틴 루터 - 노예의지론 전체 번역본」(https://heimatsuche.tistory.com/3)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 16,
+      "title": "마르틴 루터 - 노예의지론 전체 번역본",
+      "url": "https://heimatsuche.tistory.com/3"
+    }
+  ],
+  "id": "bondage-of-the-will",
+  "author": "luther",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "노예의지론",
+      "from": 1,
+      "to": 16,
+      "co": null,
+      "labels": [
+        "WA 18:600–612",
+        "WA 18:612–626",
+        "WA 18:626–639",
+        "WA 18:639–653",
+        "WA 18:653–664",
+        "WA 18:664–677",
+        "WA 18:677–688",
+        "WA 18:688–700",
+        "WA 18:700–711",
+        "WA 18:712–723",
+        "WA 18:723–737",
+        "WA 18:737–748",
+        "WA 18:749–760",
+        "WA 18:760–771",
+        "WA 18:771–781",
+        "WA 18:781–787"
+      ],
+      "pdf": "2612071613_루터의_노예의지론_WA18_AI번역판.pdf",
+      "pdf_pages": 351,
+      "pdf_url": "https://www.dropbox.com/scl/fi/ckbbzzvzw8mueitulwk3u/0086_-_-_WA18.pdf?rlkey=8plgrfmjrromicb3399xaurg4&raw=1",
+      "pdf_size": 1453839
+    }
+  ]
+}

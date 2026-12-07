@@ -375,7 +375,9 @@
   "도서 「시편 연구」 제5권 공개: 시편 61–80편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 786쪽, 번역 본문 v2.4와 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 5: a verse-by-verse analysis of Psalms 61–80 comparing the Hebrew text with the ancient versions and seven commentaries (786-page PDF with the revised translation v2.4, its change log, and indexes of Scripture references and names)",
   "도서 「칼빈의 소선지서 강해 3」(CO 44) 공개: 스바냐·학개·스가랴·말라기 강해 26편을 라틴어 원문과 나란히. 스바냐·학개·스가랴는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집했고, 말라기는 원문에서 직접 옮김(PDF 880쪽, 부록 4종)": "Book: Calvin's Lectures on the Minor Prophets, vol. 3 (CO 44) published: Zephaniah, Haggai, Zechariah and Malachi in 26 parts, alongside the Latin original. Zephaniah–Zechariah re-edited against the original from AI translation material published on the HEIMATSUCHE blog; Malachi translated directly from the Latin (PDF 880 pages, four appendices)",
   "도서 「바울 종교의 기원」(메이첸, 1921) 공개: 제임스 스프런트 강좌 여덟 장과 원주 237개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Origin of Paul's Religion (Machen, 1921) — eight lectures and 237 notes, side by side with the English original; re-edited from AI translation material on the HEIMATSUCHE blog",
-  "도서 「베자의 참된 출교와 그리스도교 장로회」 공개: 에라스투스의 논제에 맞서 출교와 장로회를 변호한 베자의 논고(1590) 9장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 242쪽, 부록 4종)": "Book: Beza's Treatise on True Excommunication and the Christian Presbytery published: Beza's reply to Erastus's theses (1590), 9 chapters alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 242 pages, four appendices)"
+  "도서 「베자의 참된 출교와 그리스도교 장로회」 공개: 에라스투스의 논제에 맞서 출교와 장로회를 변호한 베자의 논고(1590) 9장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 242쪽, 부록 4종)": "Book: Beza's Treatise on True Excommunication and the Christian Presbytery published: Beza's reply to Erastus's theses (1590), 9 chapters alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 242 pages, four appendices)",
+  "도서 「루터의 노예의지론」(WA 18) 공개: 1525년 에라스뮈스에게 답한 라틴어 논고를 16편으로 나누어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Luther's The Bondage of the Will (WA 18) published: the 1525 Latin reply to Erasmus in 16 parts, alongside the original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)",
+  "도서 「칼빈의 에베소서 주석」(CO 51) 공개: 논지와 1–6장 주석을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Calvin's Commentary on Ephesians (CO 51) published: the argument and chapters 1–6 alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1617,6 +1619,30 @@
    "unit": "Chapter",
    "units": "chapters",
    "orig_label": "Original (Latin, London 1590)"
+  },
+  "luther/bondage-of-the-will": {
+   "title": "The Bondage of the Will",
+   "cite_title": "The Bondage of the Will",
+   "summary": "Martin Luther's 1525 Latin reply to Erasmus's Diatribe on Free Will, read alongside the Weimar edition (WA 18:600–787). Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, WA 18, 1908)",
+   "source_short": "WA 18 (1908)",
+   "page_prefix": "WA 18:",
+   "unit": "Part",
+   "units": "parts",
+   "volumes": {
+    "1": "The Bondage of the Will"
+   }
+  },
+  "calvin/co51-ephesians-commentary": {
+   "title": "Commentary on Ephesians (CO 51)",
+   "cite_title": "Commentary on Ephesians",
+   "summary": "Calvin's Latin commentary on Ephesians (CO 51, cols. 141–240), with the argument and chapters 1–6. Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, CO 51)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "volumes": {
+    "1": "Commentary on Ephesians (CO 51)"
+   }
   }
  },
  "bible_books": {
