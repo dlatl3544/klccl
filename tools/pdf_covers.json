@@ -1778,6 +1778,26 @@
    "blurb": "투레티누스의 『논박신학 강요』 제3부입니다. 교회의 본질과 표지와 권세, 세례와 성찬을 비롯한 성례, 죽음과 부활과 심판과 영생 같은 마지막 일들을 78문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
    "author_id": "turretin",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/luther/dictata-psalterium-2/pdf/*.pdf",
+   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 2",
+   "badge": "WA 4",
+   "badge_b": "WA 4 · 1–462쪽",
+   "title": "첫 시편 강해 2",
+   "title_b": [
+    "루터의",
+    "첫 시편 강해 2"
+   ],
+   "sub": [
+    "시편 85–150편 · 1513–1516년"
+   ],
+   "latin": "Dictata super Psalterium · Wittenberg 1513–1516",
+   "author": "마르틴 루터 지음",
+   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 4. Band, Weimar 1886, 1–462쪽(WA 4:1–462) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege04luthuoft).",
+   "author_id": "luther",
+   "blurb": "마르틴 루터가 비텐베르크 대학에서 처음 한 시편 강의(1513–1516)의 뒷부분입니다. 바이마르판 루터 전집 4권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {
