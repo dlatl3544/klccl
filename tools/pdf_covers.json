@@ -1600,6 +1600,46 @@
    "blurb": "마르틴 루터가 1513–1516년 비텐베르크에서 한 첫 시편 강의의 1권(서문, 시편 1–84편)입니다. 바이마르판 루터 전집 3권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "pdf": "content/luther/dictata-psalterium-1/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 대니얼 닐",
+   "badge": "제1권 · 1732",
+   "badge_b": "영어, 1732년판",
+   "title": "청교도 역사 1",
+   "title_b": [
+    "청교도 역사",
+    "제1권"
+   ],
+   "sub": [
+    "종교개혁부터 엘리자베스 여왕의 죽음까지"
+   ],
+   "latin": "The History of the Puritans",
+   "author": "대니얼 닐 지음",
+   "source": "영어 저본: The History of the Puritans, vol. 1, London: Richard Hett, 1732.",
+   "author_id": "neal",
+   "blurb": "대니얼 닐(1678–1743)이 비국교도의 처지에서 쓴 『청교도 역사』 제1권입니다. 종교개혁부터 엘리자베스 여왕의 죽음까지 청교도들이 예배와 교회 정치의 개혁을 위해 겪은 논쟁과 박해를 당대 문서와 함께 서술합니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/neal/history-of-the-puritans-1/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 대니얼 닐",
+   "badge": "제2권 · 1733",
+   "badge_b": "영어, 1733년판",
+   "title": "청교도 역사 2",
+   "title_b": [
+    "청교도 역사",
+    "제2권"
+   ],
+   "sub": [
+    "엘리자베스 여왕의 죽음부터 1642년 내전의 시작까지"
+   ],
+   "latin": "The History of the Puritans",
+   "author": "대니얼 닐 지음",
+   "source": "영어 저본: The History of the Puritans, vol. 2, London: Richard Hett, 1733.",
+   "author_id": "neal",
+   "blurb": "대니얼 닐(1678–1743)이 비국교도의 처지에서 쓴 『청교도 역사』 제2권입니다. 엘리자베스 여왕의 죽음부터 1642년 내전의 시작까지 청교도들이 예배와 교회 정치의 개혁을 위해 겪은 논쟁과 박해를 당대 문서와 함께 서술합니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/neal/history-of-the-puritans-2/pdf/*.pdf"
   }
  ],
  "authors": {
@@ -1677,6 +1717,11 @@
    "name": "프란키스쿠스 투레티누스",
    "bg": "#1a3a34",
    "line": "#56716a"
+  },
+  "neal": {
+   "name": "대니얼 닐",
+   "bg": "#1e3328",
+   "line": "#566b60"
   }
  }
 }

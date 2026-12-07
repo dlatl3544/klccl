@@ -1,0 +1,64 @@
+{
+  "id": "history-of-the-puritans-2",
+  "author": "neal",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "청교도 역사 2",
+  "cite_title": "청교도 역사 2",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어, 1733년판)",
+  "unit": "장",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1733년판",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "1733년 원서의 쪽",
+  "summary": "대니얼 닐의 『청교도 역사』(1732–1738, 전 4권) 제2권(1733년 초판)으로, 엘리자베스 여왕의 죽음부터 1642년 내전의 시작까지 잉글랜드 청교도와 비국교도의 역사를 다룹니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1733년 원서의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1733 original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "영어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "청교도 역사 2",
+      "from": 1,
+      "to": 14,
+      "co": null,
+      "labels": [
+        "서문",
+        "제1장 엘리자베스 여왕의 죽음부터 밴크로프트 대주교의 죽음까지",
+        "제2장 밴크로프트 대주교의 죽음부터 제임스 1세 국왕의 죽음까지",
+        "제3장 제임스 1세 국왕의 죽음부터 찰스 1세 국왕의 제3차 의회 해산까지",
+        "제4장 제3차 의회 해산부터 애벗 대주교의 죽음까지",
+        "제5장 애벗 대주교의 죽음부터 1637년 스코틀랜드 소요의 시작까지",
+        "제6장 스코틀랜드 소요의 시작부터 1640년 장기의회까지",
+        "제7장 장기의회의 성격과 로드 대주교의 탄핵",
+        "제8장 홀 주교와 스멕팀누스의 논쟁과 교계 제도를 둘러싼 청원들",
+        "제9장 스트래퍼드 백작의 탄핵부터 의회 휴회까지",
+        "제10장 의회의 재개회부터 국왕이 화이트홀을 떠날 때까지",
+        "제11장 국왕이 화이트홀을 떠난 때부터 내전의 시작까지",
+        "제12장 잉글랜드 국교회의 상태와 내전의 근거",
+        "부록"
+      ],
+      "pdf": "2612080021_닐의_청교도역사_2권_AI번역판.pdf",
+      "pdf_pages": 668,
+      "pdf_url": "https://www.dropbox.com/scl/fi/324l5oecbdme05vboqfow/0101_-_-_2.pdf?rlkey=cegifp6m5knl43y58feljf30s&raw=1",
+      "pdf_size": 2505947
+    }
+  ],
+  "source_note": "영어: Daniel Neal, The History of the Puritans, vol. 2 (London: Richard Hett, 1733), 인터넷 아카이브 스캔본. 바탕 자료: HEIMATSUCHE 블로그 「다니엘 닐 Daniel Neal - 청교도의 역사 (1732~38년)」(https://heimatsuche.tistory.com/16)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 14,
+      "title": "다니엘 닐 Daniel Neal - 청교도의 역사 (1732~38년)",
+      "url": "https://heimatsuche.tistory.com/16"
+    }
+  ]
+}

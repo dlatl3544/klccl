@@ -107,6 +107,11 @@
    "name": "Francis Turretin",
    "desc": "Professor of theology at the Academy of Geneva. His Institutio Theologiae Elencticae summed up Reformed orthodox dogmatics against Socinians, Remonstrants and Roman Catholics.",
    "life": "1623–1687"
+  },
+  "neal": {
+   "name": "Daniel Neal",
+   "desc": "English Independent minister in London and historian of the Puritans and Protestant Nonconformists.",
+   "life": "1678–1743"
   }
  },
  "eras": {
@@ -389,7 +394,9 @@
   "도서 「그리스도의 동정녀 탄생」(메이첸, 1930) 공개: 머리말과 서론, 열다섯 장, 원주 776개를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집하고 원주는 초판에서 직접 옮김": "Book: The Virgin Birth of Christ (Machen, 1930) — preface, introduction, fifteen chapters and 776 notes, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog; the notes translated directly from the first edition",
   "도서 「칼빈의 공관복음 조화 주석」(CO 45) 공개: 32편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,409쪽, 부록 4종)": "Book: Calvin's Commentary on a Harmony of the Gospels (CO 45) published: 32 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,409 pages, four appendices)",
   "도서 「논박신학 강요 1」(투레티누스) 공개: 헌정사·서문과 제1–10주제 143문항을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Institutes of Elenctic Theology, Part 1 — dedication, preface and topics 1–10 (143 questions) side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog",
-  "도서 「루터의 첫 시편 강해 1」(WA 3) 공개: 1513–1516년 첫 시편 강의의 서문과 시편 1–84편을 60편으로 나누어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,351쪽, 부록 4종)": "Book: Luther's First Lectures on the Psalms, vol. 1 (WA 3) published: the preface and Psalms 1–84 of the Dictata super Psalterium (1513–16) in 60 parts, alongside the original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)"
+  "도서 「루터의 첫 시편 강해 1」(WA 3) 공개: 1513–1516년 첫 시편 강의의 서문과 시편 1–84편을 60편으로 나누어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,351쪽, 부록 4종)": "Book: Luther's First Lectures on the Psalms, vol. 1 (WA 3) published: the preface and Psalms 1–84 of the Dictata super Psalterium (1513–16) in 60 parts, alongside the original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)",
+  "도서 「청교도 역사 1」(닐, 1732) 공개: 종교개혁부터 엘리자베스 여왕의 죽음까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 1 (Neal, 1732) — from the Reformation to the death of Queen Elizabeth, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「청교도 역사 2」(닐, 1733) 공개: 엘리자베스 여왕의 죽음부터 1642년 내전의 시작까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 2 (Neal, 1733) — from the death of Queen Elizabeth to the beginning of the Civil War in 1642, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1727,6 +1734,30 @@
    "units": "parts",
    "volumes": {
     "1": "First Lectures on the Psalms, vol. 1"
+   }
+  },
+  "neal/history-of-the-puritans-1": {
+   "title": "The History of the Puritans, vol. 1",
+   "cite_title": "The History of the Puritans",
+   "summary": "Volume 1 (1732) of Daniel Neal's History of the Puritans, from the Reformation to the death of Queen Elizabeth. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1732)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1732 edition",
+   "volumes": {
+    "1": "The History of the Puritans, vol. 1"
+   }
+  },
+  "neal/history-of-the-puritans-2": {
+   "title": "The History of the Puritans, vol. 2",
+   "cite_title": "The History of the Puritans",
+   "summary": "Volume 2 (1733) of Daniel Neal's History of the Puritans, from the death of Queen Elizabeth to the beginning of the Civil War in 1642. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1733)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1733 edition",
+   "volumes": {
+    "1": "The History of the Puritans, vol. 2"
    }
   }
  },
