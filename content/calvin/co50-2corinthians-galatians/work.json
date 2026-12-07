@@ -1,0 +1,75 @@
+{
+  "id": "co50-2corinthians-galatians",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "고린도후서·갈라디아서 주석 (CO 50)",
+  "cite_title": "고린도후서·갈라디아서 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 50)",
+  "unit": "장",
+  "co": [
+    50
+  ],
+  "bible": [
+    "고후",
+    "갈"
+  ],
+  "summary": "칼빈의 라틴어 고린도후서 주석과 갈라디아서 주석(1548년)으로, 칼빈 전집 50권 5–268단을 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 50 (Corpus Reformatorum 78), Brunsvigae 1893. Internet Archive operaquaesupersu0050calv_c6j3 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 50 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "고린도후서·갈라디아서 주석 (CO 50)",
+      "from": 1,
+      "to": 19,
+      "co": 50,
+      "labels": [
+        "고린도후서 1장",
+        "고린도후서 2장",
+        "고린도후서 3장",
+        "고린도후서 4장",
+        "고린도후서 5장",
+        "고린도후서 6장",
+        "고린도후서 7장",
+        "고린도후서 8장",
+        "고린도후서 9장",
+        "고린도후서 10장",
+        "고린도후서 11장",
+        "고린도후서 12장",
+        "고린도후서 13장",
+        "갈라디아서 1장",
+        "갈라디아서 2장",
+        "갈라디아서 3장",
+        "갈라디아서 4장",
+        "갈라디아서 5장",
+        "갈라디아서 6장"
+      ],
+      "pdf": "2612080059_칼빈의_고린도후서갈라디아서주석_CO50_AI번역판.pdf",
+      "pdf_pages": 472,
+      "pdf_size": 1819555,
+      "pdf_url": "https://www.dropbox.com/scl/fi/bz55giycb8jbykma5kaeq/0082_-_-_CO50.pdf?rlkey=r9prl4kbq7mve4p847fa32lee&raw=1"
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 50권. 바탕 자료: HEIMATSUCHE 블로그 「칼빈 고린도후서 주석」(https://heimatsuche.tistory.com/95), 「칼빈 갈라디아서 주석」(https://heimatsuche.tistory.com/92)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 13,
+      "title": "칼빈 고린도후서 주석",
+      "url": "https://heimatsuche.tistory.com/95"
+    },
+    {
+      "from": 14,
+      "to": 19,
+      "title": "칼빈 갈라디아서 주석",
+      "url": "https://heimatsuche.tistory.com/92"
+    }
+  ]
+}
