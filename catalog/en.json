@@ -97,6 +97,11 @@
    "name": "Philip Schaff",
    "desc": "Swiss-born American church historian. His Creeds of Christendom (1877, 3 vols.) gathered the creeds and confessions from the ancient church to the nineteenth century with their original texts. It is the main source edition for the KLCCL Creeds tab.",
    "life": "1819–1893"
+  },
+  "machen": {
+   "name": "J. Gresham Machen",
+   "desc": "New Testament scholar at Princeton Theological Seminary and founder of Westminster Theological Seminary. He defended orthodox Reformed theology and the historicity of the New Testament against liberal theology.",
+   "life": "1881–1937"
   }
  },
  "eras": {
@@ -368,7 +373,8 @@
   "도서 「칼빈의 소선지서 강해 1」(CO 42) 공개: 칼빈의 서문과 호세아·요엘 강해 20편을 라틴어 원문과 나란히. 호세아는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집했고, 요엘은 원문에서 직접 옮김(PDF 731쪽, 부록 4종)": "Book: Calvin's Lectures on the Minor Prophets, vol. 1 (CO 42) published: Calvin's preface and the lectures on Hosea and Joel in 20 parts, alongside the Latin original. Hosea re-edited against the original from AI translation material published on the HEIMATSUCHE blog; Joel translated directly from the Latin (PDF 731 pages, four appendices)",
   "도서 「칼빈의 소선지서 강해 2」(CO 43) 공개: 아모스·오바댜·요나·미가·나훔·하박국 강해 31편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1,029쪽, 부록 4종)": "Book: Calvin's Lectures on the Minor Prophets, vol. 2 (CO 43) published: Amos, Obadiah, Jonah, Micah, Nahum and Habakkuk in 31 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,029 pages, four appendices)",
   "도서 「시편 연구」 제5권 공개: 시편 61–80편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 786쪽, 번역 본문 v2.4와 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 5: a verse-by-verse analysis of Psalms 61–80 comparing the Hebrew text with the ancient versions and seven commentaries (786-page PDF with the revised translation v2.4, its change log, and indexes of Scripture references and names)",
-  "도서 「칼빈의 소선지서 강해 3」(CO 44) 공개: 스바냐·학개·스가랴·말라기 강해 26편을 라틴어 원문과 나란히. 스바냐·학개·스가랴는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집했고, 말라기는 원문에서 직접 옮김(PDF 880쪽, 부록 4종)": "Book: Calvin's Lectures on the Minor Prophets, vol. 3 (CO 44) published: Zephaniah, Haggai, Zechariah and Malachi in 26 parts, alongside the Latin original. Zephaniah–Zechariah re-edited against the original from AI translation material published on the HEIMATSUCHE blog; Malachi translated directly from the Latin (PDF 880 pages, four appendices)"
+  "도서 「칼빈의 소선지서 강해 3」(CO 44) 공개: 스바냐·학개·스가랴·말라기 강해 26편을 라틴어 원문과 나란히. 스바냐·학개·스가랴는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집했고, 말라기는 원문에서 직접 옮김(PDF 880쪽, 부록 4종)": "Book: Calvin's Lectures on the Minor Prophets, vol. 3 (CO 44) published: Zephaniah, Haggai, Zechariah and Malachi in 26 parts, alongside the Latin original. Zephaniah–Zechariah re-edited against the original from AI translation material published on the HEIMATSUCHE blog; Malachi translated directly from the Latin (PDF 880 pages, four appendices)",
+  "도서 「바울 종교의 기원」(메이첸, 1921) 공개: 제임스 스프런트 강좌 여덟 장과 원주 237개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Origin of Paul's Religion (Machen, 1921) — eight lectures and 237 notes, side by side with the English original; re-edited from AI translation material on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1585,6 +1591,18 @@
    "units": "chapters",
    "volumes": {
     "1": "Lectures on the Minor Prophets, vol. 3 (CO 44)"
+   }
+  },
+  "machen/origin-of-pauls-religion": {
+   "title": "The Origin of Paul's Religion",
+   "cite_title": "The Origin of Paul's Religion",
+   "summary": "Machen's James Sprunt Lectures (1921) at Union Theological Seminary in Virginia, arguing that the religion of Paul cannot be explained as derived from Jewish apocalyptic or the mystery religions of the Hellenistic age, but only from Jesus and the primitive Jerusalem church. With all 237 of Machen's notes.",
+   "orig_label": "Original (English, 1921)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1921 edition",
+   "volumes": {
+    "1": "The Origin of Paul's Religion"
    }
   }
  },

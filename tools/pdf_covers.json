@@ -1422,6 +1422,25 @@
    "author_id": "calvin",
    "blurb": "칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 스바냐부터 말라기까지입니다. 칼빈 전집(CO) 44권을 저본으로, 스바냐·학개·스가랴는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 말라기는 라틴어 원문에서 직접 옮겼습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/machen/origin-of-pauls-religion/pdf/*.pdf",
+   "series": "개혁파 고전 · J. 그레셤 메이첸",
+   "badge": "영어 원문 대조",
+   "badge_b": "영어, 1921년판",
+   "title": "바울 종교의 기원",
+   "title_b": [
+    "바울 종교의 기원"
+   ],
+   "sub": [
+    "제임스 스프런트 강좌"
+   ],
+   "latin": "The Origin of Paul's Religion",
+   "author": "J. 그레셤 메이첸 지음",
+   "source": "영어 저본: The Origin of Paul's Religion, New York: Macmillan, 1921.",
+   "author_id": "machen",
+   "blurb": "메이첸이 1921년 버지니아 유니언 신학교의 제임스 스프런트 강좌에서 한 강연입니다. 바울의 종교가 예수와 예루살렘 교회에서 나왔는지, 아니면 유대교 묵시 사상이나 헬레니즘 시대의 신비 종교에서 나왔는지를 따져, 자연주의적 설명들이 바울을 설명하지 못함을 논증합니다. 원주 237개를 실었습니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
@@ -1484,6 +1503,11 @@
    "name": "필립 샤프",
    "bg": "#3a2433",
    "line": "#6c5866"
+  },
+  "machen": {
+   "name": "J. 그레셤 메이첸",
+   "bg": "#40381a",
+   "line": "#73694a"
   }
  }
 }
