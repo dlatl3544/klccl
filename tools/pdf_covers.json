@@ -1640,6 +1640,46 @@
    "blurb": "대니얼 닐(1678–1743)이 비국교도의 처지에서 쓴 『청교도 역사』 제2권입니다. 엘리자베스 여왕의 죽음부터 1642년 내전의 시작까지 청교도들이 예배와 교회 정치의 개혁을 위해 겪은 논쟁과 박해를 당대 문서와 함께 서술합니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/neal/history-of-the-puritans-2/pdf/*.pdf"
+  },
+  {
+   "pdf": "content/calvin/co47-john-commentary/pdf/*요한복음주석_CO47*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 19",
+   "badge": "CR 75 (CO 47)",
+   "badge_b": "CR 75 · CO 47",
+   "title": "칼빈의 요한복음 주석",
+   "title_b": [
+    "칼빈의",
+    "요한복음 주석"
+   ],
+   "sub": [
+    "요한복음"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 47",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 47 (Corpus Reformatorum 75), Brunsvigae 1892. 인터넷 아카이브 공개 스캔본(operaquaesupersu0075calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 라틴어 요한복음 주석(In Evangelium Ioannis commentarius, 1553년, 칼빈 전집 47권 VII–VIII쪽, 1–460단)으로, 논지와 1–21장의 주석을 담았습니다. 칼빈 전집(CO) 47권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/calvin/co48-acts-commentary/pdf/*사도행전주석_CO48*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 20",
+   "badge": "CR 76 (CO 48)",
+   "badge_b": "CR 76 · CO 48",
+   "title": "칼빈의 사도행전 주석",
+   "title_b": [
+    "칼빈의",
+    "사도행전 주석"
+   ],
+   "sub": [
+    "사도행전"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 48",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 48 (Corpus Reformatorum 76), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 칼빈 전집(CO) 48권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {

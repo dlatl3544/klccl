@@ -1,0 +1,70 @@
+{
+  "id": "co47-john-commentary",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "요한복음 주석 (CO 47)",
+  "cite_title": "요한복음 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 47)",
+  "unit": "장",
+  "co": [
+    47
+  ],
+  "bible": [
+    "요"
+  ],
+  "summary": "칼빈의 라틴어 요한복음 주석(In Evangelium Ioannis commentarius, 1553년, 칼빈 전집 47권 VII–VIII쪽, 1–460단)으로, 논지와 1–21장의 주석을 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 47 (Corpus Reformatorum 75), Brunsvigae 1892. Internet Archive operaquaesupersu0075calv 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 47 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "요한복음 주석 (CO 47)",
+      "from": 1,
+      "to": 21,
+      "co": 47,
+      "labels": [
+        "요한복음 1장",
+        "요한복음 2장",
+        "요한복음 3장",
+        "요한복음 4장",
+        "요한복음 5장",
+        "요한복음 6장",
+        "요한복음 7장",
+        "요한복음 8장",
+        "요한복음 9장",
+        "요한복음 10장",
+        "요한복음 11장",
+        "요한복음 12장",
+        "요한복음 13장",
+        "요한복음 14장",
+        "요한복음 15장",
+        "요한복음 16장",
+        "요한복음 17장",
+        "요한복음 18장",
+        "요한복음 19장",
+        "요한복음 20장",
+        "요한복음 21장"
+      ],
+      "pdf": "2612080011_칼빈의_요한복음주석_CO47_AI번역판.pdf",
+      "pdf_pages": 829,
+      "pdf_url": "https://www.dropbox.com/scl/fi/m4lhd0pdu6icx6nq6dyul/0079_-_-_CO47.pdf?rlkey=skimxh7tei201idv3igka422s&raw=1",
+      "pdf_size": 2801596
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 47권. 바탕 자료: HEIMATSUCHE 블로그 「칼빈 요한복음 주석」(https://heimatsuche.tistory.com/183)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 21,
+      "title": "칼빈 요한복음 주석",
+      "url": "https://heimatsuche.tistory.com/183"
+    }
+  ]
+}
