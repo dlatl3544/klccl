@@ -1719,6 +1719,26 @@
    "blurb": "대니얼 닐(1678–1743)이 비국교도의 처지에서 쓴 『청교도 역사』 제3권입니다. 1642년 내전의 시작부터 찰스 1세의 죽음까지 청교도들이 예배와 교회 정치의 개혁을 위해 겪은 논쟁과 박해를 당대 문서와 함께 서술합니다. 권 끝에 제1권에 대한 반론에 답한 「검토」를 함께 실었습니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/neal/history-of-the-puritans-3/pdf/*.pdf"
+  },
+  {
+   "pdf": "content/calvin/co49-romans-1corinthians/pdf/*로마서고린도전서주석_CO49*.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 21",
+   "badge": "CR 77 (CO 49)",
+   "badge_b": "CR 77 · CO 49",
+   "title": "칼빈의 로마서·고린도전서 주석",
+   "title_b": [
+    "칼빈의",
+    "로마서·고린도전서 주석"
+   ],
+   "sub": [
+    "로마서 · 고린도전서"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 49",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 49 (Corpus Reformatorum 77), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 칼빈 전집 49권 1–574단을 담았습니다. 칼빈 전집(CO) 49권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {

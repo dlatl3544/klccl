@@ -1,0 +1,88 @@
+{
+  "id": "co49-romans-1corinthians",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "로마서·고린도전서 주석 (CO 49)",
+  "cite_title": "로마서·고린도전서 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 49)",
+  "unit": "장",
+  "co": [
+    49
+  ],
+  "bible": [
+    "롬",
+    "고전"
+  ],
+  "summary": "칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 칼빈 전집 49권 1–574단을 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 49 (Corpus Reformatorum 77), Brunsvigae 1892. 제네바 대학 공개 아카이브(Archive ouverte UNIGE, unige:650) 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 49 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "로마서·고린도전서 주석 (CO 49)",
+      "from": 1,
+      "to": 32,
+      "co": 49,
+      "labels": [
+        "로마서 1장",
+        "로마서 2장",
+        "로마서 3장",
+        "로마서 4장",
+        "로마서 5장",
+        "로마서 6장",
+        "로마서 7장",
+        "로마서 8장",
+        "로마서 9장",
+        "로마서 10장",
+        "로마서 11장",
+        "로마서 12장",
+        "로마서 13장",
+        "로마서 14장",
+        "로마서 15장",
+        "로마서 16장",
+        "고린도전서 1장",
+        "고린도전서 2장",
+        "고린도전서 3장",
+        "고린도전서 4장",
+        "고린도전서 5장",
+        "고린도전서 6장",
+        "고린도전서 7장",
+        "고린도전서 8장",
+        "고린도전서 9장",
+        "고린도전서 10장",
+        "고린도전서 11장",
+        "고린도전서 12장",
+        "고린도전서 13장",
+        "고린도전서 14장",
+        "고린도전서 15장",
+        "고린도전서 16장"
+      ],
+      "pdf": "2612080048_칼빈의_로마서고린도전서주석_CO49_AI번역판.pdf",
+      "pdf_pages": 981,
+      "pdf_size": 3221894,
+      "pdf_url": "https://www.dropbox.com/scl/fi/b27yyk3pspqe22n4vzcsk/0081_-_-_CO49.pdf?rlkey=s8qjg99i0wd9w94ki3b5mp205&raw=1"
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 49권. 바탕 자료: HEIMATSUCHE 블로그 「칼빈 로마서 주석」(https://heimatsuche.tistory.com/18), 「칼빈 고린도전서 주석」(https://heimatsuche.tistory.com/94)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 16,
+      "title": "칼빈 로마서 주석",
+      "url": "https://heimatsuche.tistory.com/18"
+    },
+    {
+      "from": 17,
+      "to": 32,
+      "title": "칼빈 고린도전서 주석",
+      "url": "https://heimatsuche.tistory.com/94"
+    }
+  ]
+}
