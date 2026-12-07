@@ -1,0 +1,37 @@
+{
+  "id": "auburn-declaration",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "오번 선언",
+  "cite_title": "오번 선언",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1837년 미국 장로교회의 신학파(New School)가 자기들에게 씌워진 열여섯 가지 오류에 맞서 내놓은 \"참된 교리\" 16항으로, 같은 해 뉴욕주 오번 대회에서 채택되었습니다. Schaff 판의 영어 원본 사본과 항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "오번 선언",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "16항"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.iii.iii) 텍스트, Schaff 3권 777–780쪽. Schaff의 서론은 옮기지 않음. 대괄호 소제목은 Schaff가 붙인 것. \"오류\" 목록은 Schaff에 실려 있지 않음"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "remonstrance",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "remonstrant",
+  "title": "다섯 항론파 조항",
+  "cite_title": "다섯 항론파 조항(항론)",
+  "orig_lang": "nl",
+  "orig_label": "원문 (네덜란드어·라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1610년 아르미니우스의 추종자들이 홀란트 주 의회에 제출한 항론의 다섯 조항과 맺는 문장으로, 도르트 신조가 답하는 문서입니다. Schaff 판의 1612년 공식 네덜란드어 본문에서 옮기고 베르티우스의 라틴어 번역을 원문 칸에 함께 실어 조 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "다섯 항론파 조항",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "5조와 맺음말"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "네덜란드어·라틴어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.xv) 텍스트, Schaff 3권 545–549쪽. 항론의 머리말, 부정형 다섯 조항, 맺음말은 Schaff 판에도 없음"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "co42-minor-prophets-lectures-1",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "소선지서 강해 1권 (CO 42)",
+  "cite_title": "소선지서 강해",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 42)",
+  "unit": "장",
+  "co": [
+    42
+  ],
+  "bible": [
+    "호",
+    "욜"
+  ],
+  "summary": "칼빈의 라틴어 소선지서 강해(Praelectiones in duodecim prophetas minores, 1559년)의 1권(칼빈 전집 42권 183, 197–600단)으로, 1557년 호세아 초판에 붙인 칼빈의 서문과 호세아·요엘의 강해를 담았습니다. 호세아 부분은 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 서문과 요엘 부분은 라틴어 원문에서 직접 옮겼습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 42 (Corpus Reformatorum 70), Brunsvigae 1890. Internet Archive operaquaesupersu0070calv 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. 호세아 부분은 HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했고, 서문과 요엘 부분은 라틴어 원문에서 직접 옮겼습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 42 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation. The Hosea part was re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com); the preface and the Joel part were translated directly from the Latin. It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "소선지서 강해 1권 (CO 42)",
+      "from": 1,
+      "to": 20,
+      "co": 42,
+      "labels": [
+        "독자에게",
+        "호세아 서론",
+        "호세아 1장",
+        "호세아 2장",
+        "호세아 3장",
+        "호세아 4장",
+        "호세아 5장",
+        "호세아 6장",
+        "호세아 7장",
+        "호세아 8장",
+        "호세아 9장",
+        "호세아 10장",
+        "호세아 11장",
+        "호세아 12장",
+        "호세아 13장",
+        "호세아 14장",
+        "요엘 서론",
+        "요엘 1장",
+        "요엘 2장",
+        "요엘 3장"
+      ],
+      "pdf": "2612071245_칼빈의_소선지서강해_1권_CO42_AI번역판.pdf",
+      "pdf_pages": 737,
+      "pdf_url": "https://www.dropbox.com/scl/fi/yu0vmptg84vzxscs1myeb/0075_-_-_1-_CO42.pdf?rlkey=4sxe0ia9y8o8s8sm3stn2lq78&raw=1",
+      "pdf_size": 3373292
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 42권(인터넷 아카이브 스캔본). 바탕 자료: HEIMATSUCHE 블로그 「칼빈 호세아서 강해」(https://heimatsuche.tistory.com/85)",
+  "base_sources": [
+    {
+      "from": 2,
+      "to": 16,
+      "title": "칼빈 호세아서 강해",
+      "url": "https://heimatsuche.tistory.com/85"
+    }
+  ]
+}

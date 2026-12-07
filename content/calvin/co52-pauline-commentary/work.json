@@ -1,0 +1,128 @@
+{
+  "id": "co52-pauline-commentary",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "바울서신 주석: 빌립보서–빌레몬서 (CO 52)",
+  "cite_title": "바울서신 주석",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 52)",
+  "unit": "장",
+  "co": [
+    52
+  ],
+  "bible": [
+    "빌",
+    "골",
+    "살전",
+    "살후",
+    "딤전",
+    "딤후",
+    "딛",
+    "몬"
+  ],
+  "summary": "칼빈 전집 52권에 실린 라틴어 주석으로, 빌립보서·골로새서·데살로니가전후서·디모데전후서·디도서·빌레몬서를 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 52 (Corpus Reformatorum 80), Brunsvigae 1895. Internet Archive operaquaesupersu0080calv 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 52 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "바울서신 주석 (CO 52)",
+      "from": 1,
+      "to": 30,
+      "co": 52,
+      "labels": [
+        "빌1",
+        "빌2",
+        "빌3",
+        "빌4",
+        "골1",
+        "골2",
+        "골3",
+        "골4",
+        "살전1",
+        "살전2",
+        "살전3",
+        "살전4",
+        "살전5",
+        "살후1",
+        "살후2",
+        "살후3",
+        "딤전1",
+        "딤전2",
+        "딤전3",
+        "딤전4",
+        "딤전5",
+        "딤전6",
+        "딤후1",
+        "딤후2",
+        "딤후3",
+        "딤후4",
+        "딛1",
+        "딛2",
+        "딛3",
+        "몬"
+      ],
+      "pdf": "2612041855_칼빈의_바울서신주석_CO52_AI번역판.pdf",
+      "pdf_pages": 662,
+      "pdf_url": "https://www.dropbox.com/scl/fi/jgn50ktr9molazlee8ddx/0084_-_-_CO52.pdf?rlkey=psumq38zkwl8ousicphy1ro92&raw=1",
+      "pdf_size": 2355842
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 52권(인터넷 아카이브 스캔본). 바탕 자료: HEIMATSUCHE 블로그 「칼빈 빌립보서 주석」(https://heimatsuche.tistory.com/100), 「칼빈 골로새서 주석」(https://heimatsuche.tistory.com/99), 「칼빈 데살로니가 전서 주석」(https://heimatsuche.tistory.com/96), 「칼빈 데살로니가 후서 주석」(https://heimatsuche.tistory.com/97), 「칼빈 디모데전서 주석」(https://heimatsuche.tistory.com/102), 「칼빈 디모데후서 주석」(https://heimatsuche.tistory.com/103), 「칼빈 디도서 주석」(https://heimatsuche.tistory.com/98), 「칼빈 빌레몬서 주석」(https://heimatsuche.tistory.com/101)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 4,
+      "title": "칼빈 빌립보서 주석",
+      "url": "https://heimatsuche.tistory.com/100"
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "title": "칼빈 골로새서 주석",
+      "url": "https://heimatsuche.tistory.com/99"
+    },
+    {
+      "from": 9,
+      "to": 13,
+      "title": "칼빈 데살로니가 전서 주석",
+      "url": "https://heimatsuche.tistory.com/96"
+    },
+    {
+      "from": 14,
+      "to": 16,
+      "title": "칼빈 데살로니가 후서 주석",
+      "url": "https://heimatsuche.tistory.com/97"
+    },
+    {
+      "from": 17,
+      "to": 22,
+      "title": "칼빈 디모데전서 주석",
+      "url": "https://heimatsuche.tistory.com/102"
+    },
+    {
+      "from": 23,
+      "to": 26,
+      "title": "칼빈 디모데후서 주석",
+      "url": "https://heimatsuche.tistory.com/103"
+    },
+    {
+      "from": 27,
+      "to": 29,
+      "title": "칼빈 디도서 주석",
+      "url": "https://heimatsuche.tistory.com/98"
+    },
+    {
+      "from": 30,
+      "to": 30,
+      "title": "칼빈 빌레몬서 주석",
+      "url": "https://heimatsuche.tistory.com/101"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "free-will-baptist-confession",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "자유의지 침례교 신앙고백",
+  "cite_title": "자유의지 침례교 신앙고백",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "미국 자유의지 침례교 총회가 1834년에 채택하여 펴내고 1848년, 1865년, 1868년에 개정한 신앙고백. 21장을 Schaff 판의 영어 본문과 절 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "자유의지 침례교 신앙고백",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "21장"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.ii.iii) 텍스트, Schaff 3권 749–756쪽. 제17장 끝의 Schaff 편집자 주는 옮기지 않음"
+}

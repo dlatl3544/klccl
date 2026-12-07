@@ -1,0 +1,42 @@
+{
+  "id": "small-catechism",
+  "author": "lutheran",
+  "series": "creeds",
+  "branch": "lutheran",
+  "title": "루터의 소교리문답",
+  "cite_title": "루터 소교리문답",
+  "orig_lang": "de",
+  "orig_label": "원문 (독일어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1529년 마르틴 루터가 가장이 집안 식구들에게 가르치도록 지은 소교리문답(엔키리디온). 십계명, 신경, 주기도, 세례의 성례, 고해, 제단의 성례를 Schaff 판의 1531년 제3판 독일어 본문과 문답 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "루터의 소교리문답",
+      "from": 1,
+      "to": 6,
+      "labels": [
+        "십계명",
+        "사도신경",
+        "주기도",
+        "세례의 성례",
+        "고해",
+        "제단의 성례"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "독일어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iii.iii) 텍스트, Schaff 3권 74–92쪽. Schaff는 아침·저녁 기도, 식사 기도, 의무표를 싣지 않음"
+}

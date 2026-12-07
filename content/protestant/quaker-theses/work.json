@@ -1,0 +1,37 @@
+{
+  "id": "quaker-theses",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "로버트 바클리의 신학 명제",
+  "cite_title": "바클리 신학 명제",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1675년 로버트 바클리가 라틴어로 처음 펴낸 『변증』의 본문으로, 친우회(퀘이커)의 원리와 교리를 요약한 열다섯 명제와 성직자들에게 보내는 머리글. Schaff 판의 영어 본문(1765년 버밍엄 제8판)과 명제 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "로버트 바클리의 신학 명제",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "머리글과 15개 명제"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.iv) 텍스트, Schaff 3권 789–798쪽"
+}

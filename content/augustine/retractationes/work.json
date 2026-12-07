@@ -1,0 +1,44 @@
+{
+  "id": "retractationes",
+  "author": "augustine",
+  "series": "patristic",
+  "branch": "treatises",
+  "title": "재고록",
+  "cite_title": "재고록",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "권",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "Augustinus.it 라틴어 전사, 서문은 미뉴판 전사(장 번호 CSEL 36)",
+  "page_prefix": "",
+  "page_prefix_en": "ch. ",
+  "page_suffix": "장",
+  "check_label": "라틴어 원문의 장·절",
+  "summary": "아우구스티누스가 426–427년에 자기 저작 93편을 쓴 차례대로 다시 살피며 고치거나 밝혀 둘 점을 적은 2권입니다. 장마다 한 저작을 다룹니다. 장 번호는 CSEL 36을 따릅니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문의 해당 장·절을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the chapter and section of the Latin original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "재고록 (서문과 제1–2권)",
+      "from": 1,
+      "to": 2,
+      "co": null,
+      "labels": [
+        "1",
+        "2"
+      ],
+      "pdf": "2612041422_아우구스티누스의_재고록_AI번역판.pdf",
+      "pdf_pages": 144,
+      "pdf_url": "https://www.dropbox.com/scl/fi/dax5il80how9slliozgcu/0047_-_.pdf?rlkey=kb15a4qrhb3708xzi3i3yme3l&raw=1",
+      "pdf_size": 793855
+    }
+  ],
+  "source_note": "라틴어: 서문은 미뉴판 Wikisource 전사, 본문은 Augustinus.it 전사(www.augustinus.it/latino/ritrattazioni/). 장 번호와 대조 독법은 CSEL 36 디지털 전사(Open Greek and Latin). 바탕 자료: HEIMATSUCHE 블로그 「아우구스티누스 재고록 한국어 번역」(https://heimatsuche.tistory.com/)"
+}

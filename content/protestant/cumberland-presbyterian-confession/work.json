@@ -1,0 +1,39 @@
+{
+  "id": "cumberland-presbyterian-confession",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "컴벌랜드 장로교회 신앙고백",
+  "cite_title": "컴벌랜드 장로교회 신앙고백",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1810년 미국에서 조직된 컴벌랜드 장로교회가 웨스트민스터 신앙고백을 고쳐 1813년에 채택하고 1829년에 개정한 신앙고백. Schaff가 웨스트민스터와 다른 곳으로 실은 3장(작정과 공식 해설), 10장 3절, 17장(견인과 공식 주)을 Schaff 판의 영어 본문과 절 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "컴벌랜드 장로교회 신앙고백",
+      "from": 1,
+      "to": 3,
+      "labels": [
+        "제3장",
+        "제10장 3절",
+        "제17장"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.iii.ii) 텍스트, Schaff 3권 771–775쪽. 나란히 실린 웨스트민스터 신앙고백 칸과 Schaff의 서론·연결 설명은 옮기지 않음(9장·11장의 바뀐 곳은 10장 각주에 요약)"
+}

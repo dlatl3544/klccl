@@ -1,0 +1,49 @@
+{
+  "id": "formula-of-concord-epitome",
+  "author": "lutheran",
+  "series": "creeds",
+  "branch": "lutheran",
+  "title": "일치신조 요약",
+  "cite_title": "일치신조 요약",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "아우크스부르크 신앙고백의 신학자들 사이에 일어난 논쟁들을 판정한 일치신조(1576년 독일어, 1584년 라틴어 공인 본문)의 첫 부분인 요약. 모든 교리를 판단하는 규칙과 기준에 관한 머리말과 원죄에서 그 밖의 이단과 분파까지 12조를 Schaff 판의 라틴어 본문과 조항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "일치신조 요약",
+      "from": 1,
+      "to": 13,
+      "labels": [
+        "머리말",
+        "제1조 원죄",
+        "제2조 자유의지",
+        "제3조 믿음의 의",
+        "제4조 선행",
+        "제5조 율법과 복음",
+        "제6조 율법의 셋째 용도",
+        "제7조 성찬",
+        "제8조 그리스도의 위격",
+        "제9조 지옥에 내려가심",
+        "제10조 교회 의식",
+        "제11조 예정과 선택",
+        "제12조 그 밖의 이단과 분파"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "라틴어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iii.iv) 텍스트, Schaff 3권 93–180쪽. Schaff의 편집자 서론과 영어 번역 칸은 옮기지 않음. 「철저한 재진술과 설명」은 Schaff 판에 없어 옮기지 않음"
+}

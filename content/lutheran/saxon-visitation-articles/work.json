@@ -1,0 +1,37 @@
+{
+  "id": "saxon-visitation-articles",
+  "author": "lutheran",
+  "series": "creeds",
+  "branch": "lutheran",
+  "title": "작센 시찰 조항",
+  "cite_title": "작센 시찰 조항",
+  "orig_lang": "de",
+  "orig_label": "원문 (독일어·라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1592년 작센 선제후령과 상부 작센 지방에 공포된 시찰 조항으로, 성찬, 그리스도의 위격, 세례, 은혜의 선택과 섭리의 네 조항에서 우리 교회들의 순수하고 참된 교리와 칼빈주의자들의 거짓되고 그릇된 교리를 맞세웁니다. Schaff 판의 독일어 본문에서 옮기고 라틴어 본문을 원문 칸에 함께 실어 조목 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "작센 시찰 조항",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "42항"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "독일어·라틴어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iii.v) 텍스트, Schaff 3권 181–189쪽"
+}

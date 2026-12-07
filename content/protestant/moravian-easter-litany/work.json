@@ -1,0 +1,37 @@
+{
+  "id": "moravian-easter-litany",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "모라비아 교회 부활절 연도",
+  "cite_title": "모라비아 부활절 연도",
+  "orig_lang": "de",
+  "orig_label": "원문 (독일어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "형제단 교회(모라비아 교회)의 주된 신앙고백으로, 본래 독일어로 지어져 1749년 영어로 옮겨진 부활절 아침 연도. Schaff 판의 독일어 본문(1873년 그나다우 예식서)과 응답·간구 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "모라비아 교회 부활절 연도",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "부활절 아침 연도"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "독일어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.v) 텍스트, Schaff 3권 799–806쪽. 영어 본문은 원문 칸에 싣지 않음(독일어 칸이 빈 성령 조항 네 줄만 영어로 실음)"
+}

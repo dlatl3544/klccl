@@ -1,0 +1,260 @@
+/* KCCL 공통 스크립트: 읽기 화면의 보기 전환, 글자 크기, 찾기, 인용 복사, 각주 팝업 */
+(function () {
+  const $ = s => document.querySelector(s);
+  const store = {
+    get(k, d) { try { return localStorage.getItem(k) ?? d } catch (e) { return d } },
+    set(k, v) { try { localStorage.setItem(k, v) } catch (e) {} }
+  };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // 화면 언어: 영문판(/en/) 쪽은 <html lang="en">
+  const EN = document.documentElement.lang === 'en';
+  const T = (ko, en) => EN ? en : ko;
+
+  // 색 모드: 라이트 / 다크 / 리딩. 고른 적이 없으면 기기 설정(라이트 또는 다크)을 따른다
+  function curTheme() {
+    const t = store.get('theme', '');
+    if (t) return t;
+    return matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function applyTheme(t) {
+    document.documentElement.dataset.theme = t;
+    document.querySelectorAll('[data-theme-set]').forEach(b => b.classList.toggle('on', b.dataset.themeSet === t));
+  }
+  applyTheme(curTheme());
+  document.querySelectorAll('[data-theme-set]').forEach(b => b.onclick = () => { store.set('theme', b.dataset.themeSet); applyTheme(b.dataset.themeSet) });
+
+  // 모바일 서가 열기
+  const menu = $('#menuBtn');
+  // 좁은 화면의 목차 서랍: 열고 닫기(어두운 바탕을 누르거나 '닫기' 단추로도 닫힘)
+  const shelfEl = $('#shelf');
+  let shade = null;
+  function setDrawer(open) {
+    if (!shelfEl) return;
+    if (!shade) {
+      shade = document.createElement('div'); shade.className = 'toc-shade'; document.body.appendChild(shade);
+      shade.onclick = () => setDrawer(false);
+      const c = document.createElement('button'); c.className = 'btn toc-close'; c.type = 'button';
+      c.textContent = document.documentElement.lang === 'en' ? 'Close' : '닫기';
+      c.onclick = () => setDrawer(false); shelfEl.prepend(c);
+    }
+    shelfEl.classList.toggle('open', open); shade.classList.toggle('on', open);
+  }
+  window.klcclDrawer = setDrawer;
+  if (menu) menu.onclick = () => setDrawer(!shelfEl.classList.contains('open'));
+
+  // 읽기 화면의 '목차 보기' 단추: 화면 폭과 관계없이 목차를 왼쪽 팝업(서랍)으로 연다. 본문은 움직이지 않는다
+  const toc = $('#tocBtn');
+  if (toc && shelfEl) toc.onclick = () => setDrawer(!shelfEl.classList.contains('open'));
+
+
+  // 서가: 갈래·시대·원어·저자 거르기
+  const works = $('#works');
+  if (works) {
+    const sel = {};
+    function runFilter() {
+      let n = 0;
+      works.querySelectorAll('.wk').forEach(c => {
+        // 성경 권은 한 책이 여러 권을 다룰 수 있어 빈칸으로 나눈 목록 안에 있는지 본다
+        const ok = Object.entries(sel).every(([k, v]) => !v || (k === 'bible' ? (c.dataset.bible || '').split(' ').includes(v) : c.dataset[k] === v));
+        c.hidden = !ok; if (ok) n++;
+      });
+      $('#count').textContent = T(`${n}권`, `${n} book${n === 1 ? '' : 's'}`);
+      $('#empty').hidden = n > 0;
+    }
+    document.querySelectorAll('.chips[data-filter]').forEach(g => g.addEventListener('click', ev => {
+      const b = ev.target.closest('button'); if (!b) return;
+      if (g.dataset.filter === 'bible') {
+        // 구약·신약 두 줄이 한 선택을 나눠 쓴다. 고른 권을 다시 누르면 풀린다
+        const off = b.classList.contains('on');
+        document.querySelectorAll('.chips[data-filter="bible"] button').forEach(x => x.classList.toggle('on', !off && x === b));
+        sel.bible = off ? '' : b.dataset.v; runFilter(); return;
+      }
+      g.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+      sel[g.dataset.filter] = b.dataset.v; runFilter();
+    }));
+    // '성경권별' 단추: 누르면 구약·신약 권 목록을 펼치고, 다시 누르면 감추며 권 선택도 푼다
+    const bt = $('#bibleToggle');
+    if (bt) bt.onclick = () => {
+      const open = bt.getAttribute('aria-expanded') !== 'true';
+      bt.setAttribute('aria-expanded', open);   // 색은 '전체' 단추처럼 늘 금색으로 둔다
+      document.querySelectorAll('.filters .bb').forEach(x => x.hidden = !open);
+      if (!open) {
+        document.querySelectorAll('.chips[data-filter="bible"] button').forEach(x => x.classList.remove('on'));
+        sel.bible = ''; runFilter();
+      }
+    };
+    runFilter();
+  }
+
+  // 찾기: 제목·구절 색인에서 고르고, "욥 16:2" 같은 구절은 성경 장으로 바로 보낸다
+  const sq = $('#sq');
+  if (sq && window.KLCCL_SEARCH) {
+    const root = document.body.dataset.root || '';
+    const box = $('#sr');
+    function go() {
+      const q = sq.value.trim();
+      if (!q) { box.innerHTML = ''; return }
+      let html = '';
+      // 책 이름 + 장(:절). 영문판은 'Job 16:2', '1 Samuel 3', 'psalms 23' 같은 영어 이름도 받는다
+      const m = q.match(/^([가-힣A-Za-z0-9 ]+?)\.?\s*(\d+)(?::(\d+))?$/);
+      const B = window.KLCCL_BOOKS || {};
+      const bk = m && (B[m[1]] || B[m[1].toLowerCase()] || B[m[1].toLowerCase().replace(/\s+/g, '')]);
+      if (bk) {
+        const u = `${root}bible/${bk}/${m[2]}.html${m[3] ? '#v' + m[3] : ''}`;
+        html += `<a class="res" href="${u}"><b>${esc(q)}</b><span>${T('성경 본문으로 가기 (개역한글판)', 'Go to the Bible text (Korean Revised Version)')}</span></a>`;
+      }
+      const ws = q.toLowerCase().split(/\s+/);
+      const hit = window.KLCCL_SEARCH.filter(x => ws.every(w => (x.t + ' ' + x.s + ' ' + (x.x || '')).toLowerCase().includes(w))).slice(0, 50);
+      html += hit.map(x => `<a class="res" href="${root}${x.u}"><b>${esc(x.t)}</b><span>${esc(x.s)}</span></a>`).join('');
+      box.innerHTML = html || `<p class="mini">${T('찾는 것이 없습니다.', 'Nothing found.')}</p>`;
+    }
+    sq.addEventListener('input', go);
+    sq.addEventListener('keydown', ev => { if (ev.key === 'Enter') { const a = box.querySelector('a'); if (a) location.href = a.href } });
+  }
+
+  const reader = $('#reader');
+  if (!reader) return;   // 읽기 화면이 아니면 여기서 끝
+
+  let mode = store.get('mode', 'both'), fs = +store.get('fs', '17');
+  function apply() {
+    reader.className = 'reader mode-' + mode;
+    document.querySelectorAll('[data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === mode));
+    document.documentElement.style.setProperty('--fs', fs + 'px');
+  }
+  apply();
+
+  function toast(t) {
+    const el = $('#toast'); el.textContent = t; el.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove('show'), 1600);
+  }
+  async function copy(t, msg) {
+    try { await navigator.clipboard.writeText(t); toast(msg) } catch (e) { toast(T('복사가 허용되지 않았습니다', 'Copying was not allowed')) }
+  }
+
+  // 이 설교 안에서 찾기
+  function doSearch() {
+    const q = $('#q').value.trim();
+    reader.querySelectorAll('mark').forEach(m => m.replaceWith(m.textContent));
+    reader.querySelectorAll('p,.verse div').forEach(p => p.normalize());
+    if (!q) { $('#hits').textContent = ''; return }
+    let n = 0;
+    const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    reader.querySelectorAll('.row p, .verse div').forEach(p => {
+      const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), nodes = [];
+      while (w.nextNode()) nodes.push(w.currentNode);
+      nodes.forEach(t => {
+        if (!re.test(t.data)) return; re.lastIndex = 0;
+        const span = document.createElement('span');
+        span.innerHTML = esc(t.data).replace(re, m => { n++; return `<mark>${m}</mark>` });
+        t.replaceWith(...span.childNodes);
+      });
+    });
+    $('#hits').textContent = n ? T(`${n}곳`, `${n} found`) : T('찾는 말이 없습니다', 'Not found');
+    const first = reader.querySelector('mark'); if (first) first.scrollIntoView({ block: 'center' });
+  }
+  $('#q').addEventListener('input', () => { clearTimeout(doSearch._t); doSearch._t = setTimeout(doSearch, 250) });
+
+  const info = reader.dataset;   // data-cite-title, data-no, data-vol
+  // 미리보기처럼 스크립트가 다시 실행될 때 처리기가 겹치지 않게 앞의 것을 뗀다
+  if (window.__kcclClick) document.removeEventListener('click', window.__kcclClick);
+  window.__kcclClick = e => {
+    const pop = $('#pop');
+    const fn = e.target.closest('sup.fn');
+    if (fn) {
+      const li = document.getElementById('fn' + fn.dataset.n);
+      pop.innerHTML = `<b style="color:var(--gold)">${T('각주', 'Note')} ${fn.dataset.n}</b><br>${li ? li.innerHTML : ''}`;
+      const r = fn.getBoundingClientRect(); pop.style.display = 'block';
+      pop.style.left = Math.max(8, Math.min(r.left, innerWidth - 360)) + 'px'; pop.style.top = (r.bottom + 8) + 'px';
+      return;
+    }
+    pop.style.display = 'none';
+    const c = e.target.closest('[data-cite]');
+    if (c) {
+      const label = info.label || `제${info.no}${info.unit}`, place = `${info.citePre || ('CO ' + info.vol + ':')}${c.dataset.cite}${info.citePost || ''}`;
+      copy(EN ? `${info.author}, ${info.citeTitle}, ${label}, ${place}. ${info.site} Korean edition (CC0).`
+              : `${info.author}, 「${info.citeTitle}」 ${label}, ${place}. ${info.site} 한국어판(CC0).`, T('인용 표기를 복사했습니다', 'Citation copied'));
+    }
+    const m = e.target.closest('[data-mode]');
+    if (m) { mode = m.dataset.mode; store.set('mode', mode); apply() }
+    const f = e.target.closest('[data-fs]');
+    if (f) { fs = Math.max(14, Math.min(24, fs + +f.dataset.fs)); store.set('fs', fs); apply() }
+  };
+  document.addEventListener('click', window.__kcclClick);
+
+  $('#copyText').onclick = () => {
+    const parts = [...reader.querySelectorAll('.head .no, .head .sub, .verse .ko, .row .ko p')].map(el => {
+      const c = el.cloneNode(true); c.querySelectorAll('sup').forEach(s => s.remove()); return c.textContent.trim();
+    });
+    copy(parts.join('\n\n') + T(`\n\n— ${info.site} 한국어판, CC0 1.0`, `\n\n— ${info.site} Korean edition, CC0 1.0`), T('이 설교의 한국어 본문을 복사했습니다', 'Copied the Korean text'));
+  };
+})();
+
+// 전체화면 읽기(이북처럼): 메뉴를 감추고 본문만. 같은 창에서 다음 편으로 넘어가도 유지한다
+(function () {
+  const btn = document.getElementById('fsBtn');
+  if (!btn) return;
+  const root = document.documentElement;
+  const exitBtn = document.getElementById('fsExit');
+  const ss = { get(k) { try { return sessionStorage.getItem(k) } catch (e) { return null } },
+               set(k, v) { try { v ? sessionStorage.setItem(k, v) : sessionStorage.removeItem(k) } catch (e) {} } };
+  let usedApi = false;   // 브라우저 전체화면(주소창까지 감춤)을 우리가 켰는지
+  function label(on) { btn.textContent = on ? btn.dataset.off : btn.dataset.on; btn.setAttribute('aria-pressed', on); btn.classList.toggle('on', on) }
+  function enter(withApi) {
+    root.classList.add('fs'); root.classList.remove('fs-ui'); ss.set('fs', '1'); label(true);
+    if (withApi) {   // 아이폰 사파리처럼 지원하지 않는 곳에서는 화면 안의 메뉴만 감춘다
+      const el = document.documentElement, req = el.requestFullscreen || el.webkitRequestFullscreen;
+      if (req && !(document.fullscreenElement || document.webkitFullscreenElement)) {
+        try { const r = req.call(el); usedApi = true; if (r && r.catch) r.catch(() => { usedApi = false }) } catch (e) {}
+      }
+    }
+  }
+  function leave() {
+    root.classList.remove('fs', 'fs-ui'); ss.set('fs', ''); label(false);
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      const ex = document.exitFullscreen || document.webkitExitFullscreen; if (ex) try { ex.call(document) } catch (e) {}
+    }
+    usedApi = false;
+  }
+  btn.addEventListener('click', () => root.classList.contains('fs') ? leave() : enter(true));
+  exitBtn.addEventListener('click', leave);
+  // Esc 등으로 브라우저 전체화면이 풀리면 읽기 모드도 함께 끝낸다
+  ['fullscreenchange', 'webkitfullscreenchange'].forEach(ev => document.addEventListener(ev, () => {
+    if (usedApi && !(document.fullscreenElement || document.webkitFullscreenElement)) leave();
+  }));
+  // 앞 쪽에서 전체화면이었으면 이어서 메뉴를 감춘 채로 연다(브라우저 전체화면은 누를 때만 다시 켤 수 있다)
+  if (ss.get('fs') === '1') enter(false);
+  // 본문을 누르면 도구줄을 보였다 감춘다. 링크, 단추, 각주, 글 고르기는 건드리지 않는다
+  const reader = document.getElementById('reader');
+  if (reader) reader.addEventListener('click', ev => {
+    if (!root.classList.contains('fs')) return;
+    if (ev.target.closest('a, button, input, select, sup, .fn, [data-note], .pop')) return;
+    const sel = window.getSelection && String(window.getSelection()); if (sel) return;
+    root.classList.toggle('fs-ui');
+  });
+  // 키보드: F 전체화면 켜고 끄기, 전체화면에서 ← → 로 이전·다음 편
+  document.addEventListener('keydown', ev => {
+    if (ev.target.closest && ev.target.closest('input, textarea, select') || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key === 'f' || ev.key === 'F') { root.classList.contains('fs') ? leave() : enter(true); ev.preventDefault() }
+    else if (root.classList.contains('fs') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight')) {
+      const a = ev.key === 'ArrowRight' ? document.querySelector('.pager a.next') : document.querySelector('.pager a:not(.next)');
+      if (a) location.href = a.href;
+    }
+  });
+})();
+
+// 방문자 수(GoatCounter): 바닥글에 오늘과 전체를 보인다. 자리는 늘 보이고, 불러오지 못한 숫자는 '-'로 둔다
+(function () {
+  const box = document.querySelectorAll('.foot .visits');
+  if (!box.length) return;
+  box.forEach(b => b.hidden = false);
+  if (!window.fetch) return;
+  const base = 'https://klccl.goatcounter.com/counter/TOTAL.json';
+  // 오늘은 한국 시각 기준 날짜(yyyy-mm-dd)로 묻는다
+  const kst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  // 기록이 아직 없으면 GoatCounter가 404를 돌려주므로 0으로 본다. 두 숫자는 따로 불러 하나가 실패해도 다른 하나는 보인다
+  const get = (u, key) => fetch(u).then(r => r.status === 404 ? { count: '0' } : r.ok ? r.json() : Promise.reject(r.status))
+    .then(j => box.forEach(b => b.querySelector(`[data-v="${key}"]`).textContent = j.count))
+    .catch(err => console.warn('[KLCCL] 방문자 수를 불러오지 못했습니다:', key, err));
+  get(base + '?start=' + kst, 'today');
+  get(base, 'total');
+})();

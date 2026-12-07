@@ -1,0 +1,37 @@
+{
+  "id": "second-scots-confession",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "swiss-scots",
+  "title": "제2 스코틀랜드 신앙고백",
+  "cite_title": "제2 스코틀랜드 신앙고백(국민 언약)",
+  "orig_lang": "sco",
+  "orig_label": "원문 (옛 스코트어 영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1580년 홀리루드하우스에서 왕과 추밀원과 궁정이 서명하고 1581, 1590, 1638년에 다시 서명된 스코틀랜드 교회의 신앙고백, 곧 국민 언약. 1560년 스코틀랜드 신앙고백에 동의하고 교황주의의 교리와 관행을 하나하나 거부합니다. Schaff 판의 옛 스코트어 본문과 문단 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "제2 스코틀랜드 신앙고백",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "제목과 4문단"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "스코트어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.x) 텍스트, Schaff 3권 480–485쪽. 곁 칸의 라틴어 역(존 크레이그)은 싣지 않음"
+}

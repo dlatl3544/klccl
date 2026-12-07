@@ -1,0 +1,37 @@
+{
+  "id": "geneva-free-church-confession",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "제네바 복음적 자유교회 신앙고백",
+  "cite_title": "제네바 복음적 자유교회 신앙고백",
+  "orig_lang": "fr",
+  "orig_label": "원문 (프랑스어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "제네바 국가교회에서 갈라져 나온 제네바 복음적 자유교회가 1848년에 펴낸 신앙고백 17조. Schaff 판(Guers 1875년 판)의 프랑스어 본문과 조항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "제네바 복음적 자유교회 신앙고백",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "17조"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "프랑스어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.iii.iv) 텍스트, Schaff 3권 781–786쪽. Schaff의 서론과 영어 역(Charlier)은 옮기지 않음"
+}

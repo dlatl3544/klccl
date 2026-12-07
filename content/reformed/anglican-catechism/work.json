@@ -1,0 +1,37 @@
+{
+  "id": "anglican-catechism",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "england-ireland",
+  "title": "성공회 교리문답",
+  "cite_title": "성공회 교리문답",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1549년 에드워드 6세의 첫 공동기도서에 견진 예식의 일부로 실리고 1552년, 1604년, 1662년에 보완된 잉글랜드 교회의 교리문답과 그 지시문. Schaff 판의 1662년 영어 본문과 문답 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "성공회 교리문답",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "25문과 지시문"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "문",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.xii) 텍스트, Schaff 3권 517–522쪽"
+}

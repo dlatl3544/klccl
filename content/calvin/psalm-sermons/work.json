@@ -1,0 +1,65 @@
+{
+  "id": "psalm-sermons",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "sermons",
+  "title": "시편 설교",
+  "cite_title": "시편 설교",
+  "orig_lang": "fr",
+  "orig_label": "원문 (프랑스어)",
+  "unit": "편",
+  "co": [
+    32
+  ],
+  "bible": [
+    "시"
+  ],
+  "summary": "칼빈이 제네바에서 한 시편 설교. 시편 115편과 124편 설교, 그리고 1553년 1월부터 7월까지 주일마다 시편 119편을 여덟 절씩 풀어 한 설교 22편.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 455–752. Archive ouverte UNIGE unige:650 스캔본.",
+  "volumes": [
+    {
+      "no": 5,
+      "title": "시편 설교",
+      "from": 1,
+      "to": 24,
+      "co": 32,
+      "labels": [
+        "115",
+        "124",
+        "119-1",
+        "119-2",
+        "119-3",
+        "119-4",
+        "119-5",
+        "119-6",
+        "119-7",
+        "119-8",
+        "119-9",
+        "119-10",
+        "119-11",
+        "119-12",
+        "119-13",
+        "119-14",
+        "119-15",
+        "119-16",
+        "119-17",
+        "119-18",
+        "119-19",
+        "119-20",
+        "119-21",
+        "119-22"
+      ],
+      "pdf": "2612041422_칼빈의_시편주석_2권_CO32_시편설교합본_AI번역판.pdf",
+      "pdf_pages": 1172,
+      "pdf_url": "https://www.dropbox.com/scl/fi/kzz1uvkcofc2aoz7t0ugw/0016_-_-_CO32.pdf?rlkey=9lhsq86kxtiat5fci718puyd7&raw=1",
+      "pdf_size": 4555584
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "krv_book": "시",
+  "genre": "sermons",
+  "lang": "프랑스어",
+  "box_translator": "Claude 번역. 115·124편은 ChatGPT 번역 · Claude 검수",
+  "box_translator_en": "by Claude; Psalms 115 and 124: ChatGPT translation, reviewed by Claude"
+}

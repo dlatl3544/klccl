@@ -1,0 +1,37 @@
+{
+  "id": "boston-declaration-1865",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "보스턴 전국 회중교회 협의회 신앙 선언",
+  "cite_title": "보스턴 전국 회중교회 협의회 신앙 선언",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1865년 6월 보스턴에서 열린 미국 전국 회중교회 협의회가 플리머스에서 채택한 신앙 선언. Schaff 판의 영어 본문과 문단 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "보스턴 전국 회중교회 협의회 신앙 선언",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "11항"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.i.iii) 텍스트, Schaff 3권 734–736쪽. Schaff의 머리 안내 문단은 옮기지 않음"
+}

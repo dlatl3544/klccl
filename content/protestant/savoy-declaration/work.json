@@ -1,0 +1,39 @@
+{
+  "id": "savoy-declaration",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "사보이 선언",
+  "cite_title": "사보이 선언",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1658년 잉글랜드 회중 교회들의 사역자들과 형제들이 웨스트민스터 신앙고백을 바탕으로 작성한 신앙과 교회 질서의 선언. 머리말, 웨스트민스터 신앙고백과 다른 장과 절, 교회 제도 강령 30절을 Schaff 판의 영어 본문과 문단·절 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "사보이 선언",
+      "from": 1,
+      "to": 3,
+      "labels": [
+        "머리말",
+        "신앙 선언(다른 부분)",
+        "교회 제도 강령"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "항",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.i.i) 텍스트, Schaff 3권 707–729쪽. 신앙고백 부분은 Schaff가 웨스트민스터 신앙고백과 다른 장과 절만 실었으므로 그것만 옮김. Schaff의 대괄호 편집자 주와 연결 설명, 웨스트민스터 신앙고백·미국 개정판 대조 칸은 옮기지 않음. 제2판 표지 제목은 CCEL 텍스트에 없어 싣지 못함"
+}

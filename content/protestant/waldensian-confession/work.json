@@ -1,0 +1,39 @@
+{
+  "id": "waldensian-confession",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "발도파 신앙고백",
+  "cite_title": "발도파 신앙고백",
+  "orig_lang": "fr",
+  "orig_label": "원문 (프랑스어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1655년 피에몬테 발도파 학살 뒤에 피에몬테 개혁교회들이 선언문과 함께 펴낸 간략한 신앙고백. 머리말, 33조와 맺음 선언, 로마 측 고발에 대한 해명을 Schaff 판(레제 1669년 판)의 프랑스어 본문과 조항 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "발도파 신앙고백",
+      "from": 1,
+      "to": 3,
+      "labels": [
+        "머리말",
+        "33조",
+        "덧붙인 글"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "프랑스어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.iii.i) 텍스트, Schaff 3권 757–770쪽. Schaff의 서론(밀턴 시 인용 포함)과 영어 역은 옮기지 않음"
+}

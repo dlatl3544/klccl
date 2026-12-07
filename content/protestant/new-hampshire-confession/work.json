@@ -1,0 +1,37 @@
+{
+  "id": "new-hampshire-confession",
+  "author": "protestant",
+  "series": "creeds",
+  "branch": "modern",
+  "title": "뉴햄프셔 침례교 신앙고백",
+  "cite_title": "뉴햄프셔 침례교 신앙고백",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1833년 무렵 존 뉴턴 브라운이 작성하여 뉴햄프셔 침례교 대회가 채택하고 미국 북부와 서부의 침례교인들이 널리 받아들인 신앙 선언. 성경 근거 구절이 딸린 18조를 Schaff 판의 영어 본문과 조 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "뉴햄프셔 침례교 신앙고백",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "18조"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "조",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (v.ii.ii) 텍스트, Schaff 3권 742–748쪽. Schaff가 각주로 실은 성경 근거 구절은 본문의 일부로 보아 그 자리에 넣음"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "westminster-shorter-catechism",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "westminster",
+  "title": "웨스트민스터 소요리문답",
+  "cite_title": "웨스트민스터 소요리문답",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1647년 웨스트민스터 총회가 작성한 요리문답 107문과, 뒤에 붙은 십계명, 주기도, 사도신경, 덧붙임 글. Schaff 판의 영어 본문과 문답 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "웨스트민스터 소요리문답",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "107문"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "schaff",
+  "source_short": "Schaff, The Creeds of Christendom 3권 (1919년 4판)",
+  "page_prefix": "제",
+  "page_suffix": "문",
+  "range_prefix": "Schaff ",
+  "check_label": "Schaff 판 쪽",
+  "source_note": "CCEL creeds3 (iv.xviii) 텍스트, Schaff 3권 676–704쪽. 라틴어 역은 원문 칸에 싣지 않음"
+}

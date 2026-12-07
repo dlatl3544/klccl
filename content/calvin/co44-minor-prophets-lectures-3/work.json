@@ -1,0 +1,90 @@
+{
+  "id": "co44-minor-prophets-lectures-3",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "commentaries",
+  "title": "소선지서 강해 3권 (CO 44)",
+  "cite_title": "소선지서 강해",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, CO 44)",
+  "unit": "장",
+  "co": [
+    44
+  ],
+  "bible": [
+    "습",
+    "학",
+    "슥",
+    "말"
+  ],
+  "summary": "칼빈의 라틴어 소선지서 강해(Praelectiones in duodecim prophetas minores, 1559년)의 3권(칼빈 전집 44권 1–498단)으로, 스바냐·학개·스가랴·말라기의 강해를 담았습니다. 스바냐·학개·스가랴 부분은 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 말라기 부분은 라틴어 원문에서 직접 옮겼습니다.",
+  "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 44 (Corpus Reformatorum 72), Brunsvigae 1890. Internet Archive operaquaesupersu0072calv 스캔본.",
+  "notice": "AI로 옮긴 번역입니다. 스바냐·학개·스가랴 부분은 HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했고, 말라기 부분은 라틴어 원문에서 직접 옮겼습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 44 권:쪽)을 확인해 주십시오.",
+  "notice_en": "This is an AI translation. Zephaniah, Haggai and Zechariah were re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com); Malachi was translated directly from the Latin. It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "소선지서 강해 3권 (CO 44)",
+      "from": 1,
+      "to": 26,
+      "co": 44,
+      "labels": [
+        "스바냐 1장",
+        "스바냐 2장",
+        "스바냐 3장",
+        "학개 서론",
+        "학개 1장",
+        "학개 2장",
+        "스가랴 서론",
+        "스가랴 1장",
+        "스가랴 2장",
+        "스가랴 3장",
+        "스가랴 4장",
+        "스가랴 5장",
+        "스가랴 6장",
+        "스가랴 7장",
+        "스가랴 8장",
+        "스가랴 9장",
+        "스가랴 10장",
+        "스가랴 11장",
+        "스가랴 12장",
+        "스가랴 13장",
+        "스가랴 14장",
+        "말라기 서론",
+        "말라기 1장",
+        "말라기 2장",
+        "말라기 3장",
+        "말라기 4장"
+      ],
+      "pdf": "2612071418_칼빈의_소선지서강해_3권_CO44_AI번역판.pdf",
+      "pdf_pages": 886,
+      "pdf_url": "https://www.dropbox.com/scl/fi/zgz3y77nbcx9y4z6tsy0i/0077_-_-_3-_CO44.pdf?rlkey=oc5d7bxib11ksnmn74ab8qac2&raw=1",
+      "pdf_size": 3865461
+    }
+  ],
+  "source_note": "라틴어: 칼빈 전집 44권(인터넷 아카이브 스캔본). 바탕 자료: HEIMATSUCHE 블로그 「칼빈 스바냐서 강해」(https://heimatsuche.tistory.com/112), 「칼빈 학개서 강해」(https://heimatsuche.tistory.com/113), 「칼빈 스가랴서 강해」(https://heimatsuche.tistory.com/114)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 3,
+      "title": "칼빈 스바냐서 강해",
+      "url": "https://heimatsuche.tistory.com/112"
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "title": "칼빈 학개서 강해",
+      "url": "https://heimatsuche.tistory.com/113"
+    },
+    {
+      "from": 7,
+      "to": 21,
+      "title": "칼빈 스가랴서 강해",
+      "url": "https://heimatsuche.tistory.com/114"
+    }
+  ]
+}

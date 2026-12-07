@@ -1,0 +1,75 @@
+{
+  "id": "psalms-study",
+  "author": "klccl",
+  "series": "klccl-psalms",
+  "branch": "study",
+  "title": "시편 연구",
+  "cite_title": "시편 연구",
+  "orig_lang": "he",
+  "orig_label": "레닌그라드 사본(WLC 4.20)",
+  "unit": "편",
+  "co": [],
+  "bible": [
+    "시"
+  ],
+  "source": "book",
+  "source_short": "레닌그라드 사본 대조 연구",
+  "check_label": "원문 자료와 해당 판의 쪽",
+  "notice": "AI를 이용해서 작성한 연구서입니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문 자료와 해당 판의 쪽을 확인해 주십시오.",
+  "notice_en": "This study was written with the help of AI and has not been theologically reviewed. When quoting, please check the original sources and the pages of the editions cited.",
+  "summary": "레닌그라드 사본을 저본으로 한 KLCCL 시편 번역이 왜 그렇게 옮겼는지를 절마다 밝히는 연구서입니다. 시편의 모든 절을 히브리어 본문과 칠십인역, 히에로니무스의 히브리어 대조 시편, 칼빈의 라틴어 본문, 흠정역, 미국 표준역, 개역한글과 나란히 놓고, 칼빈·부처·무스쿨루스·킴히·딕슨·알렉산더·델리취의 주석을 견주어 원문에 가까운 읽기와 그 확실한 정도를 적습니다. 제2권(시편 1–20편), 제3권(시편 21–40편), 제4권(시편 41–60편), 제5권(시편 61–80편)을 PDF로 공개하며, 각 권의 판정으로 고친 번역 본문(v2.1, v2.2, v2.3, v2.4)과 변경 기록, 성경 구절·인명 색인을 부록에 실었습니다.",
+  "translated_offline": "1-80",
+  "missing": "",
+  "genre": "commentaries",
+  "lang": "한국어",
+  "volumes": [
+    {
+      "no": 2,
+      "title": "시편 연구 제2권 (시편 1–20편)",
+      "from": 1,
+      "to": 20,
+      "co": null,
+      "labels": null,
+      "pdf": "2612050732_시편연구_2권_시편001-020_AI번역판.pdf",
+      "pdf_pages": 736,
+      "pdf_url": "https://www.dropbox.com/scl/fi/z063mtu73osbgf3qnxs32/S001_-_2.pdf?rlkey=up8hfanyhtb8wsz4fywnu0kii&raw=1",
+      "pdf_size": 9867792
+    },
+    {
+      "no": 3,
+      "title": "시편 연구 제3권 (시편 21–40편)",
+      "from": 21,
+      "to": 40,
+      "co": null,
+      "labels": null,
+      "pdf": "2612050732_시편연구_3권_시편021-040_AI번역판.pdf",
+      "pdf_pages": 965,
+      "pdf_url": "https://www.dropbox.com/scl/fi/7ilnsads2qyxna6lezmx6/S001_-_3.pdf?rlkey=9dkgy94ouvybe4gtr3wqf7tqx&raw=1",
+      "pdf_size": 12716779
+    },
+    {
+      "no": 4,
+      "title": "시편 연구 제4권 (시편 41–60편)",
+      "from": 41,
+      "to": 60,
+      "co": null,
+      "labels": null,
+      "pdf": "2612070932_시편연구_4권_시편041-060_AI번역판.pdf",
+      "pdf_pages": 655,
+      "pdf_url": "https://www.dropbox.com/scl/fi/8gtk114lxgqb0xdruo8zj/S001_-_4.pdf?rlkey=hzhwtr0lfvzxxoswg01ccny86&raw=1",
+      "pdf_size": 8851408
+    },
+    {
+      "no": 5,
+      "title": "시편 연구 제5권 (시편 61–80편)",
+      "from": 61,
+      "to": 80,
+      "co": null,
+      "labels": null,
+      "pdf": "2612071355_시편연구_5권_시편061-080_AI번역판.pdf",
+      "pdf_pages": 786,
+      "pdf_url": "https://www.dropbox.com/scl/fi/zx1k0egw4bkmz63swd6ir/S001_-_5.pdf?rlkey=onf5nkdp1lhq9i3gk58jtcp6i&raw=1",
+      "pdf_size": 10090851
+    }
+  ]
+}
