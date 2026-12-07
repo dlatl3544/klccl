@@ -16,7 +16,7 @@
   },
   "beza": {
    "name": "Theodore Beza",
-   "desc": "Calvin's successor in Geneva. The works to be included are being identified."
+   "desc": "Calvin's successor in Geneva, who led the Genevan church and academy. His Theological Treatises and his treatise against Erastus on excommunication and the presbytery are being added."
   },
   "bullinger": {
    "name": "Heinrich Bullinger",
@@ -374,7 +374,8 @@
   "도서 「칼빈의 소선지서 강해 2」(CO 43) 공개: 아모스·오바댜·요나·미가·나훔·하박국 강해 31편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집한 판(PDF 1,029쪽, 부록 4종)": "Book: Calvin's Lectures on the Minor Prophets, vol. 2 (CO 43) published: Amos, Obadiah, Jonah, Micah, Nahum and Habakkuk in 31 parts, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,029 pages, four appendices)",
   "도서 「시편 연구」 제5권 공개: 시편 61–80편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 786쪽, 번역 본문 v2.4와 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 5: a verse-by-verse analysis of Psalms 61–80 comparing the Hebrew text with the ancient versions and seven commentaries (786-page PDF with the revised translation v2.4, its change log, and indexes of Scripture references and names)",
   "도서 「칼빈의 소선지서 강해 3」(CO 44) 공개: 스바냐·학개·스가랴·말라기 강해 26편을 라틴어 원문과 나란히. 스바냐·학개·스가랴는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집했고, 말라기는 원문에서 직접 옮김(PDF 880쪽, 부록 4종)": "Book: Calvin's Lectures on the Minor Prophets, vol. 3 (CO 44) published: Zephaniah, Haggai, Zechariah and Malachi in 26 parts, alongside the Latin original. Zephaniah–Zechariah re-edited against the original from AI translation material published on the HEIMATSUCHE blog; Malachi translated directly from the Latin (PDF 880 pages, four appendices)",
-  "도서 「바울 종교의 기원」(메이첸, 1921) 공개: 제임스 스프런트 강좌 여덟 장과 원주 237개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Origin of Paul's Religion (Machen, 1921) — eight lectures and 237 notes, side by side with the English original; re-edited from AI translation material on the HEIMATSUCHE blog"
+  "도서 「바울 종교의 기원」(메이첸, 1921) 공개: 제임스 스프런트 강좌 여덟 장과 원주 237개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Origin of Paul's Religion (Machen, 1921) — eight lectures and 237 notes, side by side with the English original; re-edited from AI translation material on the HEIMATSUCHE blog",
+  "도서 「베자의 참된 출교와 그리스도교 장로회」 공개: 에라스투스의 논제에 맞서 출교와 장로회를 변호한 베자의 논고(1590) 9장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 242쪽, 부록 4종)": "Book: Beza's Treatise on True Excommunication and the Christian Presbytery published: Beza's reply to Erastus's theses (1590), 9 chapters alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 242 pages, four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1604,6 +1605,18 @@
    "volumes": {
     "1": "The Origin of Paul's Religion"
    }
+  },
+  "beza/de-vera-excommunicatione": {
+   "title": "On True Excommunication and the Christian Presbytery",
+   "cite_title": "On True Excommunication",
+   "summary": "Beza's treatise against Thomas Erastus's hundred theses (written c. 1568, first printed 1590): the definition and grounds of excommunication, a point-by-point reply to Erastus, and the presbytery (consistory) as Christ's institution succeeding the Jewish Sanhedrin. Re-edited by KLCCL against the Latin (London 1590) from AI translation material published on the HEIMATSUCHE blog.",
+   "volumes": {
+    "1": "On True Excommunication and the Christian Presbytery"
+   },
+   "source_short": "London 1590 edition",
+   "unit": "Chapter",
+   "units": "chapters",
+   "orig_label": "Original (Latin, London 1590)"
   }
  },
  "bible_books": {

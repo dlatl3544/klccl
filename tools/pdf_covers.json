@@ -1441,6 +1441,27 @@
    "author_id": "machen",
    "blurb": "메이첸이 1921년 버지니아 유니언 신학교의 제임스 스프런트 강좌에서 한 강연입니다. 바울의 종교가 예수와 예루살렘 교회에서 나왔는지, 아니면 유대교 묵시 사상이나 헬레니즘 시대의 신비 종교에서 나왔는지를 따져, 자연주의적 설명들이 바울을 설명하지 못함을 논증합니다. 원주 237개를 실었습니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/beza/de-vera-excommunicatione/pdf/*.pdf",
+   "series": "개혁파 고전 · 베자",
+   "badge": "1590년 런던판",
+   "badge_b": "1590년 런던판",
+   "title": "베자의 참된 출교와 그리스도교 장로회",
+   "title_b": [
+    "베자의",
+    "참된 출교와",
+    "그리스도교 장로회"
+   ],
+   "sub": [
+    "에라스투스의 논제 백 편에 맞선 논고"
+   ],
+   "latin": "Tractatus pius et moderatus de vera excommunicatione, & Christiano presbyterio (1590)",
+   "author": "테오도르 베자 지음",
+   "source": "Theodorus Beza, Tractatus pius et moderatus de vera excommunicatione, & Christiano presbyterio, Londini 1590. 인터넷 아카이브 공개 스캔본(tractatuspiusetm00bzet) 기준.",
+   "author_id": "beza",
+   "blurb": "테오도르 베자(1519–1605)는 칼빈의 뒤를 이어 제네바 교회와 아카데미를 이끈 종교개혁자입니다. 이 논고는 교회의 출교와 장로회가 하나님의 말씀에 근거한 제도임을 밝히며, 교회의 권징을 국가 통치자에게 맡기려 한 토마스 에라스투스의 논제를 하나씩 반박합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {
@@ -1508,6 +1529,11 @@
    "name": "J. 그레셤 메이첸",
    "bg": "#40381a",
    "line": "#73694a"
+  },
+  "beza": {
+   "name": "테오도르 베자",
+   "bg": "#2e3f4f",
+   "line": "#5e6f7f"
   }
  }
 }
