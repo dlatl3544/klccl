@@ -1521,6 +1521,26 @@
    "blurb": "메이첸이 1923년에 펴낸 책입니다. 현대 자유주의가 기독교의 용어를 그대로 쓰지만 실은 기독교와 뿌리부터 다른 종교라고 논증하며, 교리, 하나님과 인간, 성경, 그리스도, 구원, 교회의 여섯 주제에서 두 종교를 맞대어 봅니다. 원주 29개를 실었습니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/machen/christianity-and-liberalism/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · J. 그레셤 메이첸",
+   "badge": "영어 원문 대조",
+   "badge_b": "영어, 1930년판",
+   "title": "그리스도의 동정녀 탄생",
+   "title_b": [
+    "그리스도의",
+    "동정녀 탄생"
+   ],
+   "sub": [
+    "The Virgin Birth of Christ"
+   ],
+   "latin": "The Virgin Birth of Christ",
+   "author": "J. 그레셤 메이첸 지음",
+   "source": "영어 저본: The Virgin Birth of Christ, New York and London: Harper & Brothers, 1930.",
+   "author_id": "machen",
+   "blurb": "메이첸이 1930년에 펴낸 책입니다. 그리스도의 동정녀 탄생에 대한 교회의 믿음이 어디서 왔는지를 따져, 2세기 교회의 증언과 누가복음·마태복음의 탄생 기사를 살피고 유대교 기원설과 이교 기원설을 검토한 끝에, 그 믿음이 사실에 근거한다고 논증합니다. 원주 776개를 실었습니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/machen/virgin-birth-of-christ/pdf/*.pdf"
   }
  ],
  "authors": {
