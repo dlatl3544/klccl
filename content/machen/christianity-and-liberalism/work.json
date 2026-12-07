@@ -1,0 +1,58 @@
+{
+  "id": "christianity-and-liberalism",
+  "author": "machen",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "기독교와 자유주의",
+  "cite_title": "기독교와 자유주의",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어, 1923년판)",
+  "unit": "장",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1923년판",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "1923년 원서의 쪽",
+  "summary": "메이첸이 1923년에 펴낸 책으로, 현대 자유주의가 기독교의 용어를 쓰지만 실은 기독교와 뿌리부터 다른 종교라고 논증합니다. 교리, 하나님과 인간, 성경, 그리스도, 구원, 교회의 여섯 주제에서 두 종교를 맞대어 보고, 교회가 그 차이를 분명히 해야 한다고 말합니다. 원주 29개를 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1923년 원서의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1923 original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "영어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "기독교와 자유주의",
+      "from": 1,
+      "to": 8,
+      "co": null,
+      "labels": [
+        "머리말",
+        "제1장 서론",
+        "제2장 교리",
+        "제3장 하나님과 인간",
+        "제4장 성경",
+        "제5장 그리스도",
+        "제6장 구원",
+        "제7장 교회"
+      ],
+      "pdf": "2612071622_메이첸의_기독교와자유주의_AI번역판.pdf",
+      "pdf_pages": 192,
+      "pdf_url": "https://www.dropbox.com/scl/fi/iyw1cokvt4igxsq9wshso/0098_-_.pdf?rlkey=cudinh5dwnv9epomr4w8wyvxt&raw=1",
+      "pdf_size": 990447
+    }
+  ],
+  "source_note": "영어: J. Gresham Machen, Christianity and Liberalism (New York: Macmillan, 1923), 인터넷 아카이브 christianitylibe00mach_0 스캔본. 바탕 자료: HEIMATSUCHE 블로그 「존 그레샴 메이첸 - 기독교와 자유주의」(https://heimatsuche.tistory.com/134)",
+  "base_sources": [
+    {
+      "from": 2,
+      "to": 8,
+      "title": "존 그레샴 메이첸 - 기독교와 자유주의",
+      "url": "https://heimatsuche.tistory.com/134"
+    }
+  ]
+}

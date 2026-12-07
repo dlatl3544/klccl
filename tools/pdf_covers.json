@@ -1502,6 +1502,25 @@
    "blurb": "칼빈의 라틴어 에베소서 주석입니다. 칼빈 전집(CO) 51권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "pdf": "content/calvin/co51-ephesians-commentary/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · J. 그레셤 메이첸",
+   "badge": "영어 원문 대조",
+   "badge_b": "영어, 1923년판",
+   "title": "기독교와 자유주의",
+   "title_b": [
+    "기독교와 자유주의"
+   ],
+   "sub": [
+    "Christianity and Liberalism"
+   ],
+   "latin": "Christianity and Liberalism",
+   "author": "J. 그레셤 메이첸 지음",
+   "source": "영어 저본: Christianity and Liberalism, New York: Macmillan, 1923.",
+   "author_id": "machen",
+   "blurb": "메이첸이 1923년에 펴낸 책입니다. 현대 자유주의가 기독교의 용어를 그대로 쓰지만 실은 기독교와 뿌리부터 다른 종교라고 논증하며, 교리, 하나님과 인간, 성경, 그리스도, 구원, 교회의 여섯 주제에서 두 종교를 맞대어 봅니다. 원주 29개를 실었습니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/machen/christianity-and-liberalism/pdf/*.pdf"
   }
  ],
  "authors": {

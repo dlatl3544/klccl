@@ -383,7 +383,8 @@
   "도서 「베자의 참된 출교와 그리스도교 장로회」 공개: 에라스투스의 논제에 맞서 출교와 장로회를 변호한 베자의 논고(1590) 9장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 242쪽, 부록 4종)": "Book: Beza's Treatise on True Excommunication and the Christian Presbytery published: Beza's reply to Erastus's theses (1590), 9 chapters alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 242 pages, four appendices)",
   "도서 「루터의 노예의지론」(WA 18) 공개: 1525년 에라스뮈스에게 답한 라틴어 논고를 16편으로 나누어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Luther's The Bondage of the Will (WA 18) published: the 1525 Latin reply to Erasmus in 16 parts, alongside the original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)",
   "도서 「칼빈의 에베소서 주석」(CO 51) 공개: 논지와 1–6장 주석을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Calvin's Commentary on Ephesians (CO 51) published: the argument and chapters 1–6 alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)",
-  "도서 「그리스도의 속상에 관한 논쟁집」(투레티누스) 공개: 저자의 머리말과 열두 신학 논쟁을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Disputations on the Satisfaction of Christ — preface and twelve disputations side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog"
+  "도서 「그리스도의 속상에 관한 논쟁집」(투레티누스) 공개: 저자의 머리말과 열두 신학 논쟁을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Disputations on the Satisfaction of Christ — preface and twelve disputations side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog",
+  "도서 「기독교와 자유주의」(메이첸, 1923) 공개: 머리말과 일곱 장, 원주 29개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Christianity and Liberalism (Machen, 1923) — preface, seven chapters and 29 notes, side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1660,6 +1661,18 @@
    "source_short": "1696 edition",
    "volumes": {
     "1": "Disputations on the Satisfaction of Christ"
+   }
+  },
+  "machen/christianity-and-liberalism": {
+   "title": "Christianity and Liberalism",
+   "cite_title": "Christianity and Liberalism",
+   "summary": "Machen's 1923 book arguing that modern liberalism, though it uses Christian terminology, is a different religion from Christianity at its root, comparing the two on doctrine, God and man, the Bible, Christ, salvation and the Church. With all 29 of Machen's notes.",
+   "orig_label": "Original (English, 1923)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1923 edition",
+   "volumes": {
+    "1": "Christianity and Liberalism"
    }
   }
  },
