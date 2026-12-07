@@ -387,7 +387,8 @@
   "도서 「그리스도의 속상에 관한 논쟁집」(투레티누스) 공개: 저자의 머리말과 열두 신학 논쟁을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Disputations on the Satisfaction of Christ — preface and twelve disputations side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog",
   "도서 「기독교와 자유주의」(메이첸, 1923) 공개: 머리말과 일곱 장, 원주 29개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Christianity and Liberalism (Machen, 1923) — preface, seven chapters and 29 notes, side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「그리스도의 동정녀 탄생」(메이첸, 1930) 공개: 머리말과 서론, 열다섯 장, 원주 776개를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집하고 원주는 초판에서 직접 옮김": "Book: The Virgin Birth of Christ (Machen, 1930) — preface, introduction, fifteen chapters and 776 notes, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog; the notes translated directly from the first edition",
-  "도서 「칼빈의 공관복음 조화 주석」(CO 45) 공개: 32편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,409쪽, 부록 4종)": "Book: Calvin's Commentary on a Harmony of the Gospels (CO 45) published: 32 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,409 pages, four appendices)"
+  "도서 「칼빈의 공관복음 조화 주석」(CO 45) 공개: 32편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,409쪽, 부록 4종)": "Book: Calvin's Commentary on a Harmony of the Gospels (CO 45) published: 32 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,409 pages, four appendices)",
+  "도서 「논박신학 강요 1」(투레티누스) 공개: 헌정사·서문과 제1–10주제 143문항을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Institutes of Elenctic Theology, Part 1 — dedication, preface and topics 1–10 (143 questions) side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1700,6 +1701,18 @@
    "units": "parts",
    "volumes": {
     "1": "Commentary on a Harmony of the Gospels (CO 45)"
+   }
+  },
+  "turretin/institutio-elencticae-1": {
+   "title": "Institutes of Elenctic Theology, Part 1",
+   "cite_title": "Institutes of Elenctic Theology",
+   "summary": "Part One of Turretin's Institutio Theologiae Elencticae: topics 1–10 (theology, Scripture, God and the Trinity, decrees and predestination, creation, providence, angels, man before the fall and the covenant of nature, sin, free will), 143 questions.",
+   "orig_label": "Original (Latin, 1847)",
+   "unit": "Question",
+   "units": "questions",
+   "source_short": "1847 edition",
+   "volumes": {
+    "1": "Institutes of Elenctic Theology, Part 1"
    }
   }
  },

@@ -1561,6 +1561,25 @@
    "author_id": "calvin",
    "blurb": "칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 칼빈 전집(CO) 45권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-1/pdf/*투레티누스의_논박신학강요_1권*.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "1부 · 제1–10주제",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 1",
+   "title_b": [
+    "논박신학 강요 1"
+   ],
+   "sub": [
+    "신학·성경·하나님·작정·창조·섭리·천사·인간·죄·자유의지"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Prima",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제1권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제1부입니다. 신학과 성경, 하나님과 삼위일체, 작정과 예정, 창조와 섭리, 천사, 타락 이전 인간과 자연언약, 죄와 자유의지를 143문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
@@ -1633,6 +1652,11 @@
    "name": "테오도르 베자",
    "bg": "#2e3f4f",
    "line": "#5e6f7f"
+  },
+  "turretin": {
+   "name": "프란키스쿠스 투레티누스",
+   "bg": "#1a3a34",
+   "line": "#56716a"
   }
  }
 }
