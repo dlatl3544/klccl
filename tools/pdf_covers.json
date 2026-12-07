@@ -1580,6 +1580,26 @@
    "blurb": "투레티누스의 『논박신학 강요』 제1부입니다. 신학과 성경, 하나님과 삼위일체, 작정과 예정, 창조와 섭리, 천사, 타락 이전 인간과 자연언약, 죄와 자유의지를 143문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
    "author_id": "turretin",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 1",
+   "badge": "WA 3",
+   "badge_b": "WA 3 · 11–652쪽",
+   "title": "첫 시편 강해 1",
+   "title_b": [
+    "루터의",
+    "첫 시편 강해 1"
+   ],
+   "sub": [
+    "Dictata super Psalterium · 서문, 시편 1–84편"
+   ],
+   "latin": "Dictata super Psalterium · 1513–1516",
+   "author": "마르틴 루터 지음",
+   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 3. Band, Weimar 1885, 11–652쪽(WA 3:11–652) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege03luthuoft).",
+   "author_id": "luther",
+   "blurb": "마르틴 루터가 1513–1516년 비텐베르크에서 한 첫 시편 강의의 1권(서문, 시편 1–84편)입니다. 바이마르판 루터 전집 3권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "pdf": "content/luther/dictata-psalterium-1/pdf/*.pdf"
   }
  ],
  "authors": {

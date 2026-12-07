@@ -388,7 +388,8 @@
   "도서 「기독교와 자유주의」(메이첸, 1923) 공개: 머리말과 일곱 장, 원주 29개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Christianity and Liberalism (Machen, 1923) — preface, seven chapters and 29 notes, side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「그리스도의 동정녀 탄생」(메이첸, 1930) 공개: 머리말과 서론, 열다섯 장, 원주 776개를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집하고 원주는 초판에서 직접 옮김": "Book: The Virgin Birth of Christ (Machen, 1930) — preface, introduction, fifteen chapters and 776 notes, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog; the notes translated directly from the first edition",
   "도서 「칼빈의 공관복음 조화 주석」(CO 45) 공개: 32편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,409쪽, 부록 4종)": "Book: Calvin's Commentary on a Harmony of the Gospels (CO 45) published: 32 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 1,409 pages, four appendices)",
-  "도서 「논박신학 강요 1」(투레티누스) 공개: 헌정사·서문과 제1–10주제 143문항을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Institutes of Elenctic Theology, Part 1 — dedication, preface and topics 1–10 (143 questions) side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog"
+  "도서 「논박신학 강요 1」(투레티누스) 공개: 헌정사·서문과 제1–10주제 143문항을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Institutes of Elenctic Theology, Part 1 — dedication, preface and topics 1–10 (143 questions) side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog",
+  "도서 「루터의 첫 시편 강해 1」(WA 3) 공개: 1513–1516년 첫 시편 강의의 서문과 시편 1–84편을 60편으로 나누어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 1,351쪽, 부록 4종)": "Book: Luther's First Lectures on the Psalms, vol. 1 (WA 3) published: the preface and Psalms 1–84 of the Dictata super Psalterium (1513–16) in 60 parts, alongside the original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1713,6 +1714,19 @@
    "source_short": "1847 edition",
    "volumes": {
     "1": "Institutes of Elenctic Theology, Part 1"
+   }
+  },
+  "luther/dictata-psalterium-1": {
+   "title": "First Lectures on the Psalms, vol. 1",
+   "cite_title": "First Lectures on the Psalms",
+   "summary": "Martin Luther's first lectures on the Psalms (Dictata super Psalterium, 1513–16), volume 1: the preface and Psalms 1–84, read alongside the Weimar edition (WA 3:11–652). Re-edited by KLCCL against the Latin from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Latin, WA 3, 1885)",
+   "source_short": "WA 3 (1885)",
+   "page_prefix": "WA 3:",
+   "unit": "Part",
+   "units": "parts",
+   "volumes": {
+    "1": "First Lectures on the Psalms, vol. 1"
    }
   }
  },
