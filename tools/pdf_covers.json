@@ -1741,25 +1741,6 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "pdf": "content/turretin/institutio-elencticae-3/pdf/*투레티누스의_논박신학강요_3권*.pdf",
-   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
-   "badge": "3부 · 제18–20주제",
-   "badge_b": "라틴어, 1847년판",
-   "title": "논박신학 강요 3",
-   "title_b": [
-    "논박신학 강요 3"
-   ],
-   "sub": [
-    "교회·성례·마지막 일들"
-   ],
-   "latin": "Institutio Theologiae Elencticae, Pars Tertia",
-   "author": "프란키스쿠스 투레티누스 지음",
-   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제3권.",
-   "blurb": "투레티누스의 『논박신학 강요』 제3부입니다. 교회의 본질과 표지와 권세, 세례와 성찬을 비롯한 성례, 죽음과 부활과 심판과 영생 같은 마지막 일들을 78문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
-   "author_id": "turretin",
-   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
-  },
-  {
    "pdf": "content/calvin/co50-2corinthians-galatians/pdf/*고린도후서갈라디아서주석_CO50*.pdf",
    "series": "열린 제네바 총서 · 칼빈 주석 22",
    "badge": "CR 78 (CO 50)",
@@ -1778,6 +1759,25 @@
    "author_id": "calvin",
    "blurb": "칼빈의 라틴어 고린도후서 주석과 갈라디아서 주석(1548년)으로, 칼빈 전집 50권 5–268단을 담았습니다. 칼빈 전집(CO) 50권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-3/pdf/*투레티누스의_논박신학강요_3권*.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "3부 · 제18–20주제",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 3",
+   "title_b": [
+    "논박신학 강요 3"
+   ],
+   "sub": [
+    "교회·성례·마지막 일들"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Tertia",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제3권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제3부입니다. 교회의 본질과 표지와 권세, 세례와 성찬을 비롯한 성례, 죽음과 부활과 심판과 영생 같은 마지막 일들을 78문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
