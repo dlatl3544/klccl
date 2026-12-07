@@ -102,6 +102,11 @@
    "name": "J. Gresham Machen",
    "desc": "New Testament scholar at Princeton Theological Seminary and founder of Westminster Theological Seminary. He defended orthodox Reformed theology and the historicity of the New Testament against liberal theology.",
    "life": "1881–1937"
+  },
+  "turretin": {
+   "name": "Francis Turretin",
+   "desc": "Professor of theology at the Academy of Geneva. His Institutio Theologiae Elencticae summed up Reformed orthodox dogmatics against Socinians, Remonstrants and Roman Catholics.",
+   "life": "1623–1687"
   }
  },
  "eras": {
@@ -377,7 +382,8 @@
   "도서 「바울 종교의 기원」(메이첸, 1921) 공개: 제임스 스프런트 강좌 여덟 장과 원주 237개를 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Origin of Paul's Religion (Machen, 1921) — eight lectures and 237 notes, side by side with the English original; re-edited from AI translation material on the HEIMATSUCHE blog",
   "도서 「베자의 참된 출교와 그리스도교 장로회」 공개: 에라스투스의 논제에 맞서 출교와 장로회를 변호한 베자의 논고(1590) 9장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 242쪽, 부록 4종)": "Book: Beza's Treatise on True Excommunication and the Christian Presbytery published: Beza's reply to Erastus's theses (1590), 9 chapters alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 242 pages, four appendices)",
   "도서 「루터의 노예의지론」(WA 18) 공개: 1525년 에라스뮈스에게 답한 라틴어 논고를 16편으로 나누어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Luther's The Bondage of the Will (WA 18) published: the 1525 Latin reply to Erasmus in 16 parts, alongside the original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)",
-  "도서 「칼빈의 에베소서 주석」(CO 51) 공개: 논지와 1–6장 주석을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Calvin's Commentary on Ephesians (CO 51) published: the argument and chapters 1–6 alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)"
+  "도서 「칼빈의 에베소서 주석」(CO 51) 공개: 논지와 1–6장 주석을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(부록 4종)": "Book: Calvin's Commentary on Ephesians (CO 51) published: the argument and chapters 1–6 alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (four appendices)",
+  "도서 「그리스도의 속상에 관한 논쟁집」(투레티누스) 공개: 저자의 머리말과 열두 신학 논쟁을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Turretin, Disputations on the Satisfaction of Christ — preface and twelve disputations side by side with the Latin; re-edited from AI translation material on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1642,6 +1648,18 @@
    "units": "chapters",
    "volumes": {
     "1": "Commentary on Ephesians (CO 51)"
+   }
+  },
+  "turretin/de-satisfactione-christi": {
+   "title": "Disputations on the Satisfaction of Christ",
+   "cite_title": "Disputations on the Satisfaction of Christ",
+   "summary": "Turretin's twelve disputations held at the Academy of Geneva against the Socinians, on the necessity, truth and perfection of Christ's satisfaction.",
+   "orig_label": "Original (Latin, 1696)",
+   "unit": "Disputation",
+   "units": "disputations",
+   "source_short": "1696 edition",
+   "volumes": {
+    "1": "Disputations on the Satisfaction of Christ"
    }
   }
  },

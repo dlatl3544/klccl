@@ -1,0 +1,63 @@
+{
+  "id": "de-satisfactione-christi",
+  "author": "turretin",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "그리스도의 속상에 관한 논쟁집",
+  "cite_title": "그리스도의 속상에 관한 논쟁집",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, 1696년판)",
+  "unit": "논쟁",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1696년판",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "라틴어 원서의 쪽",
+  "summary": "투레티누스가 제네바 아카데미에서 소키누스파에 맞서 연 열두 신학 논쟁입니다. 그리스도의 속상이 필연적인지, 참으로 이루어졌는지, 완전한지를 하나님의 본성과 율법, 그리스도의 중보 직분, 이사야 53장과 구약 제사, 교부들의 증언으로 논증하고 반대자들의 이의에 답합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원서의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Latin original.",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "그리스도의 속상에 관한 논쟁집",
+      "from": 1,
+      "to": 13,
+      "co": null,
+      "labels": [
+        "독자에게 보내는 머리말",
+        "제I논쟁 그리스도의 속상의 필연성 제1논쟁",
+        "제II논쟁 그리스도의 속상의 필연성 제2논쟁",
+        "제III논쟁 그리스도의 속상의 참됨 제1논쟁",
+        "제IV논쟁 그리스도의 속상의 참됨 제2논쟁",
+        "제V논쟁 그리스도의 속상의 참됨 제3논쟁",
+        "제VI논쟁 그리스도의 속상의 참됨 제4논쟁",
+        "제VII논쟁 그리스도의 속상의 참됨 제5논쟁",
+        "제VIII논쟁 그리스도의 속상의 참됨 제6논쟁",
+        "제IX논쟁 그리스도의 속상의 참됨 제7논쟁",
+        "제X논쟁 그리스도의 속상의 참됨 제8논쟁",
+        "제XI논쟁 그리스도의 속상의 완전함 제1논쟁",
+        "제XII논쟁 그리스도의 속상의 완전함 제2논쟁"
+      ],
+      "pdf": "2612071619_투레티누스의_그리스도의속상논쟁_AI번역판.pdf",
+      "pdf_pages": 708,
+      "pdf_url": "https://www.dropbox.com/scl/fi/072az4q46m224aumrgory/0096_-_.pdf?rlkey=kwlu11wzevakelgpfwtw7eq4z&raw=1",
+      "pdf_size": 2693644
+    }
+  ],
+  "source_note": "라틴어: De satisfactione Christi disputationes, Lugduni Batavorum 1696, 인터넷 아카이브 desatisfc00turr 스캔본. 바탕 자료: HEIMATSUCHE 블로그 「투레티누스 - 그리스도의 속죄에 관한 논쟁집」(https://heimatsuche.tistory.com/145)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 13,
+      "title": "투레티누스 - 그리스도의 속죄에 관한 논쟁집",
+      "url": "https://heimatsuche.tistory.com/145"
+    }
+  ]
+}
