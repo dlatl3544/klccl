@@ -330,6 +330,7 @@
   }
  },
  "news": {
+  "도서 「시편 연구」 제6권 공개: 시편 81–100편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 589쪽, 번역 본문 v2.5와 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 6: a verse-by-verse analysis of Psalms 81–100 comparing the Hebrew text with the ancient versions and seven commentaries (589-page PDF with the revised translation v2.5, its change log, and indexes of Scripture references and names)",
   "도서 「시편 연구」 제4권 공개: 시편 41–60편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 655쪽, 번역 본문 v2.3과 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 4: a verse-by-verse analysis of Psalms 41–60 comparing the Hebrew text with the ancient versions and seven commentaries (655-page PDF with the revised translation v2.3, its change log, and indexes of Scripture references and names)",
   "도서 「시편 연구」 제3권 공개: 시편 21–40편의 모든 절을 히브리어 본문과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(PDF 965쪽, 번역 본문 v2.2와 변경 기록, 성경 구절·인명 색인 포함)": "Psalms Study, Volume 3: a verse-by-verse analysis of Psalms 21–40 comparing the Hebrew text with the ancient versions and seven commentaries (965-page PDF with the revised translation v2.2, its change log, and indexes of Scripture references and names)",
   "신조 탭 신설. 첫 문서로 고대 교회 신경 5편(사도신경, 니케아-콘스탄티노플 신경 동방·서방 공인본, 칼케돈 신앙 정의, 아타나시우스 신경)을 Schaff 판 원문과 조항 단위 대역으로 공개": "New Creeds tab. The first documents: five ancient creeds (the Apostles' Creed, the Niceno-Constantinopolitan Creed in its Eastern and Western received forms, the Definition of Chalcedon, and the Athanasian Creed), published article by article alongside the original text in Schaff's edition",
@@ -973,12 +974,13 @@
   "klccl/psalms-study": {
    "title": "Psalms Study",
    "cite_title": "Psalms Study",
-   "summary": "A study that explains, verse by verse, why the KLCCL translation of the Psalms from the Leningrad Codex reads as it does. Every verse is set beside the Septuagint, Jerome's Psalter from the Hebrew, Calvin's Latin text, the KJV, the ASV, and the Korean Revised Version, and the commentaries of Calvin, Bucer, Musculus, Kimhi, Dickson, Alexander, and Delitzsch are compared to assess the reading closest to the original and how certain it is. Volumes 2 (Psalms 1–20), 3 (Psalms 21–40), 4 (Psalms 41–60), and 5 (Psalms 61–80) are published as PDFs, each with the revised translation (v2.1, v2.2, v2.3, v2.4), its change log, and indexes of Scripture references and names.",
+   "summary": "A study that explains, verse by verse, why the KLCCL translation of the Psalms from the Leningrad Codex reads as it does. Every verse is set beside the Septuagint, Jerome's Psalter from the Hebrew, Calvin's Latin text, the KJV, the ASV, and the Korean Revised Version, and the commentaries of Calvin, Bucer, Musculus, Kimhi, Dickson, Alexander, and Delitzsch are compared to assess the reading closest to the original and how certain it is. Volumes 2 (Psalms 1–20), 3 (Psalms 21–40), 4 (Psalms 41–60), 5 (Psalms 61–80), and 6 (Psalms 81–100) are published as PDFs, each with the revised translation (v2.1, v2.2, v2.3, v2.4, v2.5), its change log, and indexes of Scripture references and names.",
    "volumes": {
     "2": "Psalms Study, vol. 2 (Psalms 1–20)",
     "3": "Psalms Study, vol. 3 (Psalms 21–40)",
     "4": "Psalms Study, vol. 4 (Psalms 41–60)",
-    "5": "Psalms Study, vol. 5 (Psalms 61–80)"
+    "5": "Psalms Study, vol. 5 (Psalms 61–80)",
+    "6": "Psalms Study, vol. 6 (Psalms 81–100)"
    },
    "source_short": "Study against the Leningrad Codex",
    "unit": "Part",
