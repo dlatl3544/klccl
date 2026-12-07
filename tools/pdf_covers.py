@@ -59,11 +59,78 @@ def 제목크기(t: str, 기본: int, 폭: int) -> int:
     return int(min(기본, 폭 / max(너비, 1)))
 
 
+# 제목 끝에 권 숫자가 붙은 시리즈(예: "청교도 역사 1")를 알아보려고, 숫자를 뗀 제목이 몇 번 나오는지 센다
+_줄기수 = {}
+for _c in 자료:
+    _m = re.match(r"^(.*\S)\s(\d{1,2})$", _c["title"])
+    if _m:
+        _줄기수[_m.group(1)] = _줄기수.get(_m.group(1), 0) + 1
+
+
+def 끝숫자(c):
+    """제목 끝의 권 숫자(같은 줄기 제목이 둘 이상일 때만)와 숫자를 뗀 제목"""
+    m = re.match(r"^(.*\S)\s(\d{1,2})$", c["title"])
+    if m and _줄기수.get(m.group(1), 0) >= 2:
+        return m.group(2), m.group(1)
+    return "", c["title"]
+
+
+def 권번호(c) -> str:
+    """여러 권으로 된 책이면 "제n권"을 돌려준다(설정 vol, 부제의 "제n권", 파일 이름의 "_n권", 제목 끝 숫자 차례로 찾음)"""
+    if c.get("vol"):
+        return f"제{c['vol']}권"
+    m = re.search(r"(?:제\s?)?(\d{1,2})\s?권$", c["title"])
+    if m:
+        return f"제{m.group(1)}권"
+    for x in c.get("sub", []):
+        m = re.search(r"제\s?(\d+)\s?권", x)
+        if m:
+            return f"제{m.group(1)}권"
+    m = re.search(r"_(\d+)권", c.get("pdf", ""))
+    if m:
+        return f"제{m.group(1)}권"
+    n, _ = 끝숫자(c)
+    return f"제{n}권" if n else ""
+
+
+def 큰제목(c) -> str:
+    """표지 큰 제목(제목 끝의 권 숫자는 떼고 아래 줄에 "제n권"으로 적는다)"""
+    return re.sub(r"\s*(?:제\s?)?\d+\s?권$", "", 끝숫자(c)[1]).strip()
+
+
+def 큰제목줄(c) -> list:
+    n, _ = 끝숫자(c)
+    줄 = list(c["title_b"])
+    if n and 줄:
+        줄[-1] = re.sub(r"\s*" + n + r"$", "", 줄[-1])
+    # "제n권"은 아래 줄에 따로 적으므로 제목 줄에서는 뺀다
+    줄 = [re.sub(r"\s*(?:제\s?)?\d+\s?권$", "", x).strip() for x in 줄]
+    return [x for x in 줄 if x]
+
+
+def 부제들(c) -> list:
+    """부제에서 "제n권 · "을 덜어 낸다(권 번호는 제목 아래 크게 따로 적으므로)"""
+    out = []
+    for x in c.get("sub", []):
+        y = re.sub(r"^제\s?\d+\s?권\s*[·:]?\s*", "", x).strip()
+        if y:
+            out.append(y)
+    return out
+
+
+def 제목권(c) -> str:
+    """판권면·뒷표지에 쓰는 한 줄 제목(권 번호 포함)"""
+    v = 권번호(c)
+    return f"{큰제목(c)} {v}" if v else c["title"]
+
+
 def 겉표지(c) -> str:
     색 = 저자색[c["author_id"]]
-    큰 = min(제목크기(x, 48, 420) for x in c["title_b"])
-    제목 = "<br>".join(e(x) for x in c["title_b"])
-    부제 = "<br>".join(e(x) for x in c["sub"])
+    큰 = min(제목크기(x, 48, 420) for x in 큰제목줄(c))
+    제목 = "<br>".join(e(x) for x in 큰제목줄(c))
+    권 = 권번호(c)
+    권줄 = f'<div style="margin-top:12px;font-size:{int(큰 * 0.78)}px;font-weight:700;color:#e5cd97;letter-spacing:.04em">{e(권)}</div>' if 권 else ""
+    부제 = "<br>".join(e(x) for x in 부제들(c))
     return f"""<div class="pg serif" style="background:{색["bg"]};padding:28px">
 <div style="width:100%;height:100%;box-sizing:border-box;border:1px solid #c9a96a;padding:6px">
 <div style="width:100%;height:100%;box-sizing:border-box;border:1px solid {색["line"]};padding:40px 30px 34px;display:flex;flex-direction:column;align-items:center;text-align:center">
@@ -71,7 +138,7 @@ def 겉표지(c) -> str:
 <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center">
 <div class="lat" style="font-size:15px;letter-spacing:.24em;color:#d8c08e">{e(c["badge_b"])}</div>
 <div style="width:56px;height:1px;background:#c9a96a;margin:22px 0 26px"></div>
-<div style="font-size:{큰}px;font-weight:700;color:#f3ead8;letter-spacing:-.02em;line-height:1.25">{제목}</div>
+<div style="font-size:{큰}px;font-weight:700;color:#f3ead8;letter-spacing:-.02em;line-height:1.25">{제목}</div>{권줄}
 <div style="margin-top:18px;font-size:{16 if len(c["sub"]) > 1 else 17}px;line-height:1.6;color:#e2d8c4">{부제}</div>
 <div style="width:56px;height:1px;background:#c9a96a;margin:26px 0 22px"></div>
 <div class="lat" style="font-style:italic;font-size:16px;color:#cfc6b4">{e(c["latin"])}</div>
@@ -85,14 +152,16 @@ def 겉표지(c) -> str:
 
 
 def 내표지(c) -> str:
-    큰 = 제목크기(c["title"], 46, 440)
-    부제 = "<br>".join(e(x) for x in c["sub"])
+    큰 = 제목크기(큰제목(c), 46, 440)
+    권 = 권번호(c)
+    권줄 = f'<div style="margin-top:10px;font-size:{int(큰 * 0.78)}px;font-weight:700;color:#8a6430">{e(권)}</div>' if 권 else ""
+    부제 = "<br>".join(e(x) for x in 부제들(c))
     return f"""<div class="pg serif" style="background:#fffdf8;padding:56px 52px 44px;display:flex;flex-direction:column;align-items:center;color:#2b2620">
 <div class="sans" style="font-size:12px;letter-spacing:.18em;color:#7a6a52">{e(c["series"])}</div>
 <div style="width:100%;margin-top:14px;border-top:1px solid #a67c3d;border-bottom:1px solid #a67c3d;height:3px"></div>
 <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
 <div style="background:#a67c3d;color:#fffdf8;font-size:13px;letter-spacing:.06em;padding:7px 16px">{e(c["badge"])}</div>
-<div style="margin-top:30px;font-size:{큰}px;font-weight:700;letter-spacing:-.02em;line-height:1.25">{e(c["title"])}</div>
+<div style="margin-top:30px;font-size:{큰}px;font-weight:700;letter-spacing:-.02em;line-height:1.25">{e(큰제목(c))}</div>{권줄}
 <div style="margin-top:14px;font-size:{16 if len(c["sub"]) > 1 else 17}px;line-height:1.6;color:#4a4036">{부제}</div>
 <div class="lat" style="margin-top:22px;font-style:italic;font-size:16px;color:#6b5f52">{e(c["latin"])}</div>
 <div style="margin-top:30px;font-size:15px">{e(c["author"])}</div>
@@ -114,9 +183,9 @@ def 판권(c, 펴낸날: str) -> str:
          ("이용 조건", "번역문은 CC0 1.0 퍼블릭 도메인으로 공개합니다. 누구나 허락 없이 복제, 배포, 수정, 출판할 수 있습니다.")]
     표 = "".join(f'<tr><td style="width:64px;vertical-align:top;padding:4px 10px 4px 0;color:#7a6a52;white-space:nowrap">{e(k)}</td>'
                 f'<td style="vertical-align:top;padding:4px 0;color:#2b2620">{e(v)}</td></tr>' for k, v in 줄)
-    부제 = " · ".join(c["sub"])
+    부제 = " · ".join(부제들(c))
     return f"""<div class="pg serif" style="background:#fffdf8;padding:60px 56px 56px;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:17px;font-weight:700;color:#2b2620">{e(c["title"])}</div>
+<div style="font-size:17px;font-weight:700;color:#2b2620">{e(제목권(c))}</div>
 <div style="margin-top:4px;font-size:12.5px;color:#4a4036">{e(부제)}</div>
 <div style="margin:16px 0 12px;border-top:1px solid #a67c3d;border-bottom:1px solid #a67c3d;height:3px"></div>
 <table style="border-collapse:collapse;font-size:11.5px;line-height:1.6">{표}</table>
@@ -133,7 +202,7 @@ def 뒷표지(c) -> str:
 <div style="width:100%;height:100%;box-sizing:border-box;border:1px solid {색["line"]};padding:48px 40px 34px;display:flex;flex-direction:column;align-items:center;text-align:center">
 <div class="sans" style="font-size:12px;letter-spacing:.2em;color:#d8c08e">{e(c["series"])}</div>
 <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div style="font-size:20px;font-weight:700;color:#f3ead8">{e(c["title"])}</div>
+<div style="font-size:20px;font-weight:700;color:#f3ead8">{e(제목권(c))}</div>
 <div style="width:56px;height:1px;background:#c9a96a;margin:20px 0 22px"></div>
 <div style="font-size:14px;line-height:1.95;color:#e9e0cd;text-align:left;max-width:360px">{e(c["blurb"])}</div>
 <div style="width:56px;height:1px;background:#c9a96a;margin:24px 0 18px"></div>

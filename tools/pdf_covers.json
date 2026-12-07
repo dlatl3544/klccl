@@ -1798,6 +1798,126 @@
    "author_id": "luther",
    "blurb": "마르틴 루터가 비텐베르크 대학에서 처음 한 시편 강의(1513–1516)의 뒷부분입니다. 바이마르판 루터 전집 4권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "series": "열린 제네바 총서 · 칼빈 주석",
+   "badge": "CR 51 (CO 23)",
+   "badge_b": "CR 51 · CO 23",
+   "latin": "Ioannis Calvini Opera, vol. 23",
+   "author": "존 칼빈 지음",
+   "author_id": "calvin",
+   "pdf": "content/calvin/co23-genesis-commentary/pdf/*.pdf",
+   "title": "칼빈의 창세기 주석",
+   "title_b": [
+    "칼빈의",
+    "창세기 주석"
+   ],
+   "sub": [
+    "모세의 첫째 책 창세기"
+   ],
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 23 (Corpus Reformatorum 51), Brunsvigae 1882. 인터넷 아카이브 공개 스캔본(operaquaesupersu0051calv) 기준.",
+   "blurb": "칼빈 전집 23권에 실린 라틴어 창세기 주석(1554)으로, 논지와 1–50장을 장마다 풀이합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "series": "열린 제네바 총서 · 칼빈 주석",
+   "badge": "CR 52 (CO 24)",
+   "badge_b": "CR 52 · CO 24",
+   "latin": "Ioannis Calvini Opera, vol. 24",
+   "author": "존 칼빈 지음",
+   "author_id": "calvin",
+   "pdf": "content/calvin/co24-harmony-moses-1/pdf/*.pdf",
+   "title": "칼빈의 모세오경 조화 주석 1",
+   "title_b": [
+    "칼빈의",
+    "모세오경 조화 주석 1"
+   ],
+   "sub": [
+    "출애굽기 · 레위기 · 민수기 · 신명기 — 역사와 십계명"
+   ],
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 24 (Corpus Reformatorum 52), Brunsvigae 1882. 인터넷 아카이브 공개 스캔본(operaquaesupersu0052calv) 기준.",
+   "blurb": "칼빈이 모세의 마지막 네 책(출애굽기~신명기)을 조화 형식으로 엮은 라틴어 주석의 첫째 권(칼빈 전집 24권)으로, 서문, 출애굽기 1–19장의 역사, 율법 서론과 십계명 및 그 부록을 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "series": "열린 제네바 총서 · 칼빈 주석",
+   "badge": "CR 53 (CO 25)",
+   "badge_b": "CR 53 · CO 25",
+   "latin": "Ioannis Calvini Opera, vol. 25",
+   "author": "존 칼빈 지음",
+   "author_id": "calvin",
+   "pdf": "content/calvin/co25-harmony-moses-2/pdf/*.pdf",
+   "title": "칼빈의 모세오경 조화 주석 2",
+   "title_b": [
+    "칼빈의",
+    "모세오경 조화 주석 2"
+   ],
+   "sub": [
+    "출애굽기 · 레위기 · 민수기 · 신명기 — 역사와 십계명"
+   ],
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 25 (Corpus Reformatorum 53), Brunsvigae 1882. 인터넷 아카이브 공개 스캔본(operaquaesupersu0053calv) 기준.",
+   "blurb": "칼빈이 모세의 마지막 네 책(출애굽기~신명기)을 조화 형식으로 엮은 라틴어 주석의 둘째 권(칼빈 전집 25권)으로, 율법의 제재(약속과 위협)와 출애굽기 후반에서 신명기 끝(모세의 죽음)까지의 역사를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "series": "열린 제네바 총서 · 칼빈 주석",
+   "badge": "CR 80 (CO 52)",
+   "badge_b": "CR 80 · CO 52",
+   "latin": "Ioannis Calvini Opera, vol. 52",
+   "author": "존 칼빈 지음",
+   "author_id": "calvin",
+   "pdf": "content/calvin/co52-pauline-commentary/pdf/*.pdf",
+   "title": "칼빈의 바울서신 주석",
+   "title_b": [
+    "칼빈의",
+    "바울서신 주석"
+   ],
+   "sub": [
+    "빌립보서 · 골로새서 · 데살로니가전후서 · 디모데전후서 · 디도서 · 빌레몬서"
+   ],
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 52 (Corpus Reformatorum 80), Brunsvigae 1895. 인터넷 아카이브 공개 스캔본(operaquaesupersu0080calv) 기준.",
+   "blurb": "칼빈 전집 52권에 실린 라틴어 주석으로, 빌립보서·골로새서·데살로니가전후서·디모데전후서·디도서·빌레몬서를 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "series": "열린 제네바 총서 · 칼빈 주석",
+   "badge": "CR 83 (CO 55)",
+   "badge_b": "CR 83 · CO 55",
+   "latin": "Ioannis Calvini Opera, vol. 55",
+   "author": "존 칼빈 지음",
+   "author_id": "calvin",
+   "pdf": "content/calvin/co55-hebrews-catholic-epistles/pdf/*.pdf",
+   "title": "칼빈의 히브리서·공동서신 주석",
+   "title_b": [
+    "칼빈의",
+    "히브리서·공동서신 주석"
+   ],
+   "sub": [
+    "히브리서 · 베드로전서 · 요한일서 · 야고보서 · 베드로후서 · 유다서"
+   ],
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 55 (Corpus Reformatorum 83), Brunsvigae 1896. 인터넷 아카이브 공개 스캔본(operaquaesupersu0083calv) 기준.",
+   "blurb": "칼빈 전집 55권에 실린 라틴어 주석으로, 히브리서와 공동서신(베드로전서·요한일서·야고보서·베드로후서·유다서)을 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "series": "개혁파 고전 · 투레티누스",
+   "badge": "1696년판",
+   "badge_b": "1696년판",
+   "latin": "De satisfactione Christi disputationes (1696)",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "author_id": "turretin",
+   "pdf": "content/turretin/de-satisfactione-christi/pdf/*.pdf",
+   "title": "투레티누스의 그리스도의 속상에 관한 논쟁집",
+   "title_b": [
+    "투레티누스의",
+    "그리스도의 속상에 관한 논쟁집"
+   ],
+   "sub": [
+    "열두 신학 논쟁"
+   ],
+   "source": "Franciscus Turrettinus, De satisfactione Christi disputationes (Lugduni Batavorum: Fredericus Haring, 1696; 1691년 제네바판과 쪽이 같음). 인터넷 아카이브 공개 스캔본(desatisfc00turr) 기준.",
+   "blurb": "투레티누스가 제네바 아카데미에서 소키누스파에 맞서 연 열두 신학 논쟁입니다. 그리스도의 속상이 필연적인지, 참으로 이루어졌는지, 완전한지를 하나님의 본성과 율법, 그리스도의 중보 직분, 이사야 53장과 구약 제사, 교부들의 증언으로 논증하고 반대자들의 이의에 답합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   }
  ],
  "authors": {
