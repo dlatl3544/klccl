@@ -126,6 +126,8 @@ def 쪽값(s: str) -> int:
     """쪽 표시를 정렬용 정수로. 로마 숫자 쪽(머리말 V, VI 등)은 본문 쪽보다 앞에 오도록 -1000+값"""
     if s.isdigit():
         return int(s)
+    if s[:1] == "R" and s[1:].isdigit():
+        return 100000 + int(s[1:])
     n = 0
     for i, c in enumerate(s):
         v = 로마[c]
@@ -135,6 +137,8 @@ def 쪽값(s: str) -> int:
 
 def 쪽글(p: int) -> str:
     """정렬용 정수를 다시 쪽 표시 글로(로마 숫자 쪽 복원)"""
+    if p >= 100000:
+        return "R" + str(p - 100000)
     if p >= 0:
         return str(p)
     n, 글 = p + 1000, ""
@@ -164,7 +168,7 @@ def 원고읽기(경로: Path) -> dict:
         안내 = 문단.startswith("!")
         상자 = 문단.startswith(">")
         문단 = 문단.lstrip("!>").strip()
-        부분 = re.split(r"\{CO (\d+|[IVXLC]+)\}", 문단)
+        부분 = re.split(r"\{CO (\d+|[IVXLC]+|R\d+)\}", 문단)
         if 부분[0].strip():
             쪽별.setdefault(현재 or "intro", []).append({"t": 부분[0].strip(), "note": 안내, "box": 상자, "cont": True})
         for i in range(1, len(부분), 2):
@@ -187,7 +191,7 @@ def 원문읽기(경로: Path) -> dict:
     # 쪽 표시 ⟦n⟧ 뒤에 줄바꿈 없이 본문이 바로 붙거나, 문장 중간에 쪽이 바뀌는 원문도 있다.
     # 표시가 어디에 있든 그 자리에서 쪽을 나눈다.
     return {쪽값(m.group(1)): [p.strip() for p in m.group(2).strip().split("\n") if p.strip()]
-            for m in re.finditer(r"⟦(\d+|[IVXLC]+)⟧[ \t]*\n?(.*?)(?=⟦(?:\d+|[IVXLC]+)⟧|\Z)", 글, re.S)}
+            for m in re.finditer(r"⟦(\d+|[IVXLC]+|R\d+)⟧[ \t]*\n?(.*?)(?=⟦(?:\d+|[IVXLC]+|R\d+)⟧|\Z)", 글, re.S)}
 
 
 def 저작읽기() -> list:
@@ -1473,7 +1477,7 @@ def 읽기쪽(w, u):
               f'<div class="ko" lang="ko">{"<div class=lang>" + T("한국어 번역", "Korean translation") + "</div>" if idx == 0 else ""}{ko}</div>{오른쪽}</section>')
     if u["notes"]:
         h += f'<div class="notes" lang="ko"><h4>{T("각주", "Notes")}</h4><ol>' + "".join(
-            f'<li id="fn{k}">{re.sub(r"\{CO (\d+|[IVXLC]+)\}", lambda m: "(" + 쪽앞뒤(w, u)[0] + m.group(1) + str(쪽앞뒤(w, u)[1]) + ")", e(둥근따옴표(n)))}</li>' for k, n in enumerate(u["notes"], 1)) + "</ol></div>"
+            f'<li id="fn{k}">{re.sub(r"\{CO (\d+|[IVXLC]+|R\d+)\}", lambda m: "(" + 쪽앞뒤(w, u)[0] + m.group(1) + str(쪽앞뒤(w, u)[1]) + ")", e(둥근따옴표(n)))}</li>' for k, n in enumerate(u["notes"], 1)) + "</ol></div>"
     # 바탕 자료를 밝혀야 하는 저작: work.json 의 base_sources([{"from","to","title","url"}])로 글마다 바닥에 출처를 적는다
     for 바탕 in w.get("base_sources", []):
         if 바탕["from"] <= u["no"] <= 바탕["to"]:

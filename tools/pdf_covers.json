@@ -1699,6 +1699,26 @@
    "blurb": "투레티누스의 『논박신학 강요』 제2부입니다. 하나님의 율법, 은혜언약과 그 두 경륜, 그리스도의 위격과 상태와 중보직, 소명과 믿음, 칭의, 성화와 선행을 107문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
    "author_id": "turretin",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "series": "개혁파 고전 · 대니얼 닐",
+   "badge": "제3권 · 1736",
+   "badge_b": "영어, 1736년판",
+   "title": "청교도 역사 3",
+   "title_b": [
+    "청교도 역사",
+    "제3권"
+   ],
+   "sub": [
+    "1642년 내전의 시작부터 찰스 1세의 죽음까지"
+   ],
+   "latin": "The History of the Puritans",
+   "author": "대니얼 닐 지음",
+   "source": "영어 저본: The History of the Puritans, vol. 3, London: Richard Hett, 1736.",
+   "author_id": "neal",
+   "blurb": "대니얼 닐(1678–1743)이 비국교도의 처지에서 쓴 『청교도 역사』 제3권입니다. 1642년 내전의 시작부터 찰스 1세의 죽음까지 청교도들이 예배와 교회 정치의 개혁을 위해 겪은 논쟁과 박해를 당대 문서와 함께 서술합니다. 권 끝에 제1권에 대한 반론에 답한 「검토」를 함께 실었습니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/neal/history-of-the-puritans-3/pdf/*.pdf"
   }
  ],
  "authors": {
