@@ -452,8 +452,7 @@ def 소개팝업() -> str:
 <h2 class="intro-h" id="introTitle">{e(SITE['name'])} {e(SITE['full'])}에 오신 것을 환영합니다</h2>
 <a class="intro-img" href="{{R}}about/"><img src="{{A}}assets/intro-popup.jpg?v={판표("intro-popup.jpg")}" width="864" height="1152"
  alt="종교개혁자와 교부들이 원문과 번역을 펼쳐 놓고 둘러앉은 그림. 뒤로 바르트부르크성과 하이델베르크성이 보인다"></a>
-<p class="intro-cap">뒷벽: 아우구스티누스 · 위클리프 · 후스<br>앞줄 왼쪽: 부겐하겐 · 멜란히톤 · 루터<br>앞줄 오른쪽: 츠빙글리 · 불링거 · 부처 · 칼빈 · 파렐 · 베자 · 낙스<br>
-<span class="intro-ai">AI로 그린 상상화이며 실제 초상이 아닙니다.</span></p>
+<p class="intro-cap">뒷벽: 아우구스티누스 · 위클리프 · 후스<br>앞줄 왼쪽부터: 부겐하겐 · 멜란히톤 · 루터 · 츠빙글리 · 불링거 · 부처 · 칼빈 · 파렐 · 베자 · 낙스</p>
 <div class="intro-btns"><a class="btn" href="{{R}}about/">도서관 소개</a>
 <button class="btn" type="button" data-intro="today">오늘 하루 보지 않기</button>
 <button class="btn intro-close" type="button" data-intro="close">닫기</button></div>
