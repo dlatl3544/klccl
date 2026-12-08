@@ -475,3 +475,5 @@ aside :focus-visible, .slist a:focus-visible{outline-offset:-3px}   /* 스크롤
 .share-tip{font-size:12px;color:var(--muted);margin:10px 0 0;line-height:1.5}
 @media (max-width:480px){.share-shade{align-items:flex-end;padding:0}.share-box{border-radius:16px 16px 0 0;max-width:none;padding-bottom:calc(18px + env(safe-area-inset-bottom))}}
 html.fs .share-btn{display:none}
+.share-img{width:46px;height:46px;object-fit:contain;display:block}
+.share-ic img{display:block}

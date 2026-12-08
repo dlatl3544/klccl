@@ -584,7 +584,8 @@
     else toast(T('복사가 허용되지 않았습니다', 'Copying was not allowed'));
   }
 
-  // 아이콘: 브랜드 색 동그라미 + 짧은 글자(로고 그림은 쓰지 않는다)
+  // 아이콘: 카카오톡·네이버·밴드·페이스북·X는 각 회사가 공식 배포한 그림(assets/share/), 나머지는 선 그림
+  const 그림폴더 = (document.body.dataset.assets || '') + 'assets/share/';
   const 아이콘 = {
     copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>',
     mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
@@ -594,14 +595,14 @@
   function 항목들(i) {
     const u = encodeURIComponent(i.url), t = encodeURIComponent(i.title);
     const 목록 = [
-      { k: 'kakao', 이름: T('카카오톡', 'KakaoTalk'), 색: '#FEE500', 글색: '#191919', 표: 'TALK', 할일: () => 카카오톡(i) },
-      { k: 'naver', 이름: T('네이버', 'Naver'), 색: '#03C75A', 글색: '#fff', 표: 'N',
+      { k: 'kakao', 이름: T('카카오톡', 'KakaoTalk'), 통그림: 'kakaotalk.svg', 할일: () => 카카오톡(i) },
+      { k: 'naver', 이름: T('네이버', 'Naver'), 색: '#03C75A', 속그림: 'naver-white.svg', 속폭: 38,
         주소: `https://share.naver.com/web/shareView?url=${u}&title=${t}` },
-      { k: 'band', 이름: T('밴드', 'BAND'), 색: '#2DB400', 글색: '#fff', 표: 'b',
+      { k: 'band', 이름: T('밴드', 'BAND'), 통그림: 'band.png',
         주소: `https://band.us/plugin/share?body=${encodeURIComponent(i.title + '\n' + i.url)}&route=${encodeURIComponent(location.host)}` },
-      { k: 'facebook', 이름: T('페이스북', 'Facebook'), 색: '#1877F2', 글색: '#fff', 표: 'f',
+      { k: 'facebook', 이름: T('페이스북', 'Facebook'), 통그림: 'facebook.png',
         주소: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
-      { k: 'x', 이름: 'X', 색: '#000', 글색: '#fff', 표: 'X',
+      { k: 'x', 이름: 'X', 색: '#000', 속그림: 'x-white.png', 속폭: 20,
         주소: `https://twitter.com/intent/tweet?text=${t}&url=${u}` },
       { k: 'mail', 이름: T('이메일', 'Email'), 색: 'var(--box)', 글색: 'var(--ink)', svg: 아이콘.mail,
         주소: `mailto:?subject=${t}&body=${encodeURIComponent((i.text ? i.text + '\n\n' : '') + i.url)}`, 같은창: true }
@@ -639,7 +640,10 @@
       <h2 id="shareTitle">${T('공유하기', 'Share')}</h2>
       <p class="share-what">${esc(i.title)}</p>
       <div class="share-grid">${목록.map((x, n) => {
-        const 그림 = `<span class="share-ic" style="background:${x.색};color:${x.글색}" aria-hidden="true">${x.svg || esc(x.표)}</span>${esc(x.이름)}`;
+        const 겉 = x.통그림
+          ? `<img class="share-img" src="${그림폴더 + x.통그림}" alt="" width="46" height="46">`
+          : `<span class="share-ic" style="background:${x.색};color:${x.글색 || '#fff'}" aria-hidden="true">${x.속그림 ? `<img src="${그림폴더 + x.속그림}" alt="" style="width:${x.속폭}px;height:auto">` : (x.svg || esc(x.표 || ''))}</span>`;
+        const 그림 = 겉 + esc(x.이름);
         return x.주소
           ? `<a href="${esc(x.주소)}" data-n="${n}"${x.같은창 ? '' : ' target="_blank" rel="noopener"'}>${그림}</a>`
           : `<button type="button" data-n="${n}">${그림}</button>`;
