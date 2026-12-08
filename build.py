@@ -257,7 +257,8 @@ def 모든항목():
        ("search/", "찾기", "search"), ("about/", "소개", "about")]
 도서하위 = [("books/", "전체 도서", "books"), ("expositions/", "주석·설교", "expositions"), ("series/", "총서", "series")]
 소개하위 = [("about/", "도서관 소개", "about"), ("about/principles/", "원칙", "principles"), ("about/progress/", "진행 현황", "progress"),
-        ("about/news/", "소식", "news"), ("about/contribute/", "참여와 오류 제보", "contribute")]
+        ("about/news/", "소식", "news"), ("about/contribute/", "참여·제보·번역 신청", "contribute"),
+        ("about/accessibility/", "접근성", "accessibility")]
 저자이름 = {a["id"]: a for a in LIB["authors"]}
 갈래이름 = {g["id"]: g["name"] for g in LIB["genres"]}
 시대이름 = {x["id"]: x for x in LIB["eras"]}
@@ -290,7 +291,8 @@ def 언어설정(lang: str):
               ("search/", "찾기", "search"), ("about/", "소개", "about")]
         도서하위 = [("books/", "전체 도서", "books"), ("expositions/", "주석·설교", "expositions"), ("series/", "총서", "series")]
         소개하위 = [("about/", "도서관 소개", "about"), ("about/principles/", "원칙", "principles"), ("about/progress/", "진행 현황", "progress"),
-                ("about/news/", "소식", "news"), ("about/contribute/", "참여와 오류 제보", "contribute")]
+                ("about/news/", "소식", "news"), ("about/contribute/", "참여·제보·번역 신청", "contribute"),
+        ("about/accessibility/", "접근성", "accessibility")]
         상태이름 = {3: "원문 대역 연결", 2: "웹 게시(한국어)", 1: "번역 원고 완료", "0x": "원고 확보 필요", 0: "예정"}
     else:
         s = EN["site"]
@@ -322,7 +324,8 @@ def 언어설정(lang: str):
         도서하위 = [("books/", "All books", "books"), ("expositions/", "Commentaries & Sermons", "expositions"), ("series/", "Series", "series")]
         소개하위 = [("about/", "About the library", "about"), ("about/principles/", "Principles", "principles"),
                 ("about/progress/", "Progress", "progress"), ("about/news/", "News", "news"),
-                ("about/contribute/", "Contribute & report errors", "contribute")]
+                ("about/contribute/", "Contribute, report & request", "contribute"),
+                ("about/accessibility/", "Accessibility", "accessibility")]
         상태이름 = {3: "Parallel original linked", 2: "On the web (Korean)", 1: "Translation done", "0x": "Source text needed", 0: "Planned"}
     저자이름 = {a["id"]: a for a in LIB["authors"]}
     갈래이름 = {g["id"]: g["name"] for g in LIB["genres"]}
@@ -361,15 +364,15 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
     nav = "".join(f'<a href="{(R + h) or "./"}"{" class=on" if k == 현재 else ""}>{t}</a>' for h, t, k in 메뉴)
     빵글 = ""
     if 빵:
-        빵글 = '<div class="crumb">' + " › ".join(
-            (f'<a href="{R}{h}">{e(t)}</a>' if h is not None else f"<b>{e(t)}</b>") for h, t in 빵) + "</div>"
+        빵글 = f'<nav class="crumb" aria-label="{T("현재 위치", "Breadcrumb")}">' + " › ".join(
+            (f'<a href="{R}{h}">{e(t)}</a>' if h is not None else f"<b aria-current=\"page\">{e(t)}</b>") for h, t in 빵) + "</nav>"
     if 하위:
-        본문 = ('<nav class="subnav">' + "".join(
+        본문 = (f'<nav class="subnav" aria-label="{T("하위 메뉴", "Section menu")}">' + "".join(
             f'<a href="{R}{h}"{" class=on" if k == 하위 else ""}>{t}</a>' for h, t, k in (하위목록 or 소개하위)) + "</nav>") + 본문
     본문 = 본문.replace("{R}", R).replace("{A}", A)
     서가 = 서가.replace("{R}", R).replace("{A}", A)
-    배치 = (f'<div class="layout"><aside id="shelf">{서가}</aside><main>{빵글}{본문}{바닥(R, 경로)}</main></div>' if 서가
-          else f'<div class="layout single"><main>{빵글}<div class="page{' wide' if 넓게 else ''}">{본문}</div>{바닥(R, 경로)}</main></div>')
+    배치 = (f'<div class="layout"><aside id="shelf" aria-label="{T("서가", "Shelf")}">{서가}</aside><main id="main" tabindex="-1">{빵글}{본문}{바닥(R, 경로)}</main></div>' if 서가
+          else f'<div class="layout single"><main id="main" tabindex="-1">{빵글}<div class="page{' wide' if 넓게 else ''}">{본문}</div>{바닥(R, 경로)}</main></div>')
     쪽제목 = f"{제목} · {SITE['name']} {SITE['full']}" if 제목 else f"{SITE['name']} {SITE['full']}"
     # 언어 전환: 한국어판 쪽과 영문판(en/) 쪽은 경로가 1:1로 맞는다
     p = 경로[:-len("index.html")] if 경로.endswith("index.html") else 경로
@@ -414,10 +417,11 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
 <body data-root="{R}" data-assets="{A}">
+<a class="skip" href="#main">{T("본문으로 건너뛰기", "Skip to main content")}</a>
 <header class="top">
   {f'<button class="btn menu-btn" id="menuBtn" aria-label="{T("서가 열기", "Open shelf")}">{T("목차", "Contents")}</button>' if 서가 else ''}
   <a class="brand" href="{R or './'}">{e(SITE['name'])}<small>{e(SITE['full'])} · {T('AI 번역판', 'AI translation')}</small></a>
-  <nav class="gnav">{nav}</nav>
+  <nav class="gnav" aria-label="{T("주 메뉴", "Main menu")}">{nav}</nav>
   <div class="seg theme" role="group" aria-label="{T('색 모드', 'Color mode')}"><button class="btn" data-theme-set="light">{T('라이트', 'Light')}</button><button class="btn" data-theme-set="dark">{T('다크', 'Dark')}</button><button class="btn" data-theme-set="reading">{T('리딩', 'Reading')}</button></div>
   {언어단추}
 </header>
@@ -457,10 +461,10 @@ def 바닥(R: str, 경로: str = "") -> str:
     시편쪽 = 경로.startswith(("psalter/", "klccl/genevan-psalter/"))   # 시편찬송은 CC0만 적는다
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
     return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> ·</span> '
              f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> ·</span> '
              f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span></footer>')
 
 
@@ -744,7 +748,7 @@ def 서가쪽():
           f'<span>{T("시대", "Era")}</span>{칩("era", [(x["id"], x["name"]) for x in LIB["eras"] if x["id"] in 있는시대])}'
           f'<span>{T("원어", "Language")}</span>{칩("lang", [(x, x) for x in 원어들])}'
           f'<span>{T("저자", "Author")}</span>{칩("author", [(x["id"], x["name"]) for x in 저자순])}</div>'
-          f'<p class="mini" id="count"></p><div class="shelfgrid" id="works">{칸}</div>'
+          f'<p class="mini" id="count" aria-live="polite"></p><h2 class="sr-only">{T("책 목록", "List of books")}</h2><div class="shelfgrid" id="works">{칸}</div>'
           f'<p class="mini" id="empty" hidden>{T("조건에 맞는 책이 아직 없습니다.", "No books match these filters yet.")}</p>')
     쪽들["books/index.html"] = 틀("books/index.html", T("도서", "Books"), 본문, "books", [("", SITE["name"]), (None, T("도서", "Books"))], 하위="books", 하위목록=도서하위, 넓게=True)
 
@@ -914,9 +918,9 @@ def 성경책쪽():
           + ("window.KLCCL_DEFAULT_PAR='kjv';" if LANG == "en" else "") +
           f'</script><script src="{{A}}assets/reader.js?v={판표("reader.js")}" defer></script>')
     for 경로 in ("bible/index.html", "bible/read/index.html"):   # 예전 주소(bible/read/)도 그대로 열리게
-        h = 틀(경로, T("성경", "Bible"), 본문, "bible")
+        h = 틀(경로, T("성경", "Bible"), f'<h1 class="sr-only">{T("성경 읽기", "Read the Bible")}</h1>' + 본문, "bible")
         # 책 화면은 넓게 쓰도록 본문 여백 틀을 걷어 낸다
-        h = h.replace('<div class="layout single"><main>', '<div class="layout single wide"><main>').replace('<div class="page">', '<div>', 1)
+        h = h.replace('<div class="layout single"><main ', '<div class="layout single wide"><main ').replace('<div class="page">', '<div>', 1)
         쪽들[경로] = h
 
 
@@ -929,7 +933,7 @@ def 강해쪽():
         f'{막대(저작항목(w))}<span class="mini">{요약(저작항목(w))}</span></a>' for w in 강해)
     본문 = (T('<h1>주석·설교</h1><p class="lead">번역된 주석과 설교입니다. 성경 책으로 찾으려면 아래에서 책을 고르십시오.</p>',
               '<h1>Commentaries &amp; Sermons</h1><p class="lead">The translated commentaries and sermons (in Korean, with the original). To find them by book of the Bible, choose a book below.</p>')
-          + f'<div class="cards">{카드}</div><h2>{T("성경 책별로 찾기", "Find by book of the Bible")}</h2>')
+          + f'<h2 class="sr-only">{T("번역된 주석과 설교", "Translated commentaries and sermons")}</h2><div class="cards">{카드}</div><h2>{T("성경 책별로 찾기", "Find by book of the Bible")}</h2>')
     for 약 in ("구약", "신약"):
         칸 = ""
         for b in [x for x in BIBLE["books"] if x["testament"] == 약]:
@@ -966,7 +970,7 @@ def 신조쪽():
                  f'<br><span class="mini">{e(책["summary"])}</span>'
                  + (f'<br>{PDF링크(책, pdf)}' if pdf else "") + '</div>')
     if 카드:
-        본문 += f'<div class="shelfgrid">{카드}</div>'
+        본문 += f'<h2 class="sr-only">{T("신조 목록", "List of creeds")}</h2><div class="shelfgrid">{카드}</div>'
     저작별 = {f'{w["author_dir"]}/{w["id"]}': w for w in WORKS}
     목록 = json.loads((뿌리 / "catalog" / "creeds.json").read_text(encoding="utf-8"))["groups"]
     본문 += f'<h2>{T("실을 문서", "Documents in this collection")}</h2>'
@@ -1432,7 +1436,7 @@ def 서가(w, 현재번호: int) -> str:
         # 권마다 접고 펼치는 토글. 지금 읽는 권만 펼쳐 둔다
         h += f'<details class="voltog"{" open" if 여기 else ""}><summary class="vol{" cur" if 여기 else ""}">{제목}</summary>'
         h += PDF링크(w, v, "mini")
-        h += '<nav class="slist">'
+        h += f'<nav class="slist" aria-label="{e(re.sub(r"<[^>]+>", "", 제목))}">'
         for x in 공개:
             h += (f'<a href="{{R}}{단위주소(w, x["no"])}"{" class=cur" if x["no"] == 현재번호 else ""}>{e(제(x["no"], w))}'
                   f'{" <span class=tag>" + T("대역", "Parallel") + "</span>" if x["s"] == 3 else ""}<span lang="ko">{e(x["title"])}</span></a>')
@@ -1463,7 +1467,8 @@ def 읽기쪽(w, u):
          f'<button class="fs-exit" id="fsExit" type="button" aria-label="{T("전체화면 끝", "Exit full screen")}">{T("전체화면 끝", "Exit")}</button>')
     h += (f'<article class="reader" id="reader" data-author="{e(a["name"])}" data-cite-title="{e(w["cite_title"])}" data-no="{u["no"]}" '
           f'data-unit="{e(w["unit"])}" data-label="{e(제(u["no"], w))}" data-vol="{u["vol"]}" data-cite-pre="{e(쪽앞뒤(w, u)[0])}" data-cite-post="{쪽앞뒤(w, u)[1]}" data-site="{e(SITE["name"])}">')
-    h += (f'<div class="head"><div class="no">{e(제(u["no"], w))}</div><div class="sub" lang="ko">{e(u["title"])}{" (" + e(u["ref"]) + ")" if u["ref"] else ""}</div>'
+    원어 = w.get("orig_lang") or "fr"   # 원문 칸의 언어 표시(화면낭독기가 그 언어 발음으로 읽게)
+    h += (f'<div class="head"><h1 class="no">{e(제(u["no"], w))}</h1><div class="sub" lang="ko">{e(u["title"])}{" (" + e(u["ref"]) + ")" if u["ref"] else ""}</div>'
           f'<div class="co">{e(쪽범위(w, u))}</div></div>')
     책 = KRV.get(w.get("krv_book", ""), {}).get("verses", {})
     구절 = 구절목록(u["ref"], 책) if 책 else None
@@ -1478,7 +1483,7 @@ def 읽기쪽(w, u):
               f'{칼빈본문}</div>')
     else:
         h += f'<div class="verse">{칼빈본문}'
-    h += ((f'<div class="fr frbox" lang="fr"><span class="lbl">{e(w["orig_label"])}</span>{e(u["origbox"])}</div>' if u["origbox"] else "") + "</div>")
+    h += ((f'<div class="fr frbox" lang="{원어}"><span class="lbl">{e(w["orig_label"])}</span>{e(u["origbox"])}</div>' if u["origbox"] else "") + "</div>")
     h += ('<div class="notice">' + 고지(w)
           + ("" if 원문있음 else T(" 이 글은 아직 원문 대역이 연결되지 않았습니다.", " The parallel original text has not yet been linked for this text.")) + "</div>")
     for idx, p in enumerate(sorted(u["pages"])):
@@ -1486,14 +1491,14 @@ def 읽기쪽(w, u):
             f'<p class="{"note " if x["note"] else ""}{"cont" if x["cont"] else ""}">{각주표시(e(둥근따옴표(x["t"])))}</p>'
             for x in u["pages"][p])
         if 원문있음:
-            fr = "".join((f'<p lang="he" dir="rtl" style="text-align:right">{e(t)}</p>' if w.get("orig_lang") == "he" else f'<p lang="fr">{e(t)}</p>') for t in u["orig"].get(p, []))
+            fr = "".join((f'<p lang="he" dir="rtl" style="text-align:right">{e(t)}</p>' if w.get("orig_lang") == "he" else f'<p lang="{원어}">{e(t)}</p>') for t in u["orig"].get(p, []))
             오른쪽 = f'<div class="fr">{"<div class=lang>" + e(w["orig_label"]) + "</div>" if idx == 0 else ""}{fr}</div>'
         else:
             오른쪽 = f'<div class="fr-missing">{T("원문 대역은 준비 중입니다.", "The parallel original text is in preparation.")}</div>' if idx == 0 else "<div class=fr></div>"
         h += (f'<section class="row" id="p{쪽글(p)}"><div class="pg">{쪽앞뒤(w, u)[0]}{쪽글(p)}{쪽앞뒤(w, u)[1]}<button data-cite="{쪽글(p)}" title="{T("인용 표기 복사", "Copy citation")}">{T("인용", "Cite")}</button></div>'
               f'<div class="ko" lang="ko">{"<div class=lang>" + T("한국어 번역", "Korean translation") + "</div>" if idx == 0 else ""}{ko}</div>{오른쪽}</section>')
     if u["notes"]:
-        h += f'<div class="notes" lang="ko"><h4>{T("각주", "Notes")}</h4><ol>' + "".join(
+        h += f'<div class="notes" lang="ko"><h2 class="nh">{T("각주", "Notes")}</h2><ol>' + "".join(
             f'<li id="fn{k}">{re.sub(r"\{CO (\d+|[IVXLC]+|R\d+)\}", lambda m: "(" + 쪽앞뒤(w, u)[0] + m.group(1) + str(쪽앞뒤(w, u)[1]) + ")", e(둥근따옴표(n)))}</li>' for k, n in enumerate(u["notes"], 1)) + "</ol></div>"
     # 바탕 자료를 밝혀야 하는 저작: work.json 의 base_sources([{"from","to","title","url"}])로 글마다 바닥에 출처를 적는다
     for 바탕 in w.get("base_sources", []):
@@ -1502,7 +1507,7 @@ def 읽기쪽(w, u):
                   + f'「{e(바탕["title"])}」(<a href="{e(바탕["url"])}" rel="nofollow">{e(바탕["url"])}</a>)</p>')
     장들 = 단위장들(w, u)
     if 장들:
-        h += f'<div class="notes"><h4>{T("성경 본문 전체 보기", "Full Bible text")}</h4>' + " · ".join(
+        h += f'<div class="notes"><h2 class="nh">{T("성경 본문 전체 보기", "Full Bible text")}</h2>' + " · ".join(
             f'<a href="{{R}}bible/{책코드[b]["code"]}/{c}.html">{e(장이름(책코드[b]["name"], c))}</a>' for b, c in 장들) + "</div>"
     번호들 = sorted(w["units"])
     i = 번호들.index(u["no"])
@@ -1556,19 +1561,41 @@ def 소개쪽들():
 <dt>함께 싣는 성경 번역본</dt><dd>개역한글판 외에 제네바 성경(1599), 흠정역(KJV), World English Bible, Berean Standard Bible을 함께 싣습니다. 모두 저작권이 없는 퍼블릭 도메인 본문이며, 외국어 번역본은 대조용 참고 자료입니다. 외경(제2경전)은 싣지 않습니다.</dd>
 <dt>AI 번역판</dt><dd>번역에 생성형 AI(Claude)를 썼고, 신학 전문가의 감수는 거치지 않았습니다. 그래서 모든 번역은 「AI 번역판 · 신학 감수 전」입니다. 인용할 때는 원문(CO 권:쪽)을 확인해 주십시오.</dd></dl>
 <h2>이용 조건</h2><div class="box">번역문은 CC0 1.0 퍼블릭 도메인 기증으로 공개합니다. 누구나 허락 없이 복제, 배포, 수정, 출판할 수 있습니다. 출처를 밝혀 주시면 고맙지만 의무는 아닙니다.</div>
-<h2>고침과 기록</h2><p>오류 제보는 <a href="{R}about/contribute/">참여와 오류 제보</a> 쪽의 방법으로 받습니다. 고친 내용은 판 번호와 함께 기록해, 어느 판을 인용했는지 알 수 있게 합니다.</p>"""
+<h2>고침과 기록</h2><p>오류 제보는 <a href="{R}about/contribute/">참여·제보·번역 신청</a> 쪽의 방법으로 받습니다. 고친 내용은 판 번호와 함께 기록해, 어느 판을 인용했는지 알 수 있게 합니다.</p>"""
     gh, em = SITE["contact"].get("github"), SITE["contact"].get("email")
-    제보 = f"""<h1>참여와 오류 제보</h1><p class="lead">오역, 빠진 문장, 어색한 표현, 성경 구절 오류를 알려 주십시오. 신학 지식이 없어도 이상하게 읽히는 곳이면 충분합니다.</p>
+    제보 = f"""<h1>참여·제보·번역 신청</h1><p class="lead">오역, 빠진 문장, 어색한 표현, 성경 구절 오류를 알려 주십시오. 신학 지식이 없어도 이상하게 읽히는 곳이면 충분합니다. 읽고 싶은 책의 번역을 신청하실 수도 있고, 사이트를 쓰기 불편한 점도 같은 방법으로 알려 주시면 됩니다.</p>
 <h2>제보 방법</h2><table class="t"><tr><th style="width:160px">방법</th><th>안내</th></tr>
 {f'<tr><td>GitHub 이슈</td><td><a href="{e(gh)}/issues" target="_blank" rel="noopener">저장소 이슈 쪽</a>에 새 글을 남겨 주십시오.</td></tr>' if gh else ''}
 <tr><td>이메일</td><td>{f'<a href="mailto:{e(em)}">{e(em)}</a> 으로 보내 주십시오.' if em else '운영자 주소를 정하면 이곳에 적습니다.'}</td></tr></table>
 <h2>적어 주시면 좋은 것</h2><div class="box">저작: 칼빈 「욥기 설교」 제62편<br>쪽: CO 34:3 (쪽 표시 옆 「인용」 단추로 복사할 수 있습니다)<br>현재 번역: (문제가 되는 문장)<br>제안: (고친 문장, 있으면)<br>까닭: (원문 근거나 어색한 이유, 짧게)</div>
+<h2>번역 신청</h2><p>아직 번역되지 않은 저작, 또는 이미 오른 저작의 남은 권과 편을 먼저 번역해 달라고 신청하실 수 있습니다. 위의 제보 방법(GitHub 이슈나 이메일)으로 보내 주시면, 원문을 구할 수 있는지와 저작권을 확인한 뒤 진행 현황에 올리고 차례를 정합니다.</p>
+<div class="box">저자와 저작: (예: 칼빈 「이사야 주석」, 투레티누스 「변증신학 강요」 3권)<br>원하는 범위: (책 전체, 특정 권이나 장, 특정 설교 등)<br>원문 소재: (알고 계시면 디지털 원문이나 스캔본의 주소)<br>신청 까닭: (짧게, 적지 않으셔도 됩니다)</div>
+<p class="mini">이 도서관은 공유 저작물만 다룹니다. 저자가 세상을 떠난 지 70년이 지났고 저본으로 쓸 판본의 저작권도 끝난 책이어야 하며, 이 조건을 확인할 수 없으면 신청을 받더라도 진행하지 못할 수 있습니다. 신청 순서보다 원문 확보와 작업 상황에 따라 차례가 정해집니다.</p>
 <h2>함께하기</h2><p>원문을 읽을 수 있는 분의 감수, 신학 용어 검토, 원전 판본 조사를 환영합니다. 참여하신 분의 이름은 원하시면 고친 이력에 남깁니다.</p>"""
+    접근 = f"""<h1>접근성</h1><p class="lead">시각장애, 저시력, 색각 이상, 손 사용의 불편, 읽기의 어려움이 있는 분도 이 도서관의 글을 읽을 수 있도록 힘씁니다.</p>
+<h2>기준</h2><p>국제 웹 접근성 지침 WCAG 2.1의 AA 수준과 한국형 웹 콘텐츠 접근성 지침(KWCAG 2.2)을 목표로 삼습니다. 화면을 고칠 때마다 자동 검사 도구로 확인하고, 사람이 직접 살펴야 하는 부분은 차례로 점검합니다.</p>
+<h2>갖춘 기능</h2><ul>
+<li><b>본문으로 건너뛰기:</b> 키보드로 처음 Tab을 누르면 메뉴를 건너뛰고 본문으로 가는 링크가 나타납니다.</li>
+<li><b>화면낭독기:</b> 쪽마다 제목 구조와 메뉴 이름을 달았고, 원문 칸에는 언어(라틴어, 프랑스어, 독일어, 네덜란드어, 영어, 히브리어 등)를 표시해 그 언어의 발음으로 읽히게 했습니다.</li>
+<li><b>글자 크기와 화면 색:</b> 읽기 화면의 가−·가+ 단추로 글자를 키우고 줄일 수 있습니다. 라이트, 다크, 리딩 세 가지 화면 색을 고를 수 있고, 글자와 바탕의 명도 대비는 4.5:1 이상으로 맞췄습니다.</li>
+<li><b>한국어·원문 따로 보기:</b> 대역, 한국어만, 원문만 가운데 골라 읽을 수 있습니다.</li>
+<li><b>소리로 듣기:</b> 읽기 화면의 「소리로 듣기」 단추를 누르면 쓰시는 기기나 브라우저의 음성으로 한국어 번역을 읽어 드립니다. 화면낭독기를 쓰시는 분은 쓰시던 낭독기로 읽으셔도 됩니다.</li>
+<li><b>움직임 줄이기:</b> 기기에서 '동작 줄이기'를 켜 두시면 화면 이동 효과를 끕니다.</li></ul>
+<h2>알려진 한계</h2><ul>
+<li>PDF 파일은 인쇄용 조판이라 화면낭독기로 읽기에 불편할 수 있습니다. 같은 내용을 웹 읽기 화면에서 읽으시기를 권합니다.</li>
+<li>원문은 옛 판본을 글자 인식(OCR)한 것이라 잘못 읽힌 글자가 남아 있을 수 있습니다.</li>
+<li>성경 읽기 화면의 책 모양 쪽넘김은 화면낭독기에서 다소 불편할 수 있습니다.</li></ul>
+<h2>불편 신고</h2><p>쓰기 어려운 곳, 읽히지 않는 곳, 키보드로 닿지 않는 단추가 있으면 알려 주십시오. 쓰신 기기와 브라우저, 보조기기(예: 센스리더, NVDA, VoiceOver, TalkBack)와 쪽 주소를 함께 적어 주시면 빨리 고칠 수 있습니다.</p>
+<table class="t"><tr><th style="width:160px">방법</th><th>안내</th></tr>
+{f'<tr><td>GitHub 이슈</td><td><a href="{e(gh)}/issues" target="_blank" rel="noopener">저장소 이슈 쪽</a>에 새 글을 남겨 주십시오.</td></tr>' if gh else ''}
+<tr><td>이메일</td><td>{f'<a href="mailto:{e(em)}">{e(em)}</a> 으로 보내 주십시오.' if em else '운영자 주소를 정하면 이곳에 적습니다.'}</td></tr></table>
+<p class="mini">받은 신고는 확인한 뒤 고치고, 고친 내용은 소식에 적습니다.</p>"""
     소식 = '<h1>소식</h1><table class="t"><tr><th style="width:120px">날짜</th><th>내용</th></tr>' + "".join(
         f"<tr><td>{e(d)}</td><td>{e(t)}</td></tr>" for d, t in LIB["news"]) + "</table>"
     쪽들["about/index.html"] = 틀("about/index.html", "소개", 소개, "about", 빵("소개"), 하위="about")
     쪽들["about/principles/index.html"] = 틀("about/principles/index.html", "원칙", 원칙, "about", 빵("원칙"), 하위="principles")
-    쪽들["about/contribute/index.html"] = 틀("about/contribute/index.html", "참여와 오류 제보", 제보, "about", 빵("참여와 오류 제보"), 하위="contribute")
+    쪽들["about/contribute/index.html"] = 틀("about/contribute/index.html", "참여·제보·번역 신청", 제보, "about", 빵("참여·제보·번역 신청"), 하위="contribute")
+    쪽들["about/accessibility/index.html"] = 틀("about/accessibility/index.html", "접근성", 접근, "about", 빵("접근성"), 하위="accessibility")
     쪽들["about/news/index.html"] = 틀("about/news/index.html", "소식", 소식, "about", 빵("소식"), 하위="news")
     b = SITE.get("base_url", "").rstrip("/")
     쪽들["404.html"] = 틀("404.html", "찾을 수 없음",
@@ -1608,20 +1635,42 @@ def 소개쪽들_영():
 <dt>Bible versions included</dt><dd>Besides the Korean Revised Version, the Geneva Bible (1599), the King James Version, the World English Bible, and the Berean Standard Bible are included. All are public-domain texts, and the foreign-language versions are reference material for comparison. The Apocrypha (deuterocanonical books) are not included.</dd>
 <dt>AI translation</dt><dd>Generative AI (Claude) was used for the translation, and it has not been reviewed by theological experts. Every translation is therefore marked "AI translation · not yet theologically reviewed." When quoting, please check the original (CO volume:page).</dd></dl>
 <h2>Terms of use</h2><div class="box">The translations are released as a CC0 1.0 public-domain dedication. Anyone may copy, distribute, modify, and publish them without permission. Crediting the source is appreciated but not required.</div>
-<h2>Corrections and records</h2><p>Error reports are received as described on the <a href="{R}about/contribute/">Contribute &amp; report errors</a> page. Corrections are recorded with edition numbers so that it is clear which edition was cited.</p>"""
+<h2>Corrections and records</h2><p>Error reports are received as described on the <a href="{R}about/contribute/">Contribute, report &amp; request</a> page. Corrections are recorded with edition numbers so that it is clear which edition was cited.</p>"""
     gh, em = SITE["contact"].get("github"), SITE["contact"].get("email")
-    제보 = f"""<h1>Contribute &amp; report errors</h1><p class="lead">Please let us know about mistranslations, omitted sentences, awkward expressions, or wrong Bible references. You do not need theological training; a place that reads oddly is enough.</p>
+    제보 = f"""<h1>Contribute, report &amp; request</h1><p class="lead">Please let us know about mistranslations, omitted sentences, awkward expressions, or wrong Bible references. You do not need theological training; a place that reads oddly is enough. You can also request a translation of a book you would like to read, and report anything that makes the site hard to use, in the same way.</p>
 <h2>How to report</h2><table class="t"><tr><th style="width:160px">Method</th><th>Details</th></tr>
 {f'<tr><td>GitHub issues</td><td>Please open a new issue on the <a href="{e(gh)}/issues" target="_blank" rel="noopener">repository issues page</a>.</td></tr>' if gh else ''}
 <tr><td>Email</td><td>{f'Please write to <a href="mailto:{e(em)}">{e(em)}</a>.' if em else 'The address will be given here once it is set.'}</td></tr></table>
 <h2>Helpful details</h2><div class="box">Work: Calvin, Sermons on Job, Sermon 62<br>Page: CO 34:3 (copy it with the "Cite" button next to the page marker)<br>Current translation: (the sentence in question)<br>Suggestion: (a corrected sentence, if you have one)<br>Reason: (the basis in the original or why it reads oddly, briefly)</div>
 <p>Reports may be written in English or Korean.</p>
+<h2>Request a translation</h2><p>You can ask for a work that has not yet been translated, or for the remaining volumes or parts of a work already in the library, to be translated next. Send the request by one of the methods above (GitHub issue or email). We check whether the original text can be obtained and whether it is free of copyright, then add it to the progress page and set its place in the queue.</p>
+<div class="box">Author and work: (e.g. Calvin, Commentary on Isaiah; Turretin, Institutes of Elenctic Theology, vol. 3)<br>Scope: (the whole work, a particular volume or chapter, particular sermons, etc.)<br>Where the original is: (a link to a digital text or scan, if you know one)<br>Reason: (briefly; optional)</div>
+<p class="mini">This library works only with public-domain texts: the author must have died more than 70 years ago and the edition used as the source must also be out of copyright. If this cannot be confirmed, a request may not be taken up. The order depends on obtaining the original and on the work in hand rather than on the order of requests.</p>
 <h2>Join in</h2><p>Reviews by readers of the original languages, checks of theological terminology, and research on source editions are all welcome. If you wish, your name will be recorded in the correction history.</p>"""
+    접근 = f"""<h1>Accessibility</h1><p class="lead">We aim to make the texts in this library readable for people with blindness, low vision, color-vision differences, limited hand use, or reading difficulties.</p>
+<h2>Standard</h2><p>We aim for Level AA of the Web Content Accessibility Guidelines (WCAG) 2.1 and the Korean Web Content Accessibility Guidelines (KWCAG 2.2). Each change to the pages is checked with an automated testing tool, and the parts that need a human check are reviewed in turn.</p>
+<h2>Features</h2><ul>
+<li><b>Skip to main content:</b> the first Tab press shows a link that skips the menus and goes straight to the text.</li>
+<li><b>Screen readers:</b> every page has a heading structure and named menus, and the original-text column is marked with its language (Latin, French, German, Dutch, English, Hebrew, etc.) so that it is read with that language's pronunciation.</li>
+<li><b>Text size and colors:</b> the A− / A+ buttons on the reading page change the text size. There are three color modes (Light, Dark, Reading), and text contrast is at least 4.5:1.</li>
+<li><b>Separate views:</b> read side by side, Korean only, or original only.</li>
+<li><b>Listen:</b> the Listen button on the reading page reads the Korean translation aloud with your device's or browser's voice. Screen-reader users can keep using their own screen reader.</li>
+<li><b>Reduced motion:</b> if “reduce motion” is turned on in your device settings, scrolling effects are switched off.</li></ul>
+<h2>Known limitations</h2><ul>
+<li>The PDF files are typeset for print and may be hard to use with a screen reader. Please read the same text on the web reading pages.</li>
+<li>The original texts come from OCR of old editions and may still contain misread characters.</li>
+<li>The book-style page turning of the Bible reader may be awkward with a screen reader.</li></ul>
+<h2>Report a barrier</h2><p>Please tell us about anything that is hard to use, cannot be read, or cannot be reached with the keyboard. Including your device, browser, assistive technology (e.g. NVDA, JAWS, VoiceOver, TalkBack), and the page address helps us fix it quickly.</p>
+<table class="t"><tr><th style="width:160px">Method</th><th>Details</th></tr>
+{f'<tr><td>GitHub issues</td><td>Please open a new issue on the <a href="{e(gh)}/issues" target="_blank" rel="noopener">repository issues page</a>.</td></tr>' if gh else ''}
+<tr><td>Email</td><td>{f'Please write to <a href="mailto:{e(em)}">{e(em)}</a>.' if em else 'The address will be given here once it is set.'}</td></tr></table>
+<p class="mini">Reports are checked and fixed, and the fixes are recorded in the News.</p>"""
     소식 = '<h1>News</h1><table class="t"><tr><th style="width:120px">Date</th><th>Item</th></tr>' + "".join(
         f"<tr><td>{e(d)}</td><td>{e(t)}</td></tr>" for d, t in LIB["news"]) + "</table>"
     쪽들["about/index.html"] = 틀("about/index.html", "About", 소개, "about", 빵("About the library"), 하위="about")
     쪽들["about/principles/index.html"] = 틀("about/principles/index.html", "Principles", 원칙, "about", 빵("Principles"), 하위="principles")
-    쪽들["about/contribute/index.html"] = 틀("about/contribute/index.html", "Contribute & report errors", 제보, "about", 빵("Contribute & report errors"), 하위="contribute")
+    쪽들["about/contribute/index.html"] = 틀("about/contribute/index.html", "Contribute, report & request", 제보, "about", 빵("Contribute, report & request"), 하위="contribute")
+    쪽들["about/accessibility/index.html"] = 틀("about/accessibility/index.html", "Accessibility", 접근, "about", 빵("Accessibility"), 하위="accessibility")
     쪽들["about/news/index.html"] = 틀("about/news/index.html", "News", 소식, "about", 빵("News"), 하위="news")
 
 
