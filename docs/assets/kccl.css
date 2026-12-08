@@ -422,10 +422,18 @@ html.bfs .fs-exit:hover, html.bfs.bfs-ui .fs-exit{opacity:1}
 /* 소리로 듣기: 읽는 문단 표시와 화면 아래 재생 막대 */
 .tts-now{background:var(--gold-soft);box-shadow:-10px 0 0 var(--gold-soft),10px 0 0 var(--gold-soft);border-radius:4px;transition:background .2s}
 .tts-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:45;
-  display:flex;flex-wrap:nowrap;gap:6px;align-items:center;justify-content:center;max-width:calc(100vw - 16px);
+  display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;max-width:calc(100vw - 16px);
   background:var(--paper);border:1px solid var(--gold);border-radius:14px;padding:8px 10px;box-shadow:0 6px 24px rgba(0,0,0,.22)}
 .tts-bar[hidden]{display:none}
 .tts-bar select.btn{padding:6px 6px}
 html.tts-on body{padding-bottom:84px}
 html.tts-on .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
 @media (max-width: 480px){ .tts-bar{gap:4px;padding:6px 6px} .tts-bar .btn{font-size:12.5px;padding:6px 9px} }
+
+.tts-bar .tts-voice{max-width:190px}
+.tts-help{flex-basis:100%;width:min(520px,calc(100vw - 40px));max-height:50vh;overflow:auto;
+  padding:4px 6px 8px;border-bottom:1px solid var(--line);margin-bottom:4px;font-size:14px;line-height:1.6}
+.tts-help[hidden]{display:none}
+.tts-help ul{margin:6px 0;padding-left:18px}
+.tts-help p{margin:6px 0 0;color:var(--muted)}
+@media (max-width: 480px){ .tts-bar .tts-voice{max-width:150px} html.tts-on body{padding-bottom:120px} }

@@ -317,13 +317,29 @@
   if (!synth || typeof SpeechSynthesisUtterance === 'undefined') { btn.hidden = true; return }
 
   // 기기의 한국어 음성 고르기(목록은 늦게 채워지는 브라우저가 있어 바뀔 때마다 다시 고른다)
-  let voice = null;
-  function pickVoice() {
-    const vs = synth.getVoices().filter(v => /^ko(-|_|$)/i.test(v.lang));
-    voice = vs.find(v => v.localService && /ko-KR/i.test(v.lang)) || vs.find(v => /ko-KR/i.test(v.lang)) || vs[0] || null;
+  let voice = null, koVoices = [];
+  // 음성 품질 점수: 신경망(Edge의 Online (Natural)) > 프리미엄 > 향상됨 > 구글 온라인 > 그 밖
+  function score(v) {
+    const n = v.name || '';
+    let s = 0;
+    if (/natural|neural/i.test(n)) s += 50;
+    if (/online/i.test(n)) s += 10;
+    if (/premium|프리미엄/i.test(n)) s += 40;
+    if (/enhanced|향상/i.test(n)) s += 30;
+    if (/google/i.test(n)) s += 20;
+    if (/siri/i.test(n)) s += 15;
+    if (/ko-KR/i.test(v.lang)) s += 2;
+    if (/sunhi|yuna|유나/i.test(n)) s += 1;   // 같은 등급이면 각 회사의 대표 한국어 음성을 먼저
+    if (/compact|eloquence|espeak/i.test(n)) s -= 20;   // 품질이 낮은 음성
+    return s;
   }
-  pickVoice();
-  if ('onvoiceschanged' in synth) synth.addEventListener('voiceschanged', pickVoice);
+  function pickVoice() {
+    koVoices = synth.getVoices().filter(v => /^ko(-|_|$)/i.test(v.lang))
+      .sort((a, b) => score(b) - score(a) || a.name.localeCompare(b.name));
+    const saved = store.get('ttsVoice', '');
+    voice = koVoices.find(v => v.name === saved) || koVoices[0] || null;
+    if (typeof fillVoices === 'function') fillVoices();
+  }
 
   // 읽을 덩이: 제목, 본문 상자(한국어), 한국어 번역 문단. 원문 칸, 각주 목록, 각주 번호는 읽지 않는다
   function blocks() {
@@ -364,9 +380,39 @@
     `<button class="btn" type="button" data-tts="next" title="${T('다음 문단', 'Next paragraph')}">${T('다음', 'Next')}</button>` +
     `<select class="btn" data-tts="rate" aria-label="${T('읽는 속도', 'Speed')}">` +
     rates.map(r => `<option value="${r}">${r}×</option>`).join('') + `</select>` +
+    `<select class="btn tts-voice" data-tts="voice" aria-label="${T('음성', 'Voice')}"></select>` +
+    `<button class="btn" type="button" data-tts="help" title="${T('더 자연스러운 음성 쓰는 법', 'How to get a more natural voice')}" aria-expanded="false">?</button>` +
     `<button class="btn" type="button" data-tts="stop">${T('끝', 'Stop')}</button>`;
   document.body.appendChild(bar);
+  const help = document.createElement('div');
+  help.className = 'tts-help'; help.hidden = true;
+  help.innerHTML = EN
+    ? `<b>For a more natural voice</b><ul>
+<li><b>PC:</b> open KLCCL in Microsoft Edge and pick a voice marked “Online (Natural)” (e.g. SunHi, InJoon). Needs an internet connection.</li>
+<li><b>iPhone / iPad:</b> Settings › Accessibility › Read &amp; Speak (Spoken Content) › Voices › Korean, download “Yuna (Enhanced)” or a Premium voice, then reload this page.</li>
+<li><b>Android:</b> Settings › Text-to-speech, choose Google (or Samsung) TTS and install its Korean voice data, preferably the high-quality voice.</li></ul>
+<p>The voice comes from your device or browser; KLCCL does not send your text anywhere.</p>`
+    : `<b>더 자연스러운 음성으로 들으려면</b><ul>
+<li><b>PC:</b> 마이크로소프트 Edge로 KLCCL을 열고, 음성 칸에서 “Online (Natural)”이 붙은 음성(SunHi, InJoon 등)을 고르십시오. 인터넷 연결이 필요합니다.</li>
+<li><b>아이폰·아이패드:</b> 설정 › 손쉬운 사용 › 읽기 및 말하기(음성 콘텐츠) › 음성 › 한국어에서 “유나(향상됨)”이나 프리미엄 음성을 내려받은 뒤 이 쪽을 새로 고치십시오.</li>
+<li><b>안드로이드:</b> 설정 › 텍스트 음성 변환(TTS)에서 Google(또는 삼성) TTS를 고르고 한국어 음성 데이터를 설치하십시오. 고품질 음성을 고르면 더 좋습니다.</li></ul>
+<p>음성은 쓰시는 기기와 브라우저가 냅니다. KLCCL은 본문을 다른 곳으로 보내지 않습니다.</p>`;
+  bar.prepend(help);   // 도움말은 재생 막대 안, 단추들 위에 펼친다
+  const voiceSel = bar.querySelector('[data-tts="voice"]');
+  // 음성 칸 채우기: 한국어 음성이 둘 이상일 때만 보인다
+  function short(n) {
+    return n.replace(/^Microsoft\s+/i, '').replace(/\s*-\s*Korean.*$/i, '').replace(/\s*\(Korean.*\)$/i, '').trim();
+  }
+  var fillVoices = function () {
+    voiceSel.innerHTML = koVoices.map(v => `<option value="${v.name.replace(/"/g, '&quot;')}">${short(v.name).replace(/</g, '&lt;')}${score(v) >= 30 ? T(' · 고음질', ' · HQ') : ''}</option>`).join('');
+    voiceSel.hidden = koVoices.length < 2;
+    if (voice) voiceSel.value = voice.name;
+  };
+  fillVoices();
   const playBtn = bar.querySelector('[data-tts="play"]'), rateSel = bar.querySelector('[data-tts="rate"]');
+  pickVoice();
+  if ('onvoiceschanged' in synth) synth.addEventListener('voiceschanged', pickVoice);
+  else setTimeout(pickVoice, 500);
   let rate = +store.get('ttsRate', '1'); if (!rates.includes(rate)) rate = 1;
   rateSel.value = rate;
 
@@ -434,7 +480,7 @@
   }
   function pause() { playing = false; gen++; synth.cancel(); label(); keepAwake(false) }
   function resume() { playing = true; label(); keepAwake(true); speak() }
-  function stop() { playing = false; active = false; gen++; synth.cancel(); mark(null); label(); keepAwake(false) }
+  function stop() { playing = false; active = false; gen++; synth.cancel(); mark(null); help.hidden = true; label(); keepAwake(false) }
 
   btn.addEventListener('click', () => { active ? stop() : start() });
   bar.addEventListener('click', e => {
@@ -442,11 +488,17 @@
     const a = b.dataset.tts;
     if (a === 'play') playing ? pause() : resume();
     else if (a === 'stop') stop();
+    else if (a === 'help') { help.hidden = !help.hidden; b.setAttribute('aria-expanded', !help.hidden); b.classList.toggle('on', !help.hidden) }
     else if (a === 'prev' || a === 'next') {
       // 앞 문단: 문단 중간이면 그 문단 처음으로, 처음이면 앞 문단으로
       if (a === 'prev') bi = si > 0 ? bi : Math.max(0, bi - 1); else bi = Math.min(list.length - 1, bi + 1);
       si = 0; playing = true; label(); keepAwake(true); speak();
     }
+  });
+  voiceSel.addEventListener('change', () => {
+    voice = koVoices.find(v => v.name === voiceSel.value) || voice;
+    if (voice) store.set('ttsVoice', voice.name);
+    if (playing) speak();   // 지금 문장부터 새 음성으로 다시 읽는다
   });
   rateSel.addEventListener('change', () => {
     rate = +rateSel.value; store.set('ttsRate', rate);
