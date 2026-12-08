@@ -519,3 +519,149 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && active) stop() });
   synth.cancel();   // 앞 쪽에서 남은 읽기가 있으면 지운다
 })();
+
+// 공유: [data-share] 단추를 누르면 공유 창을 연다. 제목·설명·주소는 이 쪽의 og 정보에서 가져온다
+// 카카오톡은 site.json 에 kakao_js_key 가 있으면 카카오 SDK(스크랩 공유)로, 없으면 기기 공유 창이나 링크 복사로 보낸다
+(function () {
+  const btns = document.querySelectorAll('[data-share]');
+  if (!btns.length) return;
+  const EN = document.documentElement.lang === 'en';
+  const T = (ko, en) => EN ? en : ko;
+  const meta = p => (document.querySelector(`meta[property="${p}"]`) || {}).content || '';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const 모바일 = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  const 카카오키 = document.body.dataset.kakao || '';
+
+  function 정보() {
+    let url = meta('og:url') || location.href.split('#')[0];
+    // 본문 쪽을 영어 화면으로 보고 있으면 받는 사람도 영어 화면으로 열리게
+    if (/[?&]lang=en(&|$)/.test(location.search) && url.indexOf('lang=en') < 0) url += (url.indexOf('?') < 0 ? '?' : '&') + 'lang=en';
+    const title = (meta('og:title') || document.title).replace(/ · KLCCL .*$/, '');
+    return { url, title, text: meta('og:description') };
+  }
+  function toast(t) {
+    const el = document.getElementById('toast'); if (!el) return;
+    el.textContent = t; el.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove('show'), 2400);
+  }
+  async function 복사(t) {
+    try { await navigator.clipboard.writeText(t); return true } catch (e) {}
+    try {   // 오래된 브라우저
+      const ta = document.createElement('textarea'); ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok;
+    } catch (e) { return false }
+  }
+  async function 기기공유(i) {
+    try { await navigator.share({ title: i.title, text: i.title, url: i.url }); return true }
+    catch (e) { return e && e.name === 'AbortError' }   // 사용자가 닫은 것은 성공으로 본다
+  }
+  let sdk = null;
+  function 카카오준비() {
+    if (window.Kakao) return Promise.resolve(window.Kakao);
+    if (sdk) return sdk;
+    sdk = new Promise((ok, no) => {
+      const s = document.createElement('script');
+      s.src = 'https://t1.kakaocdn.net/kakao_js_sdk/2.8.2/kakao.min.js';
+      s.integrity = 'sha384-zt/G7/KfaRQ9dT/QIkS0ujMtzouJqzuSJcXVQu50x0rl/+mD1dc70AeOejVbMD9E';
+      s.crossOrigin = 'anonymous';
+      s.onload = () => window.Kakao ? ok(window.Kakao) : no();
+      s.onerror = () => { sdk = null; no() };
+      document.head.appendChild(s);
+    });
+    return sdk;
+  }
+  async function 카카오톡(i) {
+    if (카카오키) {
+      try {
+        const K = await 카카오준비();
+        if (!K.isInitialized()) K.init(카카오키);
+        K.Share.sendScrap({ requestUrl: i.url });
+        return;
+      } catch (e) { /* SDK를 못 쓰면 아래 방법으로 */ }
+    }
+    if (모바일 && navigator.share && await 기기공유(i)) return;
+    if (await 복사(i.url)) toast(T('링크를 복사했습니다. 카카오톡 대화창에 붙여 넣으세요', 'Link copied. Paste it into a KakaoTalk chat'));
+    else toast(T('복사가 허용되지 않았습니다', 'Copying was not allowed'));
+  }
+
+  // 아이콘: 브랜드 색 동그라미 + 짧은 글자(로고 그림은 쓰지 않는다)
+  const 아이콘 = {
+    copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>',
+    mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+    sms: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>',
+    more: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>'
+  };
+  function 항목들(i) {
+    const u = encodeURIComponent(i.url), t = encodeURIComponent(i.title);
+    const 목록 = [
+      { k: 'kakao', 이름: T('카카오톡', 'KakaoTalk'), 색: '#FEE500', 글색: '#191919', 표: 'TALK', 할일: () => 카카오톡(i) },
+      { k: 'naver', 이름: T('네이버', 'Naver'), 색: '#03C75A', 글색: '#fff', 표: 'N',
+        주소: `https://share.naver.com/web/shareView?url=${u}&title=${t}` },
+      { k: 'band', 이름: T('밴드', 'BAND'), 색: '#2DB400', 글색: '#fff', 표: 'b',
+        주소: `https://band.us/plugin/share?body=${encodeURIComponent(i.title + '\n' + i.url)}&route=${encodeURIComponent(location.host)}` },
+      { k: 'facebook', 이름: T('페이스북', 'Facebook'), 색: '#1877F2', 글색: '#fff', 표: 'f',
+        주소: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
+      { k: 'x', 이름: 'X', 색: '#000', 글색: '#fff', 표: 'X',
+        주소: `https://twitter.com/intent/tweet?text=${t}&url=${u}` },
+      { k: 'mail', 이름: T('이메일', 'Email'), 색: 'var(--box)', 글색: 'var(--ink)', svg: 아이콘.mail,
+        주소: `mailto:?subject=${t}&body=${encodeURIComponent((i.text ? i.text + '\n\n' : '') + i.url)}`, 같은창: true }
+    ];
+    if (모바일) 목록.push({ k: 'sms', 이름: T('문자', 'Text'), 색: 'var(--box)', 글색: 'var(--ink)', svg: 아이콘.sms,
+      주소: `sms:${/iPhone|iPad|iPod/i.test(navigator.userAgent) ? '&' : '?'}body=${encodeURIComponent(i.title + ' ' + i.url)}`, 같은창: true });
+    목록.push({ k: 'copy', 이름: T('링크 복사', 'Copy link'), 색: 'var(--gold)', 글색: 'var(--on-gold)', svg: 아이콘.copy,
+      할일: async () => toast(await 복사(i.url) ? T('링크를 복사했습니다', 'Link copied') : T('복사가 허용되지 않았습니다', 'Copying was not allowed')) });
+    if (navigator.share) 목록.push({ k: 'more', 이름: T('더보기', 'More'), 색: 'var(--box)', 글색: 'var(--ink)', svg: 아이콘.more, 할일: () => 기기공유(i) });
+    return 목록;
+  }
+
+  let 창 = null, 앞초점 = null;
+  function 닫기() {
+    if (!창) return;
+    창.remove(); 창 = null; document.removeEventListener('keydown', 키);
+    if (앞초점) 앞초점.focus();
+  }
+  function 키(ev) {
+    if (ev.key === 'Escape') { 닫기(); return }
+    if (ev.key !== 'Tab' || !창) return;   // 창 안에서만 초점이 돌게
+    const f = [...창.querySelectorAll('a, button, input')];
+    const 처음 = f[0], 끝 = f[f.length - 1];
+    if (ev.shiftKey && document.activeElement === 처음) { 끝.focus(); ev.preventDefault() }
+    else if (!ev.shiftKey && document.activeElement === 끝) { 처음.focus(); ev.preventDefault() }
+  }
+  function 열기(ev) {
+    const i = 정보();
+    앞초점 = ev.currentTarget;
+    const 목록 = 항목들(i);
+    창 = document.createElement('div');
+    창.className = 'share-shade';
+    창.innerHTML = `<div class="share-box" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+      <button class="share-close" type="button" aria-label="${T('닫기', 'Close')}">×</button>
+      <h2 id="shareTitle">${T('공유하기', 'Share')}</h2>
+      <p class="share-what">${esc(i.title)}</p>
+      <div class="share-grid">${목록.map((x, n) => {
+        const 그림 = `<span class="share-ic" style="background:${x.색};color:${x.글색}" aria-hidden="true">${x.svg || esc(x.표)}</span>${esc(x.이름)}`;
+        return x.주소
+          ? `<a href="${esc(x.주소)}" data-n="${n}"${x.같은창 ? '' : ' target="_blank" rel="noopener"'}>${그림}</a>`
+          : `<button type="button" data-n="${n}">${그림}</button>`;
+      }).join('')}</div>
+      <div class="share-link"><input type="text" readonly value="${esc(i.url)}" aria-label="${T('이 쪽 주소', 'Page address')}"><button class="btn" type="button" data-copy>${T('복사', 'Copy')}</button></div>
+      ${카카오키 ? '' : `<p class="share-tip">${T('휴대폰에서는 카카오톡을 누르면 기기 공유 창이 열립니다. 컴퓨터에서는 링크가 복사되니 카카오톡 대화창에 붙여 넣으세요.', 'On a phone, KakaoTalk opens the share sheet. On a computer, the link is copied for you to paste into a chat.')}</p>`}
+    </div>`;
+    document.body.appendChild(창);
+    창.addEventListener('click', async e => {
+      if (e.target === 창 || e.target.closest('.share-close')) { 닫기(); return }
+      if (e.target.closest('[data-copy]')) {
+        toast(await 복사(i.url) ? T('링크를 복사했습니다', 'Link copied') : T('복사가 허용되지 않았습니다', 'Copying was not allowed'));
+        return;
+      }
+      const el = e.target.closest('[data-n]'); if (!el) return;
+      const x = 목록[+el.dataset.n];
+      if (x.할일) { e.preventDefault(); await x.할일(); 닫기() }
+      else if (!x.같은창) { e.preventDefault(); window.open(x.주소, '_blank', 'noopener,width=620,height=640'); 닫기() }
+    });
+    창.querySelector('input').addEventListener('focus', e => e.target.select());
+    document.addEventListener('keydown', 키);
+    창.querySelector('.share-grid a, .share-grid button').focus();
+  }
+  btns.forEach(b => b.addEventListener('click', 열기));
+})();

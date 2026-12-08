@@ -355,7 +355,7 @@ def 장이름(이름, c) -> str:
     return T(f"{이름} {c}장", f"{이름} {c}")
 
 
-def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = None, 서가: str = "", 설명: str = "", 하위: str = "", 하위목록: list = None, 넓게: bool = False) -> str:
+def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = None, 서가: str = "", 설명: str = "", 하위: str = "", 하위목록: list = None, 넓게: bool = False, 그림: str = "") -> str:
     """경로는 언어별 사이트 뿌리 기준 상대 경로(예: 'sources/co/index.html'). 링크는 모두 상대 경로로 만든다.
     {R}: 같은 언어 사이트의 뿌리(영문판은 docs/en/), {A}: 공용 자료(assets, data, PDF, 악보)가 있는 docs/ 뿌리"""
     깊이 = 경로.count("/")
@@ -397,16 +397,18 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
     영어머리 = ("<script>if(/[?&]lang=en(&|$)/.test(location.search))document.documentElement.lang='en'</script>" if 본문쪽 else "")
     영어불러오기 = (f"<script>if(document.documentElement.lang==='en')document.write('<script src=\"{A}assets/ui-en/{영어사전이름(경로)}.js?v=__UIEN__\"><\\/script>')</script>\n"
                 if 본문쪽 else "")
-    # SNS 링크 미리보기(Open Graph·트위터 카드): 이미지와 주소는 절대 주소여야 한다
+    # SNS·카카오톡 링크 미리보기(Open Graph·트위터 카드): 이미지와 주소는 절대 주소여야 한다
+    # 그림: 도서 쪽과 그 본문 쪽은 도서별 공유 그림(share.jpg), 그 밖은 사이트 공용 그림
     공유 = ""
     if b:
+        그림주소 = 그림 or f"{b}/assets/og-image.png"
         쪽주소 = f"{b}/{'en/' if LANG == 'en' else ''}{p}" if 경로 != "404.html" else f"{b}/"
         공유 = (f'<meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE["name"] + " " + SITE["full"])}">'
               f'<meta property="og:title" content="{e(쪽제목)}"><meta property="og:description" content="{e(설명 or SITE["tagline"])}">'
               f'<meta property="og:url" content="{e(쪽주소)}"><meta property="og:locale" content="{T("ko_KR", "en_US")}">'
-              f'<meta property="og:image" content="{b}/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-              f'<meta property="og:image:alt" content="{e(SITE["name"] + " " + SITE["full"])}">'
-              f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{b}/assets/og-image.png">')
+              f'<meta property="og:image" content="{e(그림주소)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+              f'<meta property="og:image:alt" content="{e(쪽제목 if 그림 else SITE["name"] + " " + SITE["full"])}">'
+              f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(그림주소)}">')
     return f"""<!DOCTYPE html>
 <html lang="{T('ko', 'en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(쪽제목)}</title><meta name="description" content="{e(설명 or SITE['tagline'])}">{대체}{공유}{영어머리}
@@ -416,7 +418,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <link rel="icon" href="{A}assets/icons/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
-<body data-root="{R}" data-assets="{A}">
+<body data-root="{R}" data-assets="{A}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
 <a class="skip" href="#main">{T("본문으로 건너뛰기", "Skip to main content")}</a>
 <header class="top">
   {f'<button class="btn menu-btn" id="menuBtn" aria-label="{T("서가 열기", "Open shelf")}">{T("목차", "Contents")}</button>' if 서가 else ''}
@@ -488,6 +490,35 @@ def 요약(items) -> str:
 
 def 저작주소(w) -> str:
     return f"{w['author_dir']}/{w['id']}/"
+
+
+공유그림 = {}   # {'저자폴더/저작id': content/.../share.jpg}. 빌드 첫머리에 tools/share_cards.py 로 채운다
+
+
+def 첫표지(w):
+    """공유 그림에 넣을 첫 권 표지 JPG 경로(없으면 None)"""
+    for v in w.get("volumes", []):
+        이름 = 표지그림(w, v)
+        if 이름:
+            return 뿌리 / "content" / w["author_dir"] / w["id"] / "cover" / 이름
+    return None
+
+
+def 공유그림주소(w) -> str:
+    """도서별 공유 그림의 절대 주소. 그림이 바뀌면 주소 끝 ?v= 가 바뀌어 카카오톡 등이 옛 미리보기를 쓰지 않는다"""
+    f = 공유그림.get(f'{w["author_dir"]}/{w["id"]}')
+    b = SITE.get("base_url", "").rstrip("/")
+    if not f or not b:
+        return ""
+    return f"{b}/{저작주소(w)}share.jpg?v={hashlib.md5(f.read_bytes()).hexdigest()[:8]}"
+
+
+def 공유단추(꼴: str = "btn") -> str:
+    """공유 창을 여는 단추. 창은 assets/kccl.js 가 이 쪽의 og 정보(제목·설명·주소)로 그린다"""
+    return (f'<button class="{꼴} share-btn" type="button" data-share aria-haspopup="dialog">'
+            f'<svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+            f'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>'
+            f'{T("공유", "Share")}</button>')
 
 
 def 권표(v) -> str:
@@ -1369,7 +1400,8 @@ def 저작쪽(w):
     경로 = 저작주소(w) + "index.html"
     a = 저자이름[w["author"]]
     제목 = T("「" + e(w["title"]) + "」", "<i>" + e(w["title"]) + "</i>")
-    본문 = f'<h1>{e(a["name"])}, {제목}</h1><p class="lead">{e(w["summary"])}</p>'
+    본문 = (f'<div class="title-row"><h1>{e(a["name"])}, {제목}</h1>{공유단추()}</div>'
+            f'<p class="lead">{e(w["summary"])}</p>')
     if LANG == "en":
         본문 += '<p class="mini">The texts below are Korean translations, shown side by side with the original.</p>'
     if w.get("collection"):   # 여러 신조를 한 권으로 묶은 책(Schaff 3권 등): PDF와, 신조마다 따로 읽는 차례
@@ -1394,7 +1426,19 @@ def 저작쪽(w):
     신조 = w.get("genre") == "catechisms"
     쪽들[경로] = 틀(경로, T(f'「{w["title"]}」', w["title"]), 본문, "creeds" if 신조 else "books",
                   [("", SITE["name"]), ("creeds/", T("신조", "Creeds")) if 신조 else ("books/", T("도서", "Books")),
-                   (f'{a["id"]}/', a["name"]), (None, w["title"])])
+                   (f'{a["id"]}/', a["name"]), (None, w["title"])],
+                  설명=도서설명(w), 그림=공유그림주소(w))
+
+
+def 도서설명(w) -> str:
+    """도서 쪽의 검색·미리보기 설명: 저자와 제목, 소개글 앞부분(약 150자)"""
+    a = 저자이름[w["author"]]
+    앞 = T(f'{a["name"]} 「{w["title"]}」 원문과 한국어 번역 대역. ', f'{a["name"]}, {w["title"]}: original and Korean translation side by side. ')
+    소개 = " ".join((w.get("summary") or "").split())
+    if LANG == "en":
+        소개 = ""
+    글 = 앞 + 소개
+    return 글 if len(글) <= 160 else 글[:157].rstrip() + "…"
 
 
 def 묶음차례(w) -> str:
@@ -1463,6 +1507,7 @@ def 읽기쪽(w, u):
          f'<input class="search" id="q" type="search" placeholder="{T("이 글에서 찾기 (한국어·원문)", "Find in this text (Korean or original)")}"><span class="hits" id="hits"></span>'
          f'<button class="btn" id="copyText">{T("본문 복사", "Copy Korean text")}</button>'
          f'<button class="btn" id="ttsBtn" type="button" aria-pressed="false" title="{T("기기의 음성 기능으로 한국어 번역을 읽어 줍니다", "Reads the Korean translation aloud with your device’s text-to-speech")}">{T("소리로 듣기", "Listen")}</button>'
+         + 공유단추() +
          f'<button class="btn fs-btn" id="fsBtn" aria-pressed="false" data-on="{T("전체화면", "Full screen")}" data-off="{T("전체화면 끝", "Exit full screen")}">{T("전체화면", "Full screen")}</button></div>'
          f'<button class="fs-exit" id="fsExit" type="button" aria-label="{T("전체화면 끝", "Exit full screen")}">{T("전체화면 끝", "Exit")}</button>')
     h += (f'<article class="reader" id="reader" data-author="{e(a["name"])}" data-cite-title="{e(w["cite_title"])}" data-no="{u["no"]}" '
@@ -1523,7 +1568,8 @@ def 읽기쪽(w, u):
     쪽제목 = T(f'{a["name"]} 「{w["title"]}」 {제(u["no"], w)}', f'{a["name"]}, {w["title"]}, {제(u["no"], w)}')
     쪽들[경로] = 틀(경로, 쪽제목, h, "creeds" if w.get("genre") == "catechisms" else "books", 빵, 서가(w, u["no"]),
                   설명=T(f'{쪽제목} {u["title"]}' + (f'({u["ref"]})' if u["ref"] else "") + ' 한국어 번역과 원문 대역',
-                        f'{쪽제목}' + (f' ({u["ref"]})' if u["ref"] else "") + ': Korean translation side by side with the original'))
+                        f'{쪽제목}' + (f' ({u["ref"]})' if u["ref"] else "") + ': Korean translation side by side with the original'),
+                  그림=공유그림주소(w))
 
 
 def 소개쪽들():
@@ -1695,6 +1741,10 @@ def 쓰기():
                 if 원본.exists():
                     (출력 / 저작주소(w) / "pdf").mkdir(parents=True, exist_ok=True)
                     shutil.copy2(원본, 출력 / 저작주소(w) / "pdf" / v["pdf"])
+        그림 = 공유그림.get(f'{w["author_dir"]}/{w["id"]}')
+        if 그림:
+            (출력 / 저작주소(w)).mkdir(parents=True, exist_ok=True)
+            shutil.copy2(그림, 출력 / 저작주소(w) / "share.jpg")
         표지폴더 = 뿌리 / "content" / w["author"] / w["id"] / "cover"
         if 표지폴더.exists():
             shutil.copytree(표지폴더, 출력 / 저작주소(w) / "cover", dirs_exist_ok=True)
@@ -1899,6 +1949,13 @@ def 모든쪽():
 if __name__ == "__main__":
     # 1) 한국어판: docs/ 뿌리
     언어설정("ko")
+    # 도서별 공유 그림(카카오톡·SNS 미리보기): 바뀐 저작만 새로 그린다
+    sys.path.insert(0, str(뿌리 / "tools"))
+    try:
+        import share_cards
+        공유그림.update(share_cards.만들기(뿌리, WORKS, 저자이름, 첫표지))
+    except Exception as 오류:   # 그림을 못 만들어도 사이트 빌드는 계속한다
+        print("공유 그림을 준비하지 못했습니다:", 오류)
     본문경로.update(단위주소(w, n) for w in WORKS for n in w["units"])
     모든쪽()
     if "--one" in sys.argv:
