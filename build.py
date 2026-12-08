@@ -417,6 +417,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs')}}catch(e){{}}</script>
 <link rel="icon" href="{A}assets/icons/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="{e(SITE['name'])}"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
 <body data-root="{R}" data-assets="{A}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
 <a class="skip" href="#main">{T("본문으로 건너뛰기", "Skip to main content")}</a>
@@ -464,10 +465,12 @@ def 바닥(R: str, 경로: str = "") -> str:
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
     return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
              f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> ·</span> '
-             f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span></footer>',
+             f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span>'
+             f'<span class="fg app-install" hidden> · <button type="button" class="linkbtn" data-install>휴대폰에 앱으로 설치</button></span></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
              f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> ·</span> '
-             f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span></footer>')
+             f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span>'
+             f'<span class="fg app-install" hidden> · <button type="button" class="linkbtn" data-install>Install as an app</button></span></footer>')
 
 
 def 막대(items) -> str:
@@ -1772,6 +1775,19 @@ def 쓰기():
             (폴더 / f'{b["code"]}.json').write_text(
                 json.dumps({"name": b["name"], "chapters": 배열}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (출력 / ".nojekyll").write_text("", encoding="utf-8")   # GitHub Pages가 파일을 가공하지 않게
+    # 휴대폰 앱(PWA): 서비스 워커는 사이트 뿌리에 두어야 모든 쪽을 맡는다. 스타일·스크립트가 바뀌면 판이 바뀐다
+    틀글 = (뿌리 / "tools" / "sw.js").read_text(encoding="utf-8")
+    판 = hashlib.md5((틀글 + 판표("kccl.css") + 판표("kccl.js") + 판표("reader.js")).encode("utf-8")).hexdigest()[:10]
+    미리 = ["offline.html", f"assets/kccl.css?v={판표('kccl.css')}", f"assets/kccl.js?v={판표('kccl.js')}",
+            "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/favicon-32x32.png"]
+    (출력 / "sw.js").write_text(틀글.replace("__VER__", 판).replace("__PRECACHE__", json.dumps(미리)), encoding="utf-8")
+    # 오프라인 안내 쪽은 아무 주소에서나 대신 열리므로, 링크와 스타일이 사이트 뿌리를 기준으로 풀리게 <base> 를 단다
+    (출력 / "offline.html").write_text(틀("offline.html", "오프라인", (
+        '<h1>인터넷에 연결되어 있지 않습니다</h1>'
+        '<p class="lead">이 쪽은 아직 이 기기에 저장되지 않았습니다. 전에 열어 본 쪽은 인터넷 없이도 그대로 읽을 수 있습니다.</p>'
+        '<h2>최근에 읽은 글</h2><div id="offlineRecent" class="mini">최근에 읽은 글이 없습니다.</div>'
+        '<p style="margin-top:22px"><a class="btn" href="{R}">첫 화면으로</a> <button class="btn" type="button" onclick="location.reload()">다시 시도</button></p>'))
+        .replace("<head>", '<head><base href="/"><meta name="robots" content="noindex">', 1), encoding="utf-8")
     if SITE.get("domain"):   # 연결한 도메인을 GitHub Pages가 기억하도록
         (출력 / "CNAME").write_text(SITE["domain"] + "\n", encoding="utf-8")
     # Google 서치 콘솔 소유권 확인 파일: 빌드할 때마다 docs/ 를 지우므로 매번 다시 만든다(지우면 확인이 풀린다)

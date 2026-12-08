@@ -669,3 +669,133 @@
   }
   btns.forEach(b => b.addEventListener('click', 열기));
 })();
+
+// 휴대폰 앱(PWA)과 이어 읽기
+// - 서비스 워커를 등록해 앱으로 설치할 수 있게 하고, 한 번 연 쪽은 인터넷 없이도 열리게 한다
+// - 본문을 읽은 위치를 이 기기에만 저장해(가입·서버 없음) 첫 화면·도서 쪽에 '이어 읽기'를 띄운다
+(function () {
+  const EN = document.documentElement.lang === 'en';
+  const T = (ko, en) => EN ? en : ko;
+  const A = document.body.dataset.assets || '';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const 읽기 = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch (e) { return d } };
+  const 쓰기 = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch (e) {} };
+  function toast(t) {
+    const el = document.getElementById('toast'); if (!el) return;
+    el.textContent = t; el.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  // 1) 서비스 워커 등록(https 또는 내 컴퓨터에서 미리 볼 때만)
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    addEventListener('load', () => navigator.serviceWorker.register(A + 'sw.js', { scope: A || './' }).catch(() => {}));
+  }
+
+  // 2) 앱으로 설치 단추: 이미 앱으로 열었으면 숨기고, 안드로이드는 바로 설치, 아이폰은 방법을 안내한다
+  const 앱으로열림 = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const 아이폰 = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  let 설치요청 = null;
+  function 단추보이기(on) { document.querySelectorAll('.app-install').forEach(el => el.hidden = !on) }
+  if (!앱으로열림) {
+    addEventListener('beforeinstallprompt', ev => { ev.preventDefault(); 설치요청 = ev; 단추보이기(true) });
+    if (아이폰) 단추보이기(true);
+  }
+  addEventListener('appinstalled', () => { 설치요청 = null; 단추보이기(false); toast(T('앱을 설치했습니다. 홈 화면의 KLCCL 아이콘으로 여세요', 'Installed. Open KLCCL from your home screen')) });
+  function 아이폰안내() {
+    const 창 = document.createElement('div');
+    창.className = 'share-shade';
+    창.innerHTML = `<div class="share-box" role="dialog" aria-modal="true" aria-labelledby="iosTitle">
+      <button class="share-close" type="button" aria-label="${T('닫기', 'Close')}">×</button>
+      <h2 id="iosTitle">${T('아이폰에 앱으로 설치하기', 'Install on iPhone')}</h2>
+      <ol class="ios-steps">
+        <li>${T('Safari로 이 쪽을 엽니다. (다른 앱 안에서 열었다면 Safari로 열기)', 'Open this page in Safari.')}</li>
+        <li>${T('화면 아래 가운데 <b>공유 단추</b>(네모에 위쪽 화살표)를 누릅니다.', 'Tap the <b>Share</b> button (a square with an up arrow).')}</li>
+        <li>${T('목록을 내려 <b>홈 화면에 추가</b>를 누릅니다.', 'Scroll down and tap <b>Add to Home Screen</b>.')}</li>
+        <li>${T('오른쪽 위 <b>추가</b>를 누르면 홈 화면에 KLCCL 아이콘이 생깁니다.', 'Tap <b>Add</b>. The KLCCL icon appears on your home screen.')}</li>
+      </ol></div>`;
+    document.body.appendChild(창);
+    const 닫기 = () => { 창.remove(); removeEventListener('keydown', 키) };
+    const 키 = e => { if (e.key === 'Escape') 닫기() };
+    addEventListener('keydown', 키);
+    창.addEventListener('click', e => { if (e.target === 창 || e.target.closest('.share-close')) 닫기() });
+    창.querySelector('.share-close').focus();
+  }
+  document.addEventListener('click', async e => {
+    if (!e.target.closest('[data-install]')) return;
+    if (설치요청) { 설치요청.prompt(); const r = await 설치요청.userChoice.catch(() => null); if (r && r.outcome === 'accepted') 단추보이기(false); 설치요청 = null; return }
+    if (아이폰) { 아이폰안내(); return }
+    toast(T('브라우저 메뉴에서 "앱 설치" 또는 "홈 화면에 추가"를 눌러 주세요', 'Use "Install app" or "Add to Home screen" in your browser menu'));
+  });
+
+  // 3) 읽은 자리 기억: 본문 쪽에서 화면 맨 위에 걸친 단락(쪽 번호)을 저장한다
+  const 쪽제목 = document.title.replace(/ · KLCCL .*$/, '');
+  const 주소 = location.pathname + (location.search.includes('lang=en') ? '?lang=en' : '');
+  const 위치들 = 읽기('klccl.pos', {});
+  const reader = document.getElementById('reader');
+  const 행들 = reader ? [...reader.querySelectorAll('section.row[id]')] : [];
+  function 지금행() {
+    const 위 = 150;
+    for (const r of 행들) { if (r.getBoundingClientRect().bottom > 위) return r }
+    return null;
+  }
+  function 행이름(r) { const pg = r && r.querySelector('.pg'); return pg ? (pg.firstChild && pg.firstChild.textContent || '').trim() : '' }
+  if (행들.length) {
+    let 대기 = null;
+    const 저장 = () => {
+      const r = 지금행(); if (!r) return;
+      const 처음 = r === 행들[0] && scrollY < 200;
+      위치들[location.pathname] = 처음 ? undefined : r.id;
+      const 키들 = Object.keys(위치들).filter(k => 위치들[k]);
+      if (키들.length > 300) delete 위치들[키들[0]];   // 너무 많아지면 오래된 것부터 지운다
+      쓰기('klccl.pos', 위치들);
+      const 마지막 = { u: 주소, h: 처음 ? '' : r.id, t: 쪽제목, p: 처음 ? '' : 행이름(r), at: Date.now() };
+      쓰기('klccl.last', 마지막);
+      const 최근 = 읽기('klccl.recent', []).filter(x => x.u !== 주소);
+      최근.unshift(마지막); 쓰기('klccl.recent', 최근.slice(0, 12));
+    };
+    addEventListener('scroll', () => { clearTimeout(대기); 대기 = setTimeout(저장, 600) }, { passive: true });
+    addEventListener('pagehide', 저장);
+    setTimeout(저장, 1500);   // 열기만 해도 최근 읽은 글에 넣는다
+    // 전에 읽던 자리가 있으면 그리로 갈지 묻는다(주소에 #이 있으면 그 자리를 따른다)
+    const 전 = 위치들[location.pathname];
+    const 그행 = 전 && document.getElementById(전);
+    if (!location.hash && 그행 && 그행 !== 행들[0]) {
+      const 띠 = document.createElement('div');
+      띠.className = 'resume-bar';
+      띠.innerHTML = `<span>${T('지난번 읽던 곳', 'Where you left off')}: <b>${esc(행이름(그행) || '')}</b></span>`
+        + `<button class="btn on" type="button" data-go>${T('이어 읽기', 'Continue')}</button><button class="btn" type="button" data-x aria-label="${T('닫기', 'Close')}">×</button>`;
+      document.body.appendChild(띠);
+      띠.addEventListener('click', e => {
+        if (e.target.closest('[data-go]')) 그행.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (e.target.closest('[data-go], [data-x]')) 띠.remove();
+      });
+      setTimeout(() => 띠.remove(), 15000);
+    }
+  }
+
+  // 4) 첫 화면과 도서 쪽에 '이어 읽기' 띄우기
+  const 마지막 = 읽기('klccl.last', null);
+  function 이어띠(글, 앞말) {
+    const a = document.createElement('a');
+    a.className = 'continue-card';
+    a.href = 글.u + (글.h ? '#' + 글.h : '');
+    a.innerHTML = `<small>${앞말}</small><b>${esc(글.t)}</b>${글.p ? `<span>${esc(글.p)}${T('부터', '')}</span>` : ''}`;
+    return a;
+  }
+  if (마지막 && 마지막.u && !행들.length) {
+    const 히어로 = document.querySelector('.hero');
+    const 제목줄 = document.querySelector('.title-row');
+    if (히어로) 히어로.after(이어띠(마지막, T('이어 읽기', 'Continue reading')));
+    else if (제목줄) {
+      // 이 책의 글을 읽던 중이면 그 글로
+      const 책길 = location.pathname.replace(/^\/en\//, '/').replace(/index\.html$/, '');
+      const 이책 = 읽기('klccl.recent', []).find(x => x.u.replace(/\?.*$/, '').startsWith(책길));
+      if (이책) (제목줄.nextElementSibling || 제목줄).after(이어띠(이책, T('이 책 이어 읽기', 'Continue this book')));
+    }
+  }
+
+  // 5) 오프라인 안내 쪽: 최근 읽은 글 목록
+  const 칸 = document.getElementById('offlineRecent');
+  const 최근 = 읽기('klccl.recent', []);
+  if (칸 && 최근.length) 칸.innerHTML = '<ul class="recent-list">' + 최근.map(x => `<li><a href="${esc(x.u + (x.h ? '#' + x.h : ''))}">${esc(x.t)}</a>${x.p ? ` <span class="mini">${esc(x.p)}</span>` : ''}</li>`).join('') + '</ul>';
+})();
