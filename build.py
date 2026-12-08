@@ -437,6 +437,22 @@ def 판표(이름: str) -> str:
 판표.기억 = {}
 
 
+def 소개팝업() -> str:
+    """한국어 홈에만 붙는 소개 팝업의 틀. kccl.js가 '오늘 하루 보지 않기'를 고르지 않은 방문자에게 띄운다"""
+    return f"""
+<template id="introTpl"><div class="intro-shade"><div class="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+<button class="intro-x" type="button" data-intro="close" aria-label="닫기">×</button>
+<h2 class="intro-h" id="introTitle">{e(SITE['name'])} {e(SITE['full'])}에 오신 것을 환영합니다</h2>
+<a class="intro-img" href="{{R}}about/"><img src="{{A}}assets/intro-popup.jpg?v={판표("intro-popup.jpg")}" width="864" height="1152"
+ alt="종교개혁자와 교부들이 원문과 번역을 펼쳐 놓고 둘러앉은 그림. 뒤로 바르트부르크성과 하이델베르크성이 보인다"></a>
+<p class="intro-cap">뒷벽: 아우구스티누스 · 위클리프 · 후스<br>앞줄 왼쪽: 부겐하겐 · 멜란히톤 · 루터<br>앞줄 오른쪽: 츠빙글리 · 불링거 · 부처 · 칼빈 · 파렐 · 베자 · 낙스<br>
+<span class="intro-ai">AI로 그린 상상화이며 실제 초상이 아닙니다.</span></p>
+<div class="intro-btns"><a class="btn" href="{{R}}about/">도서관 소개</a>
+<button class="btn" type="button" data-intro="today">오늘 하루 보지 않기</button>
+<button class="btn intro-close" type="button" data-intro="close">닫기</button></div>
+</div></div></template>"""
+
+
 def 바닥(R: str, 경로: str = "") -> str:
     시편쪽 = 경로.startswith(("psalter/", "klccl/genevan-psalter/"))   # 시편찬송은 CC0만 적는다
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
@@ -636,7 +652,7 @@ def 홈():
 <div class="card"><h3>조건 없는 공개</h3><p>원전은 공유 저작물만, 번역문은 CC0 1.0으로 공개합니다. 복제, 배포, 수정, 출판 모두 자유입니다.</p></div>
 <div class="card"><h3>객관적인 AI 번역</h3><p>AI로 번역했고 신학 감수 전입니다. 오류 제보를 받아 고치고, 고친 이력을 남깁니다.</p></div></div>
 <h2>소식</h2><table class="t"><tr><th style="width:120px">날짜</th><th>내용</th></tr>{소식}</table>
-<p><a href="{{R}}about/news/">소식 전체 보기</a></p>"""
+<p><a href="{{R}}about/news/">소식 전체 보기</a></p>""" + 소개팝업()
     쪽들["index.html"] = 틀("index.html", "", 본문, "home")
 
 

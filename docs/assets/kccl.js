@@ -258,3 +258,40 @@
   get(base + '?start=' + kst, 'today');
   get(base, 'total');
 })();
+
+// 소개 팝업: 한국어 홈에만 있는 틀(#introTpl)을 띄운다. '오늘 하루 보지 않기'는 한국 시각 날짜로 기억한다
+(function () {
+  const tpl = document.getElementById('introTpl');
+  if (!tpl) return;
+  const kst = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  let hide = '';
+  try { hide = localStorage.getItem('introHide') || '' } catch (e) {}
+  if (hide === kst()) return;
+  const shade = tpl.content.firstElementChild.cloneNode(true);
+  const before = document.activeElement;
+  function close(today) {
+    if (today) { try { localStorage.setItem('introHide', kst()) } catch (e) {} }
+    shade.remove(); document.documentElement.classList.remove('intro-open');
+    document.removeEventListener('keydown', onKey);
+    if (before && before.focus) before.focus();
+  }
+  function onKey(ev) {
+    if (ev.key === 'Escape') { close(false); return }
+    // 탭 키로 초점이 팝업 밖으로 나가지 않게 한다
+    if (ev.key === 'Tab') {
+      const f = shade.querySelectorAll('a[href], button');
+      const first = f[0], last = f[f.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { last.focus(); ev.preventDefault() }
+      else if (!ev.shiftKey && document.activeElement === last) { first.focus(); ev.preventDefault() }
+    }
+  }
+  shade.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-intro]');
+    if (b) close(b.dataset.intro === 'today');
+    else if (ev.target === shade) close(false);   // 어두운 바탕을 누르면 닫힘
+  });
+  document.addEventListener('keydown', onKey);
+  document.body.appendChild(shade);
+  document.documentElement.classList.add('intro-open');
+  shade.querySelector('.intro-close').focus({ preventScroll: true });
+})();
