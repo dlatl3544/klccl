@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-한국어 제네바 시편가 전곡을 KLCCL 책 꼴(148×210mm)의 PDF 한 권으로 엮는다.
+한국어 제네바 시편가 전곡을 KLCCL 책 꼴(A4, 210×297mm)의 PDF 한 권으로 엮는다.
 
   1면  겉표지          (tools/pdf_covers.py 의 겉표지 꼴)
   2면  공백
@@ -36,7 +36,8 @@ import pdf_covers as 표지틀  # 겉표지·내표지·판권·뒷표지 꼴을
 낱장폴더 = Path(os.environ.get("PSALTER_PDF_DIR", 시편가 / "pdf"))
 KST = timezone(timedelta(hours=9))
 e = lambda s: html.escape(str(s), quote=True)
-W, H = 419.53, 595.28   # 148×210mm (pt)
+W5, H5 = 419.53, 595.28   # 앞뒤 면(표지·차례 등)을 만드는 A5 크기(pt)
+W, H = 595.28, 841.89     # 책 크기 A4(pt). 앞뒤 면은 A5로 만들어 A4에 그대로 키워 얹는다
 
 # 표지 자료: pdf_covers.json 과 같은 항목. 바탕색은 시편가 전용 색을 더한다
 표지틀.저자색["psalter"] = {"name": "KLCCL 편역 (곡조 제네바 시편가 1539–1562 · 화성 클로드 구디멜 1564)",
@@ -195,7 +196,13 @@ def main():
         b.close()
 
     책 = pymupdf.open()
-    책.insert_pdf(pymupdf.open(작업 / "앞.pdf"))
+    def 키워넣기(경로):
+        원 = pymupdf.open(경로)
+        for i in range(원.page_count):
+            새 = 책.new_page(width=W, height=H)
+            새.show_pdf_page(새.rect, 원, i)
+
+    키워넣기(작업 / "앞.pdf")
     assert 책.page_count == 본문첫쪽 - 1, 책.page_count
     여백 = 6
     갈색 = (0.42, 0.37, 0.32)
@@ -214,17 +221,17 @@ def main():
                         if sp["text"].strip() == 라벨(pid) and sp["bbox"][1] < a.rect.height * 0.12 and sp["bbox"][0] > a.rect.width * 0.6:
                             a.add_redact_annot(pymupdf.Rect(sp["bbox"]))
             a.apply_redactions(images=0)
-        pg.show_pdf_page(pymupdf.Rect(여백, 여백 + 4, W - 여백, H - 여백 - 10), 원, 원쪽)
+        pg.show_pdf_page(pymupdf.Rect(0, 여백, W, H - 여백 - 10), 원, 원쪽)
         왼쪽 = 쪽번호 % 2 == 0   # 짝수 쪽 = 왼쪽 쪽
         # 위 바깥쪽: 장 번호(크게)
         글 = 라벨(pid)
-        w = pymupdf.get_text_length(글, "tibo", 20)
-        pg.insert_text((22 if 왼쪽 else W - 22 - w, 30), 글, fontname="tibo", fontsize=20, color=(0.16, 0.14, 0.12))
+        w = pymupdf.get_text_length(글, "tibo", 28)
+        pg.insert_text((34 if 왼쪽 else W - 34 - w, 46), 글, fontname="tibo", fontsize=28, color=(0.16, 0.14, 0.12))
         # 아래 바깥쪽: 쪽 번호
         n = str(쪽번호)
-        w = pymupdf.get_text_length(n, "tiro", 9)
-        pg.insert_text((24 if 왼쪽 else W - 24 - w, H - 13), n, fontname="tiro", fontsize=9, color=갈색)
-    책.insert_pdf(pymupdf.open(작업 / "뒤.pdf"))
+        w = pymupdf.get_text_length(n, "tiro", 11)
+        pg.insert_text((36 if 왼쪽 else W - 36 - w, H - 20), n, fontname="tiro", fontsize=11, color=갈색)
+    키워넣기(작업 / "뒤.pdf")
 
     # 차례 쪽 곡명에 링크
     for t in range(차례수):
@@ -233,8 +240,8 @@ def main():
             k = t * 68 + i
             for r in pg.search_for(이름(pid)):
                 # "시편 1편"이 "시편 1편 A" 안에서도 찾히므로, 같은 줄 끝 쪽 번호와 짝지어 한 곳만 건다
-                줄 = pymupdf.Rect(r.x0, r.y0, r.x0 + 0.46 * (W - 88), r.y1)
-                if str(시작[pid]) in pg.get_textbox(줄) and pg.get_textbox(pymupdf.Rect(r.x1, r.y0, r.x1 + 9, r.y1)).strip() in ("", str(시작[pid])):
+                줄 = pymupdf.Rect(r.x0, r.y0, r.x0 + 0.46 * (W5 - 88) * W / W5, r.y1)
+                if str(시작[pid]) in pg.get_textbox(줄) and pg.get_textbox(pymupdf.Rect(r.x1, r.y0, r.x1 + 9 * W / W5, r.y1)).strip() in ("", str(시작[pid])):
                     pg.insert_link({"kind": pymupdf.LINK_GOTO, "page": 시작[pid] - 1, "from": 줄})
                     break
     책.set_toc([[1, "표지", 1], [1, "일러두기", 5], [1, "차례", 6]]
