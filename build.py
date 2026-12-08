@@ -1724,6 +1724,9 @@ def 쓰기():
     (출력 / ".nojekyll").write_text("", encoding="utf-8")   # GitHub Pages가 파일을 가공하지 않게
     if SITE.get("domain"):   # 연결한 도메인을 GitHub Pages가 기억하도록
         (출력 / "CNAME").write_text(SITE["domain"] + "\n", encoding="utf-8")
+    # Google 서치 콘솔 소유권 확인 파일: 빌드할 때마다 docs/ 를 지우므로 매번 다시 만든다(지우면 확인이 풀린다)
+    (출력 / "google5c8e0a747aabd234.html").write_text(
+        "google-site-verification: google5c8e0a747aabd234.html", encoding="utf-8")
     b = SITE.get("base_url", "").rstrip("/")
     (출력 / "robots.txt").write_text(f"User-agent: *\nAllow: /\n" + (f"Sitemap: {b}/sitemap.xml\n" if b else ""), encoding="utf-8")
     if b:
