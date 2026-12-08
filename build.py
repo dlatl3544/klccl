@@ -32,6 +32,8 @@ KST = timezone(timedelta(hours=9))
 
 SITE = json.loads((뿌리 / "site.json").read_text(encoding="utf-8"))
 LIB = json.loads((뿌리 / "catalog" / "library.json").read_text(encoding="utf-8"))
+# 저자 쪽의 자세한 소개·생애 연표·생몰년(한국어판에서 쓴다)
+저자자세 = json.loads((뿌리 / "catalog" / "authors_detail.json").read_text(encoding="utf-8"))
 CO = json.loads((뿌리 / "catalog" / "co.json").read_text(encoding="utf-8"))
 BIBLE = json.loads((뿌리 / "catalog" / "bible.json").read_text(encoding="utf-8"))
 # 개역한글판 본문: catalog/krv/<약칭>.json (구절 "장:절" -> 본문)
@@ -855,9 +857,65 @@ def 서가쪽():
     쪽들["books/index.html"] = 틀("books/index.html", T("도서", "Books"), 본문, "books", [("", SITE["name"]), (None, T("도서", "Books"))], 하위="books", 하위목록=도서하위, 넓게=True)
 
 
+def 연대표(강조: str = "", 시대들: list = None) -> str:
+    """시대마다 따로 눈금을 둔 생몰년 막대 도표(HTML만, 스크립트 없음). 강조한 저자는 금색으로"""
+    h = '<div class="tl">'
+    for 시대 in LIB["eras"]:
+        if 시대들 and 시대["id"] not in 시대들:
+            continue
+        사람 = sorted([a for a in LIB["authors"] if a["era"] == 시대["id"] and a["ready"] and "born" in 저자자세.get(a["id"], {})],
+                    key=lambda a: 저자자세[a["id"]]["born"])
+        if not 사람:
+            continue
+        처음 = min(저자자세[a["id"]]["born"] for a in 사람)
+        끝 = max(저자자세[a["id"]]["died"] for a in 사람)
+        간격 = 10 if 끝 - 처음 <= 120 else 25 if 끝 - 처음 <= 260 else 50
+        시작, 마침 = (처음 // 간격) * 간격, -(-끝 // 간격) * 간격
+        if 마침 - 시작 < 간격 * 2:
+            마침 = 시작 + 간격 * 2
+        자리 = lambda y: (y - 시작) / (마침 - 시작) * 100
+        눈금 = "".join(f'<span style="left:{자리(y):.2f}%">{y}</span>' for y in range(시작, 마침 + 1, 간격))
+        h += (f'<div class="tl-era"><div class="tl-head"><b>{e(시대["name"])}</b> <span class="mini">{e(시대["range"])}</span></div>'
+              f'<div class="tl-row tl-axisrow"><span class="tl-name"></span><div class="tl-track tl-axis">{눈금}</div></div>')
+        for a in 사람:
+            d = 저자자세[a["id"]]
+            왼, 폭 = 자리(d["born"]), max(자리(d["died"]) - 자리(d["born"]), 1.5)
+            h += (f'<div class="tl-row{" on" if a["id"] == 강조 else ""}"><a class="tl-name" href="{{R}}{a["id"]}/">{e(a["name"])}</a>'
+                  f'<div class="tl-track"><span class="tl-bar" style="left:{왼:.2f}%;width:{폭:.2f}%" title="{e(a["name"])} {e(a["life"])}">'
+                  f'<span class="tl-life{" tl-in" if 폭 > 40 else " tl-left" if 왼 + 폭 > 72 else ""}">{e(a["life"])}</span></span></div></div>')
+        h += "</div>"
+    return h + "</div>"
+
+
+def 저자머리(a) -> str:
+    """저자 쪽 머리: 초상화(있으면), 자세한 소개, 생애 연표, 같은 시대 저자 도표"""
+    d = 저자자세.get(a["id"], {})
+    초상 = 뿌리 / "assets" / "authors" / f'{a["id"]}.jpg'
+    h = ""
+    if 초상.exists():
+        h += (f'<figure class="portrait"><img src="{{A}}assets/authors/{a["id"]}.jpg?v={hashlib.md5(초상.read_bytes()).hexdigest()[:8]}" '
+              f'alt="{e(a["name"])} 초상" loading="lazy">'
+              + (f'<figcaption>{e(d["portrait_note"])}</figcaption>' if d.get("portrait_note") else "") + '</figure>')
+    h += f'<h1>{e(a["name"])} <span class="mini">{e(a["life"])}</span></h1><p class="lead">{e(a["desc"])}</p>'
+    if LANG == "ko" and d.get("bio"):
+        h += '<h2>생애</h2>' + "".join(f"<p>{e(문단)}</p>" for 문단 in d["bio"])
+    if LANG == "ko" and d.get("events"):
+        사람 = "born" in d
+        h += (f'<h2>{"생애 연표" if 사람 else "주요 문서 연표"}</h2><table class="t chrono"><tr><th style="width:80px">연도</th>'
+              + ('<th style="width:64px">나이</th>' if 사람 else "") + '<th>일</th></tr>')
+        for 해, 일 in d["events"]:
+            나이 = (f'<td class="mini">{해 - d["born"]}세</td>' if 해 > d["born"] else '<td class="mini"></td>') if 사람 else ""
+            h += f'<tr><td><b>{해}</b></td>{나이}<td>{e(일)}</td></tr>'
+        h += "</table>"
+    if "born" in d:
+        h += f'<h2>{T("같은 시대의 저자", "Contemporaries")}</h2>' + 연대표(a["id"], [a["era"]])
+    return h
+
+
 def 저자쪽():
     본문 = T('<h1>저자</h1><p class="lead">공유 저작물로 확인된 저자를 시대 순으로 싣습니다. 아직 번역이 없는 저자는 예정으로 표시합니다.</p>',
             '<h1>Authors</h1><p class="lead">Authors whose works are confirmed to be in the public domain, in chronological order. Authors with no translations yet are marked as planned.</p>')
+    본문 += f'<h2>{T("연대표", "Timeline")}</h2><p class="mini">{T("시대마다 눈금을 따로 두었습니다. 이름을 누르면 저자 쪽으로 갑니다.", "Each era has its own scale. Select a name to open the author page.")}</p>' + 연대표()
     for 시대 in LIB["eras"]:
         여기 = [a for a in LIB["authors"] if a["era"] == 시대["id"]]
         if not 여기:
@@ -876,12 +934,12 @@ def 저자쪽():
     for a in [x for x in LIB["authors"] if x["ready"]]:
         경로 = f'{a["id"]}/index.html'
         저작 = [w for w in WORKS if w["author"] == a["id"]]
-        b = f'<h1>{e(a["name"])} <span class="mini">{e(a["life"])}</span></h1><p class="lead">{e(a["desc"])}</p>'
+        b = 저자머리(a) + f'<h2>{T("저작", "Works")}</h2>'
         for g in LIB["genres"]:
             여기 = [w for w in 저작 if w.get("genre") == g["id"]]
             if not 여기:
                 continue
-            b += (f'<h2>{e(g["name"])}</h2><table class="t"><tr><th>{T("저작", "Work")}</th><th style="width:90px">{T("원전", "Source")}</th>'
+            b += (f'<h3>{e(g["name"])}</h3><table class="t"><tr><th>{T("저작", "Work")}</th><th style="width:90px">{T("원전", "Source")}</th>'
                   f'<th style="width:230px">{T("진행", "Progress")}</th></tr>')
             for w in 여기:
                 it = 저작항목(w)
