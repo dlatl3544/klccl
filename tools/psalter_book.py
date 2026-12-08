@@ -8,7 +8,8 @@
   4면  CC0 안내
   5면  일러두기
   6면~ 차례           (곡명을 누르면 그 곡으로 간다)
-  본문 곡마다 한 쪽     (content/psalter/genevan/pdf/psNNN[x].pdf 를 쪽에 맞게 줄여 얹는다)
+  본문 곡마다 한 쪽 또는 펼침 두 쪽 (PSALTER_PLAN의 배치 계획, 두 쪽 곡은 PSALTER_TWO_DIR)
+       쪽 번호는 아래 바깥쪽, 장 번호는 위 바깥쪽(왼쪽 쪽=왼쪽, 오른쪽 쪽=오른쪽)
   끝   공백 · 판권 · 공백 · 뒷표지
 
   python tools/psalter_book.py [출력폴더]   (기본: content/klccl/genevan-psalter/pdf, 도서 「제네바 시편가」)
@@ -70,6 +71,7 @@ C = {
     "긴 시편은 뜻의 단락에 따라 A, B, C …로 나누었습니다. 그래서 시편 150편이 모두 186장입니다.",
     "제네바 시편가 본래의 모양을 따라 마디줄과 빠르기, 반복 기호를 쓰지 않았습니다. 절은 악보 아래에 차례로 붙어 있으며, 절마다 처음부터 다시 부릅니다.",
     "2026년 12월 판에서는 검수 의견에 따라 뜻이 원문과 달라진 곳, 빠진 절, 오늘날 잘 쓰지 않는 옛말을 고쳤습니다.",
+    "인쇄해 펼쳐 볼 때를 생각해, 두 쪽에 걸치는 곡은 언제나 왼쪽 쪽에서 시작해 펼친 두 쪽에 함께 보이도록 놓았습니다. 그래서 짧은 곡 몇 곡은 두 쪽에 넓게 놓았고, 드물게 빈 쪽이 있습니다.",
     "곡마다 낱장 악보 PDF, 반주용 악보(MusicXML), 개역한글판 시편 본문을 klccl.org 시편찬송 쪽에서 볼 수 있습니다.",
 ]
 
@@ -114,21 +116,54 @@ def 곡목록():
     return 목록
 
 
-def 차례html(목록, 첫쪽: int, 줄수: int = 34) -> list:
-    """두 단 차례. 쪽마다 줄수×2 곡"""
+def 차례html(목록, 첫쪽: dict, 줄수: int = 34) -> list:
+    """두 단 차례. 쪽마다 줄수×2 곡. 첫쪽: 곡마다 시작 쪽 번호"""
     쪽들, 한쪽 = [], 줄수 * 2
     for k in range(0, len(목록), 한쪽):
         단 = []
         for c in range(2):
             묶음 = 목록[k + c * 줄수: k + (c + 1) * 줄수]
             줄 = "".join(f'<div style="display:flex;justify-content:space-between;line-height:1.62"><span>{e(이름(pid))}</span>'
-                        f'<span class="lat" style="color:#6b5f52">{첫쪽 + 목록.index((pid, t))}</span></div>' for pid, t in 묶음)
+                        f'<span class="lat" style="color:#6b5f52">{첫쪽[pid]}</span></div>' for pid, t in 묶음)
             단.append(f'<div style="width:46%">{줄}</div>')
         머리 = '<div style="font-size:20px;font-weight:700;text-align:center;margin-bottom:6px">차례</div>' if k == 0 else ""
         쪽들.append(f'<div class="pg serif" style="padding:46px 44px 30px;color:#2b2620;font-size:10.5px">{머리}'
                     f'<div style="border-top:1px solid #a67c3d;margin-bottom:10px"></div>'
                     f'<div style="display:flex;justify-content:space-between">{"".join(단)}</div></div>')
     return 쪽들
+
+
+def 라벨(pid: str) -> str:
+    return f"{int(pid[:3])}{pid[3:].upper()}"
+
+
+def 배치(목록, 본문첫쪽: int):
+    """곡마다 쪽을 배치한다. 두 쪽 곡은 반드시 짝수(왼쪽) 쪽에서 시작한다.
+    오른쪽에서 시작하게 되면 바로 앞 한 쪽 곡을 펼침 두 쪽 판으로 바꾸고, 그럴 수 없으면 빈 쪽을 넣는다.
+    돌려주는 값: 쪽 목록 [(pid 또는 None, 원본 PDF 경로, 원본 쪽 번호)], 곡마다 시작 쪽 dict, 넓힌 곡, 빈 쪽 수"""
+    계획 = json.loads(Path(os.environ["PSALTER_PLAN"]).read_text()) if os.environ.get("PSALTER_PLAN") else {}
+    두쪽폴더 = Path(os.environ.get("PSALTER_TWO_DIR", 낱장폴더))
+    쪽, 시작, 넓힘, 빈쪽 = [], {}, [], 0
+    for pid, _ in 목록:
+        두쪽 = 계획.get(pid, {}).get("pages", 1) == 2
+        지금 = 본문첫쪽 + len(쪽)
+        if 두쪽 and 지금 % 2 == 1:
+            앞 = 쪽[-1] if 쪽 else (None,)
+            앞pid = 앞[0]
+            if (앞pid and 계획.get(앞pid, {}).get("pages") == 1 and "spread" in 계획[앞pid]
+                    and 시작[앞pid] == 지금 - 1):
+                쪽[-1] = (앞pid, 두쪽폴더 / f"ps{앞pid}.pdf", 0)
+                쪽.append((앞pid, 두쪽폴더 / f"ps{앞pid}.pdf", 1))
+                넓힘.append(앞pid)
+            else:
+                쪽.append((None, None, 0))
+                빈쪽 += 1
+        시작[pid] = 본문첫쪽 + len(쪽)
+        if 두쪽:
+            쪽 += [(pid, 두쪽폴더 / f"ps{pid}.pdf", 0), (pid, 두쪽폴더 / f"ps{pid}.pdf", 1)]
+        else:
+            쪽.append((pid, 낱장폴더 / f"ps{pid}.pdf", 0))
+    return 쪽, 시작, 넓힘, 빈쪽
 
 
 def html로(브라우저, 쪽들, 출력: Path):
@@ -157,9 +192,11 @@ def main():
                f'<ul style="font-size:10.5px;line-height:1.75;padding-left:14px;margin:0">{일러}</ul></div>')
     차례수 = -(-len(목록) // 68)
     본문첫쪽 = 5 + 차례수 + 1
+    본문쪽, 시작, 넓힘, 빈쪽 = 배치(목록, 본문첫쪽)
+    print('넓힌 곡', 넓힘, '빈 쪽', 빈쪽)
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 번역판 · 신학 감수 전", 표시), 안내, 일러두기] + 차례html(목록, 본문첫쪽), 작업 / "앞.pdf")
+        html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 번역판 · 신학 감수 전", 표시), 안내, 일러두기] + 차례html(목록, 시작), 작업 / "앞.pdf")
         html로(b, ['<div class="pg"></div>', 표지틀.판권(C, 펴낸날).replace("AI 번역판 · 신학 감수 전", 표시), '<div class="pg"></div>',
                    표지틀.뒷표지(C).replace("AI 번역판 · 신학 감수 전", 표시).replace("번역문 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다", "가사·악보 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다")], 작업 / "뒤.pdf")
         b.close()
@@ -168,12 +205,32 @@ def main():
     책.insert_pdf(pymupdf.open(작업 / "앞.pdf"))
     assert 책.page_count == 본문첫쪽 - 1, 책.page_count
     여백 = 6
-    for i, (pid, _) in enumerate(목록):
-        원 = pymupdf.open(낱장폴더 / f"ps{pid}.pdf")
+    갈색 = (0.42, 0.37, 0.32)
+    for i, (pid, 경로, 원쪽) in enumerate(본문쪽):
+        쪽번호 = 본문첫쪽 + i
         pg = 책.new_page(width=W, height=H)
-        pg.show_pdf_page(pymupdf.Rect(여백, 여백, W - 여백, H - 여백 - 8), 원, 0)
-        쪽 = str(본문첫쪽 + i)
-        pg.insert_text(((W - pymupdf.get_text_length(쪽, "tiro", 8)) / 2, H - 12), 쪽, fontname="tiro", fontsize=8, color=(0.42, 0.37, 0.32))
+        if pid is None:
+            continue   # 빈 쪽: 번호도 넣지 않는다
+        원 = pymupdf.open(경로)
+        if 원쪽 == 0:
+            # 악보 오른쪽 위의 장 번호를 지우고, 책에서는 바깥쪽 위에 크게 다시 넣는다
+            a = 원[0]
+            for b in a.get_text("dict")["blocks"]:
+                for l in b.get("lines", []):
+                    for sp in l["spans"]:
+                        if sp["text"].strip() == 라벨(pid) and sp["bbox"][1] < a.rect.height * 0.12 and sp["bbox"][0] > a.rect.width * 0.6:
+                            a.add_redact_annot(pymupdf.Rect(sp["bbox"]))
+            a.apply_redactions(images=0)
+        pg.show_pdf_page(pymupdf.Rect(여백, 여백 + 4, W - 여백, H - 여백 - 10), 원, 원쪽)
+        왼쪽 = 쪽번호 % 2 == 0   # 짝수 쪽 = 왼쪽 쪽
+        # 위 바깥쪽: 장 번호(크게)
+        글 = 라벨(pid)
+        w = pymupdf.get_text_length(글, "tibo", 20)
+        pg.insert_text((22 if 왼쪽 else W - 22 - w, 30), 글, fontname="tibo", fontsize=20, color=(0.16, 0.14, 0.12))
+        # 아래 바깥쪽: 쪽 번호
+        n = str(쪽번호)
+        w = pymupdf.get_text_length(n, "tiro", 9)
+        pg.insert_text((24 if 왼쪽 else W - 24 - w, H - 13), n, fontname="tiro", fontsize=9, color=갈색)
     책.insert_pdf(pymupdf.open(작업 / "뒤.pdf"))
 
     # 차례 쪽 곡명에 링크
@@ -184,11 +241,11 @@ def main():
             for r in pg.search_for(이름(pid)):
                 # "시편 1편"이 "시편 1편 A" 안에서도 찾히므로, 같은 줄 끝 쪽 번호와 짝지어 한 곳만 건다
                 줄 = pymupdf.Rect(r.x0, r.y0, r.x0 + 0.46 * (W - 88), r.y1)
-                if str(본문첫쪽 + k) in pg.get_textbox(줄) and pg.get_textbox(pymupdf.Rect(r.x1, r.y0, r.x1 + 9, r.y1)).strip() in ("", str(본문첫쪽 + k)):
-                    pg.insert_link({"kind": pymupdf.LINK_GOTO, "page": 본문첫쪽 - 1 + k, "from": 줄})
+                if str(시작[pid]) in pg.get_textbox(줄) and pg.get_textbox(pymupdf.Rect(r.x1, r.y0, r.x1 + 9, r.y1)).strip() in ("", str(시작[pid])):
+                    pg.insert_link({"kind": pymupdf.LINK_GOTO, "page": 시작[pid] - 1, "from": 줄})
                     break
     책.set_toc([[1, "표지", 1], [1, "일러두기", 5], [1, "차례", 6]]
-               + [[1, 이름(pid), 본문첫쪽 + i] for i, (pid, _) in enumerate(목록)]
+               + [[1, 이름(pid), 시작[pid]] for pid, _ in 목록]
                + [[1, "판권", 책.page_count - 2]])
     책.set_metadata({"title": "제네바 시편가", "author": "KLCCL", "subject": "시편 150편 · 186장"})
     출력폴더.mkdir(parents=True, exist_ok=True)
