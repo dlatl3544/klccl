@@ -355,7 +355,7 @@ def 장이름(이름, c) -> str:
     return T(f"{이름} {c}장", f"{이름} {c}")
 
 
-def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = None, 서가: str = "", 설명: str = "", 하위: str = "", 하위목록: list = None, 넓게: bool = False, 그림: str = "") -> str:
+def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = None, 서가: str = "", 설명: str = "", 하위: str = "", 하위목록: list = None, 넓게: bool = False, 그림: str = "", 구조: dict = None) -> str:
     """경로는 언어별 사이트 뿌리 기준 상대 경로(예: 'sources/co/index.html'). 링크는 모두 상대 경로로 만든다.
     {R}: 같은 언어 사이트의 뿌리(영문판은 docs/en/), {A}: 공용 자료(assets, data, PDF, 악보)가 있는 docs/ 뿌리"""
     깊이 = 경로.count("/")
@@ -397,12 +397,30 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
     영어머리 = ("<script>if(/[?&]lang=en(&|$)/.test(location.search))document.documentElement.lang='en'</script>" if 본문쪽 else "")
     영어불러오기 = (f"<script>if(document.documentElement.lang==='en')document.write('<script src=\"{A}assets/ui-en/{영어사전이름(경로)}.js?v=__UIEN__\"><\\/script>')</script>\n"
                 if 본문쪽 else "")
+    설명 = 설명 or 기본설명(경로, 제목)
+    쪽주소 = (f"{b}/{'en/' if LANG == 'en' else ''}{p}" if 경로 != "404.html" else f"{b}/") if b else ""
+    # 구조화 데이터(JSON-LD): 검색엔진이 '책·저자·장·위치'를 알아보게 한다
+    자료 = []
+    if b and 경로 not in ("404.html", "offline.html"):
+        if 경로 == "index.html":
+            자료.append({"@context": "https://schema.org", "@type": "WebSite", "name": f"{SITE['name']} {SITE['full']}",
+                       "alternateName": [SITE["name"], SITE["en"]], "url": f"{b}/", "inLanguage": T("ko", "en"),
+                       "description": SITE["tagline"],
+                       "publisher": {"@type": "Organization", "name": SITE["name"], "url": f"{b}/",
+                                     "logo": {"@type": "ImageObject", "url": f"{b}/assets/icons/icon-512.png"}}})
+        if 빵 and len(빵) > 1:
+            뿌리주소 = f"{b}/{'en/' if LANG == 'en' else ''}"
+            자료.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": t, "item": (뿌리주소 + h) if h is not None else 쪽주소}
+                for i, (h, t) in enumerate(빵)]})
+        if 구조:
+            자료.append({"@context": "https://schema.org", **구조})
+    구조글 = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>" for x in 자료)
     # SNS·카카오톡 링크 미리보기(Open Graph·트위터 카드): 이미지와 주소는 절대 주소여야 한다
     # 그림: 도서 쪽과 그 본문 쪽은 도서별 공유 그림(share.jpg), 그 밖은 사이트 공용 그림
     공유 = ""
     if b:
         그림주소 = 그림 or f"{b}/assets/og-image.png"
-        쪽주소 = f"{b}/{'en/' if LANG == 'en' else ''}{p}" if 경로 != "404.html" else f"{b}/"
         공유 = (f'<meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE["name"] + " " + SITE["full"])}">'
               f'<meta property="og:title" content="{e(쪽제목)}"><meta property="og:description" content="{e(설명 or SITE["tagline"])}">'
               f'<meta property="og:url" content="{e(쪽주소)}"><meta property="og:locale" content="{T("ko_KR", "en_US")}">'
@@ -411,7 +429,8 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
               f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(그림주소)}">')
     return f"""<!DOCTYPE html>
 <html lang="{T('ko', 'en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(쪽제목)}</title><meta name="description" content="{e(설명 or SITE['tagline'])}">{대체}{공유}{영어머리}
+<title>{e(쪽제목)}</title><meta name="description" content="{e(설명)}">{대체}{공유}{구조글}{영어머리}
+<link rel="alternate" type="application/rss+xml" title="{e(SITE['name'])} 새 번역 소식" href="{A}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs')}}catch(e){{}}</script>
@@ -419,7 +438,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="{e(SITE['name'])}"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
-<body data-root="{R}" data-assets="{A}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
+<body data-root="{R}" data-assets="{A}" data-url="{e(쪽주소)}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
 <a class="skip" href="#main">{T("본문으로 건너뛰기", "Skip to main content")}</a>
 <header class="top">
   {f'<button class="btn menu-btn" id="menuBtn" aria-label="{T("서가 열기", "Open shelf")}">{T("목차", "Contents")}</button>' if 서가 else ''}
@@ -434,6 +453,56 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <script data-goatcounter="https://klccl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
 """
+
+
+def 기본설명(경로: str, 제목: str) -> str:
+    """쪽마다 다른 검색·미리보기 설명. 따로 정한 설명이 없는 쪽(목록·저자·성경 책 쪽 등)에 쓴다"""
+    고정 = {
+        "index.html": (SITE["tagline"], SITE["tagline"]),
+        "books/index.html": ("주석, 설교, 교리서, 서신, 경건 서적을 갈래·시대·원어로 골라 원문과 한국어 번역으로 나란히 읽는 도서 목록입니다.",
+                             "Commentaries, sermons, doctrinal works, letters, and devotional books, browsable by genre, era, and language."),
+        "authors/index.html": ("교부부터 종교개혁자, 청교도, 개혁파 신학자까지 저자별로 고전을 찾아 원문과 한국어 번역으로 읽습니다.",
+                               "Find the classics by author, from the Church Fathers to the Reformers, Puritans, and Reformed theologians."),
+        "expositions/index.html": ("창세기부터 요한계시록까지 성경 책별로 칼빈 등 고전 주석과 설교의 한국어 번역을 찾습니다.",
+                                   "Find classic commentaries and sermons by book of the Bible, from Genesis to Revelation."),
+        "creeds/index.html": ("사도신경, 니케아 신경, 하이델베르크 요리문답, 웨스트민스터 신앙고백 등 신경·신앙고백·요리문답을 원문과 나란히 읽습니다.",
+                              "Read creeds, confessions, and catechisms such as the Apostles' Creed, Heidelberg Catechism, and Westminster Confession beside the original."),
+        "psalter/index.html": ("한국어 제네바 시편가 186장(시편 150편)의 악보와 가사, 개역한글판 시편 본문을 함께 봅니다.",
+                               "Scores and lyrics of the 186 tunes of the Korean Genevan Psalter, with the psalms of the Korean Revised Version."),
+        "columns/index.html": ("개혁파 신앙으로 삶과 가정, 예배와 교회 생활의 물음을 다루는 칼럼 모음입니다.",
+                               "Essays on life, family, worship, and church from the Reformed faith."),
+        "search/index.html": ("저자, 저작, 제목, 성경 구절로 KLCCL의 기독교 고전 번역을 찾습니다.",
+                              "Search the KLCCL translations by author, work, title, or Bible reference."),
+        "series/index.html": ("칼빈 제네바 총서 등 저자와 갈래별로 묶어 펴내는 번역 총서와 권별 진행 현황입니다.",
+                              "Translation series grouped by author and branch, with the progress of each volume."),
+        "bible/index.html": ("개역한글판 성경 66권을 책처럼 펼쳐 읽고, 영어 등 다른 번역본과 나란히 봅니다.",
+                             "Read the 66 books of the Korean Revised Version like an open book, side by side with other translations."),
+        "bible/read/index.html": ("개역한글판 성경 66권을 책처럼 펼쳐 읽고, 영어 등 다른 번역본과 나란히 봅니다.",
+                                  "Read the 66 books of the Korean Revised Version like an open book, side by side with other translations."),
+        "about/index.html": ("KLCCL이 왜, 어떻게 기독교 고전을 한국어로 옮겨 무료로 공개하는지 소개합니다.",
+                             "Why and how KLCCL translates Christian classics into Korean and publishes them for free."),
+        "about/principles/index.html": ("KLCCL의 번역·공개 원칙: 저본, AI 번역과 감수, CC0 공개, 인용 방법.",
+                                        "KLCCL's principles: source texts, AI translation and review, CC0 release, and citation."),
+        "about/progress/index.html": ("칼빈 전집 59권을 비롯한 번역 진행 현황을 권별로 봅니다.",
+                                      "Translation progress by volume, including the 59 volumes of Calvin's works."),
+        "about/news/index.html": ("KLCCL에 새로 공개한 번역과 바뀐 점을 날짜순으로 알립니다.", "New translations and changes at KLCCL, by date."),
+        "about/contribute/index.html": ("오탈자와 오역 제보, 번역 신청, 참여 방법을 안내합니다.", "How to report errors, request translations, and contribute."),
+        "about/accessibility/index.html": ("화면낭독기, 글자 크기, 색 모드 등 KLCCL의 접근성 안내입니다.", "Accessibility at KLCCL: screen readers, text size, and color modes."),
+        "mylib/index.html": ("이 기기에 저장한 책갈피와 최근 읽은 글을 모아 봅니다.", "Your bookmarks and recently read texts on this device."),
+    }
+    if 경로 in 고정:
+        return T(*고정[경로])
+    m = re.fullmatch(r"([a-z0-9-]+)/index\.html", 경로)
+    if m and m.group(1) in 저자이름:   # 저자 쪽
+        a = 저자이름[m.group(1)]
+        수 = sum(1 for w in WORKS if w["author"] == a["id"])
+        글 = T(f'{a["name"]}({a["life"]})의 저작 {수}종을 원문과 한국어 번역으로 나란히 읽습니다. {a.get("desc", "")}',
+              f'{a["name"]} ({a["life"]}): {수} works, read side by side in the original and Korean translation. {a.get("desc", "")}')
+        return 글 if len(글) <= 160 else 글[:157].rstrip() + "…"
+    if re.fullmatch(r"bible/[0-9a-z]+/index\.html", 경로):   # 성경 책별 주석·설교 쪽
+        return T(f"{제목} 주석과 설교: 개역한글판 {제목} 본문과, 이 책을 다룬 칼빈 등 고전 주석·설교의 한국어 번역 목록입니다.",
+                 f"Commentaries and sermons on {제목}: the Korean Revised Version text and classic commentaries in Korean translation.")
+    return SITE["tagline"]
 
 
 def 판표(이름: str) -> str:
@@ -463,11 +532,11 @@ def 바닥(R: str, 경로: str = "") -> str:
     시편쪽 = 경로.startswith(("psalter/", "klccl/genevan-psalter/"))   # 시편찬송은 CC0만 적는다
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
     return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> · <a href="{R}mylib/">내 서재</a> · <a href="{R}feed.xml">RSS</a> ·</span> '
              f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>바탕화면에 앱설치</button></div></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> · <a href="{R}mylib/">My library</a> · <a href="{R}feed.xml">RSS</a> ·</span> '
              f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>Install as an app</button></div></footer>')
 
@@ -820,7 +889,9 @@ def 저자쪽():
                 b += (f'<tr><td><a href="{{R}}{저작주소(w)}"><b>{제목}</b></a><br><span class="mini">{e(w["summary"])}</span></td>'
                       f'<td class="mini">{e(원전권(w, None))}</td><td>{막대(it)}<span class="mini">{요약(it)}</span></td></tr>')
             b += "</table>"
-        쪽들[경로] = 틀(경로, a["name"], b, "authors", [("", SITE["name"]), ("authors/", T("저자", "Authors")), (None, a["name"])])
+        쪽들[경로] = 틀(경로, a["name"], b, "authors", [("", SITE["name"]), ("authors/", T("저자", "Authors")), (None, a["name"])],
+                      구조={"@type": "Person", "name": a["name"], "description": a.get("desc", ""),
+                            "url": f'{SITE.get("base_url", "").rstrip("/")}/{"en/" if LANG == "en" else ""}{a["id"]}/'})
 
 
 def CO진행(vol: int) -> int:
@@ -1429,7 +1500,27 @@ def 저작쪽(w):
     쪽들[경로] = 틀(경로, T(f'「{w["title"]}」', w["title"]), 본문, "creeds" if 신조 else "books",
                   [("", SITE["name"]), ("creeds/", T("신조", "Creeds")) if 신조 else ("books/", T("도서", "Books")),
                    (f'{a["id"]}/', a["name"]), (None, w["title"])],
-                  설명=도서설명(w), 그림=공유그림주소(w))
+                  설명=도서설명(w), 그림=공유그림주소(w), 구조=책구조(w))
+
+
+원어코드 = {"la": "la", "fr": "fr", "de": "de", "nl": "nl", "en": "en", "he": "he", "grc": "grc", "el": "grc"}
+
+
+def 책구조(w) -> dict:
+    """도서 쪽 JSON-LD: 한국어 번역판(Book)과 그 원작"""
+    a = 저자이름[w["author"]]
+    b = SITE.get("base_url", "").rstrip("/")
+    d = {"@type": "Book", "name": w["title"], "url": f"{b}/{저작주소(w)}", "inLanguage": "ko",
+         "author": {"@type": "Person", "name": a["name"], "url": f"{b}/{a['id']}/"},
+         "description": " ".join((w.get("summary") or "").split())[:300],
+         "isAccessibleForFree": True, "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+         "publisher": {"@type": "Organization", "name": SITE["name"], "url": f"{b}/"},
+         "translationOfWork": {"@type": "Book", "name": w["title"], "author": {"@type": "Person", "name": a["name"]},
+                               **({"inLanguage": 원어코드[w["orig_lang"]]} if w.get("orig_lang") in 원어코드 else {})}}
+    그림 = 공유그림주소(w)
+    if 그림:
+        d["image"] = 그림
+    return d
 
 
 def 도서설명(w) -> str:
@@ -1542,7 +1633,9 @@ def 읽기쪽(w, u):
             오른쪽 = f'<div class="fr">{"<div class=lang>" + e(w["orig_label"]) + "</div>" if idx == 0 else ""}{fr}</div>'
         else:
             오른쪽 = f'<div class="fr-missing">{T("원문 대역은 준비 중입니다.", "The parallel original text is in preparation.")}</div>' if idx == 0 else "<div class=fr></div>"
-        h += (f'<section class="row" id="p{쪽글(p)}"><div class="pg">{쪽앞뒤(w, u)[0]}{쪽글(p)}{쪽앞뒤(w, u)[1]}<button data-cite="{쪽글(p)}" title="{T("인용 표기 복사", "Copy citation")}">{T("인용", "Cite")}</button></div>'
+        h += (f'<section class="row" id="p{쪽글(p)}"><div class="pg">{쪽앞뒤(w, u)[0]}{쪽글(p)}{쪽앞뒤(w, u)[1]}<button data-cite="{쪽글(p)}" title="{T("인용 표기와 이 문단 주소 복사", "Copy citation with a link to this passage")}">{T("인용", "Cite")}</button>'
+              f'<button data-pshare="{쪽글(p)}" title="{T("이 문단으로 바로 열리는 주소 공유", "Share a link to this passage")}">{T("공유", "Share")}</button>'
+              f'<button data-mark="p{쪽글(p)}" aria-pressed="false" title="{T("이 문단에 책갈피 (내 서재에 모임)", "Bookmark this passage (collected in My library)")}">{T("책갈피", "Bookmark")}</button></div>'
               f'<div class="ko" lang="ko">{"<div class=lang>" + T("한국어 번역", "Korean translation") + "</div>" if idx == 0 else ""}{ko}</div>{오른쪽}</section>')
     if u["notes"]:
         h += f'<div class="notes" lang="ko"><h2 class="nh">{T("각주", "Notes")}</h2><ol>' + "".join(
@@ -1571,7 +1664,12 @@ def 읽기쪽(w, u):
     쪽들[경로] = 틀(경로, 쪽제목, h, "creeds" if w.get("genre") == "catechisms" else "books", 빵, 서가(w, u["no"]),
                   설명=T(f'{쪽제목} {u["title"]}' + (f'({u["ref"]})' if u["ref"] else "") + ' 한국어 번역과 원문 대역',
                         f'{쪽제목}' + (f' ({u["ref"]})' if u["ref"] else "") + ': Korean translation side by side with the original'),
-                  그림=공유그림주소(w))
+                  그림=공유그림주소(w),
+                  구조={"@type": "Chapter", "name": f'{제(u["no"], w)} {u["title"]}'.strip(), "inLanguage": "ko",
+                        "url": f'{SITE.get("base_url", "").rstrip("/")}/{경로}', "isAccessibleForFree": True,
+                        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+                        "author": {"@type": "Person", "name": a["name"]},
+                        "isPartOf": {"@type": "Book", "name": w["title"], "url": f'{SITE.get("base_url", "").rstrip("/")}/{저작주소(w)}'}})
 
 
 def 소개쪽들():
@@ -1638,7 +1736,7 @@ def 소개쪽들():
 {f'<tr><td>GitHub 이슈</td><td><a href="{e(gh)}/issues" target="_blank" rel="noopener">저장소 이슈 쪽</a>에 새 글을 남겨 주십시오.</td></tr>' if gh else ''}
 <tr><td>이메일</td><td>{f'<a href="mailto:{e(em)}">{e(em)}</a> 으로 보내 주십시오.' if em else '운영자 주소를 정하면 이곳에 적습니다.'}</td></tr></table>
 <p class="mini">받은 신고는 확인한 뒤 고치고, 고친 내용은 소식에 적습니다.</p>"""
-    소식 = '<h1>소식</h1><table class="t"><tr><th style="width:120px">날짜</th><th>내용</th></tr>' + "".join(
+    소식 = '<h1>소식</h1><p class="mini">새 번역 소식은 <a href="{R}feed.xml">RSS</a>로도 받아 볼 수 있습니다.</p><table class="t"><tr><th style="width:120px">날짜</th><th>내용</th></tr>' + "".join(
         f"<tr><td>{e(d)}</td><td>{e(t)}</td></tr>" for d, t in LIB["news"]) + "</table>"
     쪽들["about/index.html"] = 틀("about/index.html", "소개", 소개, "about", 빵("소개"), 하위="about")
     쪽들["about/principles/index.html"] = 틀("about/principles/index.html", "원칙", 원칙, "about", 빵("원칙"), 하위="principles")
@@ -1725,6 +1823,40 @@ def 소개쪽들_영():
 # ------------------------------------------------------------------
 # 4. 쓰기
 # ------------------------------------------------------------------
+def 새소식받기():
+    """새 번역 소식 RSS(docs/feed.xml). catalog/library.json 의 news 를 날짜순으로, 글 속 「제목」과 맞는 도서가 있으면 그 쪽으로 잇는다"""
+    from email.utils import format_datetime
+    b = SITE.get("base_url", "").rstrip("/")
+    if not b:
+        return
+    KST = timezone(timedelta(hours=9))
+    고르기 = lambda t: re.sub(r"\s+|권", "", t)   # 띄어쓰기와 '권' 차이('2' / '2권')는 보지 않는다
+    제목들 = sorted(((고르기(w["title"]), w) for w in WORKS), key=lambda x: -len(x[0]))
+    소식들 = sorted(enumerate(LIB["news"]), key=lambda x: (x[1][0], -x[0]), reverse=True)[:40]
+    항목 = ""
+    for i, (날, 글) in 소식들:
+        링크 = f"{b}/about/news/"
+        m = re.search(r"「([^」]+)」", 글)
+        if m:
+            찾을 = 고르기(m.group(1))
+            맞음 = next((w for t, w in 제목들 if t and (t in 찾을 or 찾을 in t)), None)
+            if 맞음:
+                링크 = f"{b}/{저작주소(맞음)}"
+        제목 = 글.split(":")[0].strip() if ":" in 글[:80] else 글[:60]
+        시각 = datetime.strptime(날, "%Y-%m-%d").replace(hour=9, tzinfo=KST)
+        항목 += (f"<item><title>{html.escape(제목)}</title><link>{html.escape(링크)}</link>"
+                 f"<guid isPermaLink=\"false\">{b}/news/{날}/{len(LIB['news']) - i}</guid>"
+                 f"<pubDate>{format_datetime(시각)}</pubDate><description>{html.escape(글)}</description></item>")
+    지금 = format_datetime(datetime.now(KST))
+    (출력 / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+        f'<title>{html.escape(SITE["name"] + " " + SITE["full"])} 새 번역 소식</title><link>{b}/</link>'
+        f'<atom:link href="{b}/feed.xml" rel="self" type="application/rss+xml"/>'
+        f'<description>{html.escape(SITE["tagline"])}</description><language>ko</language><lastBuildDate>{지금}</lastBuildDate>'
+        f'<image><url>{b}/assets/icons/icon-192.png</url><title>{html.escape(SITE["name"])}</title><link>{b}/</link></image>'
+        f'{항목}</channel></rss>', encoding="utf-8")
+
+
 def 쓰기():
     if 출력.exists():
         shutil.rmtree(출력)
@@ -1774,6 +1906,7 @@ def 쓰기():
             (폴더 / f'{b["code"]}.json').write_text(
                 json.dumps({"name": b["name"], "chapters": 배열}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (출력 / ".nojekyll").write_text("", encoding="utf-8")   # GitHub Pages가 파일을 가공하지 않게
+    새소식받기()
     # 휴대폰 앱(PWA): 서비스 워커는 사이트 뿌리에 두어야 모든 쪽을 맡는다. 스타일·스크립트가 바뀌면 판이 바뀐다
     틀글 = (뿌리 / "tools" / "sw.js").read_text(encoding="utf-8")
     판 = hashlib.md5((틀글 + 판표("kccl.css") + 판표("kccl.js") + 판표("reader.js")).encode("utf-8")).hexdigest()[:10]
@@ -1799,7 +1932,7 @@ def 쓰기():
     (출력 / "robots.txt").write_text(f"User-agent: *\nAllow: /\n" + (f"Sitemap: {b}/sitemap.xml\n" if b else ""), encoding="utf-8")
     if b:
         주소들 = "".join(f"<url><loc>{b}/{p.replace('index.html', '')}</loc></url>" for p in 쪽들
-                      if p != "404.html" and not (p.startswith("en/") and p[3:] in 본문경로))
+                      if p != "404.html" and "mylib/" not in p and not (p.startswith("en/") and p[3:] in 본문경로))
         (출력 / "sitemap.xml").write_text(
             f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{주소들}</urlset>',
             encoding="utf-8")
@@ -1953,8 +2086,21 @@ var b=document.querySelectorAll('.seg.lang a');if(b.length===2){b[0].classList.r
 """)
 
 
+def 서재쪽():
+    """내 서재: 이 기기에 저장한 책갈피와 최근 읽은 글. 내용은 kccl.js 가 기기 저장소에서 읽어 채운다"""
+    본문 = T('<h1>내 서재</h1><p class="lead">본문 문단 머리의 <b>책갈피</b>를 누르면 여기에 모입니다. 책갈피와 읽은 기록은 이 기기의 브라우저에만 저장되고, 어디로도 보내지 않습니다.</p>'
+             '<h2>책갈피</h2><div id="myMarks" class="mylib"><p class="mini">아직 꽂은 책갈피가 없습니다.</p></div>'
+             '<h2>최근 읽은 글</h2><div id="myRecent" class="mylib"><p class="mini">아직 읽은 글이 없습니다.</p></div>'
+             '<p class="mini" style="margin-top:24px">브라우저의 방문 기록·사이트 데이터를 지우면 함께 지워집니다. 다른 기기와는 이어지지 않습니다.</p>',
+             '<h1>My library</h1><p class="lead">Tap <b>Bookmark</b> at the head of a passage to collect it here. Bookmarks and reading history stay in this browser on this device only.</p>'
+             '<h2>Bookmarks</h2><div id="myMarks" class="mylib"><p class="mini">No bookmarks yet.</p></div>'
+             '<h2>Recently read</h2><div id="myRecent" class="mylib"><p class="mini">Nothing read yet.</p></div>'
+             '<p class="mini" style="margin-top:24px">Clearing your browser data removes them. They do not sync across devices.</p>')
+    쪽들["mylib/index.html"] = 틀("mylib/index.html", T("내 서재", "My library"), 본문, "", [("", SITE["name"]), (None, T("내 서재", "My library"))])
+
+
 def 모든쪽():
-    홈(); 서가쪽(); 저자쪽(); 총서(); 성경쪽(); 강해쪽(); 신조쪽(); 성경책쪽(); 시편찬송쪽(); 칼럼쪽(); 찾기쪽(); 진행(); 소개쪽들()
+    서재쪽(); 홈(); 서가쪽(); 저자쪽(); 총서(); 성경쪽(); 강해쪽(); 신조쪽(); 성경책쪽(); 시편찬송쪽(); 칼럼쪽(); 찾기쪽(); 진행(); 소개쪽들()
     for w in WORKS:
         저작쪽(w)
         for n in sorted(w["units"]):

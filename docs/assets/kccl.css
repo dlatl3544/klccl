@@ -501,3 +501,31 @@ html.tts-on .resume-bar{display:none}
 .hero-title .app-install{display:inline-block;margin:0}
 .hero-title .app-install[hidden]{display:none}
 .hero-install-btn{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+
+/* 문단 책갈피, 내 서재 */
+.pg button.on{color:var(--gold);font-weight:700}
+.mark-list{list-style:none;margin:8px 0 0;padding:0}
+.mark-list li{display:flex;align-items:flex-start;gap:8px;border-top:1px solid var(--line);padding:10px 0}
+.mark-list li a{flex:1;min-width:0;color:var(--ink);text-decoration:none}
+.mark-list li a:hover b{text-decoration:underline}
+.mark-list .mark-snip{display:block;font-size:13px;color:var(--muted);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* 인쇄: 메뉴·단추를 빼고 본문과 각주만, 흰 종이에 검은 글씨로. 끝에 출처 주소를 찍는다 */
+@media print{
+  :root,:root[data-theme]{--bg:#fff;--paper:#fff;--ink:#000;--muted:#444;--line:#bbb;--gold:#555;--box:#f4f4f4;--gold-soft:#eee}
+  html,body{background:#fff !important;color:#000 !important}
+  header.top,aside,#shelf,.tools,.crumb,.foot,footer,.pager,.share-btn,.app-install,.continue-card,.resume-bar,.toast,.pop,
+  .share-shade,.intro-shade,.skip,.fs-exit,.subnav,.tts-bar,#ttsBar,.pg button,.btn,.menu-btn{display:none !important}
+  .layout{display:block !important}
+  main{padding:0 !important;max-width:none !important}
+  .page{padding:0 !important;max-width:none !important}
+  .tools{position:static}
+  .row{break-inside:avoid-page;page-break-inside:avoid;border-top:1px solid #ddd}
+  .ko p,.fr p{orphans:3;widows:3}
+  .head{break-after:avoid}
+  a{color:#000;text-decoration:none}
+  .notes{break-before:auto}
+  body::after{content:"출처: KLCCL 한국어 기독교 고전 도서관(CC0) · " attr(data-url);display:block;margin-top:18px;padding-top:8px;border-top:1px solid #bbb;font-size:10pt;color:#444}
+  html[lang="en"] body::after{content:"Source: KLCCL Korean-Language Christian Classics Library (CC0) · " attr(data-url)}
+  @page{margin:16mm 14mm}
+}

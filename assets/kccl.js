@@ -171,8 +171,13 @@
     const c = e.target.closest('[data-cite]');
     if (c) {
       const label = info.label || `제${info.no}${info.unit}`, place = `${info.citePre || ('CO ' + info.vol + ':')}${c.dataset.cite}${info.citePost || ''}`;
-      copy(EN ? `${info.author}, ${info.citeTitle}, ${label}, ${place}. ${info.site} Korean edition (CC0).`
-              : `${info.author}, 「${info.citeTitle}」 ${label}, ${place}. ${info.site} 한국어판(CC0).`, T('인용 표기를 복사했습니다', 'Citation copied'));
+      // 인용 표기 끝에 이 문단으로 바로 열리는 주소를 붙인다
+      const og = document.querySelector('meta[property="og:url"]');
+      let 주소 = (og && og.content) || location.href.split('#')[0];
+      if (/[?&]lang=en(&|$)/.test(location.search) && 주소.indexOf('lang=en') < 0) 주소 += '?lang=en';
+      주소 += '#p' + c.dataset.cite;
+      copy(EN ? `${info.author}, ${info.citeTitle}, ${label}, ${place}. ${info.site} Korean edition (CC0). ${주소}`
+              : `${info.author}, 「${info.citeTitle}」 ${label}, ${place}. ${info.site} 한국어판(CC0). ${주소}`, T('인용 표기와 문단 주소를 복사했습니다', 'Citation and link copied'));
     }
     const m = e.target.closest('[data-mode]');
     if (m) { mode = m.dataset.mode; store.set('mode', mode); apply() }
@@ -629,9 +634,9 @@
     if (ev.shiftKey && document.activeElement === 처음) { 끝.focus(); ev.preventDefault() }
     else if (!ev.shiftKey && document.activeElement === 끝) { 처음.focus(); ev.preventDefault() }
   }
-  function 열기(ev) {
-    const i = 정보();
-    앞초점 = ev.currentTarget;
+  function 열기(ev, 덧) {
+    const i = Object.assign(정보(), 덧 || {});
+    앞초점 = ev.currentTarget && ev.currentTarget !== document ? ev.currentTarget : ev.target;
     const 목록 = 항목들(i);
     창 = document.createElement('div');
     창.className = 'share-shade';
@@ -667,7 +672,15 @@
     document.addEventListener('keydown', 키);
     창.querySelector('.share-grid a, .share-grid button').focus();
   }
-  btns.forEach(b => b.addEventListener('click', 열기));
+  btns.forEach(b => b.addEventListener('click', e => 열기(e)));
+  // 문단 머리의 '공유': 그 문단으로 바로 열리는 주소를 공유한다
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-pshare]'); if (!b) return;
+    const i = 정보(), pg = b.closest('.pg');
+    const 자리 = pg && pg.firstChild ? pg.firstChild.textContent.trim() : '';
+    const [앞, 뒤] = i.url.split('?');
+    열기({ currentTarget: b, target: b }, { url: 앞 + (뒤 ? '?' + 뒤 : '') + '#p' + b.dataset.pshare, title: i.title + (자리 ? ' (' + 자리 + ')' : '') });
+  });
 })();
 
 // 휴대폰 앱(PWA)과 이어 읽기
@@ -798,7 +811,47 @@
     }
   }
 
-  // 5) 오프라인 안내 쪽: 최근 읽은 글 목록
+  // 5) 책갈피: 문단 머리의 '책갈피'를 누르면 꽂고, 다시 누르면 뺀다(이 기기에만 저장)
+  const 책갈피들 = () => 읽기('klccl.marks', []);
+  function 표시맞추기() {
+    const 여기 = new Set(책갈피들().filter(x => x.u === 주소).map(x => x.h));
+    document.querySelectorAll('[data-mark]').forEach(b => { const on = 여기.has(b.dataset.mark); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on) });
+  }
+  표시맞추기();
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-mark]'); if (!b) return;
+    let 목록 = 책갈피들();
+    const 있음 = 목록.some(x => x.u === 주소 && x.h === b.dataset.mark);
+    if (있음) { 목록 = 목록.filter(x => !(x.u === 주소 && x.h === b.dataset.mark)); toast(T('책갈피를 뺐습니다', 'Bookmark removed')) }
+    else {
+      const r = document.getElementById(b.dataset.mark);
+      const 첫글 = r ? ((r.querySelector('.ko p') || {}).textContent || '').trim().slice(0, 80) : '';
+      목록.unshift({ u: 주소, h: b.dataset.mark, t: 쪽제목, p: 행이름(r), s: 첫글, at: Date.now() });
+      toast(T('책갈피를 꽂았습니다. 바닥글의 "내 서재"에서 모아 봅니다', 'Bookmarked. See "My library" in the footer'));
+    }
+    쓰기('klccl.marks', 목록.slice(0, 500)); 표시맞추기();
+  });
+
+  // 6) 내 서재 쪽
+  const 서재칸 = document.getElementById('myMarks');
+  if (서재칸) {
+    const 그리기 = () => {
+      const 목록 = 책갈피들();
+      if (!목록.length) { 서재칸.innerHTML = `<p class="mini">${T('아직 꽂은 책갈피가 없습니다.', 'No bookmarks yet.')}</p>`; return }
+      서재칸.innerHTML = '<ul class="mark-list">' + 목록.map((x, n) => `<li><a href="${esc(x.u + '#' + x.h)}"><b>${esc(x.t)}</b>${x.p ? ` <span class="mini">${esc(x.p)}</span>` : ''}`
+        + `${x.s ? `<span class="mark-snip">${esc(x.s)}…</span>` : ''}</a><button class="btn" type="button" data-unmark="${n}" aria-label="${T('책갈피 빼기', 'Remove bookmark')}">×</button></li>`).join('') + '</ul>';
+    };
+    그리기();
+    서재칸.addEventListener('click', e => {
+      const b = e.target.closest('[data-unmark]'); if (!b) return;
+      const 목록 = 책갈피들(); 목록.splice(+b.dataset.unmark, 1); 쓰기('klccl.marks', 목록); 그리기();
+    });
+    const 최근칸 = document.getElementById('myRecent');
+    const 최근목록 = 읽기('klccl.recent', []);
+    if (최근칸 && 최근목록.length) 최근칸.innerHTML = '<ul class="recent-list">' + 최근목록.map(x => `<li><a href="${esc(x.u + (x.h ? '#' + x.h : ''))}">${esc(x.t)}</a>${x.p ? ` <span class="mini">${esc(x.p)}</span>` : ''}</li>`).join('') + '</ul>';
+  }
+
+  // 7) 오프라인 안내 쪽: 최근 읽은 글 목록
   const 칸 = document.getElementById('offlineRecent');
   const 최근 = 읽기('klccl.recent', []);
   if (칸 && 최근.length) 칸.innerHTML = '<ul class="recent-list">' + 최근.map(x => `<li><a href="${esc(x.u + (x.h ? '#' + x.h : ''))}">${esc(x.t)}</a>${x.p ? ` <span class="mini">${esc(x.p)}</span>` : ''}</li>`).join('') + '</ul>';
