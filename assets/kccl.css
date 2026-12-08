@@ -498,3 +498,6 @@ html.fs .share-btn{display:none}
 html.tts-on .resume-bar{display:none}
 .recent-list{margin:6px 0 0;padding-left:18px;line-height:1.9}
 @media (display-mode: standalone){ header.top{padding-top:env(safe-area-inset-top)} }
+.hero-title .app-install{display:inline-block;margin:0}
+.hero-title .app-install[hidden]{display:none}
+.hero-install-btn{display:inline-flex;align-items:center;gap:6px;font-weight:600}

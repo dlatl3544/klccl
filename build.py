@@ -651,7 +651,7 @@ def 홈():
     소식 = "".join(f"<tr><td>{e(d)}</td><td>{e(t)}</td></tr>" for d, t in LIB["news"][:4])
     if LANG == "en":
         본문 = f"""<div class="hero"><div class="en">{e(SITE['name'])}</div>
-<div class="hero-title"><h1>{e(SITE['full'])}</h1><a class="btn" href="{{R}}about/principles/">Principles of this library</a></div>
+<div class="hero-title"><h1>{e(SITE['full'])}</h1><a class="btn" href="{{R}}about/principles/">Principles of this library</a><span class="app-install hero-install" hidden><button type="button" class="btn on hero-install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>Install as an app</button></span></div>
 <p class="lead">{e(SITE['tagline'])}</p>
 <div class="stats">
 <div class="stat"><b>{len([a for a in LIB['authors'] if a['ready']])}</b><span>authors in the library</span></div>
@@ -673,7 +673,7 @@ def 홈():
         쪽들["index.html"] = 틀("index.html", "", 본문, "home")
         return
     본문 = f"""<div class="hero"><div class="en">{e(SITE['en'])}</div>
-<div class="hero-title"><h1>{e(SITE['name'])} {e(SITE['full'])}</h1><a class="btn" href="{{R}}about/principles/">이 도서관의 원칙</a></div>
+<div class="hero-title"><h1>{e(SITE['name'])} {e(SITE['full'])}</h1><a class="btn" href="{{R}}about/principles/">이 도서관의 원칙</a><span class="app-install hero-install" hidden><button type="button" class="btn on hero-install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>바탕화면에 앱설치</button></span></div>
 <p class="lead">{e(SITE['tagline'])}</p>
 <div class="stats">
 <div class="stat"><b>{len([a for a in LIB['authors'] if a['ready']])}</b><span>도서관에 오른 저자</span></div>
