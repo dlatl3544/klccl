@@ -1918,6 +1918,27 @@
    "source": "Franciscus Turrettinus, De satisfactione Christi disputationes (Lugduni Batavorum: Fredericus Haring, 1696; 1691년 제네바판과 쪽이 같음). 인터넷 아카이브 공개 스캔본(desatisfc00turr) 기준.",
    "blurb": "투레티누스가 제네바 아카데미에서 소키누스파에 맞서 연 열두 신학 논쟁입니다. 그리스도의 속상이 필연적인지, 참으로 이루어졌는지, 완전한지를 하나님의 본성과 율법, 그리스도의 중보 직분, 이사야 53장과 구약 제사, 교부들의 증언으로 논증하고 반대자들의 이의에 답합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
+  },
+  {
+   "pdf": "content/beza/tractationes-theologicae-1/pdf/*베자의_신학논고집_1권*.pdf",
+   "series": "개혁파 고전 · 테오도르 베자",
+   "vol": 1,
+   "badge": "제1권 · 논고 열여섯 편",
+   "badge_b": "라틴어, 1582년 제네바판",
+   "title": "신학 논고집",
+   "title_b": [
+    "베자의",
+    "신학 논고집"
+   ],
+   "sub": [
+    "신앙고백 · 이단자 처벌 · 예정 · 주의 만찬 · 그리스도의 두 본성 · 삼위일체 · 교리문답"
+   ],
+   "latin": "Tractationum theologicarum volumen primum",
+   "author": "테오도르 베자 지음",
+   "source": "라틴어 저본: Tractationum theologicarum volumen primum, Genevae 1582(제2판), 취리히 중앙도서관 소장본 e-rara 스캔.",
+   "blurb": "칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제1권입니다. 「기독교 신앙고백」과 「기독교 문답 소책자」, 이단자 처벌에 관한 논고, 예정의 도표, 주의 만찬과 그리스도의 두 본성을 둘러싼 루터파 신학자들과의 논쟁, 카스텔리옹에 대한 답변을 담았습니다.",
+   "author_id": "beza",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
