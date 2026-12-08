@@ -295,3 +295,175 @@
   document.documentElement.classList.add('intro-open');
   shade.querySelector('.intro-close').focus({ preventScroll: true });
 })();
+
+// 소리로 듣기: 사이트에 음성을 넣지 않고, 휴대폰·브라우저에 있는 음성 엔진(Web Speech API)을 불러 한국어 번역만 읽는다
+(function () {
+  const btn = document.getElementById('ttsBtn');
+  const reader = document.getElementById('reader');
+  if (!btn || !reader) return;
+  const EN = document.documentElement.lang === 'en';
+  const T = (ko, en) => EN ? en : ko;
+  const store = {
+    get(k, d) { try { return localStorage.getItem(k) ?? d } catch (e) { return d } },
+    set(k, v) { try { localStorage.setItem(k, v) } catch (e) {} }
+  };
+  const synth = window.speechSynthesis;
+  function toast(t) {
+    const el = document.getElementById('toast'); if (!el) return;
+    el.textContent = t; el.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+  // 음성 합성을 지원하지 않는 브라우저에서는 단추를 감춘다
+  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') { btn.hidden = true; return }
+
+  // 기기의 한국어 음성 고르기(목록은 늦게 채워지는 브라우저가 있어 바뀔 때마다 다시 고른다)
+  let voice = null;
+  function pickVoice() {
+    const vs = synth.getVoices().filter(v => /^ko(-|_|$)/i.test(v.lang));
+    voice = vs.find(v => v.localService && /ko-KR/i.test(v.lang)) || vs.find(v => /ko-KR/i.test(v.lang)) || vs[0] || null;
+  }
+  pickVoice();
+  if ('onvoiceschanged' in synth) synth.addEventListener('voiceschanged', pickVoice);
+
+  // 읽을 덩이: 제목, 본문 상자(한국어), 한국어 번역 문단. 원문 칸, 각주 목록, 각주 번호는 읽지 않는다
+  function blocks() {
+    return [...reader.querySelectorAll('.head .no, .head .sub, .verse .ko, .row .ko p')]
+      .filter(el => el.textContent.trim());
+  }
+  function textOf(el) {
+    const c = el.cloneNode(true);
+    c.querySelectorAll('sup, .lbl, .lang, button').forEach(x => x.remove());
+    return c.textContent
+      .replace(/[◇⟦⟧]/g, ' ')
+      .replace(/([가-힣]\s?)(\d+):(\d+)/g, '$1$2장 $3절')      // 성경 장절: "요한복음 3:16" → "요한복음 3장 16절"
+      .replace(/\s+/g, ' ').trim();
+  }
+  // 긴 문단은 문장으로 나눈다(크롬은 한 번에 긴 글을 넘기면 중간에 끊기는 일이 있다)
+  function sentences(t) {
+    const out = [];
+    (t.match(/[^.!?。…]+[.!?。…]+["'”’」』)]*\s*|[^.!?。…]+$/g) || [t]).forEach(s => {
+      s = s.trim(); if (!s) return;
+      while (s.length > 220) {   // 마침표 없이 아주 긴 문장은 쉼표나 빈칸에서 자른다
+        let cut = Math.max(s.lastIndexOf(',', 220), s.lastIndexOf(' ', 220));
+        if (cut < 80) cut = 220;
+        out.push(s.slice(0, cut + 1).trim()); s = s.slice(cut + 1).trim();
+      }
+      if (s) out.push(s);
+    });
+    return out;
+  }
+
+  // 재생 막대(화면 아래)
+  const bar = document.createElement('div');
+  bar.className = 'tts-bar'; bar.hidden = true;
+  bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', T('소리로 듣기', 'Listen'));
+  const rates = [0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
+  bar.innerHTML =
+    `<button class="btn" type="button" data-tts="prev" title="${T('앞 문단', 'Previous paragraph')}">${T('이전', 'Prev')}</button>` +
+    `<button class="btn on" type="button" data-tts="play">${T('일시정지', 'Pause')}</button>` +
+    `<button class="btn" type="button" data-tts="next" title="${T('다음 문단', 'Next paragraph')}">${T('다음', 'Next')}</button>` +
+    `<select class="btn" data-tts="rate" aria-label="${T('읽는 속도', 'Speed')}">` +
+    rates.map(r => `<option value="${r}">${r}×</option>`).join('') + `</select>` +
+    `<button class="btn" type="button" data-tts="stop">${T('끝', 'Stop')}</button>`;
+  document.body.appendChild(bar);
+  const playBtn = bar.querySelector('[data-tts="play"]'), rateSel = bar.querySelector('[data-tts="rate"]');
+  let rate = +store.get('ttsRate', '1'); if (!rates.includes(rate)) rate = 1;
+  rateSel.value = rate;
+
+  // 상태: 읽는 덩이 번호(bi)와 그 안의 문장 번호(si). 일시정지는 pause/resume 대신 멈추고 그 문장부터 다시 읽는다(안드로이드 크롬에서 resume이 잘 안 됨)
+  let list = [], bi = 0, si = 0, parts = [], playing = false, active = false, gen = 0, wake = null;
+
+  async function keepAwake(on) {   // 읽는 동안 화면이 꺼지지 않게(지원하는 브라우저만)
+    try {
+      if (on && 'wakeLock' in navigator && !wake) { wake = await navigator.wakeLock.request('screen'); wake.addEventListener('release', () => { wake = null }) }
+      if (!on && wake) { await wake.release(); wake = null }
+    } catch (e) { wake = null }
+  }
+  function mark(el) {
+    reader.querySelectorAll('.tts-now').forEach(x => x.classList.remove('tts-now'));
+    if (!el) return;
+    el.classList.add('tts-now');
+    const r = el.getBoundingClientRect();
+    if (r.top < 90 || r.bottom > innerHeight - 90) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
+  function label() {
+    playBtn.textContent = playing ? T('일시정지', 'Pause') : T('이어 듣기', 'Resume');
+    playBtn.classList.toggle('on', playing);
+    btn.classList.toggle('on', active); btn.setAttribute('aria-pressed', active);
+    btn.textContent = active ? T('듣는 중', 'Listening') : T('소리로 듣기', 'Listen');
+    bar.hidden = !active;
+    document.documentElement.classList.toggle('tts-on', active);
+  }
+  function speak() {
+    const my = ++gen;
+    synth.cancel();
+    while (bi < list.length && !(parts = sentences(textOf(list[bi]))).length) { bi++; si = 0 }
+    if (bi >= list.length) { stop(); toast(T('이 글을 끝까지 읽었습니다', 'Finished reading this text')); return }
+    if (si >= parts.length) si = 0;
+    mark(list[bi]);
+    const u = new SpeechSynthesisUtterance(parts[si]);
+    u.lang = 'ko-KR'; if (voice) u.voice = voice;
+    u.rate = rate;
+    u.onend = () => {
+      if (my !== gen || !playing) return;
+      si++; if (si >= parts.length) { bi++; si = 0 }
+      speak();
+    };
+    u.onerror = ev => {
+      if (my !== gen || ev.error === 'interrupted' || ev.error === 'canceled') return;
+      playing = false; label();
+      toast(T('이 기기에서 음성을 낼 수 없습니다. 기기 설정에서 한국어 음성(TTS)을 확인해 주세요', 'This device could not speak. Please check its Korean text-to-speech voice'));
+    };
+    // 크롬은 cancel 바로 뒤의 speak를 놓치는 일이 있어 한 틱 늦춘다
+    setTimeout(() => { if (my === gen && playing) synth.speak(u) }, 30);
+  }
+  // 처음 시작할 때는 화면에 보이는 첫 문단부터 읽는다
+  function firstVisible() {
+    const i = list.findIndex(el => { const r = el.getBoundingClientRect(); return r.height && r.bottom > 80 });
+    return Math.max(0, i);
+  }
+  function start(at) {
+    // 원문만 보기였다면 한국어가 보이도록 대역 보기로 바꾼다
+    if (reader.classList.contains('mode-fr')) { const b = document.querySelector('[data-mode="both"]'); if (b) b.click() }
+    list = blocks();
+    if (!list.length) { toast(T('읽을 한국어 본문이 없습니다', 'No Korean text to read')); return }
+    bi = at ?? firstVisible(); si = 0;
+    active = true; playing = true; label(); keepAwake(true);
+    if (!voice && synth.getVoices().length) toast(T('한국어 음성이 없어 기본 음성으로 읽습니다', 'No Korean voice found; using the default voice'));
+    speak();
+  }
+  function pause() { playing = false; gen++; synth.cancel(); label(); keepAwake(false) }
+  function resume() { playing = true; label(); keepAwake(true); speak() }
+  function stop() { playing = false; active = false; gen++; synth.cancel(); mark(null); label(); keepAwake(false) }
+
+  btn.addEventListener('click', () => { active ? stop() : start() });
+  bar.addEventListener('click', e => {
+    const b = e.target.closest('button[data-tts]'); if (!b) return;
+    const a = b.dataset.tts;
+    if (a === 'play') playing ? pause() : resume();
+    else if (a === 'stop') stop();
+    else if (a === 'prev' || a === 'next') {
+      // 앞 문단: 문단 중간이면 그 문단 처음으로, 처음이면 앞 문단으로
+      if (a === 'prev') bi = si > 0 ? bi : Math.max(0, bi - 1); else bi = Math.min(list.length - 1, bi + 1);
+      si = 0; playing = true; label(); keepAwake(true); speak();
+    }
+  });
+  rateSel.addEventListener('change', () => {
+    rate = +rateSel.value; store.set('ttsRate', rate);
+    if (playing) speak();   // 지금 문장부터 새 속도로 다시 읽는다
+  });
+  // 듣는 동안 한국어 문단을 누르면 그 문단부터 읽는다(각주 번호, 단추, 링크는 제외)
+  reader.addEventListener('click', e => {
+    if (!active || e.target.closest('sup, button, a, mark')) return;
+    if (window.getSelection && String(window.getSelection()).length) return;
+    const el = e.target.closest('.head .no, .head .sub, .verse .ko, .row .ko p'); if (!el) return;
+    const i = list.indexOf(el); if (i < 0) return;
+    bi = i; si = 0; playing = true; label(); keepAwake(true); speak();
+  });
+  // 다른 쪽으로 가거나 창을 닫으면 멈춘다. 화면이 다시 보이면 화면 켜짐 유지를 다시 건다
+  addEventListener('pagehide', () => { gen++; synth.cancel() });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && playing) keepAwake(true) });
+  // 키보드: Esc로 끝내기
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && active) stop() });
+  synth.cancel();   // 앞 쪽에서 남은 읽기가 있으면 지운다
+})();

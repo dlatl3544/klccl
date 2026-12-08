@@ -1458,6 +1458,7 @@ def 읽기쪽(w, u):
          f'<div class="seg" role="group" aria-label="{T("글자 크기", "Text size")}"><button class="btn" data-fs="-1">{T("가−", "A−")}</button><button class="btn" data-fs="1">{T("가+", "A+")}</button></div>'
          f'<input class="search" id="q" type="search" placeholder="{T("이 글에서 찾기 (한국어·원문)", "Find in this text (Korean or original)")}"><span class="hits" id="hits"></span>'
          f'<button class="btn" id="copyText">{T("본문 복사", "Copy Korean text")}</button>'
+         f'<button class="btn" id="ttsBtn" type="button" aria-pressed="false" title="{T("기기의 음성 기능으로 한국어 번역을 읽어 줍니다", "Reads the Korean translation aloud with your device’s text-to-speech")}">{T("소리로 듣기", "Listen")}</button>'
          f'<button class="btn fs-btn" id="fsBtn" aria-pressed="false" data-on="{T("전체화면", "Full screen")}" data-off="{T("전체화면 끝", "Exit full screen")}">{T("전체화면", "Full screen")}</button></div>'
          f'<button class="fs-exit" id="fsExit" type="button" aria-label="{T("전체화면 끝", "Exit full screen")}">{T("전체화면 끝", "Exit")}</button>')
     h += (f'<article class="reader" id="reader" data-author="{e(a["name"])}" data-cite-title="{e(w["cite_title"])}" data-no="{u["no"]}" '

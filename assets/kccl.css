@@ -419,3 +419,13 @@ html.bfs .fs-exit:hover, html.bfs.bfs-ui .fs-exit{opacity:1}
   @keyframes introIn{from{opacity:0}to{opacity:1}}
   @media (prefers-reduced-motion: reduce){ .intro-shade{animation:none} }
   @media (max-width: 480px){ .intro{padding:12px 12px} .intro-h{font-size:15px} .intro-cap{font-size:11.5px} }
+/* 소리로 듣기: 읽는 문단 표시와 화면 아래 재생 막대 */
+.tts-now{background:var(--gold-soft);box-shadow:-10px 0 0 var(--gold-soft),10px 0 0 var(--gold-soft);border-radius:4px;transition:background .2s}
+.tts-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:45;
+  display:flex;flex-wrap:nowrap;gap:6px;align-items:center;justify-content:center;max-width:calc(100vw - 16px);
+  background:var(--paper);border:1px solid var(--gold);border-radius:14px;padding:8px 10px;box-shadow:0 6px 24px rgba(0,0,0,.22)}
+.tts-bar[hidden]{display:none}
+.tts-bar select.btn{padding:6px 6px}
+html.tts-on body{padding-bottom:84px}
+html.tts-on .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+@media (max-width: 480px){ .tts-bar{gap:4px;padding:6px 6px} .tts-bar .btn{font-size:12.5px;padding:6px 9px} }
