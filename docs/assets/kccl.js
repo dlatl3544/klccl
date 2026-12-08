@@ -698,21 +698,26 @@
   function 단추보이기(on) { document.querySelectorAll('.app-install').forEach(el => el.hidden = !on) }
   if (!앱으로열림) {
     addEventListener('beforeinstallprompt', ev => { ev.preventDefault(); 설치요청 = ev; 단추보이기(true) });
-    if (아이폰) 단추보이기(true);
+    단추보이기(true);   // 앱으로 연 때가 아니면 늘 보인다(바로 설치가 안 되는 브라우저는 누르면 방법을 안내)
   }
   addEventListener('appinstalled', () => { 설치요청 = null; 단추보이기(false); toast(T('앱을 설치했습니다. 홈 화면의 KLCCL 아이콘으로 여세요', 'Installed. Open KLCCL from your home screen')) });
-  function 아이폰안내() {
+  function 설치안내() {
     const 창 = document.createElement('div');
     창.className = 'share-shade';
     창.innerHTML = `<div class="share-box" role="dialog" aria-modal="true" aria-labelledby="iosTitle">
       <button class="share-close" type="button" aria-label="${T('닫기', 'Close')}">×</button>
-      <h2 id="iosTitle">${T('아이폰에 앱으로 설치하기', 'Install on iPhone')}</h2>
-      <ol class="ios-steps">
-        <li>${T('Safari로 이 쪽을 엽니다. (다른 앱 안에서 열었다면 Safari로 열기)', 'Open this page in Safari.')}</li>
+      <h2 id="iosTitle">${T('바탕화면에 앱설치', 'Install as an app')}</h2>
+      ${아이폰 ? `<p class="mini" style="margin:4px 0 0">${T('아이폰·아이패드', 'iPhone and iPad')}</p><ol class="ios-steps">
+        <li>${T('Safari로 이 쪽을 엽니다. (카카오톡 등 다른 앱 안에서 열었다면 Safari로 열기)', 'Open this page in Safari.')}</li>
         <li>${T('화면 아래 가운데 <b>공유 단추</b>(네모에 위쪽 화살표)를 누릅니다.', 'Tap the <b>Share</b> button (a square with an up arrow).')}</li>
         <li>${T('목록을 내려 <b>홈 화면에 추가</b>를 누릅니다.', 'Scroll down and tap <b>Add to Home Screen</b>.')}</li>
         <li>${T('오른쪽 위 <b>추가</b>를 누르면 홈 화면에 KLCCL 아이콘이 생깁니다.', 'Tap <b>Add</b>. The KLCCL icon appears on your home screen.')}</li>
-      </ol></div>`;
+      </ol>` : `<p class="mini" style="margin:4px 0 0">${T('안드로이드·컴퓨터', 'Android and computers')}</p><ol class="ios-steps">
+        <li>${T('Chrome, 삼성 인터넷, 엣지로 이 쪽을 엽니다. (카카오톡 등 다른 앱 안에서 열었다면 브라우저로 열기)', 'Open this page in Chrome, Samsung Internet, or Edge.')}</li>
+        <li>${T('오른쪽 위(삼성 인터넷은 아래) <b>메뉴</b>를 누릅니다.', 'Open the browser <b>menu</b>.')}</li>
+        <li>${T('<b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 누릅니다.', 'Tap <b>Install app</b> or <b>Add to Home screen</b>.')}</li>
+        <li>${T('홈 화면(컴퓨터는 바탕화면·시작 메뉴)에 KLCCL 아이콘이 생깁니다.', 'The KLCCL icon appears on your home screen or desktop.')}</li>
+      </ol>`}</div>`;
     document.body.appendChild(창);
     const 닫기 = () => { 창.remove(); removeEventListener('keydown', 키) };
     const 키 = e => { if (e.key === 'Escape') 닫기() };
@@ -723,8 +728,7 @@
   document.addEventListener('click', async e => {
     if (!e.target.closest('[data-install]')) return;
     if (설치요청) { 설치요청.prompt(); const r = await 설치요청.userChoice.catch(() => null); if (r && r.outcome === 'accepted') 단추보이기(false); 설치요청 = null; return }
-    if (아이폰) { 아이폰안내(); return }
-    toast(T('브라우저 메뉴에서 "앱 설치" 또는 "홈 화면에 추가"를 눌러 주세요', 'Use "Install app" or "Add to Home screen" in your browser menu'));
+    설치안내();
   });
 
   // 3) 읽은 자리 기억: 본문 쪽에서 화면 맨 위에 걸친 단락(쪽 번호)을 저장한다

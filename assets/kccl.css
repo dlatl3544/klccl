@@ -480,7 +480,10 @@ html.fs .share-btn{display:none}
 
 /* 앱 설치 단추, 이어 읽기 */
 .linkbtn{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.app-install{display:block;margin:16px 0 0}
 .app-install[hidden]{display:none}
+.install-btn{font-size:14.5px;font-weight:600;padding:10px 22px;border-radius:99px;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(128,92,36,.25)}
+.install-btn:hover{filter:brightness(1.08)}
 .ios-steps{margin:8px 0 0;padding-left:20px;line-height:1.8;font-size:14px}
 .continue-card{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 22px;padding:14px 18px;border:1px solid var(--gold);
   border-radius:12px;background:var(--gold-soft);color:var(--ink);text-decoration:none}
