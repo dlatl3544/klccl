@@ -1727,6 +1727,9 @@ def 쓰기():
     # Google 서치 콘솔 소유권 확인 파일: 빌드할 때마다 docs/ 를 지우므로 매번 다시 만든다(지우면 확인이 풀린다)
     (출력 / "googleef16952062f74fac.html").write_text(
         "google-site-verification: googleef16952062f74fac.html", encoding="utf-8")
+    # 네이버 서치어드바이저 소유확인 파일: 같은 이유로 매번 다시 만든다
+    (출력 / "naverb85cfc77f49554ba09fac1f77bf630bc.html").write_text(
+        "naver-site-verification: naverb85cfc77f49554ba09fac1f77bf630bc.html", encoding="utf-8")
     b = SITE.get("base_url", "").rstrip("/")
     (출력 / "robots.txt").write_text(f"User-agent: *\nAllow: /\n" + (f"Sitemap: {b}/sitemap.xml\n" if b else ""), encoding="utf-8")
     if b:
