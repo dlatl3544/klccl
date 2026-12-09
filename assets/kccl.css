@@ -303,6 +303,13 @@
 details.units{margin:6px 0 18px;border:1px solid var(--line,#ddd);border-radius:8px;padding:0 12px}
 details.units>summary{cursor:pointer;padding:9px 0;font-weight:600;list-style:none}
 details.units>summary::-webkit-details-marker{display:none}
+details.intro{margin:0 0 20px;border:1px solid var(--line,#ddd);border-radius:8px;padding:0 14px;background:var(--box)}
+details.intro>summary{cursor:pointer;padding:10px 0}
+details.intro[open]>summary{border-bottom:1px solid var(--line,#ddd);margin-bottom:6px}
+details.intro p{font-family:var(--serif);line-height:1.8;margin:0 0 12px}
+details.intro h3{margin:18px 0 8px;font-size:18px}
+details.intro h4{margin:14px 0 6px;font-size:16px;color:var(--muted)}
+details.intro ol{padding-left:20px}
 details.units>summary::before{content:"▸";display:inline-block;width:1.1em;color:var(--gold);transition:transform .15s}
 details.units[open]>summary::before{transform:rotate(90deg)}
 details.units[open]>summary{border-bottom:1px solid var(--line,#ddd);margin-bottom:8px}

@@ -1540,12 +1540,54 @@ def 진행():
                                        [("", SITE["name"]), ("about/", T("소개", "About")), (None, T("진행 현황", "Progress"))], 하위="progress")
 
 
+def 들어가는말(w) -> str:
+    """content/<저자>/<저작>/intro.txt(KLCCL이 쓴 저자·책 소개)가 있으면 저작 쪽에 접는 상자로 싣는다.
+    원고 머리(--- 위)는 건너뛰고, ## ### 머리글, ! 안내문, - 목록, [^각주]만 다룬다"""
+    f = 뿌리 / "content" / w["author"] / w["id"] / "intro.txt"
+    if not f.exists():
+        return ""
+    글 = f.read_text(encoding="utf-8").replace("\r", "")
+    if "\n---\n" in 글:
+        글 = 글.split("\n---\n", 1)[1]
+    주들 = []
+
+    def 줄(t):
+        def 주(m):
+            주들.append(m.group(1))
+            return f'<sup>{len(주들)}</sup>'
+        t = e(t)
+        return re.sub(r"\[\^(.+?)\]", 주, t)
+    h = ""
+    목록 = []
+    for 덩이 in [x.strip() for x in 글.split("\n\n") if x.strip()]:
+        if 덩이.startswith("- "):
+            목록 += [x[2:] for x in 덩이.split("\n") if x.startswith("- ")]
+            continue
+        if 목록:
+            h += "<ul>" + "".join(f"<li>{줄(x)}</li>" for x in 목록) + "</ul>"
+            목록 = []
+        if 덩이.startswith("### "):
+            h += f"<h4>{줄(덩이[4:])}</h4>"
+        elif 덩이.startswith("## "):
+            h += f"<h3>{줄(덩이[3:])}</h3>"
+        elif 덩이.startswith("!"):
+            h += f'<p class="mini">{줄(덩이[1:])}</p>'
+        else:
+            h += f"<p>{줄(덩이)}</p>"
+    if 목록:
+        h += "<ul>" + "".join(f"<li>{줄(x)}</li>" for x in 목록) + "</ul>"
+    if 주들:
+        h += '<ol class="mini">' + "".join(f"<li>{e(x)}</li>" for x in 주들) + "</ol>"
+    return (f'<details class="intro"><summary><b>{T("들어가는 말", "Introduction (in Korean)")}</b> <span class="mini">{T("저자와 책 소개 펼치기", "about the author and the book")}</span></summary>'
+            f'<div lang="ko">{h}</div></details>')
+
+
 def 저작쪽(w):
     경로 = 저작주소(w) + "index.html"
     a = 저자이름[w["author"]]
     제목 = T("「" + e(w["title"]) + "」", "<i>" + e(w["title"]) + "</i>")
     본문 = (f'<div class="title-row"><h1>{e(a["name"])}, {제목}</h1>{공유단추()}</div>'
-            f'<p class="lead">{e(w["summary"])}</p>')
+            f'<p class="lead">{e(w["summary"])}</p>') + 들어가는말(w)
     if LANG == "en":
         본문 += '<p class="mini">The texts below are Korean translations, shown side by side with the original.</p>'
     if w.get("collection"):   # 여러 신조를 한 권으로 묶은 책(Schaff 3권 등): PDF와, 신조마다 따로 읽는 차례

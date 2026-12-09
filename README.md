@@ -36,6 +36,8 @@
 
 ## 새 저작을 더할 때
 
+저작 폴더에 `intro.txt`(KLCCL이 쓴 저자·책 소개, ## 머리글·각주 가능)를 두면 저작 쪽 소개글 아래에 「들어가는 말」 접는 상자로 실립니다.
+
 `content/calvin/<저작이름>/work.json` 을 만듭니다. `content/calvin/job-sermons/work.json` 을 본떠 쓰면 됩니다.
 
 ## 처음 공개하는 법 (GitHub Pages, 무료)
