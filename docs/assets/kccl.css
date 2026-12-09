@@ -554,3 +554,13 @@ a.tl-name:hover{color:var(--gold);text-decoration:underline}
 @media (max-width:600px){.tl-name{flex-basis:92px;font-size:12px}.tl-life{display:none}}
 .tl-life.tl-left{left:auto;right:calc(100% + 6px)}
 .tl-life.tl-in{left:10px;right:auto;top:-1px;color:var(--ink)}.tl-row.on .tl-life.tl-in{color:var(--on-gold)}@media (max-width:600px){.tl-life.tl-in{display:inline}}
+/* 첫 화면 대문 사진: 넓은 화면은 낮고 넓게 잘라 보이고, 좁은 화면(휴대폰)은 사진 전체가 보인다 */
+.hero{overflow:hidden}
+.hero-photo{position:relative;margin:-34px -32px 26px;background:#2b2620}
+.hero-photo img{display:block;width:100%;height:clamp(200px,28vw,340px);object-fit:cover;object-position:50% 50%}
+.hero-photo figcaption{position:absolute;right:10px;bottom:10px;font-size:11px;line-height:1.3;padding:3px 9px;border-radius:999px;background:rgba(20,18,14,.62);color:#f3ede1}
+.hero .hero-photo figcaption a{color:#f3ede1;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:700px){
+  .hero-photo{margin:-24px -20px 20px}
+  .hero-photo img{height:auto;aspect-ratio:2362/1757}
+}

@@ -693,6 +693,19 @@ def 공개신조문서수() -> int:
                if (w := 저작별.get(x.get("work", ""))) is not None and x.get("no") in w["units"])
 
 
+def 대문사진() -> str:
+    """첫 화면 대문 사진(옥스퍼드 보들리 도서관 듀크 험프리 열람실, David Iliff, CC BY-SA 3.0).
+    넓은 화면에서는 낮고 넓게 잘라 보이고, 좁은 화면(휴대폰)에서는 사진 전체가 보인다(CSS)."""
+    출처 = "https://commons.wikimedia.org/wiki/File:Duke_Humfrey%27s_Library_Interior_6,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg"
+    설명 = T("옥스퍼드 대학교 보들리 도서관의 듀크 험프리 열람실. 양옆으로 옛 책이 꽂힌 나무 서가가 늘어서 있고, 채색된 천장 아래 통로 끝에 큰 창이 있다",
+            "Duke Humfrey's Library, Bodleian Library, Oxford: wooden bookcases of old books on both sides under a painted ceiling, with a large window at the end of the aisle")
+    return (f'<figure class="hero-photo"><img src="{{A}}assets/hero-1200.jpg?v={판표("hero-1200.jpg")}" '
+            f'srcset="{{A}}assets/hero-1200.jpg?v={판표("hero-1200.jpg")} 1200w, {{A}}assets/hero-2000.jpg?v={판표("hero-2000.jpg")} 2000w" '
+            f'sizes="(max-width: 1000px) 100vw, 980px" width="2000" height="1488" alt="{e(설명)}" fetchpriority="high" decoding="async">'
+            f'<figcaption>{T("사진", "Photo")}: <a href="{출처}" target="_blank" rel="noopener">David Iliff</a> · '
+            f'<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>')
+
+
 def 홈():
     it = 모든항목()
     c = 집계(it)
@@ -720,7 +733,7 @@ def 홈():
     카드 = "".join(f'<a class="card" href="{{R}}{h}"><h3>{t}</h3><p>{d}</p></a>' for h, t, d in 둘러보기)
     소식 = "".join(f"<tr><td>{e(d)}</td><td>{e(t)}</td></tr>" for d, t in LIB["news"][:4])
     if LANG == "en":
-        본문 = f"""<div class="hero"><div class="en">{e(SITE['name'])}</div>
+        본문 = f"""<div class="hero">{대문사진()}<div class="en">{e(SITE['name'])}</div>
 <div class="hero-title"><h1>{e(SITE['full'])}</h1><a class="btn" href="{{R}}about/principles/">Principles of this library</a><span class="app-install hero-install" hidden><button type="button" class="btn on hero-install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>Install as an app</button></span></div>
 <p class="lead">{e(SITE['tagline'])}</p>
 <div class="stats">
@@ -742,7 +755,7 @@ def 홈():
 <p><a href="{{R}}about/news/">All news</a></p>"""
         쪽들["index.html"] = 틀("index.html", "", 본문, "home")
         return
-    본문 = f"""<div class="hero"><div class="en">{e(SITE['en'])}</div>
+    본문 = f"""<div class="hero">{대문사진()}<div class="en">{e(SITE['en'])}</div>
 <div class="hero-title"><h1>{e(SITE['name'])} {e(SITE['full'])}</h1><a class="btn" href="{{R}}about/principles/">이 도서관의 원칙</a><span class="app-install hero-install" hidden><button type="button" class="btn on hero-install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>바탕화면에 앱설치</button></span></div>
 <p class="lead">{e(SITE['tagline'])}</p>
 <div class="stats">
