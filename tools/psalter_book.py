@@ -6,10 +6,15 @@
   2면  공백
   3면  내표지          (같은 꼴)
   4면  CC0 안내
-  5면  일러두기
-  6면~ 차례           (곡명을 누르면 그 곡으로 간다)
+  5면~ 칼빈 서문「독자에게 드리는 글」(content/klccl/genevan-psalter/front/calvin_preface.md,
+       쪽수가 홀수면 빈 쪽을 하나 더해 짝수로 맞춘다. 본문의 왼쪽·오른쪽 쪽 배치가 바뀌지 않게)
+  다음 일러두기
+  다음 차례           (곡명을 누르면 그 곡으로 간다)
   본문 곡마다 한 쪽 또는 펼침 두 쪽 (PSALTER_PLAN의 배치 계획, 두 쪽 곡은 PSALTER_TWO_DIR)
        쪽 번호는 아래 바깥쪽, 장 번호는 위 바깥쪽(왼쪽 쪽=왼쪽, 오른쪽 쪽=오른쪽)
+       인쇄 여백(2026-12-09): 모든 요소를 가장자리에서 10mm 이상 안쪽에 두고, 악보 쪽은 제본되는
+       안쪽(왼쪽 쪽은 오른쪽, 오른쪽 쪽은 왼쪽)에 5mm를 더 띄운다(안쪽 15mm, 바깥쪽 10mm).
+       장 번호 윗끝과 쪽 번호는 가장자리에서 10.5mm보다 가깝게 두지 않는다.
   끝   공백 · 판권 · 공백 · 뒷표지
 
   python tools/psalter_book.py [출력폴더]   (기본: content/klccl/genevan-psalter/pdf, 도서 「제네바 시편가」)
@@ -38,6 +43,9 @@ KST = timezone(timedelta(hours=9))
 e = lambda s: html.escape(str(s), quote=True)
 W5, H5 = 419.53, 595.28   # 앞뒤 면(표지·차례 등)을 만드는 A5 크기(pt)
 W, H = 595.28, 841.89     # 책 크기 A4(pt). 앞뒤 면은 A5로 만들어 A4에 그대로 키워 얹는다
+MM = 72 / 25.4
+바깥여백, 안쪽여백, 위아래여백 = 10 * MM, 15 * MM, 10 * MM   # 인쇄 여백: 바깥 10mm, 안쪽(제본) 10+5mm
+서문파일 = 뿌리 / "content" / "klccl" / "genevan-psalter" / "front" / "calvin_preface.md"
 
 # 표지 자료: pdf_covers.json 과 같은 항목. 바탕색은 시편가 전용 색을 더한다
 표지틀.저자색["psalter"] = {"name": "KLCCL 편역 (곡조 제네바 시편가 1539–1562 · 화성 클로드 구디멜 1564)",
@@ -160,6 +168,64 @@ def 배치(목록, 본문첫쪽: int):
     return 쪽, 시작, 넓힘, 빈쪽
 
 
+def 서문html() -> str:
+    """calvin_preface.md 를 흐르는 글로 바꾼다.
+    '# '는 제목, '> '는 제목 아래 안내, '※ '는 단락 표시, '= '는 맺음(오른쪽 정렬), '[^n]: '은 미주, 나머지는 문단"""
+    import re
+    제목, 안내줄, 몸, 주 = "", [], [], []
+    for 줄 in 서문파일.read_text(encoding="utf-8").split("\n\n"):
+        for 한줄 in 줄.strip().split("\n"):
+            t = 한줄.strip()
+            if not t:
+                continue
+            글 = re.sub(r"\[\^(\d+)\]", r'<sup>\1</sup>', e(t))
+            if t.startswith("# "):
+                제목 = e(t[2:])
+            elif t.startswith("> "):
+                안내줄.append(e(t[2:]))
+            elif t.startswith("※ "):
+                몸.append(f'<p class="mark">{글[2:]}</p>')
+            elif t.startswith("= "):
+                몸.append(f'<p class="sign">{글[2:]}</p>')
+            elif re.match(r"\[\^\d+\]:", t):
+                n, 내용 = re.match(r"\[\^(\d+)\]:\s*(.*)", t).groups()
+                주.append(f'<li value="{n}">{e(내용)}</li>')
+            else:
+                몸.append(f"<p>{글}</p>")
+    css = (표지틀.공통css.replace("@page{size:148mm 210mm;margin:0}", "@page{size:148mm 210mm;margin:17mm 15mm 19mm 15mm}")
+           + "body{color:#2b2620;font-size:10.2px;line-height:1.78;text-align:justify}"
+           "h1{font-size:19px;font-weight:700;text-align:center;margin:6px 0 4px}"
+           ".meta{text-align:center;font-size:8.6px;color:#6b5f52;line-height:1.6}"
+           ".rule{border-top:1px solid #a67c3d;margin:10px 0 14px}"
+           "p{margin:0;text-indent:1em}p+p{margin-top:4px}"
+           "p.mark{text-indent:0;text-align:center;font-size:8.8px;color:#6b5f52;margin:10px 0 8px}"
+           "p.sign{text-indent:0;text-align:right;margin-top:8px}"
+           "sup{font-size:6.5px;line-height:0;color:#8a6d3b}"
+           ".notes{margin-top:16px;border-top:1px solid #cdbb98;padding-top:6px;font-size:8.4px;line-height:1.6;color:#4a4036}"
+           ".notes ol{margin:0;padding-left:16px}")
+    return (f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>{css}</style></head><body class="serif">'
+            f'<h1>{제목}</h1><div class="meta">{"<br>".join(안내줄)}</div><div class="rule"></div>'
+            + "".join(몸) + f'<div class="notes"><ol>{"".join(주)}</ol></div></body></html>')
+
+
+def 서문pdf(브라우저, 출력: Path) -> int:
+    """칼빈 서문을 A5 쪽에 흘려 짠다. 쪽수가 홀수면 빈 쪽을 붙여 짝수로 만든다. 돌려주는 값: 쪽수"""
+    h = 출력.with_suffix(".html")
+    h.write_text(서문html(), encoding="utf-8")
+    p = 브라우저.new_page()
+    p.goto(h.as_uri())
+    p.wait_for_timeout(400)
+    p.pdf(path=str(출력), width="148mm", height="210mm", print_background=True)
+    p.close()
+    h.unlink()
+    d = pymupdf.open(출력)
+    if d.page_count % 2:
+        d.new_page(width=W5, height=H5)
+        d.save(출력.with_name("서문_짝.pdf"))
+        출력.with_name("서문_짝.pdf").replace(출력)
+    return pymupdf.open(출력).page_count
+
+
 def html로(브라우저, 쪽들, 출력: Path):
     글 = (f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>{표지틀.공통css}</style></head><body>'
           + "".join(쪽들) + "</body></html>")
@@ -185,12 +251,15 @@ def main():
                f'<div style="border-top:1px solid #a67c3d;margin:8px 0 14px"></div>'
                f'<ul style="font-size:10.5px;line-height:1.75;padding-left:14px;margin:0">{일러}</ul></div>')
     차례수 = -(-len(목록) // 68)
-    본문첫쪽 = 5 + 차례수 + 1
-    본문쪽, 시작, 넓힘, 빈쪽 = 배치(목록, 본문첫쪽)
-    print('넓힌 곡', 넓힘, '빈 쪽', 빈쪽)
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 번역판 · 신학 감수 전", 표시), 안내, 일러두기] + 차례html(목록, 시작), 작업 / "앞.pdf")
+        서문쪽수 = 서문pdf(b, 작업 / "서문.pdf")
+        일러쪽 = 5 + 서문쪽수          # 일러두기 쪽(1부터 센 번호)
+        본문첫쪽 = 일러쪽 + 1 + 차례수
+        본문쪽, 시작, 넓힘, 빈쪽 = 배치(목록, 본문첫쪽)
+        print('서문', 서문쪽수, '쪽 · 넓힌 곡', 넓힘, '빈 쪽', 빈쪽)
+        html로(b, [겉표지(), '<div class="pg"></div>', 표지틀.내표지(C).replace("AI 번역판 · 신학 감수 전", 표시), 안내], 작업 / "앞1.pdf")
+        html로(b, [일러두기] + 차례html(목록, 시작), 작업 / "앞2.pdf")
         html로(b, ['<div class="pg"></div>', 표지틀.판권(C, 펴낸날).replace("AI 번역판 · 신학 감수 전", 표시), '<div class="pg"></div>',
                    표지틀.뒷표지(C).replace("AI 번역판 · 신학 감수 전", 표시).replace("번역문 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다", "가사·악보 CC0 1.0 · 누구나 조건 없이 쓸 수 있습니다")], 작업 / "뒤.pdf")
         b.close()
@@ -202,9 +271,13 @@ def main():
             새 = 책.new_page(width=W, height=H)
             새.show_pdf_page(새.rect, 원, i)
 
-    키워넣기(작업 / "앞.pdf")
+    키워넣기(작업 / "앞1.pdf")
+    키워넣기(작업 / "서문.pdf")
+    키워넣기(작업 / "앞2.pdf")
     assert 책.page_count == 본문첫쪽 - 1, 책.page_count
-    여백 = 6
+    # 악보의 실제 잉크 범위(186곡 실측, 2026-12-09): 가로 12.7–196.8mm, 세로 13.5–277.3mm.
+    # 크기는 그대로(모든 곡 같은 크기) 두고 가로로만 옮겨, 안쪽 15mm·바깥쪽 10mm 안에 들게 한다.
+    잉크x0, 잉크x1 = 12.7 * MM, 196.8 * MM
     갈색 = (0.42, 0.37, 0.32)
     for i, (pid, 경로, 원쪽) in enumerate(본문쪽):
         쪽번호 = 본문첫쪽 + i
@@ -221,21 +294,26 @@ def main():
                         if sp["text"].strip() == 라벨(pid) and sp["bbox"][1] < a.rect.height * 0.12 and sp["bbox"][0] > a.rect.width * 0.6:
                             a.add_redact_annot(pymupdf.Rect(sp["bbox"]))
             a.apply_redactions(images=0)
-        pg.show_pdf_page(pymupdf.Rect(0, 여백, W, H - 여백 - 10), 원, 원쪽)
         왼쪽 = 쪽번호 % 2 == 0   # 짝수 쪽 = 왼쪽 쪽
+        안쪽왼 = 바깥여백 if 왼쪽 else 안쪽여백          # 왼쪽 가장자리 여백
+        안쪽오 = 안쪽여백 if 왼쪽 else 바깥여백          # 오른쪽 가장자리 여백
+        # 남는 폭을 양쪽 여백 비율이 아니라 가운데에 고르게 나눠 옮긴다
+        dx = 안쪽왼 + ((W - 안쪽왼 - 안쪽오) - (잉크x1 - 잉크x0)) / 2 - 잉크x0
+        assert 잉크x0 + dx >= 안쪽왼 - 0.01 and 잉크x1 + dx <= W - 안쪽오 + 0.01, (pid, dx)
+        pg.show_pdf_page(pymupdf.Rect(dx, 0, W + dx, H), 원, 원쪽)
         # 위 바깥쪽: 장 번호(크게)
         글 = 라벨(pid)
         w = pymupdf.get_text_length(글, "tibo", 28)
-        pg.insert_text((34 if 왼쪽 else W - 34 - w, 46), 글, fontname="tibo", fontsize=28, color=(0.16, 0.14, 0.12))
+        pg.insert_text((바깥여백 + 2 * MM if 왼쪽 else W - 바깥여백 - 2 * MM - w, 52), 글, fontname="tibo", fontsize=28, color=(0.16, 0.14, 0.12))
         # 아래 바깥쪽: 쪽 번호
         n = str(쪽번호)
         w = pymupdf.get_text_length(n, "tiro", 11)
-        pg.insert_text((36 if 왼쪽 else W - 36 - w, H - 20), n, fontname="tiro", fontsize=11, color=갈색)
+        pg.insert_text((바깥여백 + 2 * MM if 왼쪽 else W - 바깥여백 - 2 * MM - w, H - 11 * MM), n, fontname="tiro", fontsize=11, color=갈색)
     키워넣기(작업 / "뒤.pdf")
 
     # 차례 쪽 곡명에 링크
     for t in range(차례수):
-        pg = 책[5 + t]
+        pg = 책[일러쪽 + t]
         for i, (pid, _) in enumerate(목록[t * 68:(t + 1) * 68]):
             k = t * 68 + i
             for r in pg.search_for(이름(pid)):
@@ -244,7 +322,7 @@ def main():
                 if str(시작[pid]) in pg.get_textbox(줄) and pg.get_textbox(pymupdf.Rect(r.x1, r.y0, r.x1 + 9 * W / W5, r.y1)).strip() in ("", str(시작[pid])):
                     pg.insert_link({"kind": pymupdf.LINK_GOTO, "page": 시작[pid] - 1, "from": 줄})
                     break
-    책.set_toc([[1, "표지", 1], [1, "일러두기", 5], [1, "차례", 6]]
+    책.set_toc([[1, "표지", 1], [1, "칼빈 서문: 독자에게 드리는 글", 5], [1, "일러두기", 일러쪽], [1, "차례", 일러쪽 + 1]]
                + [[1, 이름(pid), 시작[pid]] for pid, _ in 목록]
                + [[1, "판권", 책.page_count - 2]])
     책.set_metadata({"title": "제네바 시편가", "author": "KLCCL", "subject": "시편 150편 · 186장"})
