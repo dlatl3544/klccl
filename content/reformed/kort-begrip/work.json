@@ -1,0 +1,37 @@
+{
+  "id": "kort-begrip",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "heidelberg",
+  "title": "간추린 하이델베르크",
+  "cite_title": "간추린 하이델베르크(Kort Begrip)",
+  "orig_lang": "nl",
+  "orig_label": "원문 (네덜란드어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1608년 무렵 미델뷔르흐의 목사 헤르마누스 파우켈리우스가 하이델베르크 요리문답을 줄여, 처음 성찬에 나아가는 사람들을 가르치려고 지은 「그리스도교 신앙의 요약」(Kort Begrip) 74문. 도르트 총회가 사용을 허락했습니다. 카이퍼 1897판의 네덜란드어 본문과 문답 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "간추린 하이델베르크",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "74문"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "네덜란드어",
+  "source": "kuyper1897",
+  "source_short": "Kuyper, De Drie Formulieren van Eenigheid (Kampen, 1897), 부록 119–150",
+  "page_prefix": "제",
+  "page_suffix": "문",
+  "range_prefix": "원판 ",
+  "check_label": "원판 쪽",
+  "source_note": "archive.org dedrieformul1897kuyp OCR을 바로잡아 실음. 19세기 편집자가 더한 증거 성구와 신조 참조는 뺌"
+}

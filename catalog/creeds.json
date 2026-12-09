@@ -30,6 +30,8 @@
   {"id": "three-forms", "name": "세 일치 신조", "en": "The Three Forms of Unity", "items": [
    {"title": "벨기에 신앙고백", "en": "Belgic Confession", "year": "1561", "lang": "프랑스어", "source": "Schaff 3권", "work": "reformed/belgic-confession", "no": 1, "en_year": "1561", "en_lang": "French", "en_source": "Schaff vol. 3"},
    {"title": "하이델베르크 요리문답", "en": "Heidelberg Catechism", "year": "1563", "lang": "독일어", "source": "Schaff 3권", "work": "reformed/heidelberg-catechism", "no": 1, "en_year": "1563", "en_lang": "German", "en_source": "Schaff vol. 3"},
+   {"title": "우르시누스 소요리문답", "en": "Ursinus' Smaller Catechism (Catechesis minor)", "year": "1562", "lang": "라틴어", "source": "Lang 1907", "en_year": "1562", "en_lang": "Latin", "en_source": "Lang 1907", "work": "reformed/ursinus-catechesis-minor", "no": 1},
+   {"title": "간추린 하이델베르크 (Kort Begrip)", "en": "Compendium of the Christian Religion (Kort Begrip)", "year": "1608/1611", "lang": "네덜란드어", "source": "Kuyper 1897", "en_year": "1608/1611", "en_lang": "Dutch", "en_source": "Kuyper 1897", "work": "reformed/kort-begrip", "no": 1},
    {"title": "도르트 신조", "en": "Canons of Dort", "year": "1619", "lang": "라틴어", "source": "Schaff 3권", "work": "reformed/canons-of-dort", "no": 1, "en_year": "1619", "en_lang": "Latin", "en_source": "Schaff vol. 3"}
   ]},
   {"id": "remonstrant", "name": "항론파 논쟁", "en": "The Remonstrant Controversy", "items": [
@@ -39,6 +41,7 @@
    {"title": "제1 스위스 신앙고백", "en": "First Helvetic Confession", "year": "1536", "lang": "라틴어·독일어", "source": "Schaff 3권", "work": "reformed/first-helvetic-confession", "no": 1, "en_year": "1536", "en_lang": "Latin & German", "en_source": "Schaff vol. 3"},
    {"title": "스코틀랜드 신앙고백", "en": "Scots Confession", "year": "1560", "lang": "스코트어", "source": "Schaff 3권", "work": "reformed/scots-confession", "no": 1, "en_year": "1560", "en_lang": "Scots", "en_source": "Schaff vol. 3"},
    {"title": "제2 스코틀랜드 신앙고백 (국민 언약)", "en": "Second Scots Confession (National Covenant)", "year": "1580", "lang": "스코트어", "source": "Schaff 3권", "en_year": "1580", "en_lang": "Scots", "en_source": "Schaff vol. 3", "work": "reformed/second-scots-confession", "no": 1},
+   {"title": "크레이그 요리문답", "en": "Craig's Catechism", "year": "1581", "lang": "영어", "source": "1583년 런던판", "en_year": "1581", "en_lang": "English", "en_source": "London ed. 1583", "work": "reformed/craigs-catechism", "no": 1},
    {"title": "제2 스위스 신앙고백", "en": "Second Helvetic Confession", "year": "1566", "lang": "라틴어", "source": "Schaff 3권", "work": "reformed/second-helvetic-confession", "no": 1, "en_year": "1566", "en_lang": "Latin", "en_source": "Schaff vol. 3"},
    {"title": "스위스 일치 신조", "en": "Helvetic Consensus Formula", "year": "1675", "lang": "라틴어", "source": "Müller", "work": "reformed/helvetic-consensus", "no": 1, "en_year": "1675", "en_lang": "Latin", "en_source": "Müller"}
   ]},
@@ -53,6 +56,7 @@
    {"title": "웨스트민스터 대요리문답", "en": "Westminster Larger Catechism", "year": "1648", "lang": "영어", "source": "초판, Müller", "en_year": "1648", "en_lang": "English", "en_source": "first ed., Müller"},
    {"title": "웨스트민스터 소요리문답", "en": "Westminster Shorter Catechism", "year": "1648", "lang": "영어", "source": "Schaff 3권", "en_year": "1648", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "reformed/westminster-shorter-catechism", "no": 1},
    {"title": "잉글스의 어린이 요리문답 (소요리문답 입문)", "en": "Engles' Catechism for Young Children (An Introduction to the Shorter Catechism)", "year": "1840", "lang": "영어", "source": "장로교 출판부 원판", "en_year": "1840", "en_lang": "English", "en_source": "Presbyterian Board of Publication", "work": "reformed/catechism-for-young-children", "no": 1},
+   {"title": "매튜 헨리 성경 요리문답", "en": "Matthew Henry's Scripture Catechism", "year": "1703", "lang": "영어", "source": "1846년 뉴욕판 대조", "en_year": "1703", "en_lang": "English", "en_source": "collated with New York ed. 1846", "work": "reformed/henry-scripture-catechism", "no": 1},
    {"title": "웨스트민스터 공예배 모범", "en": "Directory for the Public Worship of God", "year": "1645", "lang": "영어", "source": "초판", "en_year": "1645", "en_lang": "English", "en_source": "first ed."},
    {"title": "웨스트민스터 장로교회 정치 형태", "en": "Form of Presbyterial Church-Government", "year": "1645", "lang": "영어", "source": "초판", "en_year": "1645", "en_lang": "English", "en_source": "first ed."}
   ]},

@@ -1540,6 +1540,17 @@ def 진행():
                                        [("", SITE["name"]), ("about/", T("소개", "About")), (None, T("진행 현황", "Progress"))], 하위="progress")
 
 
+def 본문문단(x) -> str:
+    """번역 문단 하나를 HTML로. 원고의 ## 중제목, ### 소제목, > 인용 상자 표시를 살린다"""
+    t = x["t"]
+    if t.startswith("### "):
+        return f'<h4 class="uh">{각주표시(e(둥근따옴표(t[4:].strip())))}</h4>'
+    if t.startswith("## "):
+        return f'<h3 class="uh">{각주표시(e(둥근따옴표(t[3:].strip())))}</h3>'
+    반 = ("note " if x["note"] else "") + ("cont" if x["cont"] else "") + (" bq" if x.get("box") else "")
+    return f'<p class="{반.strip()}">{각주표시(e(둥근따옴표(t)))}</p>'
+
+
 def 책소개(w) -> str:
     """content/<저자>/<저작>/intro.txt(저자·시대 배경·신학을 다룬 책 소개)가 있으면 저작 쪽(도서 상세)에 접는 상자로 싣는다. 본문 편으로는 올리지 않는다.
     원고 머리(--- 위)는 건너뛰고, ## ### 머리글, ! 안내문, - 목록, [^각주]만 다룬다"""
@@ -1738,11 +1749,11 @@ def 읽기쪽(w, u):
     h += ('<div class="notice">' + 고지(w)
           + ("" if 원문있음 else T(" 이 글은 아직 원문 대역이 연결되지 않았습니다.", " The parallel original text has not yet been linked for this text.")) + "</div>")
     for idx, p in enumerate(sorted(u["pages"])):
-        ko = "".join(
-            f'<p class="{"note " if x["note"] else ""}{"cont" if x["cont"] else ""}">{각주표시(e(둥근따옴표(x["t"])))}</p>'
-            for x in u["pages"][p])
+        ko = "".join(본문문단(x) for x in u["pages"][p])
         if 원문있음:
-            fr = "".join((f'<p lang="he" dir="rtl" style="text-align:right">{e(t)}</p>' if w.get("orig_lang") == "he" else f'<p lang="{원어}">{e(t)}</p>') for t in u["orig"].get(p, []))
+            fr = "".join((f'<p lang="he" dir="rtl" style="text-align:right">{e(t)}</p>' if w.get("orig_lang") == "he"
+                          else (f'<p lang="{원어}" class="uh"><b>{e(t.lstrip("#").strip())}</b></p>' if t.startswith("## ") or t.startswith("### ")
+                                else f'<p lang="{원어}">{e(t)}</p>')) for t in u["orig"].get(p, []))
             오른쪽 = f'<div class="fr">{"<div class=lang>" + e(w["orig_label"]) + "</div>" if idx == 0 else ""}{fr}</div>'
         else:
             오른쪽 = f'<div class="fr-missing">{T("원문 대역은 준비 중입니다.", "The parallel original text is in preparation.")}</div>' if idx == 0 else "<div class=fr></div>"

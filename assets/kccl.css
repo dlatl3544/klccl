@@ -571,3 +571,7 @@ a.tl-name:hover{color:var(--gold);text-decoration:underline}
   .hero-photo{margin:-24px -20px 20px}
   .hero-photo img{height:auto;aspect-ratio:2362/1757}
 }
+.row .ko h3.uh{font-size:18px;margin:14px 0 8px}
+.row .ko h4.uh{font-size:16px;margin:12px 0 6px;color:var(--muted)}
+.row .ko p.bq{margin-left:1.5em;color:var(--muted)}
+.row .fr p.uh{margin-top:12px}

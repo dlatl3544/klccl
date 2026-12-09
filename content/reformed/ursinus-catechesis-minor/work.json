@@ -1,0 +1,37 @@
+{
+  "id": "ursinus-catechesis-minor",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "heidelberg",
+  "title": "우르시누스 소요리문답",
+  "cite_title": "우르시누스의 소요리문답",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1562년 하이델베르크에서 자카리아스 우르시누스가 쓴 라틴어 소요리문답 108문. 위로, 비참, 구원, 감사의 짜임과 첫 물음이 이듬해 나온 하이델베르크 요리문답의 바탕이 되었습니다. Lang 1907판의 라틴어 본문과 문답 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "우르시누스 소요리문답",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "108문"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "라틴어",
+  "source": "lang1907",
+  "source_short": "Lang, Der Heidelberger Katechismus und vier verwandte Katechismen (Leipzig, 1907), 200–218",
+  "page_prefix": "제",
+  "page_suffix": "문",
+  "range_prefix": "원판 ",
+  "check_label": "원판 쪽",
+  "source_note": "archive.org derheidelberger00ursigoog(구글 스캔) OCR을 바로잡아 원문 칸에 실음. Lang의 편집자 각주는 옮기지 않음"
+}

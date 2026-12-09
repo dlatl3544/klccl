@@ -402,7 +402,8 @@
   "도서 「루터의 첫 시편 강해 2」(WA 4) 공개: 루터의 첫 시편 강의(1513–1516) 가운데 시편 85–150편(불가타 84–150편) 67편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 998쪽, 부록 4종)": "Book: Luther's First Lectures on the Psalms, vol. 2 (WA 4) published: Psalms 85–150 (Vulgate 84–150) from the Dictata super Psalterium (1513–1516), 67 psalms alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 998 pages, four appendices)",
   "도서 「시편, 원문에서 읽다」 1~8권 공개: 히브리어 원문(레닌그라드 사본)에서 옮긴 시편 150편의 새 번역. 1권은 전체 본문과 편별 개관, 2~8권은 모든 절을 사본과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(번역 본문 v2.8, PDF 여덟 권 5,974쪽)": "Psalms, Read from the Original, vols. 1–8: a new Korean translation of all 150 Psalms from the Hebrew (Leningrad Codex). Volume 1 gives the full text with an overview of each psalm; volumes 2–8 analyze every verse against manuscripts, ancient versions, and seven commentaries (translation v2.8; eight PDFs, 5,974 pages)",
   "도서 「베자의 신학 논고집 1」 공개: 1582년 제네바판 제1권의 논고 열여섯 편(신앙고백, 이단자 처벌, 예정, 주의 만찬, 그리스도의 두 본성, 삼위일체, 교리문답)과 권두·권말 자료를 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 2,271쪽, 부록 4종)": "Book: Beza's Theological Treatises, Vol. 1 published: the sixteen treatises of the 1582 Geneva edition (confession of faith, punishment of heretics, predestination, the Lord's Supper, the two natures of Christ, the Trinity, catechisms) with front and back matter, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 2,271 pages, four appendices)",
-  "신조 「잉글스의 어린이 요리문답」 공개: 1840년 필라델피아 장로교 출판부가 소요리문답 입문으로 펴낸 어린이용 문답 145문과 '부모와 교사들에게' 머리말을 원판 영어 본문과 문답 단위로 나란히": "New creed: Joseph P. Engles' Catechism for Young Children (Philadelphia: Presbyterian Board of Publication, 1840), the 145-question introduction to the Shorter Catechism with its preface 'To Parents and Teachers', read question by question alongside the original English text"
+  "신조 「잉글스의 어린이 요리문답」 공개: 1840년 필라델피아 장로교 출판부가 소요리문답 입문으로 펴낸 어린이용 문답 145문과 '부모와 교사들에게' 머리말을 원판 영어 본문과 문답 단위로 나란히": "New creed: Joseph P. Engles' Catechism for Young Children (Philadelphia: Presbyterian Board of Publication, 1840), the 145-question introduction to the Shorter Catechism with its preface 'To Parents and Teachers', read question by question alongside the original English text",
+  "신조 세 편 공개: 「우르시누스 소요리문답」(1562, 라틴어 108문), 「크레이그 요리문답」(1581, 스코틀랜드, 1581년 왕의 신앙고백 포함), 「간추린 하이델베르크」(Kort Begrip, 1608/1611, 네덜란드어 74문). 각 책에 저자와 시대 배경, 신학을 다룬 책 소개를 붙임": "Three catechisms published: Ursinus' Catechesis minor (1562, Latin, 108 questions), Craig's Catechism (1581, Scotland, with the King's Confession of 1581), and the Kort Begrip (1608/1611, Dutch, 74 questions), each with an introduction to the author, historical background, and theology"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1883,6 +1884,54 @@
    "source_short": "Engles, Catechism for Young Children (Philadelphia: Presbyterian Board of Publication, 1840)",
    "volumes": {
     "1": "Catechism for Young Children"
+   }
+  },
+  "reformed/ursinus-catechesis-minor": {
+   "title": "Ursinus' Smaller Catechism (Catechesis minor)",
+   "cite_title": "Ursinus' Smaller Catechism (Catechesis minor)",
+   "summary": "Zacharias Ursinus' Latin Catechesis minor of 108 questions (Heidelberg, 1562), a principal source of the Heidelberg Catechism, read side by side with the Latin text of Lang's 1907 edition.",
+   "orig_label": "Original (Latin)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Lang, Der Heidelberger Katechismus und vier verwandte Katechismen (1907)",
+   "volumes": {
+    "1": "Ursinus' Smaller Catechism (Catechesis minor)"
+   }
+  },
+  "reformed/craigs-catechism": {
+   "title": "Craig's Catechism (A Short Summe of the Whole Catechisme)",
+   "cite_title": "Craig's Catechism (A Short Summe of the Whole Catechisme)",
+   "summary": "John Craig's Short Summe of the Whole Catechisme (Edinburgh, 1581) with the King's (Negative) Confession of 1581 and the testimonies of the Fathers, read side by side with the London edition of 1583.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Craig, A Short Summe of the Whole Catechisme (London, 1583), EEBO-TCP A19533",
+   "volumes": {
+    "1": "Craig's Catechism (A Short Summe of the Whole Catechisme)"
+   }
+  },
+  "reformed/kort-begrip": {
+   "title": "Compendium of the Christian Religion (Kort Begrip)",
+   "cite_title": "Compendium of the Christian Religion (Kort Begrip)",
+   "summary": "Hermannus Faukelius' Kort Begrip (Middelburg, c. 1608/1611), the 74-question abridgment of the Heidelberg Catechism for those preparing for the Lord's Supper, read side by side with the Dutch text of Kuyper's 1897 edition.",
+   "orig_label": "Original (Dutch)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Kuyper, De Drie Formulieren van Eenigheid (1897), appendix",
+   "volumes": {
+    "1": "Compendium of the Christian Religion (Kort Begrip)"
+   }
+  },
+  "reformed/henry-scripture-catechism": {
+   "title": "Matthew Henry's Scripture Catechism",
+   "cite_title": "Matthew Henry's Scripture Catechism",
+   "summary": "Matthew Henry's Scripture-Catechism in the Method of the Assemblies (London, 1703), which breaks each answer of the Westminster Shorter Catechism into short questions answered with Scripture, read side by side with the English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Henry, A Scripture-Catechism (1703); bpc.org transcription collated with the New York ed. of 1846",
+   "volumes": {
+    "1": "Matthew Henry's Scripture Catechism"
    }
   }
  },

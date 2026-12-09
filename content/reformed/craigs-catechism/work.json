@@ -1,0 +1,37 @@
+{
+  "id": "craigs-catechism",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "scottish",
+  "title": "크레이그 요리문답",
+  "cite_title": "크레이그의 요리문답",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1581년 에든버러에서 스코틀랜드 종교개혁자 존 크레이그가 펴낸 「요리문답 전체의 짧은 요약」. 창조에서 마지막 상태까지 열 부분의 짧은 문답과, 끝에 붙은 1581년 「왕의 신앙고백」(부정 신앙고백), 교부들의 증언을 1583년 런던판 영어 본문과 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "크레이그 요리문답",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "60절"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "eebo-tcp",
+  "source_short": "Craig, A Short Summe of the Whole Catechisme (London: John Wolfe for Thomas Man, 1583), EEBO-TCP A19533",
+  "page_prefix": "제",
+  "page_suffix": "절",
+  "range_prefix": "원판 ",
+  "check_label": "원판 쪽",
+  "source_note": "EEBO-TCP A19533 전사본(CC0). 여백 성경 표기는 스캔에서 잘려 옮기지 않음"
+}
