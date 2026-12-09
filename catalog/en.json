@@ -401,7 +401,8 @@
   "도서 「칼빈의 고린도후서·갈라디아서 주석」(CO 50) 공개: 19장을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 466쪽, 부록 4종)": "Book: Calvin's Commentaries on 2 Corinthians and Galatians (CO 50) published: 19 parts alongside the Latin original, re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 466 pages, four appendices)",
   "도서 「루터의 첫 시편 강해 2」(WA 4) 공개: 루터의 첫 시편 강의(1513–1516) 가운데 시편 85–150편(불가타 84–150편) 67편을 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 998쪽, 부록 4종)": "Book: Luther's First Lectures on the Psalms, vol. 2 (WA 4) published: Psalms 85–150 (Vulgate 84–150) from the Dictata super Psalterium (1513–1516), 67 psalms alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 998 pages, four appendices)",
   "도서 「시편, 원문에서 읽다」 1~8권 공개: 히브리어 원문(레닌그라드 사본)에서 옮긴 시편 150편의 새 번역. 1권은 전체 본문과 편별 개관, 2~8권은 모든 절을 사본과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(번역 본문 v2.8, PDF 여덟 권 5,974쪽)": "Psalms, Read from the Original, vols. 1–8: a new Korean translation of all 150 Psalms from the Hebrew (Leningrad Codex). Volume 1 gives the full text with an overview of each psalm; volumes 2–8 analyze every verse against manuscripts, ancient versions, and seven commentaries (translation v2.8; eight PDFs, 5,974 pages)",
-  "도서 「베자의 신학 논고집 1」 공개: 1582년 제네바판 제1권의 논고 열여섯 편(신앙고백, 이단자 처벌, 예정, 주의 만찬, 그리스도의 두 본성, 삼위일체, 교리문답)과 권두·권말 자료를 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 2,271쪽, 부록 4종)": "Book: Beza's Theological Treatises, Vol. 1 published: the sixteen treatises of the 1582 Geneva edition (confession of faith, punishment of heretics, predestination, the Lord's Supper, the two natures of Christ, the Trinity, catechisms) with front and back matter, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 2,271 pages, four appendices)"
+  "도서 「베자의 신학 논고집 1」 공개: 1582년 제네바판 제1권의 논고 열여섯 편(신앙고백, 이단자 처벌, 예정, 주의 만찬, 그리스도의 두 본성, 삼위일체, 교리문답)과 권두·권말 자료를 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 2,271쪽, 부록 4종)": "Book: Beza's Theological Treatises, Vol. 1 published: the sixteen treatises of the 1582 Geneva edition (confession of faith, punishment of heretics, predestination, the Lord's Supper, the two natures of Christ, the Trinity, catechisms) with front and back matter, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 2,271 pages, four appendices)",
+  "신조 「잉글스의 어린이 요리문답」 공개: 1840년 필라델피아 장로교 출판부가 소요리문답 입문으로 펴낸 어린이용 문답 145문과 '부모와 교사들에게' 머리말을 원판 영어 본문과 문답 단위로 나란히": "New creed: Joseph P. Engles' Catechism for Young Children (Philadelphia: Presbyterian Board of Publication, 1840), the 145-question introduction to the Shorter Catechism with its preface 'To Parents and Teachers', read question by question alongside the original English text"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -1870,6 +1871,18 @@
    "source_short": "Geneva 1582 edition",
    "volumes": {
     "1": "Theological Treatises, Vol. 1"
+   }
+  },
+  "reformed/catechism-for-young-children": {
+   "title": "Catechism for Young Children",
+   "cite_title": "Engles' Catechism for Young Children",
+   "summary": "Joseph P. Engles' catechism of 145 short questions and answers, written in 1840 for the Presbyterian Board of Publication as an introduction to the Westminster Shorter Catechism, with its preface to parents and teachers, read side by side with the original English text.",
+   "orig_label": "Original (English)",
+   "unit": "Part",
+   "units": "parts",
+   "source_short": "Engles, Catechism for Young Children (Philadelphia: Presbyterian Board of Publication, 1840)",
+   "volumes": {
+    "1": "Catechism for Young Children"
    }
   }
  },

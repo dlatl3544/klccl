@@ -1,0 +1,37 @@
+{
+  "id": "catechism-for-young-children",
+  "author": "reformed",
+  "series": "creeds",
+  "branch": "westminster",
+  "title": "어린이 요리문답",
+  "cite_title": "잉글스의 어린이 요리문답",
+  "orig_lang": "en",
+  "orig_label": "원문 (영어)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "summary": "1840년 필라델피아 장로교 출판부가 펴낸 조지프 P. 잉글스의 어린이 요리문답 145문. 웨스트민스터 소요리문답에 들어가기 전 어린아이들이 배우도록 짧은 문답으로 지었으며, 앞에 '부모와 교사들에게' 드리는 머리말이 있습니다. 원판의 영어 본문과 문답 단위로 나란히 읽습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "어린이 요리문답",
+      "from": 1,
+      "to": 1,
+      "labels": [
+        "145문"
+      ],
+      "co": null
+    }
+  ],
+  "translated_offline": "",
+  "missing": "",
+  "genre": "catechisms",
+  "lang": "영어",
+  "source": "engles",
+  "source_short": "Engles, Catechism for Young Children (Philadelphia: Presbyterian Board of Publication, 1840)",
+  "page_prefix": "제",
+  "page_suffix": "문",
+  "range_prefix": "원판 ",
+  "check_label": "원판 쪽",
+  "source_note": "Log College Press(confessional.org)가 공개한 장로교 출판부·안식일학교 사업부 인쇄본 스캔(1840년 판권, 32쪽)의 OCR을 Creeds.json 전사본과 대조. 저본 쪽 3–32"
+}

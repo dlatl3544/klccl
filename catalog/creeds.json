@@ -52,6 +52,7 @@
    {"title": "웨스트민스터 신앙고백", "en": "Westminster Confession of Faith", "year": "1646/47", "lang": "영어", "source": "Schaff 3권", "en_year": "1646/47", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "reformed/westminster-confession", "no": 1},
    {"title": "웨스트민스터 대요리문답", "en": "Westminster Larger Catechism", "year": "1648", "lang": "영어", "source": "초판, Müller", "en_year": "1648", "en_lang": "English", "en_source": "first ed., Müller"},
    {"title": "웨스트민스터 소요리문답", "en": "Westminster Shorter Catechism", "year": "1648", "lang": "영어", "source": "Schaff 3권", "en_year": "1648", "en_lang": "English", "en_source": "Schaff vol. 3", "work": "reformed/westminster-shorter-catechism", "no": 1},
+   {"title": "잉글스의 어린이 요리문답 (소요리문답 입문)", "en": "Engles' Catechism for Young Children (An Introduction to the Shorter Catechism)", "year": "1840", "lang": "영어", "source": "장로교 출판부 원판", "en_year": "1840", "en_lang": "English", "en_source": "Presbyterian Board of Publication", "work": "reformed/catechism-for-young-children", "no": 1},
    {"title": "웨스트민스터 공예배 모범", "en": "Directory for the Public Worship of God", "year": "1645", "lang": "영어", "source": "초판", "en_year": "1645", "en_lang": "English", "en_source": "first ed."},
    {"title": "웨스트민스터 장로교회 정치 형태", "en": "Form of Presbyterial Church-Government", "year": "1645", "lang": "영어", "source": "초판", "en_year": "1645", "en_lang": "English", "en_source": "first ed."}
   ]},
