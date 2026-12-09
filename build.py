@@ -1540,8 +1540,8 @@ def 진행():
                                        [("", SITE["name"]), ("about/", T("소개", "About")), (None, T("진행 현황", "Progress"))], 하위="progress")
 
 
-def 들어가는말(w) -> str:
-    """content/<저자>/<저작>/intro.txt(KLCCL이 쓴 저자·책 소개)가 있으면 저작 쪽에 접는 상자로 싣는다.
+def 책소개(w) -> str:
+    """content/<저자>/<저작>/intro.txt(저자·시대 배경·신학을 다룬 책 소개)가 있으면 저작 쪽(도서 상세)에 접는 상자로 싣는다. 본문 편으로는 올리지 않는다.
     원고 머리(--- 위)는 건너뛰고, ## ### 머리글, ! 안내문, - 목록, [^각주]만 다룬다"""
     f = 뿌리 / "content" / w["author"] / w["id"] / "intro.txt"
     if not f.exists():
@@ -1578,7 +1578,7 @@ def 들어가는말(w) -> str:
         h += "<ul>" + "".join(f"<li>{줄(x)}</li>" for x in 목록) + "</ul>"
     if 주들:
         h += '<ol class="mini">' + "".join(f"<li>{e(x)}</li>" for x in 주들) + "</ol>"
-    return (f'<details class="intro"><summary><b>{T("들어가는 말", "Introduction (in Korean)")}</b> <span class="mini">{T("저자와 책 소개 펼치기", "about the author and the book")}</span></summary>'
+    return (f'<details class="intro"><summary><b>{T("책 소개", "About this book (in Korean)")}</b> <span class="mini">{T("저자, 시대 배경, 신학 펼치기", "author, background, theology")}</span></summary>'
             f'<div lang="ko">{h}</div></details>')
 
 
@@ -1587,7 +1587,7 @@ def 저작쪽(w):
     a = 저자이름[w["author"]]
     제목 = T("「" + e(w["title"]) + "」", "<i>" + e(w["title"]) + "</i>")
     본문 = (f'<div class="title-row"><h1>{e(a["name"])}, {제목}</h1>{공유단추()}</div>'
-            f'<p class="lead">{e(w["summary"])}</p>') + 들어가는말(w)
+            f'<p class="lead">{e(w["summary"])}</p>') + 책소개(w)
     if LANG == "en":
         본문 += '<p class="mini">The texts below are Korean translations, shown side by side with the original.</p>'
     if w.get("collection"):   # 여러 신조를 한 권으로 묶은 책(Schaff 3권 등): PDF와, 신조마다 따로 읽는 차례
