@@ -63,14 +63,6 @@
       "era": "reformation"
     },
     {
-      "id": "puritans",
-      "name": "청교도",
-      "life": "16–17세기",
-      "ready": false,
-      "desc": "영어 원전이라 번역 우선순위를 따로 정합니다.",
-      "era": "post-reformation"
-    },
-    {
       "id": "schilder",
       "name": "클라스 스킬더",
       "life": "1890–1952",
@@ -700,6 +692,447 @@
       "ready": false,
       "desc": "녹스 뒤에 스코틀랜드 교회를 이끈 신학자. 장로교회 정치를 세운 『제2 치리서』 작성에 힘썼습니다.",
       "era": "reformation"
+    },
+    {
+      "id": "perkins",
+      "name": "윌리엄 퍼킨스",
+      "life": "1558–1602",
+      "ready": false,
+      "desc": "케임브리지의 설교자로 청교도 신학의 아버지로 불립니다. 『황금 사슬』과 『설교의 기술』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "gomarus",
+      "name": "프란키스쿠스 고마루스",
+      "life": "1563–1641",
+      "ready": false,
+      "desc": "레이던과 흐로닝언의 신학 교수. 아르미니우스에 맞섰고 도르트 총회에 참여했습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "ames",
+      "name": "윌리엄 에임스",
+      "life": "1576–1633",
+      "ready": false,
+      "desc": "네덜란드에서 가르친 잉글랜드 청교도. 『신학의 정수』와 『양심론』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "sibbes",
+      "name": "리처드 십스",
+      "life": "1577–1635",
+      "ready": false,
+      "desc": "런던과 케임브리지의 청교도 설교자. 『상한 갈대와 꺼져 가는 심지』를 남겼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "teellinck",
+      "name": "빌럼 테일링크",
+      "life": "1579–1629",
+      "ready": false,
+      "desc": "네덜란드 '나데러 레포르마치'(더 깊은 종교개혁)의 선구자로 꼽히는 미델뷔르흐의 목사입니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "gerhard",
+      "name": "요한 게르하르트",
+      "life": "1582–1637",
+      "ready": false,
+      "desc": "예나의 루터파 정통주의 신학자. 『신학총론』과 『거룩한 묵상』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "cotton",
+      "name": "존 코튼",
+      "life": "1585–1652",
+      "ready": false,
+      "desc": "잉글랜드 보스턴과 뉴잉글랜드 보스턴에서 목회한 청교도. 『천국 열쇠』로 회중교회 정치를 설명했습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "wollebius",
+      "name": "요하네스 볼레비우스",
+      "life": "약 1586–1629",
+      "ready": false,
+      "desc": "바젤의 개혁파 신학자. 교과서로 널리 쓰인 『기독교 신학 개요』를 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "voetius",
+      "name": "히스베르투스 보에티우스",
+      "life": "1589–1676",
+      "ready": false,
+      "desc": "위트레흐트의 신학 교수. 도르트 총회에 참여했고, 『선별 신학 논쟁』과 『교회 정치』를 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "goodwin",
+      "name": "토머스 굿윈",
+      "life": "1600–1680",
+      "ready": false,
+      "desc": "웨스트민스터 총회에 참여한 독립파 청교도. 『하늘에 계신 그리스도의 마음』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "rutherford",
+      "name": "새뮤얼 러더퍼드",
+      "life": "약 1600–1661",
+      "ready": false,
+      "desc": "스코틀랜드의 신학자로 웨스트민스터 총회에 파견되었습니다. 『법이 왕이다』(Lex, Rex)와 『서한집』을 남겼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "burroughs",
+      "name": "제러마이어 버로스",
+      "life": "약 1600–1646",
+      "ready": false,
+      "desc": "웨스트민스터 총회에 참여한 청교도 설교자. 『그리스도인의 자족이라는 귀한 보배』가 널리 읽힙니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "cocceius",
+      "name": "요하네스 코케이우스",
+      "life": "1603–1669",
+      "ready": false,
+      "desc": "프라네커르와 레이던의 신학자. 『하나님의 언약에 관한 교리 대전』으로 언약 신학을 펼쳤습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "brooks",
+      "name": "토머스 브룩스",
+      "life": "1608–1680",
+      "ready": false,
+      "desc": "런던의 청교도 설교자. 『사탄의 책략을 물리치는 귀한 처방』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "gillespie",
+      "name": "조지 길레스피",
+      "life": "1613–1648",
+      "ready": false,
+      "desc": "웨스트민스터 총회에 파견된 스코틀랜드 신학자. 장로교회 정치를 변호한 『아론의 싹 난 지팡이』를 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "baxter",
+      "name": "리처드 백스터",
+      "life": "1615–1691",
+      "ready": false,
+      "desc": "키더민스터의 청교도 목사. 『참된 목자』와 『성도의 영원한 안식』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "owen",
+      "name": "존 오웬",
+      "life": "1616–1683",
+      "ready": false,
+      "desc": "잉글랜드 청교도를 대표하는 신학자. 『그리스도의 죽으심 안에 있는 죽음의 죽음』과 『히브리서 주석』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "manton",
+      "name": "토머스 맨튼",
+      "life": "1620–1677",
+      "ready": false,
+      "desc": "런던의 청교도 설교자. 시편 119편 설교와 야고보서 강해를 남겼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "watson",
+      "name": "토머스 왓슨",
+      "life": "약 1620–1686",
+      "ready": false,
+      "desc": "런던의 청교도 목사. 웨스트민스터 소요리문답을 풀이한 『신학의 체계』를 남겼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "flavel",
+      "name": "존 플라벨",
+      "life": "약 1627–1691",
+      "ready": false,
+      "desc": "다트머스의 청교도 목사. 『섭리의 신비』와 『생명의 샘』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "charnock",
+      "name": "스티븐 차녹",
+      "life": "1628–1680",
+      "ready": false,
+      "desc": "청교도 신학자. 『하나님의 존재와 속성』으로 알려져 있습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "bunyan",
+      "name": "존 버니언",
+      "life": "1628–1688",
+      "ready": false,
+      "desc": "베드퍼드의 설교자. 『천로역정』과 『죄인 괴수에게 넘치는 은혜』를 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "mastricht",
+      "name": "페트루스 판 마스트리히트",
+      "life": "1630–1706",
+      "ready": false,
+      "desc": "위트레흐트의 신학 교수. 교리와 실천을 함께 다룬 『이론과 실천의 신학』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "a-brakel",
+      "name": "빌헬무스 아 브라켈",
+      "life": "1635–1711",
+      "ready": false,
+      "desc": "로테르담의 목사. 『그리스도인의 합당한 예배』를 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "witsius",
+      "name": "헤르만 위트시우스",
+      "life": "1636–1708",
+      "ready": false,
+      "desc": "네덜란드의 개혁파 신학자. 『하나님께서 사람과 맺으신 언약의 경륜』을 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "henry",
+      "name": "매튜 헨리",
+      "life": "1662–1714",
+      "ready": false,
+      "desc": "체스터의 장로교 목사. 성경 전체를 풀이한 『신구약 주해』를 썼고, 세상을 떠난 뒤 동료 목사들이 로마서 이후를 마무리했습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "boston",
+      "name": "토머스 보스턴",
+      "life": "1676–1732",
+      "ready": false,
+      "desc": "에트릭의 스코틀랜드 목사. 『인간 본성의 사중 상태』를 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "edwards",
+      "name": "조나단 에드워즈",
+      "life": "1703–1758",
+      "ready": false,
+      "desc": "뉴잉글랜드의 목사이자 신학자. 『신앙 감정론』과 『의지의 자유』를 썼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "whitefield",
+      "name": "조지 휘트필드",
+      "life": "1714–1770",
+      "ready": false,
+      "desc": "영국과 아메리카에서 대각성을 이끈 설교자. 설교와 일기를 남겼습니다.",
+      "era": "post-reformation"
+    },
+    {
+      "id": "archibald-alexander",
+      "name": "아치볼드 알렉산더",
+      "life": "1772–1851",
+      "ready": false,
+      "desc": "프린스턴 신학교의 첫 교수. 『신앙 체험에 관한 생각』을 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "charles-hodge",
+      "name": "찰스 핫지",
+      "life": "1797–1878",
+      "ready": false,
+      "desc": "프린스턴 신학교의 교수. 『조직신학』 세 권과 로마서 주석을 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "groen",
+      "name": "흐룬 판 프린스테러르",
+      "life": "1801–1876",
+      "ready": false,
+      "desc": "네덜란드의 역사가이자 정치가. 『불신앙과 혁명』을 썼고 카이퍼에게 영향을 주었습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "cunningham",
+      "name": "윌리엄 커닝엄",
+      "life": "1805–1861",
+      "ready": false,
+      "desc": "스코틀랜드 자유교회의 신학자. 『역사신학』을 남겼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "bannerman",
+      "name": "제임스 배너먼",
+      "life": "1807–1868",
+      "ready": false,
+      "desc": "스코틀랜드 자유교회의 신학자. 장로교 교회론을 다룬 『그리스도의 교회』를 남겼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "thornwell",
+      "name": "제임스 헨리 손웰",
+      "life": "1812–1862",
+      "ready": false,
+      "desc": "미국 남장로교회의 신학자이자 설교자. 저작이 『전집』으로 묶여 전해집니다.",
+      "era": "modern"
+    },
+    {
+      "id": "mcheyne",
+      "name": "로버트 머리 맥체인",
+      "life": "1813–1843",
+      "ready": false,
+      "desc": "던디의 스코틀랜드 목사. 해마다 성경을 통독하는 읽기표와 설교, 편지를 남겼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "ryle",
+      "name": "J. C. 라일",
+      "life": "1816–1900",
+      "ready": false,
+      "desc": "리버풀의 첫 주교. 『거룩』과 『사복음서 강해』를 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "dabney",
+      "name": "로버트 루이스 댑니",
+      "life": "1820–1898",
+      "ready": false,
+      "desc": "미국 남장로교회의 신학자. 『조직신학』과 설교학 저작 『거룩한 수사학』을 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "shedd",
+      "name": "윌리엄 G. T. 셰드",
+      "life": "1820–1894",
+      "ready": false,
+      "desc": "뉴욕 유니언 신학교의 교수. 『교의신학』과 『기독교 교리사』를 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "aa-hodge",
+      "name": "A. A. 핫지",
+      "life": "1823–1886",
+      "ready": false,
+      "desc": "찰스 핫지의 아들이자 프린스턴 신학교의 교수. 『신학 개요』와 웨스트민스터 신앙고백 해설을 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "spurgeon",
+      "name": "찰스 스펄전",
+      "life": "1834–1892",
+      "ready": false,
+      "desc": "런던의 침례교 설교자. 많은 설교와 시편 주석 『다윗의 보고』를 남겼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "kuyper",
+      "name": "아브라함 카이퍼",
+      "life": "1837–1920",
+      "ready": false,
+      "desc": "네덜란드의 신학자이자 정치가. 암스테르담 자유대학교를 세웠고, 『일반은혜』와 『칼빈주의 강연』을 남겼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "orr",
+      "name": "제임스 오어",
+      "life": "1844–1913",
+      "ready": false,
+      "desc": "스코틀랜드의 신학자. 『기독교적 하나님관과 세계관』을 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "warfield",
+      "name": "B. B. 워필드",
+      "life": "1851–1921",
+      "ready": false,
+      "desc": "프린스턴 신학교의 교수. 성경의 영감과 권위를 변호했고, 『구원의 계획』을 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "vos",
+      "name": "게할더스 보스",
+      "life": "1862–1949",
+      "ready": false,
+      "desc": "프린스턴 신학교의 성경신학 교수. 『성경신학』과 『바울의 종말론』을 썼습니다.",
+      "era": "modern"
+    },
+    {
+      "id": "berkhof",
+      "name": "루이스 벌코프",
+      "life": "1873–1957",
+      "ready": false,
+      "desc": "네덜란드 태생의 미국 개혁파 신학자. 『조직신학』을 썼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "pink",
+      "name": "아서 핑크",
+      "life": "1886–1952",
+      "ready": false,
+      "desc": "영국의 성경 교사이자 저술가. 『하나님의 주권』을 썼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "van-til",
+      "name": "코넬리우스 반틸",
+      "life": "1895–1987",
+      "ready": false,
+      "desc": "웨스트민스터 신학교의 변증학 교수. 전제주의 변증학을 펼친 『변증학』을 썼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "john-murray",
+      "name": "존 머리",
+      "life": "1898–1975",
+      "ready": false,
+      "desc": "스코틀랜드 태생의 웨스트민스터 신학교 교수. 『구속의 성취와 적용』과 로마서 주석을 썼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "lloyd-jones",
+      "name": "마틴 로이드 존스",
+      "life": "1899–1981",
+      "ready": false,
+      "desc": "런던 웨스트민스터 채플의 설교자. 『산상설교』와 로마서 강해를 남겼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "berkouwer",
+      "name": "G. C. 베르카우어",
+      "life": "1903–1996",
+      "ready": false,
+      "desc": "암스테르담 자유대학교의 교의학 교수. 『교의학 연구』 총서를 썼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "ridderbos",
+      "name": "헤르만 리델보스",
+      "life": "1909–2007",
+      "ready": false,
+      "desc": "캄펀의 신약학 교수. 『하나님 나라의 도래』와 『바울』을 썼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "schaeffer",
+      "name": "프란시스 쉐퍼",
+      "life": "1912–1984",
+      "ready": false,
+      "desc": "스위스 라브리 공동체를 세운 미국의 목사이자 변증가. 『거기 계시는 하나님』을 썼습니다.",
+      "era": "modern",
+      "rights": true
+    },
+    {
+      "id": "hoekema",
+      "name": "안토니 후크마",
+      "life": "1913–1988",
+      "ready": false,
+      "desc": "칼빈 신학교의 조직신학 교수. 『개혁주의 종말론』을 썼습니다.",
+      "era": "modern",
+      "rights": true
     }
   ],
   "series": [
@@ -1220,12 +1653,18 @@
     {
       "id": "post-reformation",
       "name": "종교개혁 이후·청교도",
-      "range": "17–18세기"
+      "range": "17–18세기",
+      "split": [
+        1610
+      ]
     },
     {
       "id": "modern",
       "name": "근대",
-      "range": "19–20세기"
+      "range": "19–20세기",
+      "split": [
+        1840
+      ]
     },
     {
       "id": "jeongi",

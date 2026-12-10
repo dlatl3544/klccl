@@ -932,8 +932,8 @@ def 저자머리(a) -> str:
 
 
 def 저자쪽():
-    본문 = T('<h1>저자</h1><p class="lead">공유 저작물로 확인된 저자를 시대 순으로 싣습니다. 아직 번역이 없는 저자는 예정으로 표시합니다.</p>',
-            '<h1>Authors</h1><p class="lead">Authors whose works are confirmed to be in the public domain, in chronological order. Authors with no translations yet are marked as planned.</p>')
+    본문 = T('<h1>저자</h1><p class="lead">교회사의 주요 저자를 시대 순으로 소개합니다. 번역은 저작권 보호 기간이 만료된 저작만 싣습니다. 아직 번역이 없는 저자는 예정으로, 보호 기간이 남아 있을 수 있는 저자는 소개만 싣는다고 표시합니다.</p>',
+            '<h1>Authors</h1><p class="lead">Major authors of church history, in chronological order. Only works whose copyright term has expired are translated. Authors with no translations yet are marked as planned; those whose works may still be protected are listed for reference only.</p>')
     본문 += f'<h2>{T("연대표", "Timeline")}</h2><p class="mini">{T("시대마다 눈금을 따로 두었습니다. 이름을 누르면 저자 쪽으로 갑니다. 점선 막대는 아직 번역이 없는 저자입니다.", "Each era has its own scale. Select a name to open the author page. Dashed bars mark authors with no translations yet.")}</p>' + 연대표(모두=True)
     for 시대 in LIB["eras"]:
         # 교회·문서 묶음을 앞에 두고 사람은 태어난 해 차례로 싣는다
@@ -948,7 +948,7 @@ def 저자쪽():
             if a["ready"]:
                 본문 += f'<a class="card" href="{{R}}{a["id"]}/">{머리}<span class="mini">{T(f"저작 {저작수}종", f"{저작수} work" + ("" if 저작수 == 1 else "s"))}</span></a>'
             else:
-                본문 += f'<div class="card soon">{머리}<span class="mini">{T("번역 예정", "Planned")}</span></div>'
+                본문 += f'<div class="card soon">{머리}<span class="mini">{T("저작권 확인 필요 · 소개만", "Copyright to be checked · listing only") if a.get("rights") else T("번역 예정", "Planned")}</span></div>'
         본문 += "</div>"
     쪽들["authors/index.html"] = 틀("authors/index.html", T("저자", "Authors"), 본문, "authors", [("", SITE["name"]), (None, T("저자", "Authors"))])
     # 저자별 쪽

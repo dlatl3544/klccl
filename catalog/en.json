@@ -22,11 +22,6 @@
    "name": "Heinrich Bullinger",
    "desc": "Reformer of Zurich. The Decades and other works are under review."
   },
-  "puritans": {
-   "name": "Puritans",
-   "life": "16th–17th c.",
-   "desc": "Since their works were written in English, their translation priority is set separately."
-  },
   "schilder": {
    "name": "Klaas Schilder",
    "desc": "Dutch Reformed theologian. He taught at the Theological Seminary in Kampen and is known for his works on covenant theology and on the sufferings of Christ."
@@ -417,6 +412,276 @@
    "name": "Andrew Melville",
    "desc": "Theologian who led the Scottish church after Knox and helped draw up the Second Book of Discipline, which established presbyterian government.",
    "life": "1545–1622"
+  },
+  "perkins": {
+   "name": "William Perkins",
+   "desc": "Cambridge preacher often called the father of Puritan theology, author of A Golden Chain and The Art of Prophesying.",
+   "life": "1558–1602"
+  },
+  "gomarus": {
+   "name": "Franciscus Gomarus",
+   "desc": "Professor of theology at Leiden and Groningen who opposed Arminius and took part in the Synod of Dort.",
+   "life": "1563–1641"
+  },
+  "ames": {
+   "name": "William Ames",
+   "desc": "English Puritan who taught in the Netherlands, author of The Marrow of Theology and Cases of Conscience.",
+   "life": "1576–1633"
+  },
+  "sibbes": {
+   "name": "Richard Sibbes",
+   "desc": "Puritan preacher in London and Cambridge, author of The Bruised Reed and Smoking Flax.",
+   "life": "1577–1635"
+  },
+  "teellinck": {
+   "name": "Willem Teellinck",
+   "desc": "Pastor in Middelburg, regarded as a pioneer of the Dutch Further Reformation.",
+   "life": "1579–1629"
+  },
+  "gerhard": {
+   "name": "Johann Gerhard",
+   "desc": "Lutheran orthodox theologian at Jena, author of the Loci theologici and Sacred Meditations.",
+   "life": "1582–1637"
+  },
+  "cotton": {
+   "name": "John Cotton",
+   "desc": "Puritan minister in Boston, England, and Boston, New England, who set out congregational polity in The Keys of the Kingdom of Heaven.",
+   "life": "1585–1652"
+  },
+  "wollebius": {
+   "name": "Johannes Wollebius",
+   "desc": "Reformed theologian in Basel, author of the Compendium of Christian Theology, a widely used textbook.",
+   "life": "c. 1586–1629"
+  },
+  "voetius": {
+   "name": "Gisbertus Voetius",
+   "desc": "Professor of theology at Utrecht who took part in the Synod of Dort, author of the Select Theological Disputations and Ecclesiastical Polity.",
+   "life": "1589–1676"
+  },
+  "goodwin": {
+   "name": "Thomas Goodwin",
+   "desc": "Independent Puritan and member of the Westminster Assembly, author of The Heart of Christ in Heaven.",
+   "life": "1600–1680"
+  },
+  "rutherford": {
+   "name": "Samuel Rutherford",
+   "desc": "Scottish theologian and commissioner to the Westminster Assembly, known for Lex, Rex and his Letters.",
+   "life": "c. 1600–1661"
+  },
+  "burroughs": {
+   "name": "Jeremiah Burroughs",
+   "desc": "Puritan preacher and member of the Westminster Assembly, best known for The Rare Jewel of Christian Contentment.",
+   "life": "c. 1600–1646"
+  },
+  "cocceius": {
+   "name": "Johannes Cocceius",
+   "desc": "Theologian at Franeker and Leiden who developed covenant theology in his Summa doctrinae de foedere.",
+   "life": "1603–1669"
+  },
+  "brooks": {
+   "name": "Thomas Brooks",
+   "desc": "Puritan preacher in London, author of Precious Remedies against Satan's Devices.",
+   "life": "1608–1680"
+  },
+  "gillespie": {
+   "name": "George Gillespie",
+   "desc": "Scottish commissioner to the Westminster Assembly who defended presbyterian government in Aaron's Rod Blossoming.",
+   "life": "1613–1648"
+  },
+  "baxter": {
+   "name": "Richard Baxter",
+   "desc": "Puritan pastor of Kidderminster, author of The Reformed Pastor and The Saints' Everlasting Rest.",
+   "life": "1615–1691"
+  },
+  "owen": {
+   "name": "John Owen",
+   "desc": "Leading theologian of English Puritanism, author of The Death of Death in the Death of Christ and an exposition of Hebrews.",
+   "life": "1616–1683"
+  },
+  "manton": {
+   "name": "Thomas Manton",
+   "desc": "Puritan preacher in London who left sermons on Psalm 119 and an exposition of James.",
+   "life": "1620–1677"
+  },
+  "watson": {
+   "name": "Thomas Watson",
+   "desc": "Puritan pastor in London, author of A Body of Divinity, an exposition of the Westminster Shorter Catechism.",
+   "life": "c. 1620–1686"
+  },
+  "flavel": {
+   "name": "John Flavel",
+   "desc": "Puritan pastor of Dartmouth, author of The Mystery of Providence and The Fountain of Life.",
+   "life": "c. 1627–1691"
+  },
+  "charnock": {
+   "name": "Stephen Charnock",
+   "desc": "Puritan theologian known for The Existence and Attributes of God.",
+   "life": "1628–1680"
+  },
+  "bunyan": {
+   "name": "John Bunyan",
+   "desc": "Preacher of Bedford, author of The Pilgrim's Progress and Grace Abounding to the Chief of Sinners.",
+   "life": "1628–1688"
+  },
+  "mastricht": {
+   "name": "Petrus van Mastricht",
+   "desc": "Professor of theology at Utrecht whose Theoretical-Practical Theology joins doctrine and practice.",
+   "life": "1630–1706"
+  },
+  "a-brakel": {
+   "name": "Wilhelmus à Brakel",
+   "desc": "Pastor in Rotterdam, author of The Christian's Reasonable Service.",
+   "life": "1635–1711"
+  },
+  "witsius": {
+   "name": "Herman Witsius",
+   "desc": "Dutch Reformed theologian, author of The Economy of the Covenants between God and Man.",
+   "life": "1636–1708"
+  },
+  "henry": {
+   "name": "Matthew Henry",
+   "desc": "Presbyterian minister in Chester, author of the Exposition of the Old and New Testaments; fellow ministers completed Romans onward after his death.",
+   "life": "1662–1714"
+  },
+  "boston": {
+   "name": "Thomas Boston",
+   "desc": "Scottish minister of Ettrick, author of Human Nature in Its Fourfold State.",
+   "life": "1676–1732"
+  },
+  "edwards": {
+   "name": "Jonathan Edwards",
+   "desc": "New England pastor and theologian, author of Religious Affections and Freedom of the Will.",
+   "life": "1703–1758"
+  },
+  "whitefield": {
+   "name": "George Whitefield",
+   "desc": "Preacher of the Great Awakening in Britain and America who left sermons and journals.",
+   "life": "1714–1770"
+  },
+  "archibald-alexander": {
+   "name": "Archibald Alexander",
+   "desc": "First professor of Princeton Theological Seminary, author of Thoughts on Religious Experience.",
+   "life": "1772–1851"
+  },
+  "charles-hodge": {
+   "name": "Charles Hodge",
+   "desc": "Professor at Princeton Theological Seminary, author of the three-volume Systematic Theology and a commentary on Romans.",
+   "life": "1797–1878"
+  },
+  "groen": {
+   "name": "Guillaume Groen van Prinsterer",
+   "desc": "Dutch historian and statesman, author of Unbelief and Revolution, who influenced Kuyper.",
+   "life": "1801–1876"
+  },
+  "cunningham": {
+   "name": "William Cunningham",
+   "desc": "Theologian of the Free Church of Scotland, author of Historical Theology.",
+   "life": "1805–1861"
+  },
+  "bannerman": {
+   "name": "James Bannerman",
+   "desc": "Theologian of the Free Church of Scotland, author of The Church of Christ on presbyterian ecclesiology.",
+   "life": "1807–1868"
+  },
+  "thornwell": {
+   "name": "James Henley Thornwell",
+   "desc": "Theologian and preacher of the Southern Presbyterian Church whose works survive in his Collected Writings.",
+   "life": "1812–1862"
+  },
+  "mcheyne": {
+   "name": "Robert Murray M'Cheyne",
+   "desc": "Scottish minister in Dundee who left a yearly Bible reading plan, sermons, and letters.",
+   "life": "1813–1843"
+  },
+  "ryle": {
+   "name": "J. C. Ryle",
+   "desc": "First bishop of Liverpool, author of Holiness and Expository Thoughts on the Gospels.",
+   "life": "1816–1900"
+  },
+  "dabney": {
+   "name": "Robert Lewis Dabney",
+   "desc": "Theologian of the Southern Presbyterian Church, author of Systematic Theology and Sacred Rhetoric.",
+   "life": "1820–1898"
+  },
+  "shedd": {
+   "name": "William G. T. Shedd",
+   "desc": "Professor at Union Theological Seminary in New York, author of Dogmatic Theology and A History of Christian Doctrine.",
+   "life": "1820–1894"
+  },
+  "aa-hodge": {
+   "name": "A. A. Hodge",
+   "desc": "Son of Charles Hodge and professor at Princeton, author of Outlines of Theology and a commentary on the Westminster Confession.",
+   "life": "1823–1886"
+  },
+  "spurgeon": {
+   "name": "Charles Spurgeon",
+   "desc": "Baptist preacher in London who left thousands of sermons and The Treasury of David on the Psalms.",
+   "life": "1834–1892"
+  },
+  "kuyper": {
+   "name": "Abraham Kuyper",
+   "desc": "Dutch theologian and statesman who founded the Free University of Amsterdam, author of Common Grace and the Lectures on Calvinism.",
+   "life": "1837–1920"
+  },
+  "orr": {
+   "name": "James Orr",
+   "desc": "Scottish theologian, author of The Christian View of God and the World.",
+   "life": "1844–1913"
+  },
+  "warfield": {
+   "name": "B. B. Warfield",
+   "desc": "Professor at Princeton who defended the inspiration and authority of Scripture, author of The Plan of Salvation.",
+   "life": "1851–1921"
+  },
+  "vos": {
+   "name": "Geerhardus Vos",
+   "desc": "Professor of biblical theology at Princeton, author of Biblical Theology and The Pauline Eschatology.",
+   "life": "1862–1949"
+  },
+  "berkhof": {
+   "name": "Louis Berkhof",
+   "desc": "Dutch-born American Reformed theologian, author of Systematic Theology.",
+   "life": "1873–1957"
+  },
+  "pink": {
+   "name": "A. W. Pink",
+   "desc": "English Bible teacher and writer, author of The Sovereignty of God.",
+   "life": "1886–1952"
+  },
+  "van-til": {
+   "name": "Cornelius Van Til",
+   "desc": "Professor of apologetics at Westminster Theological Seminary who set out presuppositional apologetics in The Defense of the Faith.",
+   "life": "1895–1987"
+  },
+  "john-murray": {
+   "name": "John Murray",
+   "desc": "Scottish-born professor at Westminster Theological Seminary, author of Redemption Accomplished and Applied and a commentary on Romans.",
+   "life": "1898–1975"
+  },
+  "lloyd-jones": {
+   "name": "Martyn Lloyd-Jones",
+   "desc": "Preacher at Westminster Chapel in London, known for Studies in the Sermon on the Mount and his exposition of Romans.",
+   "life": "1899–1981"
+  },
+  "berkouwer": {
+   "name": "G. C. Berkouwer",
+   "desc": "Professor of dogmatics at the Free University of Amsterdam, author of the series Studies in Dogmatics.",
+   "life": "1903–1996"
+  },
+  "ridderbos": {
+   "name": "Herman Ridderbos",
+   "desc": "Professor of New Testament at Kampen, author of The Coming of the Kingdom and Paul: An Outline of His Theology.",
+   "life": "1909–2007"
+  },
+  "schaeffer": {
+   "name": "Francis Schaeffer",
+   "desc": "American pastor and apologist who founded L'Abri in Switzerland, author of The God Who Is There.",
+   "life": "1912–1984"
+  },
+  "hoekema": {
+   "name": "Anthony Hoekema",
+   "desc": "Professor of systematic theology at Calvin Theological Seminary, author of The Bible and the Future.",
+   "life": "1913–1988"
   }
  },
  "eras": {
