@@ -1,14 +1,14 @@
 /* KLCCL 서비스 워커: 휴대폰에 앱처럼 설치하고, 한 번 연 쪽은 인터넷이 끊겨도 다시 열리게 한다.
-   build.py 가 이 파일의 d15f75a869 를 바꿔 docs/sw.js 로 낸다(사이트를 다시 빌드하면 판이 바뀌어 새로 받는다).
+   build.py 가 이 파일의 13afd39c36 를 바꿔 docs/sw.js 로 낸다(사이트를 다시 빌드하면 판이 바뀌어 새로 받는다).
    - 쪽(HTML): 인터넷 먼저. 끊겼으면 저장해 둔 쪽, 그것도 없으면 오프라인 안내 쪽
    - 스타일·스크립트·그림·글꼴·자료: 저장해 둔 것을 바로 보여 주고 뒤에서 새로 받아 둔다
    - PDF·MP3·압축 파일은 용량이 커서 저장하지 않는다 */
-const 판 = 'd15f75a869';
+const 판 = '13afd39c36';
 const 바탕함 = 'klccl-shell-' + 판;   // 판이 바뀌면 새로 만든다
 const 쪽함 = 'klccl-pages';            // 읽은 쪽(판이 바뀌어도 남긴다)
 const 자료함 = 'klccl-media';          // 그림·글꼴·자료
 const 쪽한도 = 400, 자료한도 = 600;
-const 미리받기 = ["offline.html", "assets/kccl.css?v=7dfad194", "assets/kccl.js?v=cf8525b7", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/favicon-32x32.png"];   // 오프라인 안내 쪽과 그 쪽이 쓰는 스타일·스크립트·아이콘
+const 미리받기 = ["offline.html", "assets/kccl.css?v=45c90de3", "assets/kccl.js?v=cf8525b7", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/favicon-32x32.png"];   // 오프라인 안내 쪽과 그 쪽이 쓰는 스타일·스크립트·아이콘
 
 self.addEventListener('install', ev => {
   ev.waitUntil(caches.open(바탕함).then(c => c.addAll(미리받기.map(u => new URL(u, self.registration.scope)))).then(() => self.skipWaiting()));

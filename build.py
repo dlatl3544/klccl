@@ -895,7 +895,7 @@ def 연대표(강조: str = "", 시대들: list = None) -> str:
             왼, 폭 = 자리(d["born"]), max(자리(d["died"]) - 자리(d["born"]), 1.5)
             h += (f'<div class="tl-row{" on" if a["id"] == 강조 else ""}"><a class="tl-name" href="{{R}}{a["id"]}/">{e(a["name"])}</a>'
                   f'<div class="tl-track"><span class="tl-bar" style="left:{왼:.2f}%;width:{폭:.2f}%" title="{e(a["name"])} {e(a["life"])}">'
-                  f'<span class="tl-life{" tl-in" if 폭 > 40 else " tl-left" if 왼 + 폭 > 72 else ""}">{e(a["life"])}</span></span></div></div>')
+                  f'<span class="tl-life">{e(a["life"])}</span></span></div></div>')
         h += "</div>"
     return h + "</div>"
 
