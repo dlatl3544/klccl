@@ -151,7 +151,7 @@
   "cyprian": {
    "name": "Cyprian of Carthage",
    "desc": "Bishop of Carthage and martyr, author of On the Unity of the Church and many letters.",
-   "life": "c. 210–258"
+   "life": "c. 200–258"
   },
   "eusebius": {
    "name": "Eusebius of Caesarea",
@@ -166,7 +166,7 @@
   "hilary": {
    "name": "Hilary of Poitiers",
    "desc": "Bishop who opposed Arianism in the West, author of On the Trinity and a commentary on the Psalms.",
-   "life": "c. 310–c. 367"
+   "life": "c. 315–c. 367"
   },
   "cyril-jerusalem": {
    "name": "Cyril of Jerusalem",
@@ -286,7 +286,7 @@
   "latimer": {
    "name": "Hugh Latimer",
    "desc": "English preacher and martyr, sometime bishop of Worcester, known for the Sermon on the Plough and other sermons.",
-   "life": "c. 1487–1555"
+   "life": "c. 1485–1555"
   },
   "coverdale": {
    "name": "Miles Coverdale",
@@ -451,7 +451,7 @@
   "wollebius": {
    "name": "Johannes Wollebius",
    "desc": "Reformed theologian in Basel, author of the Compendium of Christian Theology, a widely used textbook.",
-   "life": "c. 1586–1629"
+   "life": "1589–1629"
   },
   "voetius": {
    "name": "Gisbertus Voetius",
