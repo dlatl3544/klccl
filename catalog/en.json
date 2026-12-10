@@ -22,11 +22,6 @@
    "name": "Heinrich Bullinger",
    "desc": "Reformer of Zurich. The Decades and other works are under review."
   },
-  "fathers": {
-   "name": "Church Fathers",
-   "life": "2nd–8th c.",
-   "desc": "Latin and Greek patristic works, beginning with Augustine, are under review."
-  },
   "puritans": {
    "name": "Puritans",
    "life": "16th–17th c.",
@@ -112,12 +107,322 @@
    "name": "Daniel Neal",
    "desc": "English Independent minister in London and historian of the Puritans and Protestant Nonconformists.",
    "life": "1678–1743"
+  },
+  "clement-rome": {
+   "name": "Clement of Rome",
+   "desc": "Leader of the church in Rome at the end of the first century, known for 1 Clement, a letter addressing strife in the Corinthian church.",
+   "life": "c. 35–c. 99"
+  },
+  "ignatius": {
+   "name": "Ignatius of Antioch",
+   "desc": "Bishop of Antioch who wrote seven letters to churches and to Polycarp while being taken to Rome for martyrdom.",
+   "life": "c. 35–c. 108"
+  },
+  "polycarp": {
+   "name": "Polycarp of Smyrna",
+   "desc": "Bishop of Smyrna and martyr. His Letter to the Philippians survives, as does an account of his martyrdom.",
+   "life": "c. 69–c. 155"
+  },
+  "justin-martyr": {
+   "name": "Justin Martyr",
+   "desc": "Second-century apologist who defended the Christian faith in two Apologies and the Dialogue with Trypho.",
+   "life": "c. 100–c. 165"
+  },
+  "irenaeus": {
+   "name": "Irenaeus of Lyons",
+   "desc": "Bishop of Lyons who defended Scripture and the apostolic teaching against Gnosticism in Against Heresies.",
+   "life": "c. 130–c. 202"
+  },
+  "clement-alexandria": {
+   "name": "Clement of Alexandria",
+   "desc": "Teacher in Alexandria, author of the Exhortation to the Greeks, the Instructor, and the Stromata.",
+   "life": "c. 150–c. 215"
+  },
+  "tertullian": {
+   "name": "Tertullian",
+   "desc": "Latin father of Carthage, author of the Apology and Against Praxeas, who laid the groundwork for Latin Trinitarian vocabulary.",
+   "life": "c. 155–c. 220"
+  },
+  "hippolytus": {
+   "name": "Hippolytus of Rome",
+   "desc": "Presbyter and writer in Rome. He left a Commentary on Daniel, and the Refutation of All Heresies is traditionally attributed to him.",
+   "life": "c. 170–c. 235"
+  },
+  "origen": {
+   "name": "Origen",
+   "desc": "Biblical commentator in Alexandria and Caesarea, author of the Hexapla, On First Principles, and Against Celsus. Some of his teachings were later condemned by the church.",
+   "life": "c. 185–c. 254"
+  },
+  "cyprian": {
+   "name": "Cyprian of Carthage",
+   "desc": "Bishop of Carthage and martyr, author of On the Unity of the Church and many letters.",
+   "life": "c. 210–258"
+  },
+  "eusebius": {
+   "name": "Eusebius of Caesarea",
+   "desc": "Bishop of Caesarea whose Church History covers the period from the apostles to Constantine.",
+   "life": "c. 260–c. 339"
+  },
+  "athanasius": {
+   "name": "Athanasius",
+   "desc": "Bishop of Alexandria who upheld the Nicene faith against the Arians, author of On the Incarnation and Orations against the Arians.",
+   "life": "c. 296–373"
+  },
+  "hilary": {
+   "name": "Hilary of Poitiers",
+   "desc": "Bishop who opposed Arianism in the West, author of On the Trinity and a commentary on the Psalms.",
+   "life": "c. 310–c. 367"
+  },
+  "cyril-jerusalem": {
+   "name": "Cyril of Jerusalem",
+   "desc": "Bishop of Jerusalem, known for his Catechetical Lectures to candidates for baptism.",
+   "life": "c. 313–386"
+  },
+  "gregory-nazianzus": {
+   "name": "Gregory of Nazianzus",
+   "desc": "Cappadocian father who defended the doctrine of the Trinity in five Theological Orations delivered in Constantinople.",
+   "life": "c. 329–c. 390"
+  },
+  "basil": {
+   "name": "Basil of Caesarea",
+   "desc": "Bishop of Caesarea and Cappadocian father, author of On the Holy Spirit and the Hexaemeron.",
+   "life": "c. 330–379"
+  },
+  "gregory-nyssa": {
+   "name": "Gregory of Nyssa",
+   "desc": "Younger brother of Basil and Cappadocian father, author of Against Eunomius and the Great Catechism.",
+   "life": "c. 335–c. 395"
+  },
+  "ambrose": {
+   "name": "Ambrose of Milan",
+   "desc": "Bishop of Milan who baptized Augustine, author of On the Duties of the Clergy, On the Faith, and hymns.",
+   "life": "c. 339–397"
+  },
+  "jerome": {
+   "name": "Jerome",
+   "desc": "Bible translator and commentator who produced much of the Latin Vulgate and left commentaries on the prophets and many letters.",
+   "life": "c. 347–420"
+  },
+  "chrysostom": {
+   "name": "John Chrysostom",
+   "desc": "Preacher in Antioch and bishop of Constantinople who left extensive homilies on Matthew, John, the letters of Paul, and other books.",
+   "life": "c. 347–407"
+  },
+  "cyril-alexandria": {
+   "name": "Cyril of Alexandria",
+   "desc": "Bishop of Alexandria who defended the unity of Christ's person against Nestorius and wrote a Commentary on John.",
+   "life": "c. 376–444"
+  },
+  "prosper": {
+   "name": "Prosper of Aquitaine",
+   "desc": "Writer who defended Augustine's doctrine of grace, author of the poem On the Ungrateful and a Chronicle.",
+   "life": "c. 390–c. 455"
+  },
+  "theodoret": {
+   "name": "Theodoret of Cyrus",
+   "desc": "Bishop of Cyrus and exegete, author of commentaries on the Psalms and the letters of Paul and a Church History.",
+   "life": "c. 393–c. 458"
+  },
+  "leo": {
+   "name": "Leo the Great",
+   "desc": "Bishop of Rome whose letter to Flavian on the two natures of Christ was received at the Council of Chalcedon.",
+   "life": "c. 400–461"
+  },
+  "fulgentius": {
+   "name": "Fulgentius of Ruspe",
+   "desc": "Bishop of Ruspe in North Africa who followed Augustine on grace and predestination, author of On the Faith, to Peter.",
+   "life": "c. 467–c. 533"
+  },
+  "gregory-great": {
+   "name": "Gregory the Great",
+   "desc": "Bishop of Rome, author of the Pastoral Rule and the Moralia on Job.",
+   "life": "c. 540–604"
+  },
+  "maximus": {
+   "name": "Maximus the Confessor",
+   "desc": "Theologian who defended the two wills of Christ, divine and human, and died in exile for it.",
+   "life": "c. 580–662"
+  },
+  "bede": {
+   "name": "Bede",
+   "desc": "Monk of Jarrow in England and biblical commentator, author of the Ecclesiastical History of the English People.",
+   "life": "c. 673–735"
+  },
+  "john-damascus": {
+   "name": "John of Damascus",
+   "desc": "Theologian whose Exposition of the Orthodox Faith summarizes the teaching of the Greek fathers.",
+   "life": "c. 675–749"
+  },
+  "wyclif": {
+   "name": "John Wyclif",
+   "desc": "Oxford theologian and forerunner of the Reformation who upheld the authority of Scripture and criticized the papacy and transubstantiation. The Bible was translated into English under his influence.",
+   "life": "c. 1328–1384"
+  },
+  "hus": {
+   "name": "Jan Hus",
+   "desc": "Preacher in Prague and forerunner of the Reformation, author of On the Church. He was condemned by the Council of Constance and burned at the stake.",
+   "life": "c. 1372–1415"
+  },
+  "capito": {
+   "name": "Wolfgang Capito",
+   "desc": "Hebraist who led the Reformation in Strasbourg with Bucer, author of commentaries on Habakkuk and Hosea.",
+   "life": "1478–1541"
+  },
+  "oecolampadius": {
+   "name": "Johannes Oecolampadius",
+   "desc": "Reformer of Basel who wrote commentaries on Isaiah and other prophets and took part in the Marburg Colloquy.",
+   "life": "1482–1531"
+  },
+  "jud": {
+   "name": "Leo Jud",
+   "desc": "Zwingli's co-worker, who labored on the Zurich Bible and wrote catechisms.",
+   "life": "1482–1542"
+  },
+  "zwingli": {
+   "name": "Huldrych Zwingli",
+   "desc": "Reformer of Zurich, author of the Exposition of the Sixty-Seven Articles and the Commentary on True and False Religion.",
+   "life": "1484–1531"
+  },
+  "bugenhagen": {
+   "name": "Johannes Bugenhagen",
+   "desc": "Pastor in Wittenberg and co-worker of Luther who drew up church orders for northern Germany and Denmark and wrote a commentary on the Psalms.",
+   "life": "1485–1558"
+  },
+  "latimer": {
+   "name": "Hugh Latimer",
+   "desc": "English preacher and martyr, sometime bishop of Worcester, known for the Sermon on the Plough and other sermons.",
+   "life": "c. 1487–1555"
+  },
+  "coverdale": {
+   "name": "Miles Coverdale",
+   "desc": "Bible translator who published the first complete printed English Bible in 1535.",
+   "life": "1488–1569"
+  },
+  "farel": {
+   "name": "Guillaume Farel",
+   "desc": "Reformer of Geneva and Neuchâtel who persuaded Calvin to stay in Geneva, author of the Sommaire.",
+   "life": "1489–1565"
+  },
+  "cranmer": {
+   "name": "Thomas Cranmer",
+   "desc": "Archbishop of Canterbury and martyr who compiled the Book of Common Prayer and drafted the Forty-Two Articles.",
+   "life": "1489–1556"
+  },
+  "jonas": {
+   "name": "Justus Jonas",
+   "desc": "Wittenberg theologian and co-worker of Luther who translated works of Luther and Melanchthon into German and Latin.",
+   "life": "1493–1555"
+  },
+  "tyndale": {
+   "name": "William Tyndale",
+   "desc": "Bible translator and martyr who rendered the New Testament from Greek and the Pentateuch from Hebrew into English, author of The Obedience of a Christian Man.",
+   "life": "c. 1494–1536"
+  },
+  "hooper": {
+   "name": "John Hooper",
+   "desc": "Bishop of Gloucester and martyr who befriended Bullinger in Zurich and wrote a Declaration of the Ten Commandments.",
+   "life": "c. 1495–1555"
+  },
+  "melanchthon": {
+   "name": "Philip Melanchthon",
+   "desc": "Wittenberg theologian and co-worker of Luther, author of the Loci communes and drafter of the Augsburg Confession.",
+   "life": "1497–1560"
+  },
+  "brenz": {
+   "name": "Johannes Brenz",
+   "desc": "Lutheran reformer of Württemberg who left catechisms and many biblical commentaries.",
+   "life": "1499–1570"
+  },
+  "vermigli": {
+   "name": "Peter Martyr Vermigli",
+   "desc": "Italian-born Reformed theologian who taught in Strasbourg, Oxford, and Zurich, known for his commentary on Romans and the Loci communes.",
+   "life": "1499–1562"
+  },
+  "a-lasco": {
+   "name": "John a Lasco (Jan Łaski)",
+   "desc": "Polish reformer who led the church in Emden and the Strangers' Church in London and wrote the church order Forma ac ratio.",
+   "life": "1499–1560"
+  },
+  "ridley": {
+   "name": "Nicholas Ridley",
+   "desc": "Bishop of London and martyr who wrote A Brief Declaration of the Lord's Supper against transubstantiation and was burned with Latimer.",
+   "life": "c. 1500–1555"
+  },
+  "hamilton": {
+   "name": "Patrick Hamilton",
+   "desc": "Preacher regarded as the first martyr of the Scottish Reformation, author of Patrick's Places on law and gospel.",
+   "life": "1504–1528"
+  },
+  "viret": {
+   "name": "Pierre Viret",
+   "desc": "Reformer of Lausanne and friend of Calvin, author of the Instruction chrestienne, written in dialogue form.",
+   "life": "1511–1571"
+  },
+  "hyperius": {
+   "name": "Andreas Hyperius",
+   "desc": "Professor of theology at Marburg, author of On the Making of Sermons, a classic of homiletics.",
+   "life": "1511–1564"
+  },
+  "wishart": {
+   "name": "George Wishart",
+   "desc": "Scottish preacher and martyr who influenced John Knox and translated the First Helvetic Confession into English.",
+   "life": "c. 1513–1546"
+  },
+  "knox": {
+   "name": "John Knox",
+   "desc": "Reformer of Scotland who helped draft the Scots Confession and wrote the History of the Reformation in Scotland.",
+   "life": "c. 1514–1572"
+  },
+  "zanchi": {
+   "name": "Jerome Zanchi",
+   "desc": "Italian-born Reformed theologian who taught in Strasbourg and Heidelberg and wrote on the attributes of God and predestination.",
+   "life": "1516–1590"
+  },
+  "jewel": {
+   "name": "John Jewel",
+   "desc": "Bishop of Salisbury who wrote the Apology of the Church of England against Rome.",
+   "life": "1522–1571"
+  },
+  "de-bres": {
+   "name": "Guido de Brès",
+   "desc": "Reformed pastor and martyr in the Low Countries, author of the Belgic Confession.",
+   "life": "1522–1567"
+  },
+  "chemnitz": {
+   "name": "Martin Chemnitz",
+   "desc": "Lutheran theologian who wrote the Examination of the Council of Trent and helped draft the Formula of Concord.",
+   "life": "1522–1586"
+  },
+  "datheen": {
+   "name": "Petrus Dathenus",
+   "desc": "Dutch Reformed pastor who translated the Genevan Psalter and the Heidelberg Catechism into Dutch.",
+   "life": "c. 1531–1588"
+  },
+  "ursinus": {
+   "name": "Zacharias Ursinus",
+   "desc": "Heidelberg theologian and principal author of the Heidelberg Catechism, on which his commentary survives.",
+   "life": "1534–1583"
+  },
+  "olevianus": {
+   "name": "Caspar Olevianus",
+   "desc": "Reformed theologian in Heidelberg and Herborn, author of On the Substance of the Covenant of Grace.",
+   "life": "1536–1587"
+  },
+  "junius": {
+   "name": "Franciscus Junius",
+   "desc": "Professor of theology at Heidelberg and Leiden, author of On True Theology, who translated the Old Testament into Latin with Tremellius.",
+   "life": "1545–1602"
+  },
+  "melville": {
+   "name": "Andrew Melville",
+   "desc": "Theologian who led the Scottish church after Knox and helped draw up the Second Book of Discipline, which established presbyterian government.",
+   "life": "1545–1622"
   }
  },
  "eras": {
   "patristic": {
    "name": "Patristic",
-   "range": "2nd–8th c."
+   "range": "1st–8th c."
   },
   "medieval": {
    "name": "Medieval",

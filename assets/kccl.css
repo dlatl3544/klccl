@@ -557,9 +557,14 @@ a.tl-name:hover{color:var(--gold);text-decoration:underline}
 .tl-bar{position:absolute;top:3px;height:14px;border-radius:7px;background:var(--gold-soft);border:1px solid var(--gold);min-width:6px;display:flex;align-items:center;box-sizing:border-box}
 /* 생몰년은 모두 막대 위 왼쪽 끝에 맞춘다 */
 .tl-life{padding-left:10px;font-size:11px;line-height:1;color:var(--ink);white-space:nowrap}
+/* 아직 번역이 없는 저자: 점선 막대, 흐린 이름 */
+.tl-soon .tl-bar{background:none;border-style:dashed;border-color:var(--muted)}.tl-soon .tl-name{color:var(--muted)}
+.tl-era .tl-row+.tl-axisrow{margin-top:14px}
 .tl-row.on .tl-bar{background:var(--gold)}
 .tl-row.on .tl-name{font-weight:700;color:var(--gold)}
 @media (max-width:600px){.tl-name{flex-basis:92px;font-size:12px}.tl-life{padding-left:6px;font-size:10px}}
+/* 좁은 화면: 눈금은 하나 걸러 보이고, 짧은 점선 막대는 글자 뒤로 테두리가 비치지 않게 한다 */
+@media (max-width:600px){.tl-axis span:nth-child(even){display:none}.tl-soon .tl-life{padding-left:0;margin-left:6px;background:var(--paper);position:relative}}
 .tl-row.on .tl-life{color:var(--on-gold)}
 /* 첫 화면 대문 사진: 넓은 화면은 낮고 넓게 잘라 보이고, 좁은 화면(휴대폰)은 사진 전체가 보인다 */
 .hero{overflow:hidden}

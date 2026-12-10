@@ -870,32 +870,38 @@ def 서가쪽():
     쪽들["books/index.html"] = 틀("books/index.html", T("도서", "Books"), 본문, "books", [("", SITE["name"]), (None, T("도서", "Books"))], 하위="books", 하위목록=도서하위, 넓게=True)
 
 
-def 연대표(강조: str = "", 시대들: list = None) -> str:
-    """시대마다 따로 눈금을 둔 생몰년 막대 도표(HTML만, 스크립트 없음). 강조한 저자는 금색으로"""
+def 연대표(강조: str = "", 시대들: list = None, 모두: bool = False) -> str:
+    """시대마다 따로 눈금을 둔 생몰년 막대 도표(HTML만, 스크립트 없음). 강조한 저자는 금색으로.
+    모두=True 이면 아직 번역이 없는 저자도 점선 막대로 싣고, split 이 있는 시대는 태어난 해로 나눠 눈금을 따로 둔다"""
     h = '<div class="tl">'
     for 시대 in LIB["eras"]:
         if 시대들 and 시대["id"] not in 시대들:
             continue
-        사람 = sorted([a for a in LIB["authors"] if a["era"] == 시대["id"] and a["ready"] and "born" in 저자자세.get(a["id"], {})],
+        사람 = sorted([a for a in LIB["authors"] if a["era"] == 시대["id"] and (모두 or a["ready"]) and "born" in 저자자세.get(a["id"], {})],
                     key=lambda a: 저자자세[a["id"]]["born"])
         if not 사람:
             continue
-        처음 = min(저자자세[a["id"]]["born"] for a in 사람)
-        끝 = max(저자자세[a["id"]]["died"] for a in 사람)
-        간격 = 10 if 끝 - 처음 <= 120 else 25 if 끝 - 처음 <= 260 else 50
-        시작, 마침 = (처음 // 간격) * 간격, -(-끝 // 간격) * 간격
-        if 마침 - 시작 < 간격 * 2:
-            마침 = 시작 + 간격 * 2
-        자리 = lambda y: (y - 시작) / (마침 - 시작) * 100
-        눈금 = "".join(f'<span style="left:{자리(y):.2f}%">{y}</span>' for y in range(시작, 마침 + 1, 간격))
-        h += (f'<div class="tl-era"><div class="tl-head"><b>{e(시대["name"])}</b> <span class="mini">{e(시대["range"])}</span></div>'
-              f'<div class="tl-row tl-axisrow"><span class="tl-name"></span><div class="tl-track tl-axis">{눈금}</div></div>')
-        for a in 사람:
-            d = 저자자세[a["id"]]
-            왼, 폭 = 자리(d["born"]), max(자리(d["died"]) - 자리(d["born"]), 1.5)
-            h += (f'<div class="tl-row{" on" if a["id"] == 강조 else ""}"><a class="tl-name" href="{{R}}{a["id"]}/">{e(a["name"])}</a>'
-                  f'<div class="tl-track"><span class="tl-bar" style="left:{왼:.2f}%;width:{폭:.2f}%" title="{e(a["name"])} {e(a["life"])}">'
-                  f'<span class="tl-life">{e(a["life"])}</span></span></div></div>')
+        h += f'<div class="tl-era"><div class="tl-head"><b>{e(시대["name"])}</b> <span class="mini">{e(시대["range"])}</span></div>'
+        경계 = [-9999] + (시대.get("split", []) if 모두 else []) + [9999]
+        묶음들 = [[a for a in 사람 if x <= 저자자세[a["id"]]["born"] < y] for x, y in zip(경계, 경계[1:])]
+        for 사람 in [m for m in 묶음들 if m]:
+            처음 = min(저자자세[a["id"]]["born"] for a in 사람)
+            끝 = max(저자자세[a["id"]]["died"] for a in 사람)
+            간격 = 10 if 끝 - 처음 <= 120 else 25 if 끝 - 처음 <= 260 else 50
+            시작, 마침 = (처음 // 간격) * 간격, -(-끝 // 간격) * 간격
+            if 마침 - 시작 < 간격 * 2:
+                마침 = 시작 + 간격 * 2
+            자리 = lambda y: (y - 시작) / (마침 - 시작) * 100
+            눈금 = "".join(f'<span style="left:{자리(y):.2f}%">{y}</span>' for y in range(시작, 마침 + 1, 간격))
+            h += (f'<div class="tl-row tl-axisrow"><span class="tl-name"></span><div class="tl-track tl-axis">{눈금}</div></div>')
+            for a in 사람:
+                d = 저자자세[a["id"]]
+                왼, 폭 = 자리(d["born"]), max(자리(d["died"]) - 자리(d["born"]), 1.5)
+                이름칸 = (f'<a class="tl-name" href="{{R}}{a["id"]}/">{e(a["name"])}</a>' if a["ready"]
+                       else f'<span class="tl-name" title="{e(a["name"])}">{e(a["name"])}</span>')
+                h += (f'<div class="tl-row{" on" if a["id"] == 강조 else ""}{"" if a["ready"] else " tl-soon"}">{이름칸}'
+                      f'<div class="tl-track"><span class="tl-bar" style="left:{왼:.2f}%;width:{폭:.2f}%" title="{e(a["name"])} {e(a["life"])}">'
+                      f'<span class="tl-life">{e(a["life"])}</span></span></div></div>')
         h += "</div>"
     return h + "</div>"
 
@@ -928,9 +934,11 @@ def 저자머리(a) -> str:
 def 저자쪽():
     본문 = T('<h1>저자</h1><p class="lead">공유 저작물로 확인된 저자를 시대 순으로 싣습니다. 아직 번역이 없는 저자는 예정으로 표시합니다.</p>',
             '<h1>Authors</h1><p class="lead">Authors whose works are confirmed to be in the public domain, in chronological order. Authors with no translations yet are marked as planned.</p>')
-    본문 += f'<h2>{T("연대표", "Timeline")}</h2><p class="mini">{T("시대마다 눈금을 따로 두었습니다. 이름을 누르면 저자 쪽으로 갑니다.", "Each era has its own scale. Select a name to open the author page.")}</p>' + 연대표()
+    본문 += f'<h2>{T("연대표", "Timeline")}</h2><p class="mini">{T("시대마다 눈금을 따로 두었습니다. 이름을 누르면 저자 쪽으로 갑니다. 점선 막대는 아직 번역이 없는 저자입니다.", "Each era has its own scale. Select a name to open the author page. Dashed bars mark authors with no translations yet.")}</p>' + 연대표(모두=True)
     for 시대 in LIB["eras"]:
-        여기 = [a for a in LIB["authors"] if a["era"] == 시대["id"]]
+        # 교회·문서 묶음을 앞에 두고 사람은 태어난 해 차례로 싣는다
+        여기 = sorted([a for a in LIB["authors"] if a["era"] == 시대["id"]],
+                    key=lambda a: 저자자세.get(a["id"], {}).get("born", 0))
         if not 여기:
             continue
         본문 += f'<h2>{e(시대["name"])} <span class="mini">{e(시대["range"])}</span></h2><div class="cards">'
@@ -940,7 +948,7 @@ def 저자쪽():
             if a["ready"]:
                 본문 += f'<a class="card" href="{{R}}{a["id"]}/">{머리}<span class="mini">{T(f"저작 {저작수}종", f"{저작수} work" + ("" if 저작수 == 1 else "s"))}</span></a>'
             else:
-                본문 += f'<div class="card soon">{머리}</div>'
+                본문 += f'<div class="card soon">{머리}<span class="mini">{T("번역 예정", "Planned")}</span></div>'
         본문 += "</div>"
     쪽들["authors/index.html"] = 틀("authors/index.html", T("저자", "Authors"), 본문, "authors", [("", SITE["name"]), (None, T("저자", "Authors"))])
     # 저자별 쪽

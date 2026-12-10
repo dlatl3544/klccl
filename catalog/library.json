@@ -63,14 +63,6 @@
       "era": "reformation"
     },
     {
-      "id": "fathers",
-      "name": "교부",
-      "life": "2–8세기",
-      "ready": false,
-      "desc": "아우구스티누스를 비롯한 라틴·그리스 교부 저작을 검토 중입니다.",
-      "era": "patristic"
-    },
-    {
       "id": "puritans",
       "name": "청교도",
       "life": "16–17세기",
@@ -212,6 +204,502 @@
       "desc": "런던의 독립파 목사이자 역사가. 『청교도 역사』(1732–1738)로 종교개혁부터 1688년까지 청교도와 비국교도의 역사를 기록했습니다.",
       "era": "post-reformation",
       "lang": "영어"
+    },
+    {
+      "id": "clement-rome",
+      "name": "로마의 클레멘스",
+      "life": "약 35–약 99",
+      "ready": false,
+      "desc": "1세기 말 로마 교회의 지도자. 고린도 교회의 분쟁을 두고 보낸 『클레멘스 1서』가 전해집니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "ignatius",
+      "name": "안디옥의 이그나티우스",
+      "life": "약 35–약 108",
+      "ready": false,
+      "desc": "안디옥 교회의 감독. 순교하러 로마로 끌려가는 길에 여러 교회와 폴리카르포스에게 일곱 편지를 썼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "polycarp",
+      "name": "폴리카르포스",
+      "life": "약 69–약 155",
+      "ready": false,
+      "desc": "서머나 교회의 감독이자 순교자. 『빌립보 교회에 보낸 편지』를 남겼고, 그의 순교 기록도 전해집니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "justin-martyr",
+      "name": "순교자 유스티누스",
+      "life": "약 100–약 165",
+      "ready": false,
+      "desc": "2세기의 변증가. 두 편의 『변증서』와 『유대인 트리폰과의 대화』에서 기독교 신앙을 변호했습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "irenaeus",
+      "name": "이레나이우스",
+      "life": "약 130–약 202",
+      "ready": false,
+      "desc": "리옹의 감독. 『이단 논박』에서 영지주의에 맞서 성경과 사도들의 가르침을 변호했습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "clement-alexandria",
+      "name": "알렉산드리아의 클레멘스",
+      "life": "약 150–약 215",
+      "ready": false,
+      "desc": "알렉산드리아의 교사. 『그리스인들에게 주는 권고』, 『교육자』, 『양탄자』를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "tertullian",
+      "name": "테르툴리아누스",
+      "life": "약 155–약 220",
+      "ready": false,
+      "desc": "카르타고의 라틴 교부. 『변증서』와 『프락세아스 논박』을 썼고, 라틴어 삼위일체 용어의 바탕을 놓았습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "hippolytus",
+      "name": "로마의 히폴리투스",
+      "life": "약 170–약 235",
+      "ready": false,
+      "desc": "로마 교회의 장로이자 저술가. 『다니엘서 주석』을 남겼고, 『모든 이단 논박』도 그의 저작으로 전해집니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "origen",
+      "name": "오리게네스",
+      "life": "약 185–약 254",
+      "ready": false,
+      "desc": "알렉산드리아와 카이사레아의 성경 주석가. 『헥사플라』, 『원리론』, 『켈수스 논박』을 남겼으며, 일부 가르침은 뒷날 교회에서 정죄되었습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "cyprian",
+      "name": "키프리아누스",
+      "life": "약 210–258",
+      "ready": false,
+      "desc": "카르타고의 감독이자 순교자. 『교회의 일치』와 많은 편지를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "eusebius",
+      "name": "카이사레아의 에우세비우스",
+      "life": "약 260–약 339",
+      "ready": false,
+      "desc": "카이사레아의 감독. 사도 시대부터 콘스탄티누스 때까지를 다룬 『교회사』를 썼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "athanasius",
+      "name": "아타나시우스",
+      "life": "약 296–373",
+      "ready": false,
+      "desc": "알렉산드리아의 감독. 아리우스파에 맞서 니케아 신앙을 지켰고, 『말씀의 성육신』과 『아리우스파 논박』을 썼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "hilary",
+      "name": "푸아티에의 힐라리우스",
+      "life": "약 310–약 367",
+      "ready": false,
+      "desc": "서방에서 아리우스파에 맞선 감독. 『삼위일체론』과 『시편 강해』를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "cyril-jerusalem",
+      "name": "예루살렘의 키릴루스",
+      "life": "약 313–386",
+      "ready": false,
+      "desc": "예루살렘의 감독. 세례 받을 이들에게 신앙을 가르친 『교리 강화』로 알려져 있습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "gregory-nazianzus",
+      "name": "나지안주스의 그레고리우스",
+      "life": "약 329–약 390",
+      "ready": false,
+      "desc": "카파도키아 교부. 콘스탄티노플에서 전한 다섯 편의 『신학 강화』로 삼위일체 신앙을 변호했습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "basil",
+      "name": "바실리우스",
+      "life": "약 330–379",
+      "ready": false,
+      "desc": "카이사레아의 감독이자 카파도키아 교부. 『성령론』과 『육일 창조 강해』를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "gregory-nyssa",
+      "name": "닛사의 그레고리우스",
+      "life": "약 335–약 395",
+      "ready": false,
+      "desc": "바실리우스의 아우이자 카파도키아 교부. 『에우노미우스 논박』과 『대교리 강화』를 썼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "ambrose",
+      "name": "암브로시우스",
+      "life": "약 339–397",
+      "ready": false,
+      "desc": "밀라노의 감독. 아우구스티누스에게 세례를 주었고, 『성직자의 의무』와 『신앙론』, 찬송을 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "jerome",
+      "name": "히에로니무스",
+      "life": "약 347–420",
+      "ready": false,
+      "desc": "성경 번역자이자 주석가. 라틴어 성경 불가타의 많은 부분을 옮겼고, 선지서 주석과 편지를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "chrysostom",
+      "name": "요한네스 크리소스토무스",
+      "life": "약 347–407",
+      "ready": false,
+      "desc": "안디옥의 설교자이자 콘스탄티노플의 감독. 마태복음, 요한복음, 바울 서신 등을 강해한 많은 설교를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "cyril-alexandria",
+      "name": "알렉산드리아의 키릴루스",
+      "life": "약 376–444",
+      "ready": false,
+      "desc": "알렉산드리아의 감독. 네스토리우스에 맞서 그리스도의 위격이 하나임을 변호했고, 『요한복음 주석』을 썼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "prosper",
+      "name": "아키텐의 프로스페르",
+      "life": "약 390–약 455",
+      "ready": false,
+      "desc": "아우구스티누스의 은혜 교리를 변호한 저술가. 『은혜 없는 자들에 관한 노래』와 『연대기』를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "theodoret",
+      "name": "키루스의 테오도레투스",
+      "life": "약 393–약 458",
+      "ready": false,
+      "desc": "키루스의 감독이자 주석가. 시편과 바울 서신 주석, 『교회사』를 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "leo",
+      "name": "레오 1세",
+      "life": "약 400–461",
+      "ready": false,
+      "desc": "로마의 감독. 그리스도의 두 본성을 다룬 『플라비아누스에게 보낸 편지』가 칼케돈 공의회에서 받아들여졌습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "fulgentius",
+      "name": "루스페의 풀겐티우스",
+      "life": "약 467–약 533",
+      "ready": false,
+      "desc": "북아프리카 루스페의 감독. 아우구스티누스를 따라 은혜와 예정을 가르쳤고, 『베드로에게 주는 신앙 규범』을 썼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "gregory-great",
+      "name": "그레고리우스 1세",
+      "life": "약 540–604",
+      "ready": false,
+      "desc": "로마의 감독. 『목회 규범』과 욥기 강해인 『욥기의 도덕적 해설』을 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "maximus",
+      "name": "고백자 막시무스",
+      "life": "약 580–662",
+      "ready": false,
+      "desc": "그리스도께 신적 의지와 인간적 의지가 모두 있음을 변호하다가 유배지에서 세상을 떠난 신학자입니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "bede",
+      "name": "베다",
+      "life": "약 673–735",
+      "ready": false,
+      "desc": "잉글랜드 재로의 수도사이자 주석가. 『잉글랜드인의 교회사』와 여러 성경 주석을 남겼습니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "john-damascus",
+      "name": "다마스쿠스의 요한네스",
+      "life": "약 675–749",
+      "ready": false,
+      "desc": "그리스 교부들의 가르침을 간추린 『정통 신앙 해설』을 남긴 신학자입니다.",
+      "era": "patristic"
+    },
+    {
+      "id": "wyclif",
+      "name": "존 위클리프",
+      "life": "약 1328–1384",
+      "ready": false,
+      "desc": "옥스퍼드의 신학자로 종교개혁의 선구자. 성경의 권위를 내세우며 교황제와 화체설을 비판했고, 그의 영향 아래 영어 성경이 번역되었습니다.",
+      "era": "medieval"
+    },
+    {
+      "id": "hus",
+      "name": "얀 후스",
+      "life": "약 1372–1415",
+      "ready": false,
+      "desc": "프라하의 설교자로 종교개혁의 선구자. 『교회론』을 썼고, 콘스탄츠 공의회에서 정죄되어 화형당했습니다.",
+      "era": "medieval"
+    },
+    {
+      "id": "capito",
+      "name": "볼프강 카피토",
+      "life": "1478–1541",
+      "ready": false,
+      "desc": "부처와 함께 스트라스부르의 종교개혁을 이끈 히브리어 학자. 하박국과 호세아 주석을 남겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "oecolampadius",
+      "name": "요하네스 외콜람파디우스",
+      "life": "1482–1531",
+      "ready": false,
+      "desc": "바젤의 종교개혁자. 이사야를 비롯한 선지서 주석을 썼고, 마르부르크 회담에 참여했습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "jud",
+      "name": "레오 유트",
+      "life": "1482–1542",
+      "ready": false,
+      "desc": "츠빙글리의 동역자. 취리히 성경 번역에 힘썼고 교리문답을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "zwingli",
+      "name": "울리히 츠빙글리",
+      "life": "1484–1531",
+      "ready": false,
+      "desc": "취리히의 종교개혁자. 『67개조 해설』과 『참 종교와 거짓 종교에 관한 주석』을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "bugenhagen",
+      "name": "요하네스 부겐하겐",
+      "life": "1485–1558",
+      "ready": false,
+      "desc": "비텐베르크의 목사이자 루터의 동역자. 북독일과 덴마크의 교회 규정을 만들었고 『시편 주석』을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "latimer",
+      "name": "휴 래티머",
+      "life": "약 1487–1555",
+      "ready": false,
+      "desc": "잉글랜드의 설교자이자 순교자. 우스터의 주교를 지냈고, 『쟁기의 설교』를 비롯한 설교를 남겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "coverdale",
+      "name": "마일스 커버데일",
+      "life": "1488–1569",
+      "ready": false,
+      "desc": "성경 번역자. 1535년에 처음으로 인쇄된 영어 성경 전서를 펴냈습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "farel",
+      "name": "기욤 파렐",
+      "life": "1489–1565",
+      "ready": false,
+      "desc": "제네바와 뇌샤텔의 종교개혁자. 칼빈을 제네바에 붙들었고, 『개요』(Sommaire)를 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "cranmer",
+      "name": "토머스 크랜머",
+      "life": "1489–1556",
+      "ready": false,
+      "desc": "캔터베리 대주교이자 순교자. 『공동기도서』를 엮고 잉글랜드 교회의 42개조를 작성했습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "jonas",
+      "name": "유스투스 요나스",
+      "life": "1493–1555",
+      "ready": false,
+      "desc": "비텐베르크의 신학자이자 루터의 동역자. 루터와 멜란히톤의 저작을 독일어와 라틴어로 옮겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "tyndale",
+      "name": "윌리엄 틴들",
+      "life": "약 1494–1536",
+      "ready": false,
+      "desc": "성경 번역자이자 순교자. 신약을 그리스어에서, 모세오경을 히브리어에서 영어로 옮겼고 『그리스도인의 순종』을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "hooper",
+      "name": "존 후퍼",
+      "life": "약 1495–1555",
+      "ready": false,
+      "desc": "글로스터의 주교이자 순교자. 취리히에서 불링거와 사귀었고, 십계명 해설을 남겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "melanchthon",
+      "name": "필립 멜란히톤",
+      "life": "1497–1560",
+      "ready": false,
+      "desc": "비텐베르크의 신학자이자 루터의 동역자. 『신학총론』을 쓰고 『아우크스부르크 신앙고백』을 작성했습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "brenz",
+      "name": "요하네스 브렌츠",
+      "life": "1499–1570",
+      "ready": false,
+      "desc": "뷔르템베르크의 루터파 종교개혁자. 교리문답과 많은 성경 주석을 남겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "vermigli",
+      "name": "피터 마터 버미글리",
+      "life": "1499–1562",
+      "ready": false,
+      "desc": "이탈리아 출신의 개혁파 신학자. 스트라스부르, 옥스퍼드, 취리히에서 가르쳤고, 로마서 주석과 『신학총론』이 전해집니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "a-lasco",
+      "name": "요하네스 아 라스코",
+      "life": "1499–1560",
+      "ready": false,
+      "desc": "폴란드 출신의 종교개혁자. 엠덴과 런던 피난민 교회를 이끌었고, 교회 규정서 『형식과 원리』를 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "ridley",
+      "name": "니콜라스 리들리",
+      "life": "약 1500–1555",
+      "ready": false,
+      "desc": "런던의 주교이자 순교자. 화체설에 맞서 『주의 만찬에 관한 짧은 선언』을 썼고, 래티머와 함께 화형당했습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "hamilton",
+      "name": "패트릭 해밀턴",
+      "life": "1504–1528",
+      "ready": false,
+      "desc": "스코틀랜드 종교개혁의 첫 순교자로 꼽히는 설교자. 율법과 복음을 다룬 『패트릭의 논제』를 남겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "viret",
+      "name": "피에르 비레",
+      "life": "1511–1571",
+      "ready": false,
+      "desc": "로잔의 종교개혁자이자 칼빈의 벗. 대화체로 쓴 『기독교 교훈』(Instruction chrestienne)을 남겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "hyperius",
+      "name": "안드레아스 히페리우스",
+      "life": "1511–1564",
+      "ready": false,
+      "desc": "마르부르크의 신학 교수. 설교학의 고전인 『설교 작성론』을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "wishart",
+      "name": "조지 위샤트",
+      "life": "약 1513–1546",
+      "ready": false,
+      "desc": "스코틀랜드의 설교자이자 순교자. 존 녹스에게 영향을 주었고, 『제1 스위스 신앙고백』을 영어로 옮겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "knox",
+      "name": "존 녹스",
+      "life": "약 1514–1572",
+      "ready": false,
+      "desc": "스코틀랜드의 종교개혁자. 『스코틀랜드 신앙고백』 작성에 참여했고, 『스코틀랜드 종교개혁사』를 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "zanchi",
+      "name": "히에로니무스 잔키우스",
+      "life": "1516–1590",
+      "ready": false,
+      "desc": "이탈리아 출신의 개혁파 신학자. 스트라스부르와 하이델베르크에서 가르쳤고, 하나님의 속성과 예정에 관한 저작을 남겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "jewel",
+      "name": "존 주얼",
+      "life": "1522–1571",
+      "ready": false,
+      "desc": "솔즈베리의 주교. 로마 교회에 맞서 『잉글랜드 교회 변증』을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "de-bres",
+      "name": "귀도 드 브레",
+      "life": "1522–1567",
+      "ready": false,
+      "desc": "저지대 지방의 개혁파 목사이자 순교자. 『벨기에 신앙고백』을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "chemnitz",
+      "name": "마르틴 켐니츠",
+      "life": "1522–1586",
+      "ready": false,
+      "desc": "루터파 신학자. 『트리엔트 공의회 검토』를 썼고, 『일치 신조』 작성에 참여했습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "datheen",
+      "name": "페트루스 다테누스",
+      "life": "약 1531–1588",
+      "ready": false,
+      "desc": "네덜란드 개혁교회의 목사. 제네바 시편가와 하이델베르크 요리문답을 네덜란드어로 옮겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "ursinus",
+      "name": "자카리아스 우르시누스",
+      "life": "1534–1583",
+      "ready": false,
+      "desc": "하이델베르크의 신학자. 『하이델베르크 요리문답』의 주된 작성자이며, 그 해설이 전해집니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "olevianus",
+      "name": "카스파르 올레비아누스",
+      "life": "1536–1587",
+      "ready": false,
+      "desc": "하이델베르크와 헤르보른에서 일한 개혁파 신학자. 언약 신학을 다룬 『은혜 언약의 본질』을 썼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "junius",
+      "name": "프란키스쿠스 유니우스",
+      "life": "1545–1602",
+      "ready": false,
+      "desc": "하이델베르크와 레이던의 신학 교수. 『참된 신학』을 썼고, 트레멜리우스와 함께 구약을 라틴어로 옮겼습니다.",
+      "era": "reformation"
+    },
+    {
+      "id": "melville",
+      "name": "앤드루 멜빌",
+      "life": "1545–1622",
+      "ready": false,
+      "desc": "녹스 뒤에 스코틀랜드 교회를 이끈 신학자. 장로교회 정치를 세운 『제2 치리서』 작성에 힘썼습니다.",
+      "era": "reformation"
     }
   ],
   "series": [
@@ -710,12 +1198,19 @@
     {
       "id": "patristic",
       "name": "교부 시대",
-      "range": "2–8세기"
+      "range": "1–8세기",
+      "split": [
+        250,
+        460
+      ]
     },
     {
       "id": "medieval",
       "name": "중세",
-      "range": "9–15세기"
+      "range": "9–15세기",
+      "split": [
+        1300
+      ]
     },
     {
       "id": "reformation",
