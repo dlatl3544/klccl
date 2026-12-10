@@ -1161,7 +1161,7 @@ def 신조쪽():
             줄 += f'<tr><td>{제목칸}</td><td>{e(T(x["year"], x.get("en_year", x["year"])))}</td><td>{e(T(x["lang"], x.get("en_lang", x["lang"])))}</td><td>{e(T(x["source"], x.get("en_source", x["source"])))}</td><td>{상태}</td></tr>'
         본문 += (f'<h3>{e(T(g["name"], g.get("en", g["name"])))}</h3><table class="t"><tr><th>{T("문서", "Document")}</th><th style="width:110px">{T("연도", "Year")}</th>'
                  f'<th style="width:150px">{T("원어", "Language")}</th><th style="width:170px">{T("저본", "Source edition")}</th><th style="width:70px">{T("상태", "Status")}</th></tr>{줄}</table>')
-    본문 += T('<p class="mini">저본은 Schaff, <i>The Creeds of Christendom</i>(1877, 1919년 4판), Niemeyer, <i>Collectio confessionum</i>(1840), Müller, <i>Die Bekenntnisschriften der reformierten Kirche</i>(1903), 칼빈 전집(CO), 멜란히톤 전집(CR), 웨스트민스터 문서 초판처럼 저작권이 소멸한 판본만 씁니다. 저작권이 있는 기존 한국어 번역은 참고하지 않고 원문에서 새로 옮깁니다.</p>',
+    본문 += T('<p class="mini">저본은 Schaff, <i>The Creeds of Christendom</i>(1877, 1919년 4판), Niemeyer, <i>Collectio confessionum</i>(1840), Müller, <i>Die Bekenntnisschriften der reformierten Kirche</i>(1903), 칼빈 전집(CO), 멜란히톤 전집(CR), 웨스트민스터 문서 초판처럼 저작권 보호 기간이 만료된 판본만 씁니다. 저작권이 있는 기존 한국어 번역은 참고하지 않고 원문에서 새로 옮깁니다.</p>',
               '<p class="mini">Only public-domain editions are used: Schaff, <i>The Creeds of Christendom</i> (1877; 4th ed. 1919), Niemeyer, <i>Collectio confessionum</i> (1840), Müller, <i>Die Bekenntnisschriften der reformierten Kirche</i> (1903), Calvin\'s collected works (CO), Melanchthon\'s collected works (CR), and the first editions of the Westminster documents. Existing Korean translations under copyright are not consulted; everything is translated afresh from the original.</p>')
     쪽들["creeds/index.html"] = 틀("creeds/index.html", T("신조", "Creeds"), 본문, "creeds",
                                 [("", SITE["name"]), (None, T("신조", "Creeds"))],
@@ -1826,7 +1826,7 @@ def 소개쪽들():
 <h2>옮기는 방식</h2><dl class="def">
 <dt>원어에서 직접</dt><dd>영어 번역을 거치지 않고 원문(프랑스어, 라틴어 등)에서 바로 옮깁니다.</dd>
 <dt>쪽 단위 대역</dt><dd>원문과 번역은 원전 쪽(예: CO 34:n) 단위로 맞대어 놓습니다. 쪽 표시 옆 「인용」을 누르면 인용 표기가 복사됩니다.</dd>
-<dt>문체</dt><dd>설교는 합쇼체로 옮깁니다. 성경 본문은 저작재산권이 소멸한 『성경전서 개역한글판』(1961)으로 통일합니다.</dd>
+<dt>문체</dt><dd>설교는 합쇼체로 옮깁니다. 성경 본문은 저작재산권 보호 기간이 만료된 『성경전서 개역한글판』(1961)으로 통일합니다.</dd>
 <dt>설교 첫머리 본문 상자</dt><dd>개역한글판 본문과, 칼빈이 설교 때 읽은 프랑스어 성경 본문을 옮긴 문장을 나란히 둡니다. 칼빈은 자기가 읽은 본문의 낱말을 짚어 설교하므로 두 본문을 함께 보아야 설교가 잘 이해됩니다. 칼빈 본문의 번역은 Claude가 프랑스어에서 옮긴 것이며, 원문은 그 아래에 그대로 둡니다.</dd>
 <dt>함께 싣는 성경 번역본</dt><dd>개역한글판 외에 제네바 성경(1599), 흠정역(KJV), World English Bible, Berean Standard Bible을 함께 싣습니다. 모두 저작권이 없는 퍼블릭 도메인 본문이며, 외국어 번역본은 대조용 참고 자료입니다. 외경(제2경전)은 싣지 않습니다.</dd>
 <dt>AI 번역판</dt><dd>번역에 생성형 AI(Claude)를 썼고, 신학 전문가의 감수는 거치지 않았습니다. 그래서 모든 번역은 「AI 번역판 · 신학 감수 전」입니다. 인용할 때는 원문(CO 권:쪽)을 확인해 주십시오.</dd></dl>

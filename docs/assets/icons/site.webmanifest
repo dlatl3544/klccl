@@ -2,7 +2,7 @@
   "id": "/",
   "name": "KLCCL 한국어 기독교 고전 도서관",
   "short_name": "KLCCL",
-  "description": "저작권이 소멸한 기독교 고전을 원문과 한국어 번역으로 나란히 읽는 공개 도서관",
+  "description": "저작권 보호 기간이 만료된 기독교 고전을 원문과 한국어 번역으로 나란히 읽는 공개 도서관",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "/?source=app",
