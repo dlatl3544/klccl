@@ -892,6 +892,9 @@ def 사이트맵(b: str):
                 or (p.startswith("en/") and (p[3:] in 본문경로 or 성경장쪽(p[3:])))):
             continue
         알맹이 = 내용[내용.find("<main"):].split('<footer class="foot">')[0]
+        글자리 = 알맹이.find('<article class="reader"')
+        if 글자리 >= 0:   # 읽기 쪽은 도구 단추가 아니라 글이 바뀌었는지만 본다
+            알맹이 = 알맹이[글자리:]
         표 = hashlib.md5(re.sub(r"\?v=\w+", "", 알맹이).encode("utf-8")).hexdigest()[:8]
         날 = 옛[p][1] if p in 옛 and 옛[p][0] == 표 else "" if 처음 else 오늘
         새[p] = [표, 날]
@@ -1761,7 +1764,6 @@ def 읽기쪽(w, u):
          f'<button class="btn" data-mode="fr">{T("원문", "Original")}</button></div>'
          f'<div class="seg" role="group" aria-label="{T("글자 크기", "Text size")}"><button class="btn" data-fs="-1">{T("가−", "A−")}</button><button class="btn" data-fs="1">{T("가+", "A+")}</button></div>'
          f'<input class="search" id="q" type="search" placeholder="{T("이 글에서 찾기 (한국어·원문)", "Find in this text (Korean or original)")}"><span class="hits" id="hits"></span>'
-         f'<button class="btn" id="copyText">{T("본문 복사", "Copy Korean text")}</button>'
          f'<button class="btn" id="ttsBtn" type="button" aria-pressed="false" title="{T("기기의 음성 기능으로 한국어 번역을 읽어 줍니다", "Reads the Korean translation aloud with your device’s text-to-speech")}">{T("소리로 듣기", "Listen")}</button>'
          + 공유단추() +
          f'<button class="btn fs-btn" id="fsBtn" aria-pressed="false" data-on="{T("전체화면", "Full screen")}" data-off="{T("전체화면 끝", "Exit full screen")}">{T("전체화면", "Full screen")}</button></div>'

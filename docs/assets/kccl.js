@@ -185,13 +185,6 @@
     if (f) { fs = Math.max(14, Math.min(24, fs + +f.dataset.fs)); store.set('fs', fs); apply() }
   };
   document.addEventListener('click', window.__kcclClick);
-
-  $('#copyText').onclick = () => {
-    const parts = [...reader.querySelectorAll('.head .no, .head .sub, .verse .ko, .row .ko p')].map(el => {
-      const c = el.cloneNode(true); c.querySelectorAll('sup').forEach(s => s.remove()); return c.textContent.trim();
-    });
-    copy(parts.join('\n\n') + T(`\n\n— ${info.site} 한국어판, CC0 1.0`, `\n\n— ${info.site} Korean edition, CC0 1.0`), T('이 설교의 한국어 본문을 복사했습니다', 'Copied the Korean text'));
-  };
 })();
 
 // 전체화면 읽기(이북처럼): 메뉴를 감추고 본문만. 같은 창에서 다음 편으로 넘어가도 유지한다
