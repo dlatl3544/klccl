@@ -395,7 +395,10 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
              f'<a class="btn{" on" if LANG == "en" else ""}" href="{영주소}" hreflang="en" lang="en">ENGLISH</a></div>')
     b = SITE.get("base_url", "").rstrip("/")
     대체 = (f'<link rel="alternate" hreflang="ko" href="{b}/{p}"><link rel="alternate" hreflang="en" href="{b}/en/{p}">'
-          if b and 경로 != "404.html" and not 본문쪽 else "")
+          if b and 경로 != "404.html" and not 본문쪽 and not 성경장쪽(경로) else "")
+    # 대표 주소(canonical): ?lang=en 이 붙은 주소와, 본문이 같은 영문판 성경 장은 한국어판 주소를 대표로 삼는다
+    if b and 경로 not in ("404.html", "offline.html"):
+        대체 = f'<link rel="canonical" href="{b}/{"en/" if LANG == "en" and not 성경장쪽(경로) else ""}{p}">' + 대체
     영어머리 = ("<script>if(/[?&]lang=en(&|$)/.test(location.search))document.documentElement.lang='en'</script>" if 본문쪽 else "")
     영어불러오기 = (f"<script>if(document.documentElement.lang==='en')document.write('<script src=\"{A}assets/ui-en/{영어사전이름(경로)}.js?v=__UIEN__\"><\\/script>')</script>\n"
                 if 본문쪽 else "")
@@ -538,7 +541,7 @@ def 바닥(R: str, 경로: str = "") -> str:
              f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · 방문자 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>바탕화면에 앱설치</button></div></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> · <a href="{R}mylib/">My library</a> · <a href="{R}feed.xml">RSS</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> · <a href="{R}mylib/">My library</a> · <a href="{R}../feed.xml">RSS</a> ·</span> '
              f'<span class="fg">As of {기준일}<span class="visits" hidden> · Visitors today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>Install as an app</button></div></footer>')
 
@@ -868,6 +871,34 @@ def 서가쪽():
           f'<p class="mini" id="count" aria-live="polite"></p><h2 class="sr-only">{T("책 목록", "List of books")}</h2><div class="shelfgrid" id="works">{칸}</div>'
           f'<p class="mini" id="empty" hidden>{T("조건에 맞는 책이 아직 없습니다.", "No books match these filters yet.")}</p>')
     쪽들["books/index.html"] = 틀("books/index.html", T("도서", "Books"), 본문, "books", [("", SITE["name"]), (None, T("도서", "Books"))], 하위="books", 하위목록=도서하위, 넓게=True)
+
+
+def 성경장쪽(경로: str) -> bool:
+    """개역한글판 본문이 실린 장별 쪽(bible/책/장.html)인가"""
+    return bool(re.fullmatch(r"bible/[^/]+/\d+\.html", 경로))
+
+
+def 사이트맵(b: str):
+    """sitemap.xml: 검색에 올릴 대표 주소만 싣는다. 넘김 쪽, 내 서재, 영문판 성경 장은 뺀다.
+    수정일(lastmod)은 본문이 실제로 바뀐 날만 적는다. 쪽별 본문 해시와 날짜를 catalog/sitemap_state.json 에 남겨 견준다
+    (처음 기록할 때는 바뀐 날을 모르므로 비워 둔다)"""
+    파일 = 뿌리 / "catalog" / "sitemap_state.json"
+    옛 = json.loads(파일.read_text(encoding="utf-8")) if 파일.exists() else {}
+    처음 = not 옛
+    오늘 = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+    새, 글 = {}, ""
+    for p, 내용 in 쪽들.items():
+        if (p == "404.html" or "mylib/" in p or 'http-equiv="refresh"' in 내용[:600]
+                or (p.startswith("en/") and (p[3:] in 본문경로 or 성경장쪽(p[3:])))):
+            continue
+        알맹이 = 내용[내용.find("<main"):].split('<footer class="foot">')[0]
+        표 = hashlib.md5(re.sub(r"\?v=\w+", "", 알맹이).encode("utf-8")).hexdigest()[:8]
+        날 = 옛[p][1] if p in 옛 and 옛[p][0] == 표 else "" if 처음 else 오늘
+        새[p] = [표, 날]
+        글 += f"<url><loc>{b}/{p.replace('index.html', '')}</loc>" + (f"<lastmod>{날}</lastmod>" if 날 else "") + "</url>"
+    파일.write_text("{\n" + ",\n".join(f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(v)}" for k, v in sorted(새.items())) + "\n}\n", encoding="utf-8")
+    (출력 / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{글}</urlset>', encoding="utf-8")
 
 
 def 연대표(강조: str = "", 시대들: list = None, 모두: bool = False) -> str:
@@ -1299,7 +1330,7 @@ def 시편찬송쪽():
             제목 = T(f"시편 {표}편", f"Psalm {표}")
             이동 = T(f"시편 {표}편 {라}로 이동", f"Go to Psalm {표}{라}")
             쪽들[f'psalter/{표:03d}.html'] = (f'<!DOCTYPE html><html lang="{T("ko", "en")}"><head><meta charset="utf-8">'
-                f'<meta http-equiv="refresh" content="0; url={첫}.html"><link rel="canonical" href="{첫}.html"><title>{제목}</title></head>'
+                f'<meta http-equiv="refresh" content="0; url={첫}.html"><link rel="canonical" href="{SITE.get("base_url", "").rstrip("/")}/{T("", "en/")}psalter/{첫}.html"><title>{제목}</title></head>'
                 f'<body><a href="{첫}.html">{이동}</a></body></html>')
 
 
@@ -2063,11 +2094,7 @@ def 쓰기():
     b = SITE.get("base_url", "").rstrip("/")
     (출력 / "robots.txt").write_text(f"User-agent: *\nAllow: /\n" + (f"Sitemap: {b}/sitemap.xml\n" if b else ""), encoding="utf-8")
     if b:
-        주소들 = "".join(f"<url><loc>{b}/{p.replace('index.html', '')}</loc></url>" for p in 쪽들
-                      if p != "404.html" and "mylib/" not in p and not (p.startswith("en/") and p[3:] in 본문경로))
-        (출력 / "sitemap.xml").write_text(
-            f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{주소들}</urlset>',
-            encoding="utf-8")
+        사이트맵(b)
 
 
 def 미리보기한장():
