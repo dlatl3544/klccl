@@ -973,7 +973,8 @@
   "도서 「시편, 원문에서 읽다」 1~8권 공개: 히브리어 원문(레닌그라드 사본)에서 옮긴 시편 150편의 새 번역. 1권은 전체 본문과 편별 개관, 2~8권은 모든 절을 사본과 옛 역본, 일곱 주석과 대조한 구절 상세 분석(번역 본문 v2.8, PDF 여덟 권 5,974쪽)": "Psalms, Read from the Original, vols. 1–8: a new Korean translation of all 150 Psalms from the Hebrew (Leningrad Codex). Volume 1 gives the full text with an overview of each psalm; volumes 2–8 analyze every verse against manuscripts, ancient versions, and seven commentaries (translation v2.8; eight PDFs, 5,974 pages)",
   "도서 「베자의 신학 논고집 1」 공개: 1582년 제네바판 제1권의 논고 열여섯 편(신앙고백, 이단자 처벌, 예정, 주의 만찬, 그리스도의 두 본성, 삼위일체, 교리문답)과 권두·권말 자료를 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함(PDF 2,271쪽, 부록 4종)": "Book: Beza's Theological Treatises, Vol. 1 published: the sixteen treatises of the 1582 Geneva edition (confession of faith, punishment of heretics, predestination, the Lord's Supper, the two natures of Christ, the Trinity, catechisms) with front and back matter, alongside the Latin original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog (PDF 2,271 pages, four appendices)",
   "신조 「잉글스의 어린이 요리문답」 공개: 1840년 필라델피아 장로교 출판부가 소요리문답 입문으로 펴낸 어린이용 문답 145문과 '부모와 교사들에게' 머리말을 원판 영어 본문과 문답 단위로 나란히": "New creed: Joseph P. Engles' Catechism for Young Children (Philadelphia: Presbyterian Board of Publication, 1840), the 145-question introduction to the Shorter Catechism with its preface 'To Parents and Teachers', read question by question alongside the original English text",
-  "신조 세 편 공개: 「우르시누스 소요리문답」(1562, 라틴어 108문), 「크레이그 요리문답」(1581, 스코틀랜드, 1581년 왕의 신앙고백 포함), 「간추린 하이델베르크」(Kort Begrip, 1608/1611, 네덜란드어 74문). 각 책에 저자와 시대 배경, 신학을 다룬 책 소개를 붙임": "Three catechisms published: Ursinus' Catechesis minor (1562, Latin, 108 questions), Craig's Catechism (1581, Scotland, with the King's Confession of 1581), and the Kort Begrip (1608/1611, Dutch, 74 questions), each with an introduction to the author, historical background, and theology"
+  "신조 세 편 공개: 「우르시누스 소요리문답」(1562, 라틴어 108문), 「크레이그 요리문답」(1581, 스코틀랜드, 1581년 왕의 신앙고백 포함), 「간추린 하이델베르크」(Kort Begrip, 1608/1611, 네덜란드어 74문). 각 책에 저자와 시대 배경, 신학을 다룬 책 소개를 붙임": "Three catechisms published: Ursinus' Catechesis minor (1562, Latin, 108 questions), Craig's Catechism (1581, Scotland, with the King's Confession of 1581), and the Kort Begrip (1608/1611, Dutch, 74 questions), each with an introduction to the author, historical background, and theology",
+  "도서 「베자의 신학 논고집 2」 공개: 1582년 제네바판 제2권의 논고 열 편(일부다처, 파혼과 이혼, 교회들의 평화, 플라키우스·보두앵·젤네커·생트에 대한 답변)과 권두·권말 자료를 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 다시 편집함(PDF PAGES쪽, 책 소개와 부록 4종)": "Book: Beza's Theological Treatises, Vol. 2 published: the ten treatises of the 1582 Geneva edition (polygamy, repudiation and divorce, peace of the churches, replies to Flacius, Baudouin, Selnecker and de Sainctes) with front and back matter, alongside the Latin original. Re-edited from AI translation material published on the HEIMATSUCHE blog (PDF PAGES pages, book introduction and four appendices)"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2502,6 +2503,18 @@
    "source_short": "Henry, A Scripture-Catechism (1703); bpc.org transcription collated with the New York ed. of 1846",
    "volumes": {
     "1": "Matthew Henry's Scripture Catechism"
+   }
+  },
+  "beza/tractationes-theologicae-2": {
+   "title": "Theological Treatises, Vol. 2",
+   "cite_title": "Theological Treatises",
+   "summary": "Volume 2 of Beza's Tractationes theologicae (Geneva 1582, second edition revised by the author): the treatises on polygamy and on repudiation and divorce, the counsel on establishing peace among the Christian churches addressed to the Emperor and the Estates at Augsburg, and the replies and apologies against Matthias Flacius Illyricus, François Baudouin, Nikolaus Selnecker and Claude de Sainctes. Re-edited by KLCCL from AI translation material published on the HEIMATSUCHE blog (the first two treatises and the front and back matter checked sentence by sentence against the Latin; the other eight revised for style, terms and format only).",
+   "orig_label": "Original (Latin, Geneva 1582)",
+   "unit": "Treatise",
+   "units": "treatises",
+   "source_short": "Geneva 1582 edition",
+   "volumes": {
+    "2": "Theological Treatises, Vol. 2"
    }
   }
  },

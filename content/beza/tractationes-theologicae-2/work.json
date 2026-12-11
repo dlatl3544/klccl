@@ -1,0 +1,63 @@
+{
+  "id": "tractationes-theologicae-2",
+  "author": "beza",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "신학 논고집 2",
+  "cite_title": "신학 논고집",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, 1582년 제네바판)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1582년 제네바판",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "라틴어 원서의 쪽",
+  "summary": "테오도르 베자의 『신학 논고집』 제2권(1582년 제네바 제2판)입니다. 혼인에 관한 두 논고(「일부다처에 관하여」, 「파혼과 이혼에 관하여」), 아우크스부르크에 모인 황제와 제국 신분들에게 드린 「기독교 교회들의 평화 수립에 관한 제언」, 그리고 마티아스 플라키우스 일리리쿠스, 프랑수아 보두앵, 니콜라우스 젤네커, 클로드 드 생트에 맞서 주의 만찬과 개혁 교회를 변호한 답변과 변론까지 논고 열 편과 권두·권말 자료를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 다시 편집했습니다(앞의 두 논고와 권두·권말 자료는 라틴어 원문과 문장 단위로 대조, 나머지 여덟 편은 문체·용어·형식만 고침).",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문(1582년 제네바판)의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Latin original (Geneva 1582).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 2,
+      "title": "신학 논고집 2 (1582년판 제2권)",
+      "from": 1,
+      "to": 14,
+      "co": null,
+      "labels": [
+        "표제지와 수록 목록",
+        "월터 밀드메이 경에게 드리는 헌정사",
+        "일부다처에 관하여",
+        "파혼과 이혼에 관하여",
+        "기독교 교회들의 평화 수립에 관한 제언",
+        "그리스도의 몸과 피가 거룩한 표징과 이루는 성례적 결합의 변호",
+        "배교자 프랑수아 보두앵 에케볼리우스의 모욕에 대한 답변",
+        "니콜라우스 젤네커에게 보내는 첫째 답변",
+        "니콜라우스 젤네커에게 보내는 둘째 답변",
+        "니콜라우스 젤네커의 닭 울음소리에 대한 셋째 변론",
+        "클로드 드 생트 수사에 대한 첫째 변론",
+        "클로드 드 생트 수사의 답변에 대한 둘째 변론",
+        "주제와 견해의 색인",
+        "성경 구절 색인, 인쇄업자가 독자에게, 정오표"
+      ],
+      "pdf": "2612111152_베자의_신학논고집_2권_AI번역판.pdf",
+      "pdf_pages": 1427,
+      "pdf_size": 4867220
+    }
+  ],
+  "source_note": "라틴어: Theodorus Beza, Tractationum theologicarum volumen alterum, Genevae: E. Vignon, 1582(제2판). 취리히 중앙도서관 소장본(D 7 l G), e-rara 공개 스캔본(doi:10.3931/e-rara-16319)을 기계로 읽은 글자층. 바탕 자료: HEIMATSUCHE 블로그 「테오도르 베자 - 신학 논고집 전 3권」(https://heimatsuche.tistory.com/161)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 14,
+      "title": "테오도르 베자 - 신학 논고집 전 3권",
+      "url": "https://heimatsuche.tistory.com/161"
+    }
+  ]
+}

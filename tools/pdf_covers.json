@@ -1939,6 +1939,27 @@
    "blurb": "칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제1권입니다. 「기독교 신앙고백」과 「기독교 문답 소책자」, 이단자 처벌에 관한 논고, 예정의 도표, 주의 만찬과 그리스도의 두 본성을 둘러싼 루터파 신학자들과의 논쟁, 카스텔리옹에 대한 답변을 담았습니다.",
    "author_id": "beza",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/beza/tractationes-theologicae-2/pdf/*베자의_신학논고집_2권*.pdf",
+   "series": "개혁파 고전 · 테오도르 베자",
+   "vol": 2,
+   "badge": "제2권 · 논고 열 편",
+   "badge_b": "라틴어, 1582년 제네바판",
+   "title": "신학 논고집",
+   "title_b": [
+    "베자의",
+    "신학 논고집"
+   ],
+   "sub": [
+    "일부다처와 이혼 · 교회의 평화 · 플라키우스 · 보두앵 · 젤네커 · 생트에 대한 답변"
+   ],
+   "latin": "Tractationum theologicarum volumen alterum",
+   "author": "테오도르 베자 지음",
+   "source": "라틴어 저본: Tractationum theologicarum volumen alterum, Genevae 1582(제2판), 취리히 중앙도서관 소장본 e-rara 스캔.",
+   "blurb": "칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제2권입니다. 일부다처와 파혼·이혼에 관한 두 논고, 교회들의 평화에 관한 제언, 그리고 플라키우스 일리리쿠스·보두앵·젤네커·클로드 드 생트에 맞서 주의 만찬과 개혁 교회를 변호한 답변과 변론을 담았습니다.",
+   "author_id": "beza",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   }
  ],
  "authors": {
