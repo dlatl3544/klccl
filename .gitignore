@@ -1,0 +1,8 @@
+__pycache__/
+docs_preview.html
+
+# 권별 PDF는 Dropbox 공유 링크(work.json volumes[].pdf_url)로 내보내고 저장소에는 두지 않는다
+content/*/*/pdf/*.pdf
+# 시편찬송 낱장 악보 PDF(Dropbox 링크: content/psalter/genevan/pdf_links.json)와 MusicXML은 PC에만 둔다
+content/psalter/genevan/pdf/
+content/psalter/genevan/xml/
