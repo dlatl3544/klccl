@@ -540,21 +540,26 @@ def 소개팝업() -> str:
 </div></div></template>"""
 
 
-def 유튜브고리(이름: str) -> str:
-    """바닥글의 유튜브 채널 고리(site.json contact.youtube가 있을 때만)"""
+def 유튜브고리(이름: str, A: str) -> str:
+    """바닥글의 유튜브 채널 고리(site.json contact.youtube가 있을 때만).
+    공식 YouTube 아이콘(빨간색, brand.youtube에서 받음)을 모양과 색을 바꾸지 않고 크기만 줄여 쓴다.
+    브랜드 지침: 아이콘을 고리로 쓰는 것은 연결 대상이 유튜브 채널일 때만"""
     u = SITE["contact"].get("youtube", "")
-    return f' · <a href="{e(u)}" target="_blank" rel="noopener">{이름}</a>' if u else ""
+    if not u:
+        return ""
+    return (f' · <a class="yt-link" href="{e(u)}" target="_blank" rel="noopener">'
+            f'<img class="yt-icon" src="{A}assets/icons/youtube.png?v={판표("icons/youtube.png")}" alt="" width="20" height="14">{이름}</a>')
 
 
 def 바닥(R: str, 경로: str = "") -> str:
     시편쪽 = 경로.startswith(("psalter/", "klccl/genevan-psalter/"))   # 시편찬송은 CC0만 적는다
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
     return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> · <a href="{R}mylib/">내 서재</a> · <a href="{R}feed.xml">RSS</a>{유튜브고리("유튜브")} ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> · <a href="{R}mylib/">내 서재</a> · <a href="{R}feed.xml">RSS</a>{유튜브고리("유튜브", R)} ·</span> '
              f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · <a href="https://klccl.goatcounter.com/" target="_blank" rel="noopener">방문자</a> 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>바탕화면에 앱설치</button></div></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> · <a href="{R}mylib/">My library</a> · <a href="{R}../feed.xml">RSS</a>{유튜브고리("YouTube")} ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> · <a href="{R}mylib/">My library</a> · <a href="{R}../feed.xml">RSS</a>{유튜브고리("YouTube", R + "../")} ·</span> '
              f'<span class="fg">As of {기준일}<span class="visits" hidden> · <a href="https://klccl.goatcounter.com/" target="_blank" rel="noopener">Visitors</a> today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>Install as an app</button></div></footer>')
 
