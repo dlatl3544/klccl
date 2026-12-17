@@ -417,7 +417,8 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
                        "alternateName": [SITE["name"], SITE["en"]], "url": f"{b}/", "inLanguage": T("ko", "en"),
                        "description": SITE["tagline"],
                        "publisher": {"@type": "Organization", "name": SITE["name"], "url": f"{b}/",
-                                     "logo": {"@type": "ImageObject", "url": f"{b}/assets/icons/icon-512.png"}}})
+                                     "logo": {"@type": "ImageObject", "url": f"{b}/assets/icons/icon-512.png"},
+                                     **({"sameAs": [SITE["contact"]["youtube"]]} if SITE["contact"].get("youtube") else {})}})
         if 빵 and len(빵) > 1:
             뿌리주소 = f"{b}/{'en/' if LANG == 'en' else ''}"
             자료.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -539,15 +540,21 @@ def 소개팝업() -> str:
 </div></div></template>"""
 
 
+def 유튜브고리(이름: str) -> str:
+    """바닥글의 유튜브 채널 고리(site.json contact.youtube가 있을 때만)"""
+    u = SITE["contact"].get("youtube", "")
+    return f' · <a href="{e(u)}" target="_blank" rel="noopener">{이름}</a>' if u else ""
+
+
 def 바닥(R: str, 경로: str = "") -> str:
     시편쪽 = 경로.startswith(("psalter/", "klccl/genevan-psalter/"))   # 시편찬송은 CC0만 적는다
     # 바닥글은 세 덩어리로 묶는다. 창이 좁아지면 덩어리 중간이 아니라 덩어리 사이에서 줄이 바뀐다
     return T(f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · 번역문 CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> · <a href="{R}mylib/">내 서재</a> · <a href="{R}feed.xml">RSS</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI 번역판 · 신학 감수 전 · "}<a href="{R}about/principles/">원칙</a> · <a href="{R}about/contribute/">오류 제보·번역 신청</a> · <a href="{R}about/accessibility/">접근성</a> · <a href="{R}mylib/">내 서재</a> · <a href="{R}feed.xml">RSS</a>{유튜브고리("유튜브")} ·</span> '
              f'<span class="fg">기준일 {기준일}<span class="visits" hidden> · <a href="https://klccl.goatcounter.com/" target="_blank" rel="noopener">방문자</a> 오늘 <b data-v="today">-</b> · 전체 <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>바탕화면에 앱설치</button></div></footer>',
              f'<footer class="foot"><span class="fg">{e(SITE["name"])} {e(SITE["full"])} · Translations CC0 1.0 ·</span> '
-             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> · <a href="{R}mylib/">My library</a> · <a href="{R}../feed.xml">RSS</a> ·</span> '
+             f'<span class="fg">{"" if 시편쪽 else "AI translation · not yet theologically reviewed · "}<a href="{R}about/principles/">Principles</a> · <a href="{R}about/contribute/">Report errors &amp; requests</a> · <a href="{R}about/accessibility/">Accessibility</a> · <a href="{R}mylib/">My library</a> · <a href="{R}../feed.xml">RSS</a>{유튜브고리("YouTube")} ·</span> '
              f'<span class="fg">As of {기준일}<span class="visits" hidden> · <a href="https://klccl.goatcounter.com/" target="_blank" rel="noopener">Visitors</a> today <b data-v="today">-</b> · total <b data-v="total">-</b></span></span>'
              f'<div class="app-install" hidden><button type="button" class="btn on install-btn" data-install><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg>Install as an app</button></div></footer>')
 
