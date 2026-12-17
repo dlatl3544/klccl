@@ -446,7 +446,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs')}}catch(e){{}}</script>
 <link rel="icon" href="{A}assets/icons/favicon.ico?v={판표("icons/favicon.ico")}" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png?v={판표("icons/favicon-32x32.png")}"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png?v={판표("icons/favicon-16x16.png")}">
-<link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png?v={판표("icons/apple-touch-icon.png")}"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
+<link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png?v={판표("icons/apple-touch-icon.png")}"><link rel="manifest" href="{A}assets/icons/site.webmanifest?v={판표("icons/icon-512.png")}"><meta name="theme-color" content="#1d1b18">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="{e(SITE['name'])}"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
 <body data-root="{R}" data-assets="{A}" data-url="{e(쪽주소)}" data-report="{e(SITE["contact"].get("report_url", ""))}" data-email="{e(SITE["contact"].get("email", ""))}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
@@ -2249,7 +2249,16 @@ def 쓰기():
     판 = hashlib.md5((틀글 + 판표("kccl.css") + 판표("kccl.js") + 판표("reader.js") + 판표("icons/icon-192.png")
                      + 판표("icons/icon-512.png") + 판표("icons/favicon-32x32.png")).encode("utf-8")).hexdigest()[:10]
     미리 = ["offline.html", f"assets/kccl.css?v={판표('kccl.css')}", f"assets/kccl.js?v={판표('kccl.js')}",
-            "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/favicon-32x32.png"]
+            f"assets/icons/icon-192.png?v={판표('icons/icon-192.png')}", f"assets/icons/icon-512.png?v={판표('icons/icon-512.png')}",
+            f"assets/icons/favicon-32x32.png?v={판표('icons/favicon-32x32.png')}"]
+    # 앱 설치 정보(site.webmanifest)의 아이콘 주소에 판표를 붙인다. 아이콘 그림을 바꾸면 주소가 바뀌어
+    # 브라우저(특히 Edge·Chrome의 앱 설치)가 예전에 받아 둔 아이콘을 쓰지 않고 새로 받는다
+    mf = 출력 / "assets" / "icons" / "site.webmanifest"
+    if mf.exists():
+        글 = mf.read_text(encoding="utf-8")
+        for 이름 in ("icon-192.png", "icon-512.png"):
+            글 = 글.replace(f'"/assets/icons/{이름}"', f'"/assets/icons/{이름}?v={판표("icons/" + 이름)}"')
+        mf.write_text(글, encoding="utf-8")
     (출력 / "sw.js").write_text(틀글.replace("__VER__", 판).replace("__PRECACHE__", json.dumps(미리)), encoding="utf-8")
     # 오프라인 안내 쪽은 아무 주소에서나 대신 열리므로, 링크와 스타일이 사이트 뿌리를 기준으로 풀리게 <base> 를 단다
     (출력 / "offline.html").write_text(틀("offline.html", "오프라인", (

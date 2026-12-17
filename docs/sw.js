@@ -8,7 +8,7 @@ const 바탕함 = 'klccl-shell-' + 판;   // 판이 바뀌면 새로 만든다
 const 쪽함 = 'klccl-pages';            // 읽은 쪽(판이 바뀌어도 남긴다)
 const 자료함 = 'klccl-media';          // 그림·글꼴·자료
 const 쪽한도 = 400, 자료한도 = 600;
-const 미리받기 = ["offline.html", "assets/kccl.css?v=e4e533ee", "assets/kccl.js?v=e613e029", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/favicon-32x32.png"];   // 오프라인 안내 쪽과 그 쪽이 쓰는 스타일·스크립트·아이콘
+const 미리받기 = ["offline.html", "assets/kccl.css?v=e4e533ee", "assets/kccl.js?v=e613e029", "assets/icons/icon-192.png?v=64a1f587", "assets/icons/icon-512.png?v=f1998d88", "assets/icons/favicon-32x32.png?v=7aae0fa1"];   // 오프라인 안내 쪽과 그 쪽이 쓰는 스타일·스크립트·아이콘
 
 self.addEventListener('install', ev => {
   ev.waitUntil(caches.open(바탕함).then(c => c.addAll(미리받기.map(u => new URL(u, self.registration.scope)))).then(() => self.skipWaiting()));
