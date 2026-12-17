@@ -49,7 +49,7 @@
     if (p) { closePicks(); const c = p.querySelector('.pick-cur'); if (c) c.focus() }
   });
   // 화면이 넓어지면 펼친 칸을 닫아 둔다
-  if (window.matchMedia) { const mq = matchMedia('(max-width: 700px)'); (mq.addEventListener ? mq.addEventListener('change', () => closePicks()) : mq.addListener(() => closePicks())) }
+  if (window.matchMedia) { const mq = matchMedia('(max-width: 1400px)'); (mq.addEventListener ? mq.addEventListener('change', () => closePicks()) : mq.addListener(() => closePicks())) }
 
   // SHOP: 갈래 거르기(전체·번역서·연구서 등)
   const prods = $('#prods');
