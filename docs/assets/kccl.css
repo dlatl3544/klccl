@@ -731,3 +731,26 @@ a.tl-name:hover{color:var(--gold);text-decoration:underline}
 .ft-h{font-size:16px;margin:0 0 10px;padding-top:14px;border-top:1px solid var(--line)}
 .res.ft p{margin:6px 0 0;font-size:13.5px;line-height:1.65;color:var(--ink);font-family:var(--serif)}
 .res.ft p mark{background:var(--hl);color:inherit;padding:0 1px;border-radius:2px}
+
+/* ---------- 문단별 오류 제보 양식 ---------- */
+.rp-dlg{border:1px solid var(--line);border-radius:14px;padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--paper);color:var(--ink);box-shadow:0 18px 48px rgba(0,0,0,.25)}
+.rp-dlg::backdrop{background:rgba(0,0,0,.45)}
+.rp-form{padding:18px 20px 16px;display:flex;flex-direction:column;gap:12px;font-family:var(--sans)}
+.rp-head{display:flex;align-items:center;font-size:16px}
+.rp-x{margin-left:auto;border:0;background:none;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:0 4px}
+.rp-where{background:var(--box);border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.6}
+.rp-where span{color:var(--muted);margin-right:6px}
+.rp-l{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:600}
+.rp-l small{font-weight:400;color:var(--muted);font-size:12px}
+.rp-l textarea,.rp-l input{font:inherit;font-weight:400;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
+.rp-kinds{display:flex;flex-wrap:wrap;gap:6px;font-weight:400}
+.rp-kinds input{position:absolute;opacity:0;pointer-events:none}
+.rp-kinds span{display:inline-block;font-size:13px;padding:4px 11px;border:1px solid var(--line);border-radius:99px;cursor:pointer}
+.rp-kinds input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.rp-kinds input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.rp-hp{position:absolute;left:-9999px;width:1px;height:1px}
+.rp-msg{margin:0;font-size:13px;color:#b3412e;min-height:1em}
+.rp-btns{display:flex;justify-content:flex-end;gap:8px}
+.rp-send[disabled]{opacity:.6;cursor:default}
+.rp-done{text-align:center;padding:18px 6px 6px}
+.rp-done p{font-size:13.5px;color:var(--muted)}

@@ -257,6 +257,108 @@
   { const q0 = new URLSearchParams(location.search).get('q'); if (q0 && $('#q')) { $('#q').value = q0; setTimeout(doSearch, 50) } }
 
   const info = reader.dataset;   // data-cite-title, data-no, data-vol
+  // ---------- 문단별 오류 제보 ----------
+  // 문단 머리의 '제보' 단추 → 위치(저자·저작·편·쪽·문단 주소)와 고른 글이 채워진 양식.
+  // 보내면 구글 시트(Apps Script 웹 앱, body의 data-report)에 한 줄로 쌓인다. 주소가 없으면 메일로 보낸다.
+  // 한 사람(같은 브라우저)은 한 건을 보낸 뒤 1분 동안 다시 보낼 수 없다.
+  const 제보간격 = 60 * 1000;
+  // 단추를 누르는 순간 고른 글이 풀리는 브라우저가 있어, 문단에서 고른 글을 그때그때 기억해 둔다
+  const 마지막고른 = { text: '', node: null };
+  document.addEventListener('selectionchange', () => {
+    const sel = window.getSelection && window.getSelection();
+    const t = sel ? String(sel).trim() : '';
+    if (t && sel.anchorNode && sel.anchorNode.parentElement && sel.anchorNode.parentElement.closest('section.row')) { 마지막고른.text = t; 마지막고른.node = sel.anchorNode }
+  });
+  function 제보남은초() {
+    const t = +(store.get('reportAt') || 0);
+    return Math.max(0, Math.ceil((t + 제보간격 - Date.now()) / 1000));
+  }
+  function 제보아이디() {
+    let id = store.get('reportId');
+    if (!id) { id = Math.random().toString(36).slice(2, 10) + Date.now().toString(36); store.set('reportId', id) }
+    return id;
+  }
+  function openReport(btn) {
+    const row = btn.closest('section.row');
+    const ko = row && row.querySelector('.ko');
+    const 쪽 = btn.dataset.reportP;
+    // 문단에서 글을 골라 두었으면 '문제가 되는 곳'에 미리 넣는다(이 문단 안에서 고른 것만)
+    const 고른 = 마지막고른.text && row && row.contains(마지막고른.node) ? 마지막고른.text.slice(0, 500) : '';
+    const og = document.querySelector('meta[property="og:url"]');
+    const 주소 = ((og && og.content) || location.href.split('#')[0].split('?')[0]) + '#p' + 쪽;
+    const 위치 = `${info.author}, ${EN ? info.citeTitle : '「' + info.citeTitle + '」'} ${info.label || ''} · ${(info.citePre || '') + 쪽 + (info.citePost || '')}`;
+    let dlg = $('#reportDlg');
+    if (dlg) dlg.remove();
+    const 종류 = EN ? ['Mistranslation', 'Omission', 'Awkward wording', 'Bible reference', 'Terminology', 'Typo', 'Other']
+                   : ['오역', '빠진 문장', '어색한 표현', '성경 구절', '용어', '오탈자', '기타'];
+    dlg = document.createElement('dialog');
+    dlg.id = 'reportDlg'; dlg.className = 'rp-dlg';
+    dlg.innerHTML = `<form method="dialog" class="rp-form">
+      <div class="rp-head"><b>${T('이 문단의 오류 제보', 'Report an error in this passage')}</b><button type="button" class="rp-x" aria-label="${T('닫기', 'Close')}">×</button></div>
+      <div class="rp-where"><span>${T('위치', 'Location')}</span> ${esc(위치)}</div>
+      <label class="rp-l">${T('문제가 되는 곳', 'The problem text')}<small>${T('문단에서 글을 골라 두면 자동으로 채워집니다', 'Select text in the passage first to fill this in')}</small>
+        <textarea name="quote" rows="2" maxlength="500">${esc(고른)}</textarea></label>
+      <div class="rp-l">${T('종류', 'Type')}<div class="rp-kinds">${종류.map((k, i) => `<label><input type="radio" name="kind" value="${esc(k)}"${i === 0 ? ' checked' : ''}><span>${esc(k)}</span></label>`).join('')}</div></div>
+      <label class="rp-l">${T('고친 문장 제안', 'Suggested wording')} <small>${T('선택', 'optional')}</small><textarea name="suggest" rows="2" maxlength="1000"></textarea></label>
+      <label class="rp-l">${T('까닭', 'Reason')} <small>${T('선택 · 원문 근거나 어색한 까닭', 'optional · evidence from the original, or why it reads oddly')}</small><textarea name="reason" rows="2" maxlength="1500"></textarea></label>
+      <label class="rp-l">${T('연락받을 이메일', 'Email for follow-up')} <small>${T('선택 · 반영 여부를 알려 드릴 때만 씁니다', 'optional · used only to tell you about the outcome')}</small><input name="email" type="email" maxlength="120" placeholder="name@example.com"></label>
+      <input name="website" class="rp-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="rp-msg" role="status"></p>
+      <div class="rp-btns"><button type="button" class="btn rp-cancel">${T('취소', 'Cancel')}</button><button type="submit" class="btn on rp-send">${T('보내기', 'Send')}</button></div>
+    </form>`;
+    document.body.appendChild(dlg);
+    const f = dlg.querySelector('form'), msg = dlg.querySelector('.rp-msg'), send = dlg.querySelector('.rp-send');
+    const close = () => { dlg.close(); dlg.remove() };
+    dlg.querySelector('.rp-x').onclick = close; dlg.querySelector('.rp-cancel').onclick = close;
+    dlg.addEventListener('click', ev => { if (ev.target === dlg) close() });   // 바깥(어두운 곳)을 누르면 닫힘
+    // 1분 제한: 남은 시간을 보내기 단추에 보인다
+    let tick = null;
+    function 막기() {
+      const n = 제보남은초();
+      send.disabled = n > 0;
+      send.textContent = n > 0 ? T(`${n}초 뒤에 보낼 수 있습니다`, `Wait ${n}s`) : T('보내기', 'Send');
+      if (n > 0 && !tick) tick = setInterval(() => { 막기(); if (!제보남은초()) { clearInterval(tick); tick = null } }, 1000);
+    }
+    막기();
+    f.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      if (제보남은초() > 0) { 막기(); return }
+      const v = Object.fromEntries(new FormData(f));
+      if (v.website) { close(); return }   // 자동 입력 봇(숨긴 칸을 채움)
+      if (!v.quote.trim() && !v.suggest.trim() && !v.reason.trim()) {
+        msg.textContent = T('문제가 되는 곳이나 제안, 까닭 가운데 하나는 적어 주십시오.', 'Fill in at least the problem text, a suggestion, or a reason.');
+        return;
+      }
+      const data = {
+        author: info.author || '', work: info.citeTitle || '', unit: info.label || '', page: (info.citePre || '') + 쪽 + (info.citePost || ''),
+        url: 주소, kind: v.kind, quote: v.quote.trim(), suggest: v.suggest.trim(), reason: v.reason.trim(), email: v.email.trim(),
+        paragraph: ko ? ko.innerText.replace(/^한국어 번역\s*/, '').trim().slice(0, 3000) : '',
+        lang: EN ? 'en' : 'ko', client: 제보아이디(), ua: navigator.userAgent.slice(0, 200)
+      };
+      const 받는곳 = document.body.dataset.report;
+      send.disabled = true; msg.textContent = T('보내는 중…', 'Sending…');
+      try {
+        if (받는곳) {
+          // Apps Script 웹 앱은 다른 도메인이라 응답을 읽지 않는 방식(no-cors)으로 보낸다. 본문은 JSON 글
+          await fetch(받는곳, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
+        } else {
+          // 받는 곳이 아직 없으면 메일 앱으로(내용을 채워서)
+          const 메일 = document.body.dataset.email || '';
+          const 본문 = `${T('위치', 'Location')}: ${위치}\n${T('주소', 'Link')}: ${주소}\n${T('종류', 'Type')}: ${data.kind}\n${T('문제가 되는 곳', 'Problem text')}: ${data.quote}\n${T('제안', 'Suggestion')}: ${data.suggest}\n${T('까닭', 'Reason')}: ${data.reason}`;
+          location.href = `mailto:${메일}?subject=${encodeURIComponent('[KLCCL 제보] ' + 위치)}&body=${encodeURIComponent(본문)}`;
+        }
+        store.set('reportAt', String(Date.now()));
+        f.innerHTML = `<div class="rp-done"><b>${T('보냈습니다. 고맙습니다.', 'Sent. Thank you.')}</b><p>${T('확인한 뒤 번역에 반영하고, 고친 내용은 판 기록에 남깁니다.', 'We will review it, correct the translation, and record the change.')}</p><button type="button" class="btn">${T('닫기', 'Close')}</button></div>`;
+        f.querySelector('button').onclick = close;
+      } catch (err) {
+        msg.textContent = T('보내지 못했습니다. 잠시 뒤 다시 해 보시거나 메일로 보내 주십시오.', 'Could not send. Try again later, or send it by email.');
+        send.disabled = false;
+      }
+    });
+    dlg.showModal();
+    const first = dlg.querySelector(고른 ? 'textarea[name="suggest"]' : 'textarea[name="quote"]'); if (first) first.focus();
+  }
+
   // 미리보기처럼 스크립트가 다시 실행될 때 처리기가 겹치지 않게 앞의 것을 뗀다
   if (window.__kcclClick) document.removeEventListener('click', window.__kcclClick);
   window.__kcclClick = e => {
@@ -281,6 +383,8 @@
       copy(EN ? `${info.author}, ${info.citeTitle}, ${label}, ${place}. ${info.site} Korean edition (CC0). ${주소}`
               : `${info.author}, 「${info.citeTitle}」 ${label}, ${place}. ${info.site} 한국어판(CC0). ${주소}`, T('인용 표기와 문단 주소를 복사했습니다', 'Citation and link copied'));
     }
+    const rp = e.target.closest('[data-report-p]');
+    if (rp) openReport(rp);
     const m = e.target.closest('[data-mode]');
     if (m) { mode = m.dataset.mode; store.set('mode', mode); apply() }
     const f = e.target.closest('[data-fs]');

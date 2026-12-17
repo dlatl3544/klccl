@@ -6,7 +6,8 @@
   "base_url": "https://klccl.org",
   "contact": {
     "github": "",
-    "email": "klccl.org@gmail.com"
+    "email": "klccl.org@gmail.com",
+    "report_url": ""
   },
   "domain": "klccl.org",
   "kakao_js_key": "c1bb032c138c6c0d1232160d397d4de2"

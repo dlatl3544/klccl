@@ -448,7 +448,7 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png?v={판표("icons/apple-touch-icon.png")}"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="{e(SITE['name'])}"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
-<body data-root="{R}" data-assets="{A}" data-url="{e(쪽주소)}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
+<body data-root="{R}" data-assets="{A}" data-url="{e(쪽주소)}" data-report="{e(SITE["contact"].get("report_url", ""))}" data-email="{e(SITE["contact"].get("email", ""))}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
 <a class="skip" href="#main">{T("본문으로 건너뛰기", "Skip to main content")}</a>
 <header class="top">
   {f'<button class="btn menu-btn" id="menuBtn" aria-label="{T("서가 열기", "Open shelf")}">{T("목차", "Contents")}</button>' if 서가 else ''}
@@ -1936,7 +1936,8 @@ def 읽기쪽(w, u):
             오른쪽 = f'<div class="fr-missing">{T("원문 대역은 준비 중입니다.", "The parallel original text is in preparation.")}</div>' if idx == 0 else "<div class=fr></div>"
         h += (f'<section class="row" id="p{쪽글(p)}"><div class="pg">{쪽앞뒤(w, u)[0]}{쪽글(p)}{쪽앞뒤(w, u)[1]}<button data-cite="{쪽글(p)}" title="{T("인용 표기와 이 문단 주소 복사", "Copy citation with a link to this passage")}">{T("인용", "Cite")}</button>'
               f'<button data-pshare="{쪽글(p)}" title="{T("이 문단으로 바로 열리는 주소 공유", "Share a link to this passage")}">{T("공유", "Share")}</button>'
-              f'<button data-mark="p{쪽글(p)}" aria-pressed="false" title="{T("이 문단에 책갈피 (내 서재에 모임)", "Bookmark this passage (collected in My library)")}">{T("책갈피", "Bookmark")}</button></div>'
+              f'<button data-mark="p{쪽글(p)}" aria-pressed="false" title="{T("이 문단에 책갈피 (내 서재에 모임)", "Bookmark this passage (collected in My library)")}">{T("책갈피", "Bookmark")}</button>'
+              f'<button data-report-p="{쪽글(p)}" title="{T("이 문단의 오역·오탈자 제보", "Report an error in this passage")}">{T("제보", "Report")}</button></div>'
               f'<div class="ko" lang="ko">{"<div class=lang>" + T("한국어 번역", "Korean translation") + "</div>" if idx == 0 else ""}{ko}</div>{오른쪽}</section>')
     if u["notes"]:
         h += f'<div class="notes" lang="ko"><h2 class="nh">{T("각주", "Notes")}</h2><ol>' + "".join(
@@ -2012,6 +2013,7 @@ def 소개쪽들():
     gh, em = SITE["contact"].get("github"), SITE["contact"].get("email")
     제보 = f"""<h1>참여·제보·번역 신청</h1><p class="lead">오역, 빠진 문장, 어색한 표현, 성경 구절 오류를 알려 주십시오. 신학 지식이 없어도 이상하게 읽히는 곳이면 충분합니다. 읽고 싶은 책의 번역을 신청하실 수도 있고, 사이트를 쓰기 불편한 점도 같은 방법으로 알려 주시면 됩니다.</p>
 <h2>제보 방법</h2><table class="t"><tr><th style="width:160px">방법</th><th>안내</th></tr>
+<tr><td>문단의 「제보」 단추</td><td>읽기 화면의 각 문단 머리(쪽 표시 옆)에 있는 「제보」 단추를 누르면, 저작·편·쪽·문단 주소가 채워진 양식이 열립니다. 문제가 되는 문장을 먼저 골라 두면 그 글도 함께 채워집니다. 가장 빠르고 정확한 방법입니다.</td></tr>
 {f'<tr><td>GitHub 이슈</td><td><a href="{e(gh)}/issues" target="_blank" rel="noopener">저장소 이슈 쪽</a>에 새 글을 남겨 주십시오.</td></tr>' if gh else ''}
 <tr><td>이메일</td><td>{f'<a href="mailto:{e(em)}">{e(em)}</a> 으로 보내 주십시오.' if em else '운영자 주소를 정하면 이곳에 적습니다.'}</td></tr></table>
 <h2>적어 주시면 좋은 것</h2><div class="box">저작: 칼빈 「욥기 설교」 제62편<br>쪽: CO 34:3 (쪽 표시 옆 「인용」 단추로 복사할 수 있습니다)<br>현재 번역: (문제가 되는 문장)<br>제안: (고친 문장, 있으면)<br>까닭: (원문 근거나 어색한 이유, 짧게)</div>
@@ -2086,6 +2088,7 @@ def 소개쪽들_영():
     gh, em = SITE["contact"].get("github"), SITE["contact"].get("email")
     제보 = f"""<h1>Contribute, report &amp; request</h1><p class="lead">Please let us know about mistranslations, omitted sentences, awkward expressions, or wrong Bible references. You do not need theological training; a place that reads oddly is enough. You can also request a translation of a book you would like to read, and report anything that makes the site hard to use, in the same way.</p>
 <h2>How to report</h2><table class="t"><tr><th style="width:160px">Method</th><th>Details</th></tr>
+<tr><td>The "Report" button</td><td>In the reading view, each passage header (next to the page marker) has a "Report" button. It opens a form already filled in with the work, part, page, and a link to the passage. Select the problem text first and it is filled in too. This is the quickest and most precise way.</td></tr>
 {f'<tr><td>GitHub issues</td><td>Please open a new issue on the <a href="{e(gh)}/issues" target="_blank" rel="noopener">repository issues page</a>.</td></tr>' if gh else ''}
 <tr><td>Email</td><td>{f'Please write to <a href="mailto:{e(em)}">{e(em)}</a>.' if em else 'The address will be given here once it is set.'}</td></tr></table>
 <h2>Helpful details</h2><div class="box">Work: Calvin, Sermons on Job, Sermon 62<br>Page: CO 34:3 (copy it with the "Cite" button next to the page marker)<br>Current translation: (the sentence in question)<br>Suggestion: (a corrected sentence, if you have one)<br>Reason: (the basis in the original or why it reads oddly, briefly)</div>
