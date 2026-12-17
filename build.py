@@ -444,8 +444,8 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('fs')==='1')document.documentElement.classList.add('fs')}}catch(e){{}}</script>
-<link rel="icon" href="{A}assets/icons/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png">
-<link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
+<link rel="icon" href="{A}assets/icons/favicon.ico?v={판표("icons/favicon.ico")}" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="{A}assets/icons/favicon-32x32.png?v={판표("icons/favicon-32x32.png")}"><link rel="icon" type="image/png" sizes="16x16" href="{A}assets/icons/favicon-16x16.png?v={판표("icons/favicon-16x16.png")}">
+<link rel="apple-touch-icon" href="{A}assets/icons/apple-touch-icon.png?v={판표("icons/apple-touch-icon.png")}"><link rel="manifest" href="{A}assets/icons/site.webmanifest"><meta name="theme-color" content="#1d1b18">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="{e(SITE['name'])}"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="{A}assets/kccl.css?v={판표("kccl.css")}"></head>
 <body data-root="{R}" data-assets="{A}" data-url="{e(쪽주소)}"{f' data-kakao="{e(SITE["kakao_js_key"])}"' if SITE.get("kakao_js_key") else ""}>
@@ -1603,9 +1603,9 @@ def 서점쪽():
             단추 += f'<a class="btn" href="{e(d["pdf"])}">{T("PDF 무료", "Free PDF")}</a>'
         if d["page"]:
             단추 += f'<a class="btn ghost" href="{{R}}{e(d["page"])}">{T("책 소개", "About")}</a>'
-        칸 += (f'<article class="prod" data-kind="{e(d["kind"])}"><div class="prod-cv">{표지}'
-              f'<span class="prod-st {"sale" if 판매 else "soon"}">{T("판매 중", "On sale") if 판매 else T("준비 중", "Soon")}</span></div>'
-              f'<div class="prod-body">' + (f'<p class="prod-kind">{갈래}</p>' if 갈래 else "")
+        칸 += (f'<article class="prod{"" if 판매 else " is-soon"}" data-kind="{e(d["kind"])}"><div class="prod-cv">{표지}</div>'
+              f'<div class="prod-body"><p class="prod-top"><span class="prod-kind">{갈래}</span>'
+              f'<span class="prod-st {"sale" if 판매 else "soon"}">{T("판매 중", "On sale") if 판매 else T("준비 중", "Soon")}</span></p>'
               + f'<h3>{e(d["title"])}</h3>' + (f'<p class="prod-sub">{e(d["sub"])}</p>' if d["sub"] else "")
               + (f'<p class="prod-spec">{사양}</p>' if 사양 else "")
               + (f'<p class="prod-note">{e(d["note"])}</p>' if d.get("note") else "")
@@ -2207,7 +2207,8 @@ def 쓰기():
     새소식받기()
     # 휴대폰 앱(PWA): 서비스 워커는 사이트 뿌리에 두어야 모든 쪽을 맡는다. 스타일·스크립트가 바뀌면 판이 바뀐다
     틀글 = (뿌리 / "tools" / "sw.js").read_text(encoding="utf-8")
-    판 = hashlib.md5((틀글 + 판표("kccl.css") + 판표("kccl.js") + 판표("reader.js")).encode("utf-8")).hexdigest()[:10]
+    판 = hashlib.md5((틀글 + 판표("kccl.css") + 판표("kccl.js") + 판표("reader.js") + 판표("icons/icon-192.png")
+                     + 판표("icons/icon-512.png") + 판표("icons/favicon-32x32.png")).encode("utf-8")).hexdigest()[:10]
     미리 = ["offline.html", f"assets/kccl.css?v={판표('kccl.css')}", f"assets/kccl.js?v={판표('kccl.js')}",
             "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/favicon-32x32.png"]
     (출력 / "sw.js").write_text(틀글.replace("__VER__", 판).replace("__PRECACHE__", json.dumps(미리)), encoding="utf-8")
