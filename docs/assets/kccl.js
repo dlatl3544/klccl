@@ -339,8 +339,14 @@
       send.disabled = true; msg.textContent = T('보내는 중…', 'Sending…');
       try {
         if (받는곳) {
-          // Apps Script 웹 앱은 다른 도메인이라 응답을 읽지 않는 방식(no-cors)으로 보낸다. 본문은 JSON 글
-          await fetch(받는곳, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
+          // Apps Script 웹 앱의 답(ok, wait, busy, error)을 읽는다. 보낸 글은 도착했는데 답만 읽지 못하는 경우가 있어,
+          // 답을 읽지 못하면 다시 보내지 않고(두 번 쌓이지 않게) 받은 것으로 본다
+          const opt = { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) };
+          let 답 = 'ok';
+          try { 답 = (await (await fetch(받는곳, opt)).text()).trim() } catch (x) { 답 = 'ok' }
+          if (답 === 'wait') { store.set('reportAt', String(Date.now())); 막기(); msg.textContent = T('조금 전에 보내신 제보가 있습니다. 1분 뒤에 다시 보내 주십시오.', 'You sent a report a moment ago. Try again in a minute.'); return }
+          if (답 === 'busy') { msg.textContent = T('지금 제보가 몰려 받지 못했습니다. 잠시 뒤 다시 보내 주십시오.', 'Too many reports right now. Try again shortly.'); send.disabled = false; return }
+          if (답 !== 'ok') throw new Error(답);
         } else {
           // 받는 곳이 아직 없으면 메일 앱으로(내용을 채워서)
           const 메일 = document.body.dataset.email || '';
