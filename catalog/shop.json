@@ -1,0 +1,18 @@
+{
+  "_설명": "SHOP 쪽의 종이책 목록. 한 줄이 한 책. work(저자폴더/저작id)와 vol을 적으면 제목·부제·표지·무료 PDF·책 소개 주소를 도서 자료에서 가져온다. status: sale(판매 중, url 필요) 또는 soon(준비 중). kind: translation(번역서)·study(연구서)·copy(필사 노트)·church(교회용)·devotion(묵상·가정예배). price(예: 32,000원), url(부크크 판매 주소), size, pages, binding, color, note는 있으면 적는다. 도서 자료에 없는 책(필사 노트 등)은 title·sub·cover를 직접 적는다. *_en을 적으면 영문판에 쓴다. \"open\": false 이면 SHOP 쪽에 \"페이지 준비 중\"만 보이고, true 로 바꾸면 목록이 열린다.",
+  "open": false,
+  "items": [
+    {
+      "work": "klccl/psalms-study",
+      "vol": 1,
+      "kind": "study",
+      "status": "soon",
+      "price": "",
+      "url": "",
+      "size": "A5",
+      "pages": 568,
+      "review": "AI를 이용해 쓴 연구서 · 신학 감수 전",
+      "review_en": "Written with AI · not yet theologically reviewed"
+    }
+  ]
+}

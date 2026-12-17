@@ -392,9 +392,12 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
         # 본문 쪽은 한 파일을 두 언어가 같이 쓴다: 영어 화면은 같은 쪽에 ?lang=en 을 붙여 연다
         파일 = 경로.rsplit("/", 1)[-1]
         한주소, 영주소 = 파일, 파일 + "?lang=en"
-    언어단추 = (f'<div class="seg lang" role="group" aria-label="Language / 언어">'
+    # 언어 전환: 넓은 화면은 두 칸 단추 그대로, 좁은 화면(700px 이하)은 지금 언어만 보이고 누르면 아래로 펼쳐진다
+    언어단추 = (f'<div class="pick pick-lang"><button type="button" class="btn pick-cur" aria-haspopup="true" aria-expanded="false" '
+             f'aria-label="Language / 언어">{"ENGLISH" if LANG == "en" else "KOREAN"}</button>'
+             f'<div class="seg lang" role="group" aria-label="Language / 언어">'
              f'<a class="btn{" on" if LANG == "ko" else ""}" href="{한주소}" hreflang="ko" lang="ko">KOREAN</a>'
-             f'<a class="btn{" on" if LANG == "en" else ""}" href="{영주소}" hreflang="en" lang="en">ENGLISH</a></div>')
+             f'<a class="btn{" on" if LANG == "en" else ""}" href="{영주소}" hreflang="en" lang="en">ENGLISH</a></div></div>')
     b = SITE.get("base_url", "").rstrip("/")
     대체 = (f'<link rel="alternate" hreflang="ko" href="{b}/{p}"><link rel="alternate" hreflang="en" href="{b}/en/{p}">'
           if b and 경로 != "404.html" and not 본문쪽 and not 성경장쪽(경로) else "")
@@ -449,9 +452,10 @@ def 틀(경로: str, 제목: str, 본문: str, 현재: str = "", 빵: list = Non
 <a class="skip" href="#main">{T("본문으로 건너뛰기", "Skip to main content")}</a>
 <header class="top">
   {f'<button class="btn menu-btn" id="menuBtn" aria-label="{T("서가 열기", "Open shelf")}">{T("목차", "Contents")}</button>' if 서가 else ''}
-  <a class="brand" href="{R or './'}">{e(SITE['name'])}<small>{e(SITE['full'])} · {T('AI 번역판', 'AI translation')}</small></a>
+  <a class="brand" href="{R or './'}">{e(SITE['name'])}<small><span class="bf">{e(SITE['full'])} · </span>{T('AI 번역판', 'AI translation')}</small></a>
   <nav class="gnav" aria-label="{T("주 메뉴", "Main menu")}">{nav}</nav>
-  <div class="seg theme" role="group" aria-label="{T('색 모드', 'Color mode')}"><button class="btn" data-theme-set="light">{T('라이트', 'Light')}</button><button class="btn" data-theme-set="dark">{T('다크', 'Dark')}</button><button class="btn" data-theme-set="reading">{T('리딩', 'Reading')}</button></div>
+  <a class="btn on shop-btn" href="{R}shop/" aria-label="SHOP"><svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>SHOP</span></a>
+  <div class="pick pick-theme"><button type="button" class="btn pick-cur" aria-haspopup="true" aria-expanded="false" aria-label="{T('색 모드', 'Color mode')}">{T('라이트', 'Light')}</button><div class="seg theme" role="group" aria-label="{T('색 모드', 'Color mode')}"><button class="btn" data-theme-set="light">{T('라이트', 'Light')}</button><button class="btn" data-theme-set="dark">{T('다크', 'Dark')}</button><button class="btn" data-theme-set="reading">{T('리딩', 'Reading')}</button></div></div>
   {언어단추}
 </header>
 {배치}
@@ -1538,6 +1542,109 @@ def 찾기쪽():
     쪽들["search/index.html"] = 틀("search/index.html", T("찾기", "Search"), 본문, "search", [("", SITE["name"]), (None, T("찾기", "Search"))])
 
 
+쇼핑백 = ('<svg aria-hidden="true" viewBox="0 0 24 24" width="{n}" height="{n}" fill="none" stroke="currentColor" stroke-width="2.2" '
+         'stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg>')
+서점갈래 = [("translation", "번역서", "Translations"), ("study", "연구서", "Studies"), ("copy", "필사 노트", "Copybooks"),
+          ("church", "교회용", "For churches"), ("devotion", "묵상·가정예배", "Devotional")]
+
+
+def 서점항목(x) -> dict:
+    """catalog/shop.json 의 한 줄을 화면용으로 푼다. work(저자폴더/저작id)와 vol 을 적으면 제목·표지·무료 PDF·책 소개 주소를 도서 자료에서 가져온다"""
+    d = {"title": "", "sub": "", "cover": "", "pdf": "", "page": "", "review": "AI 번역판 · 신학 감수 전"}
+    if x.get("work"):
+        w = next((w for w in WORKS if f'{w["author_dir"]}/{w["id"]}' == x["work"]), None)
+        if w:
+            v = next((v for v in w.get("volumes", []) if v.get("no") == x.get("vol")), None) if x.get("vol") else None
+            제목, 덧말 = 권이름(v) if v else (w["title"], "")
+            d.update(title=제목, sub=덧말 or 저자이름[w["author"]]["name"], page=저작주소(w))
+            if v:
+                그림 = 표지그림(w, v)
+                if 그림:
+                    d["cover"] = f'{저작주소(w)}cover/{그림}'
+                d["pdf"] = v.get("pdf_url", "")
+    for k in ("title", "sub", "note", "cover", "pdf", "review"):
+        글 = x.get(f"{k}_en") if LANG == "en" and x.get(f"{k}_en") else x.get(k)
+        if 글:
+            d[k] = 글
+    d.update({k: x.get(k, "") for k in ("kind", "status", "price", "url", "size", "pages", "binding", "color")})
+    if not d.get("status"):
+        d["status"] = "sale" if d["url"] else "soon"
+    return d
+
+
+def 서점쪽():
+    """SHOP: 주문형 인쇄(POD) 종이책 목록. 목록은 catalog/shop.json, 주문·결제·배송은 부크크 등 바깥 서점에서 한다"""
+    자료 = json.loads((뿌리 / "catalog" / "shop.json").read_text(encoding="utf-8"))
+    if not 자료.get("open"):
+        # 아직 열지 않음: "페이지 준비 중" 안내만 낸다(catalog/shop.json 의 "open": true 로 열림)
+        본문 = (f'<section class="shop-ready"><p class="shop-eyebrow">{쇼핑백.format(n=16)}KLCCL SHOP</p>'
+              + T('<h1>페이지 준비 중</h1><p class="lead">KLCCL 번역서를 종이책으로 주문할 수 있는 곳을 준비하고 있습니다. '
+                  '그동안 모든 번역은 도서관에서 PDF로 무료로 읽고 받을 수 있습니다.</p>',
+                  '<h1>Coming soon</h1><p class="lead">A place to order KLCCL translations as printed books is being prepared. '
+                  'Meanwhile, every translation is free to read and download as a PDF in the library.</p>')
+              + f'<p><a class="btn on" href="{{R}}books/">{T("도서 둘러보기", "Browse the books")}</a></p></section>')
+        쪽들["shop/index.html"] = 틀("shop/index.html", "SHOP", 본문, "shop", [("", SITE["name"]), (None, "SHOP")],
+                                  설명=T("KLCCL 종이책 판매 쪽을 준비하고 있습니다. 모든 번역은 PDF로 무료입니다.",
+                                       "The KLCCL print shop is coming soon. Every translation remains free as a PDF."))
+        return
+    목록 = [서점항목(x) for x in 자료.get("items", [])]
+    목록.sort(key=lambda d: d["status"] != "sale")   # 판매 중인 책을 앞에
+    칸 = ""
+    for d in 목록:
+        판매 = d["status"] == "sale"
+        표지 = (f'<img src="{{A}}{e(d["cover"])}" alt="" loading="lazy">' if d["cover"]
+                else f'<span class="cvt"><b>{e(d["title"])}</b><small>KLCCL</small></span>')
+        사양 = [d["size"], f'{d["pages"]}{T("쪽", " pp.")}' if d["pages"] else "", d["binding"], d["color"]]
+        사양 = " · ".join(e(v) for v in 사양 if v)
+        갈래 = next((T(k, en) for i, k, en in 서점갈래 if i == d["kind"]), "")
+        단추 = (f'<a class="btn on buy" href="{e(d["url"])}" target="_blank" rel="noopener">{쇼핑백.format(n=15)}{T("부크크에서 주문", "Order at BOOKK")}</a>' if 판매
+               else f'<span class="btn buy off" aria-disabled="true">{T("출간 준비 중", "Coming soon")}</span>')
+        if d["pdf"]:
+            단추 += f'<a class="btn" href="{e(d["pdf"])}">{T("PDF 무료", "Free PDF")}</a>'
+        if d["page"]:
+            단추 += f'<a class="btn ghost" href="{{R}}{e(d["page"])}">{T("책 소개", "About")}</a>'
+        칸 += (f'<article class="prod" data-kind="{e(d["kind"])}"><div class="prod-cv">{표지}'
+              f'<span class="prod-st {"sale" if 판매 else "soon"}">{T("판매 중", "On sale") if 판매 else T("준비 중", "Soon")}</span></div>'
+              f'<div class="prod-body">' + (f'<p class="prod-kind">{갈래}</p>' if 갈래 else "")
+              + f'<h3>{e(d["title"])}</h3>' + (f'<p class="prod-sub">{e(d["sub"])}</p>' if d["sub"] else "")
+              + (f'<p class="prod-spec">{사양}</p>' if 사양 else "")
+              + (f'<p class="prod-note">{e(d["note"])}</p>' if d.get("note") else "")
+              + (f'<p class="prod-review">{e(d["review"])}</p>' if d["review"] else "")
+              + f'<p class="prod-price">{e(d["price"]) if d["price"] else T("가격 미정", "Price TBA")}</p>'
+              f'<div class="prod-btns">{단추}</div></div></article>')
+    있는갈래 = [(i, T(k, en)) for i, k, en in 서점갈래 if any(d["kind"] == i for d in 목록)]
+    거르기 = ""
+    if len(있는갈래) > 1:
+        거르기 = (f'<div class="shop-filter" role="group" aria-label="{T("갈래", "Category")}">'
+                f'<button type="button" class="chip on" data-kind="">{T("전체", "All")}</button>'
+                + "".join(f'<button type="button" class="chip" data-kind="{i}">{t}</button>' for i, t in 있는갈래) + '</div>')
+    if not 칸:
+        칸 = f'<p class="shop-empty">{T("첫 종이책을 준비하고 있습니다. 나오면 이곳과 소식란에 알립니다.", "The first print editions are being prepared. They will be announced here and in the news.")}</p>'
+    메일 = e(SITE["contact"]["email"])
+    머리 = T(f'''<section class="shop-hero"><div class="shop-hero-t"><p class="shop-eyebrow">{쇼핑백.format(n=16)}KLCCL SHOP</p>
+<h1>종이책으로 받아 보기</h1>
+<p class="lead">KLCCL의 모든 번역은 도서관에서 PDF로 무료입니다. 곁에 두고 밑줄 그으며 읽고 싶은 분을 위해, 같은 책을 주문형 인쇄(POD) 종이책으로 준비했습니다.</p></div>
+<ul class="shop-points"><li><b>PDF는 언제나 무료</b><span>종이책을 사지 않아도 모든 내용을 읽고 받을 수 있습니다.</span></li>
+<li><b>한 권부터 주문 제작</b><span>주문하면 인쇄해 보내는 방식이라 품절이 없습니다.</span></li>
+<li><b>수익은 감수와 운영에</b><span>번역의 신학 감수와 도서관 운영에 씁니다.</span></li></ul></section>''',
+             f'''<section class="shop-hero"><div class="shop-hero-t"><p class="shop-eyebrow">{쇼핑백.format(n=16)}KLCCL SHOP</p>
+<h1>Print editions</h1>
+<p class="lead">Every KLCCL translation is free as a PDF in the library. For readers who want a copy to keep and mark up, the same books are available as print-on-demand paperbacks.</p></div>
+<ul class="shop-points"><li><b>PDFs stay free</b><span>Everything can be read and downloaded without buying a copy.</span></li>
+<li><b>Printed to order</b><span>Each copy is printed when ordered, so books never go out of stock.</span></li>
+<li><b>Proceeds support review</b><span>Income goes to theological review and running the library.</span></li></ul></section>''')
+    안내 = T(f'''<section class="shop-info"><div><h2>주문과 배송</h2><p>주문, 결제, 배송은 부크크에서 합니다. 주문을 받은 뒤 인쇄하므로 일반 서점 책보다 받기까지 며칠 더 걸릴 수 있습니다.</p></div>
+<div><h2>교회·학교 단체 주문</h2><p>여러 권이 필요하면 <a href="mailto:{메일}">{메일}</a>로 책 이름과 부수를 알려 주십시오.</p></div>
+<div><h2>감수 표시</h2><p>"AI 번역판 · 신학 감수 전" 표시가 있는 책은 신학 감수를 거치지 않은 번역입니다. 감수를 마친 책은 따로 표시합니다.</p></div></section>''',
+             f'''<section class="shop-info"><div><h2>Ordering</h2><p>Orders, payment, and shipping are handled by BOOKK. Copies are printed after ordering, so delivery may take a few days longer than usual.</p></div>
+<div><h2>Bulk orders</h2><p>For churches or schools, write to <a href="mailto:{메일}">{메일}</a> with the title and number of copies.</p></div>
+<div><h2>Review status</h2><p>Books marked "AI translation · not yet theologically reviewed" have not been reviewed. Reviewed editions are marked separately.</p></div></section>''')
+    본문 = 머리 + 거르기 + f'<div class="prod-grid" id="prods">{칸}</div>' + 안내
+    쪽들["shop/index.html"] = 틀("shop/index.html", "SHOP", 본문, "shop", [("", SITE["name"]), (None, "SHOP")], 넓게=True,
+                              설명=T("KLCCL 번역서의 주문형 인쇄(POD) 종이책. 모든 번역은 PDF로 무료입니다.",
+                                   "Print-on-demand paperbacks of KLCCL translations. Every translation remains free as a PDF."))
+
+
 def 총서():
     본문 = T('<h1>총서</h1><p class="lead">총서는 저자와 갈래별로 묶어 펴내는 번역 시리즈입니다. 권마다 진행 정도를 표시합니다.</p>',
             '<h1>Series</h1><p class="lead">The series are translation collections published by author and branch. Progress is shown for each volume.</p>')
@@ -2287,7 +2394,7 @@ def 서재쪽():
 
 
 def 모든쪽():
-    서재쪽(); 홈(); 서가쪽(); 저자쪽(); 총서(); 성경쪽(); 강해쪽(); 신조쪽(); 성경책쪽(); 시편찬송쪽(); 칼럼쪽(); 찾기쪽(); 진행(); 소개쪽들()
+    서재쪽(); 홈(); 서가쪽(); 저자쪽(); 총서(); 성경쪽(); 강해쪽(); 신조쪽(); 성경책쪽(); 시편찬송쪽(); 칼럼쪽(); 찾기쪽(); 서점쪽(); 진행(); 소개쪽들()
     for w in WORKS:
         저작쪽(w)
         for n in sorted(w["units"]):

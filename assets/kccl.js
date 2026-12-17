@@ -19,9 +19,44 @@
   function applyTheme(t) {
     document.documentElement.dataset.theme = t;
     document.querySelectorAll('[data-theme-set]').forEach(b => b.classList.toggle('on', b.dataset.themeSet === t));
+    // 좁은 화면의 펼침 칸에 보이는 '지금 색 모드' 이름도 맞춘다
+    const on = document.querySelector('.pick-theme [data-theme-set].on'), cur = document.querySelector('.pick-theme .pick-cur');
+    if (on && cur) cur.textContent = on.textContent;
   }
   applyTheme(curTheme());
   document.querySelectorAll('[data-theme-set]').forEach(b => b.onclick = () => { store.set('theme', b.dataset.themeSet); applyTheme(b.dataset.themeSet) });
+
+  // 좁은 화면의 펼침 선택 칸(색 모드, 언어): 지금 값 단추를 누르면 아래로 펼치고, 고르거나 바깥을 누르면 닫는다
+  const picks = [...document.querySelectorAll('.pick')];
+  function closePicks(except) {
+    picks.forEach(p => { if (p !== except) { p.classList.remove('open'); const c = p.querySelector('.pick-cur'); if (c) c.setAttribute('aria-expanded', 'false') } });
+  }
+  picks.forEach(p => {
+    const cur = p.querySelector('.pick-cur');
+    if (!cur) return;
+    cur.addEventListener('click', ev => {
+      ev.stopPropagation();
+      const open = !p.classList.contains('open');
+      closePicks(p); p.classList.toggle('open', open); cur.setAttribute('aria-expanded', String(open));
+      if (open) { const first = p.querySelector('.seg .btn.on') || p.querySelector('.seg .btn'); if (first) first.focus() }
+    });
+    p.querySelectorAll('.seg .btn').forEach(b => b.addEventListener('click', () => closePicks()));
+  });
+  document.addEventListener('click', ev => { if (!ev.target.closest('.pick')) closePicks() });
+  document.addEventListener('keydown', ev => {
+    if (ev.key !== 'Escape') return;
+    const p = picks.find(x => x.classList.contains('open'));
+    if (p) { closePicks(); const c = p.querySelector('.pick-cur'); if (c) c.focus() }
+  });
+  // 화면이 넓어지면 펼친 칸을 닫아 둔다
+  if (window.matchMedia) { const mq = matchMedia('(max-width: 700px)'); (mq.addEventListener ? mq.addEventListener('change', () => closePicks()) : mq.addListener(() => closePicks())) }
+
+  // SHOP: 갈래 거르기(전체·번역서·연구서 등)
+  const prods = $('#prods');
+  document.querySelectorAll('.shop-filter .chip').forEach(c => c.onclick = () => {
+    document.querySelectorAll('.shop-filter .chip').forEach(x => x.classList.toggle('on', x === c));
+    if (prods) prods.querySelectorAll('.prod').forEach(p => p.hidden = !!c.dataset.kind && p.dataset.kind !== c.dataset.kind);
+  });
 
   // 모바일 서가 열기
   const menu = $('#menuBtn');
