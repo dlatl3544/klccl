@@ -58,7 +58,7 @@
   /* 좁은 화면(700px 이하): SHOP 단추는 쇼핑백 아이콘만 보인다(글자는 화면 읽기 프로그램용으로만 남김) */
   @media (max-width: 700px){ header.top a.shop-btn{padding:0 8px;width:34px;justify-content:center} header.top a.shop-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)} }
   /* 좁은 화면의 사이트명(KLCCL): 부제를 위로 올린 만큼 크고 진하게 */
-  @media (max-width: 700px){ header.top .brand-mark{height:28px} header.top .mk-tile{width:28px} header.top .mk-gold{width:30px} header.top a.brand{gap:7px} header.top .brand{font-size:25px;font-weight:700;letter-spacing:-.2px;-webkit-text-stroke:.5px currentColor;line-height:1} header.top .brand small{-webkit-text-stroke:0;letter-spacing:0;line-height:1.35} }
+  @media (max-width: 700px){ header.top .brand-mark{height:28px} header.top .mk-tile{width:28px} header.top .mk-gold{width:25px;height:23px !important} header.top a.brand{gap:7px} header.top .brand{font-size:25px;font-weight:700;letter-spacing:-.2px;-webkit-text-stroke:.5px currentColor;line-height:1} header.top .brand small{-webkit-text-stroke:0;letter-spacing:0;line-height:1.35} }
   /* 아주 좁은 화면에서 '목차' 단추가 있는 읽기 쪽은 마크를 감춰 머리줄을 한 줄로 지킨다 */
   @media (max-width: 400px){ header.top:has(#menuBtn) .brand-mark{display:none !important} }
   @media (max-width: 400px){ body header.top{gap:6px;padding:30px 10px 10px} header.top .brand small{left:10px;right:10px} }
@@ -73,7 +73,7 @@
   a.brand{display:flex;align-items:center;gap:9px}
   .brand-mark{flex:none;height:32px;display:block}
   .mk-tile{width:32px}
-  .mk-gold{width:34px;display:none}
+  .mk-gold{width:28px;height:26px !important;display:none}   /* 다크 모드의 노란 마크는 바탕 없이 커 보여서 한 단계 작게 */
   :root[data-theme="dark"] .mk-tile{display:none}
   :root[data-theme="dark"] .mk-gold{display:block}
   @media (prefers-color-scheme: dark){ :root:not([data-theme]) .mk-tile{display:none} :root:not([data-theme]) .mk-gold{display:block} }
