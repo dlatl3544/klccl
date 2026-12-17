@@ -754,7 +754,3 @@ a.tl-name:hover{color:var(--gold);text-decoration:underline}
 .rp-send[disabled]{opacity:.6;cursor:default}
 .rp-done{text-align:center;padding:18px 6px 6px}
 .rp-done p{font-size:13.5px;color:var(--muted)}
-
-/* 바닥글 유튜브 고리: 공식 아이콘(빨간색)을 그대로, 글자 높이에 맞춰. 둘레 여백은 아이콘 안 삼각형 크기 이상 */
-.yt-link{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.yt-icon{display:inline-block;width:20px;height:14px;margin:0 1px 0 4px;vertical-align:-2px}
