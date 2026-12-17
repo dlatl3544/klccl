@@ -139,12 +139,77 @@
         html += `<a class="res" href="${u}"><b>${esc(q)}</b><span>${T('성경 본문으로 가기 (개역한글판)', 'Go to the Bible text (Korean Revised Version)')}</span></a>`;
       }
       const ws = q.toLowerCase().split(/\s+/);
-      const hit = window.KLCCL_SEARCH.filter(x => ws.every(w => (x.t + ' ' + x.s + ' ' + (x.x || '')).toLowerCase().includes(w))).slice(0, 50);
+      const all = window.KLCCL_SEARCH.filter(x => ws.every(w => (x.t + ' ' + x.s + ' ' + (x.x || '')).toLowerCase().includes(w)));
+      // 제목·구절에서 찾은 것은 몇 개만 먼저 보이고, 아래에 본문에서 찾은 글이 이어진다
+      const lim = box.dataset.all ? 50 : (innerWidth < 700 ? 3 : 6), hit = all.slice(0, lim);
       html += hit.map(x => `<a class="res" href="${root}${x.u}"><b>${esc(x.t)}</b><span>${esc(x.s)}</span></a>`).join('');
-      box.innerHTML = html || `<p class="mini">${T('찾는 것이 없습니다.', 'Nothing found.')}</p>`;
+      if (all.length > lim) html += `<p><button type="button" class="btn" id="srAll">${T(`제목에서 찾은 것 모두 보기 (${Math.min(all.length, 50)})`, `Show all title matches (${Math.min(all.length, 50)})`)}</button></p>`;
+      box.innerHTML = html ? `<h2 class="ft-h">${T('제목·구절', 'Titles & references')}</h2>` + html : '';
+      const allBtn = $('#srAll'); if (allBtn) allBtn.onclick = () => { box.dataset.all = '1'; go() };
     }
-    sq.addEventListener('input', go);
+    sq.addEventListener('input', () => { delete box.dataset.all; go(); ft(); });
     sq.addEventListener('keydown', ev => { if (ev.key === 'Enter') { const a = box.querySelector('a'); if (a) location.href = a.href } });
+
+    // 본문 전체 찾기(Pagefind): 저자 묶음별 색인 여러 개를 합쳐 찾는다(tools/pagefind_build.py)
+    const assets = document.body.dataset.assets || root;
+    const fr = $('#fr'), frl = $('#frl'), frn = $('#frn'), frm = $('#frm'), sfa = $('#sfa');
+    let pf = null, pfLoad = null, shown = [], page = 0, cur = '';
+    const PER = 10;
+    function loadPF() {
+      if (pfLoad) return pfLoad;
+      pfLoad = (async () => {
+        const groups = await (await fetch(assets + 'pagefind/groups.json')).json();
+        const base = new URL(assets, location.href).href;
+        const m = await import(base + 'pagefind/' + groups[0] + '/pagefind.js');
+        await m.options({ basePath: base + 'pagefind/' + groups[0] + '/', baseUrl: new URL(assets, location.href).pathname, excerptLength: 34 });
+        for (const g of groups.slice(1)) await m.mergeIndex(base + 'pagefind/' + g + '/', { language: 'ko' });
+        // 저자 거르기 목록
+        const f = await m.filters();
+        const au = Object.entries(f.author || {}).sort((a, b) => a[0].localeCompare(b[0], 'ko'));
+        if (sfa && au.length) {
+          sfa.innerHTML = `<option value="">${T('모든 저자', 'All authors')}</option>` + au.map(([k, n]) => `<option value="${esc(k)}">${esc(k)} (${n})</option>`).join('');
+          sfa.hidden = false;
+        }
+        pf = m; return m;
+      })().catch(e => { console.log('본문 찾기를 불러오지 못함', e); pfLoad = null; return null });
+      return pfLoad;
+    }
+    // 찾은 글 하나: 제목, 저자·저작, 앞뒤 글(찾은 말은 <mark>). 누르면 그 글을 열고 찾은 말을 표시한다(?q=)
+    function card(d, q) {
+      const au = (d.filters.author || [])[0] || '', wk = (d.filters.work || [])[0] || '';
+      let u = d.url + (d.url.includes('?') ? '&' : '?') + 'q=' + encodeURIComponent(q);
+      if (EN && !/[?&]lang=en/.test(u)) u += '&lang=en';
+      return `<a class="res ft" href="${esc(u)}"><b>${esc(d.meta.title || '')}</b><span>${esc([au, wk].filter((x, i, a) => x && a.indexOf(x) === i).join(' · '))}</span><p>${d.excerpt}</p></a>`;
+    }
+    async function more() {
+      const q = cur, part = shown.slice(page * PER, (page + 1) * PER);
+      page++;
+      const ds = await Promise.all(part.map(r => r.data()));
+      if (q !== cur) return;
+      frl.insertAdjacentHTML('beforeend', ds.map(d => card(d, q)).join(''));
+      frm.hidden = page * PER >= shown.length;
+    }
+    async function ft() {
+      const q = sq.value.trim();
+      cur = q;
+      if (q.length < 2) { fr.hidden = true; frl.innerHTML = ''; return }
+      const m = pf || await loadPF();
+      if (!m || q !== cur) return;
+      const filters = sfa && sfa.value ? { author: sfa.value } : {};
+      const r = await m.debouncedSearch(q, { filters }, 250);
+      if (r === null || q !== cur) return;
+      shown = r.results; page = 0; frl.innerHTML = '';
+      fr.hidden = false;
+      frn.textContent = shown.length ? T(`${shown.length}편`, `${shown.length} results`) : '';
+      if (!shown.length) { frl.innerHTML = `<p class="mini">${T('본문에서 찾은 글이 없습니다.', 'Nothing found in the text.')}</p>`; frm.hidden = true; return }
+      await more();
+    }
+    if (frm) frm.onclick = () => more();
+    if (sfa) sfa.onchange = () => ft();
+    sq.addEventListener('focus', () => loadPF(), { once: true });
+    // 주소에 ?q= 가 있으면 그 말로 바로 찾는다(다른 쪽에서 찾기로 넘어올 때)
+    const q0 = new URLSearchParams(location.search).get('q');
+    if (q0) { sq.value = q0; go(); ft(); }
   }
 
   const reader = $('#reader');
@@ -188,6 +253,8 @@
     const first = reader.querySelector('mark'); if (first) first.scrollIntoView({ block: 'center' });
   }
   $('#q').addEventListener('input', () => { clearTimeout(doSearch._t); doSearch._t = setTimeout(doSearch, 250) });
+  // 사이트 찾기(본문 전체 찾기)의 결과에서 넘어오면(?q=말) 이 글 안에서 그 말을 표시하고 첫 곳으로 간다
+  { const q0 = new URLSearchParams(location.search).get('q'); if (q0 && $('#q')) { $('#q').value = q0; setTimeout(doSearch, 50) } }
 
   const info = reader.dataset;   // data-cite-title, data-no, data-vol
   // 미리보기처럼 스크립트가 다시 실행될 때 처리기가 겹치지 않게 앞의 것을 뗀다

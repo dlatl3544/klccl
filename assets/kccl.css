@@ -722,3 +722,12 @@ a.tl-name:hover{color:var(--gold);text-decoration:underline}
   body header.top{padding-top:calc(30px + env(safe-area-inset-top))}
   header.top .brand small{top:calc(9px + env(safe-area-inset-top))}
 }
+
+/* ---------- 찾기: 본문 전체 찾기 결과 ---------- */
+.sq-wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sq-wrap .search.big{flex:1 1 260px}
+.sq-filter{font:inherit;font-size:14px;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);max-width:100%}
+.ft-results{margin-top:22px}
+.ft-h{font-size:16px;margin:0 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.res.ft p{margin:6px 0 0;font-size:13.5px;line-height:1.65;color:var(--ink);font-family:var(--serif)}
+.res.ft p mark{background:var(--hl);color:inherit;padding:0 1px;border-radius:2px}

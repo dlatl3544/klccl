@@ -1533,11 +1533,14 @@ def 찾기쪽():
             책목록[b["code"]] = b["code"]
             책목록[b["name"].lower().replace(" ", "")] = b["code"]
             책목록[b["name"][:3].lower()] = 책목록.get(b["name"][:3].lower(), b["code"])
-    본문 = (T('<h1>찾기</h1><p class="lead">저자, 저작, 설교 제목, 성경 구절로 찾습니다. 성경 구절은 "욥 16:2"나 "욥기 16"처럼 적으면 그 장으로 갑니다.</p>',
-              '<h1>Search</h1><p class="lead">Search by author, work, title, or Bible reference. Type a reference such as "Job 16:2" or "Psalms 23" to go to that chapter. Titles of individual sermons and parts are in Korean.</p>')
-          + f'<input class="search big" id="sq" type="search" placeholder="{T("예: 욥 16:2, 위로자, 칼빈", "e.g. Job 16:2, Calvin, Institutes")}" autofocus>'
+    본문 = (T('<h1>찾기</h1><p class="lead">번역 본문 전체와 저자, 저작, 설교 제목, 성경 구절로 찾습니다. 성경 구절은 "욥 16:2"나 "욥기 16"처럼 적으면 그 장으로 갑니다.</p>',
+              '<h1>Search</h1><p class="lead">Search the full Korean text of the translations, or by author, work, title, or Bible reference. Type a reference such as "Job 16:2" or "Psalms 23" to go to that chapter. The translations are in Korean, so full-text search works with Korean words.</p>')
+          + f'<div class="sq-wrap"><input class="search big" id="sq" type="search" placeholder="{T("예: 섭리, 의롭다 하심, 욥 16:2, 칼빈", "e.g. 섭리, Job 16:2, Calvin")}" autofocus>'
+          f'<select id="sfa" class="sq-filter" aria-label="{T("저자로 거르기", "Filter by author")}" hidden><option value="">{T("모든 저자", "All authors")}</option></select></div>'
           f'<div id="sr" class="results"></div>'
-          f'<p class="mini">{T("지금은 제목과 구절 색인으로 찾습니다. 본문 전체 찾기는 번역이 늘어나면 더합니다.", "For now the search covers titles and references. Full-text search will be added as the translations grow.")}</p>'
+          f'<section id="fr" class="ft-results" aria-live="polite" hidden><h2 class="ft-h">{T("본문에서 찾은 글", "Found in the text")} <span id="frn" class="mini"></span></h2>'
+          f'<div id="frl"></div><p><button type="button" class="btn" id="frm" hidden>{T("더 보기", "Show more")}</button></p></section>'
+          f'<p class="mini">{T("본문 찾기는 한국어 번역문을 대상으로 합니다. 낱말의 앞부분만 적어도 찾습니다(예: ‘섭리’로 ‘섭리를’·‘섭리가’도 찾음).", "Full-text search covers the Korean translations. Word beginnings also match.")}</p>'
           f'<script>window.KLCCL_SEARCH={json.dumps(색인, ensure_ascii=False)};window.KLCCL_BOOKS={json.dumps(책목록, ensure_ascii=False)};</script>')
     쪽들["search/index.html"] = 틀("search/index.html", T("찾기", "Search"), 본문, "search", [("", SITE["name"]), (None, T("찾기", "Search"))])
 
@@ -2155,13 +2158,39 @@ def 새소식받기():
         f'{항목}</channel></rss>', encoding="utf-8")
 
 
+def 검색표시(경로: str, 글: str) -> str:
+    """본문 전체 찾기(Pagefind) 표시를 단다. 한국어 번역 본문(읽기 쪽)과 칼럼 글만 색인하고,
+    원문·성경 본문·쪽 표시·안내·쪽 넘김 단추는 색인에서 뺀다. 결과 제목과 저자·저작 거르기 값도 여기서 정한다"""
+    if 경로.startswith("en/"):
+        return 글
+    if 경로 in 본문경로:
+        m = re.search(r'<article class="reader" id="reader"([^>]*)>', 글)
+        if not m:
+            return 글
+        속성 = dict(re.findall(r'data-([a-z\-]+)="([^"]*)"', m.group(1)))
+        부제 = re.search(r'<div class="sub"[^>]*>(.*?)</div>', 글)
+        부제 = re.sub(r"<[^>]+>", "", 부제.group(1)) if 부제 else ""
+        제목 = f'{html.unescape(속성.get("cite-title", ""))} {html.unescape(속성.get("label", ""))}' + (f' · {html.unescape(부제)}' if 부제 else "")
+        표 = (f'<span hidden data-pagefind-filter="author">{속성.get("author", "")}</span>'
+             f'<span hidden data-pagefind-filter="work">{속성.get("cite-title", "")}</span>')
+        글 = 글.replace(m.group(0), m.group(0)[:-1] + f' data-pagefind-body data-pagefind-meta="title:{e(제목)}">' + 표, 1)
+        글 = re.sub(r'(<[a-z]+ class="?(?:pg|fr|lang|verse|notice|pager)"?)(?=[ >])', r'\1 data-pagefind-ignore', 글)
+        return 글
+    if re.fullmatch(r"columns/\d+\.html", 경로):
+        h1 = re.search(r"<h1>(.*?)</h1>", 글)
+        제목 = re.sub(r"<[^>]+>", " ", h1.group(1)).replace("  ", " ").strip() if h1 else ""
+        return 글.replace('<div class="column-body">', f'<div class="column-body" data-pagefind-body data-pagefind-meta="title:{e(html.unescape(제목))}">'
+                         '<span hidden data-pagefind-filter="author">KLCCL</span><span hidden data-pagefind-filter="work">칼럼</span>', 1)
+    return 글
+
+
 def 쓰기():
     if 출력.exists():
         shutil.rmtree(출력)
     for 경로, 글 in 쪽들.items():
         f = 출력 / 경로
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(글, encoding="utf-8")
+        f.write_text(검색표시(경로, 글), encoding="utf-8")
     shutil.copytree(뿌리 / "assets", 출력 / "assets")
     # 파비콘: 브라우저가 기본으로 찾는 /favicon.ico 자리에도 둔다
     shutil.copy2(뿌리 / "assets" / "icons" / "favicon.ico", 출력 / "favicon.ico")
@@ -2442,5 +2471,18 @@ if __name__ == "__main__":
     (출력 / "assets" / "ui-en").mkdir(parents=True, exist_ok=True)
     for 이름, 글 in 영어글.items():
         (출력 / "assets" / "ui-en" / f"{이름}.js").write_text(글, encoding="utf-8")
+    # 본문 전체 찾기 색인(Pagefind). pagefind 가 없거나 --no-search 이면 건너뛴다(찾기 쪽은 제목·구절 찾기만 된다)
+    if "--no-search" not in sys.argv:
+        try:
+            import importlib.util
+            if importlib.util.find_spec("pagefind") is None:
+                print('본문 찾기 색인 건너뜀: pip install "pagefind[extended]" 로 설치하면 만든다')
+            else:
+                sys.path.insert(0, str(뿌리 / "tools"))
+                import pagefind_build
+                print("본문 찾기 색인 만드는 중(1~2분)…")
+                pagefind_build.만들기(출력)
+        except SystemExit as x:
+            print(x)
     공개 = sum(len(w["units"]) for w in WORKS)
     print(f"완료: 쪽 {len(쪽들)}개(한국어 {len(한국어쪽)}, 영어 {len(영문쪽)}), 웹 공개 {공개}편, 출력 {출력}")
