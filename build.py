@@ -1576,7 +1576,12 @@ def 서점항목(x) -> dict:
         글 = x.get(f"{k}_en") if LANG == "en" and x.get(f"{k}_en") else x.get(k)
         if 글:
             d[k] = 글
-    d.update({k: x.get(k, "") for k in ("kind", "status", "price", "url", "size", "pages", "binding", "color")})
+    d.update({k: x.get(k, "") for k in ("kind", "status", "url", "size", "pages", "isbn", "date", "slug", "work", "vol")})
+    # 언어마다 다를 수 있는 칸: *_en 이 있으면 영문판에 쓴다
+    for k in ("price", "binding", "color", "seller", "ship", "refund", "series_note"):
+        d[k] = (x.get(f"{k}_en") if LANG == "en" and x.get(f"{k}_en") else x.get(k, "")) or ""
+    for k in ("desc", "toc"):
+        d[k] = (x.get(f"{k}_en") if LANG == "en" and x.get(f"{k}_en") else x.get(k)) or []
     if not d.get("status"):
         d["status"] = "sale" if d["url"] else "soon"
     return d
@@ -1611,12 +1616,16 @@ def 서점쪽():
                else f'<span class="btn buy off" aria-disabled="true">{T("출간 준비 중", "Coming soon")}</span>')
         if d["pdf"]:
             단추 += f'<a class="btn" href="{e(d["pdf"])}">{T("PDF 무료", "Free PDF")}</a>'
-        if d["page"]:
+        if d["page"] and not d.get("slug"):
             단추 += f'<a class="btn ghost" href="{{R}}{e(d["page"])}">{T("책 소개", "About")}</a>'
+        상세 = f'{{R}}shop/{e(d["slug"])}/' if d.get("slug") else ""
+        if 상세:
+            표지 = f'<a href="{상세}" aria-label="{e(d["title"])}">{표지}</a>'
+            단추 += f'<a class="btn ghost" href="{상세}">{T("자세히", "Details")}</a>'
         칸 += (f'<article class="prod{"" if 판매 else " is-soon"}" data-kind="{e(d["kind"])}"><div class="prod-cv">{표지}</div>'
               f'<div class="prod-body"><p class="prod-top"><span class="prod-kind">{갈래}</span>'
               f'<span class="prod-st {"sale" if 판매 else "soon"}">{T("판매 중", "On sale") if 판매 else T("준비 중", "Soon")}</span></p>'
-              + f'<h3>{e(d["title"])}</h3>' + (f'<p class="prod-sub">{e(d["sub"])}</p>' if d["sub"] else "")
+              + (f'<h3><a href="{상세}">{e(d["title"])}</a></h3>' if 상세 else f'<h3>{e(d["title"])}</h3>') + (f'<p class="prod-sub">{e(d["sub"])}</p>' if d["sub"] else "")
               + (f'<p class="prod-spec">{사양}</p>' if 사양 else "")
               + (f'<p class="prod-note">{e(d["note"])}</p>' if d.get("note") else "")
               + (f'<p class="prod-review">{e(d["review"])}</p>' if d["review"] else "")
@@ -1649,10 +1658,83 @@ def 서점쪽():
              f'''<section class="shop-info"><div><h2>Ordering</h2><p>Orders, payment, and shipping are handled by BOOKK. Copies are printed after ordering, so delivery may take a few days longer than usual.</p></div>
 <div><h2>Bulk orders</h2><p>For churches or schools, write to <a href="mailto:{메일}">{메일}</a> with the title and number of copies.</p></div>
 <div><h2>Review status</h2><p>Books marked "AI translation · not yet theologically reviewed" have not been reviewed. Reviewed editions are marked separately.</p></div></section>''')
+    for d in 목록:
+        if d.get("slug"):
+            서점상세(d, 안내)
     본문 = 머리 + 거르기 + f'<div class="prod-grid" id="prods">{칸}</div>' + 안내
     쪽들["shop/index.html"] = 틀("shop/index.html", "SHOP", 본문, "shop", [("", SITE["name"]), (None, "SHOP")], 넓게=True,
                               설명=T("KLCCL 번역서의 주문형 인쇄(POD) 종이책. 모든 번역은 PDF로 무료입니다.",
                                    "Print-on-demand paperbacks of KLCCL translations. Every translation remains free as a PDF."))
+
+
+def 서점상세(d, 안내):
+    """SHOP 상세 쪽 shop/<slug>/: 큰 표지, 가격과 주문 단추, 사양, 책 소개, 차례, 같은 총서의 다른 권, 주문 안내"""
+    경로 = f'shop/{d["slug"]}/index.html'
+    판매 = d["status"] == "sale"
+    갈래 = next((T(k, en) for i, k, en in 서점갈래 if i == d["kind"]), "")
+    표지 = (f'<img src="{{A}}{e(d["cover"])}" alt="{e(d["title"])} {T("표지", "cover")}">' if d["cover"]
+            else f'<span class="cvt"><b>{e(d["title"])}</b><small>KLCCL</small></span>')
+    날짜 = d.get("date", "")
+    if 날짜 and LANG == "ko":
+        y, m, dd = (날짜.split("-") + ["", ""])[:3]
+        날짜 = f"{y}년 {int(m)}월 {int(dd)}일" if dd else 날짜
+    사양 = [(T("판형", "Format"), d["size"]), (T("쪽수", "Pages"), f'{d["pages"]}{T("쪽", "")}' if d["pages"] else ""),
+            (T("인쇄", "Printing"), d["color"]), (T("제본", "Binding"), d["binding"]),
+            ("ISBN", d.get("isbn", "")), (T("출간일", "Published"), 날짜),
+            (T("판매처", "Sold by"), T(f'{d["seller"]} (주문형 인쇄)', f'{d["seller"]} (print on demand)') if d["seller"] else "")]
+    사양글 = "".join(f'<div><dt>{k}</dt><dd>{e(str(v))}</dd></div>' for k, v in 사양 if v)
+    판매처 = e(d["seller"] or T("부크크", "BOOKK"))
+    단추 = (f'<a class="btn on buy" href="{e(d["url"])}" target="_blank" rel="noopener">{쇼핑백.format(n=17)}'
+           f'{T(판매처 + "에서 주문하기", "Order at " + 판매처)}</a>' if 판매
+           else f'<span class="btn buy off" aria-disabled="true">{T("출간 준비 중", "Coming soon")}</span>')
+    곁단추 = ""
+    if d["pdf"]:
+        곁단추 += f'<a class="btn" href="{e(d["pdf"])}">{T("PDF 무료로 받기", "Free PDF")}</a>'
+    if d["page"]:
+        곁단추 += f'<a class="btn" href="{{R}}{e(d["page"])}">{T("도서관에서 보기", "In the library")}</a>'
+    배송 = ""
+    if d["ship"] or d["refund"]:
+        배송 = ('<ul class="pd-ship">' + (f'<li><b>{T("배송", "Shipping")}</b>{e(d["ship"])}</li>' if d["ship"] else "")
+              + (f'<li><b>{T("취소·환불", "Cancellation")}</b>{e(d["refund"])}</li>' if d["refund"] else "") + '</ul>')
+    머리 = (f'<section class="pd-hero"><div class="pd-cv">{표지}</div><div class="pd-main">'
+           f'<p class="prod-top"><span class="prod-kind">{갈래}</span>'
+           f'<span class="prod-st {"sale" if 판매 else "soon"}">{T("판매 중", "On sale") if 판매 else T("준비 중", "Soon")}</span></p>'
+           f'<h1>{e(d["title"])}</h1>' + (f'<p class="pd-sub">{e(d["sub"])}</p>' if d["sub"] else "")
+           + (f'<p class="pd-review">{e(d["review"])}</p>' if d["review"] else "")
+           + f'<p class="pd-price">{e(d["price"]) if d["price"] else T("가격 미정", "Price TBA")}</p>'
+           + f'<div class="pd-btns">{단추}<div class="pd-sub-btns">{곁단추}</div></div>' + 배송
+           + (f'<dl class="pd-spec">{사양글}</dl>' if 사양글 else "") + '</div></section>')
+    소개 = ""
+    if d["desc"]:
+        소개 = f'<section class="pd-sec"><h2>{T("책 소개", "About this book")}</h2>' + "".join(f"<p>{e(x)}</p>" for x in d["desc"]) + "</section>"
+    차례 = ""
+    if d["toc"]:
+        차례 = f'<section class="pd-sec"><h2>{T("차례", "Contents")}</h2><ol class="pd-toc">' + "".join(f"<li>{e(x)}</li>" for x in d["toc"]) + "</ol></section>"
+    # 같은 총서의 다른 권: 도서 자료에서 표지와 무료 PDF를 가져온다
+    총서글 = ""
+    w = next((w for w in WORKS if f'{w["author_dir"]}/{w["id"]}' == d.get("work")), None)
+    if w and len(w.get("volumes", [])) > 1:
+        칸 = ""
+        for v in w["volumes"]:
+            if v.get("no") == d.get("vol"):
+                continue
+            그림 = 표지그림(w, v)
+            제목, 덧말 = 권이름(v)
+            그림글 = f'<img src="{{A}}{e(저작주소(w))}cover/{e(그림)}" alt="" loading="lazy">' if 그림 else ""
+            칸 += (f'<li>{그림글}<b>{e(제목)}</b>' + (f'<small>{e(덧말)}</small>' if 덧말 else "")
+                  + (f'<a href="{e(v["pdf_url"])}">{T("PDF 무료", "Free PDF")}</a>' if v.get("pdf_url") else "") + '</li>')
+        총서글 = (f'<section class="pd-sec wide"><h2>{T("같은 총서의 다른 권", "Other volumes in this series")}</h2>'
+                + (f'<p class="mini">{e(d["series_note"])}</p>' if d["series_note"] else "") + f'<ul class="pd-series">{칸}</ul></section>')
+    본문 = 머리 + 소개 + 차례 + 총서글 + 안내
+    구조 = {"@type": "Book", "name": d["title"], "isbn": d.get("isbn") or None, "bookFormat": "https://schema.org/Paperback",
+            "numberOfPages": d["pages"] or None, "inLanguage": "ko", "datePublished": d.get("date") or None,
+            "author": {"@type": "Organization", "name": SITE["name"]},
+            "offers": {"@type": "Offer", "url": d["url"], "priceCurrency": "KRW",
+                       "price": re.sub(r"[^0-9]", "", d["price"]) or None,
+                       "availability": "https://schema.org/" + ("InStock" if 판매 else "PreOrder")} if d["url"] else None}
+    구조 = {k: v for k, v in 구조.items() if v is not None}
+    쪽들[경로] = 틀(경로, d["title"], 본문, "shop", [("", SITE["name"]), ("shop/", "SHOP"), (None, d["title"])], 넓게=True,
+                  설명=(d["desc"][0] if d["desc"] else d["title"]), 구조=구조)
 
 
 def 총서():
