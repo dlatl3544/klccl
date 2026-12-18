@@ -620,6 +620,19 @@ def 권표(v) -> str:
     return f"CR {int(co) + 28}" if isinstance(co, int) or str(co).isdigit() else T(f'{v["no"]}권', f'Vol. {v["no"]}')
 
 
+_종이책 = None
+
+
+def 종이책쪽(w, v) -> str:
+    """이 권이 SHOP에서 판매 중이면 상세 쪽 slug 를 돌려준다(catalog/shop.json, "open": true 일 때만)"""
+    global _종이책
+    if _종이책 is None:
+        자료 = json.loads((뿌리 / "catalog" / "shop.json").read_text(encoding="utf-8"))
+        _종이책 = {(x.get("work"), x.get("vol")): x["slug"] for x in 자료.get("items", [])
+                  if 자료.get("open") and x.get("slug") and x.get("work") and x.get("status", "sale" if x.get("url") else "soon") == "sale"}
+    return _종이책.get((f'{w["author_dir"]}/{w["id"]}', v.get("no")), "")
+
+
 def PDF링크(w, v, 꼴="btn") -> str:
     """권별 AI 번역판 PDF 내려받기 링크. work.json 의 volumes[].pdf 에 파일 이름을 적는다"""
     f = v.get("pdf")
@@ -638,7 +651,9 @@ def PDF링크(w, v, 꼴="btn") -> str:
         return f' <a class="tag" href="{주소}" download>PDF</a>'
     if 꼴 == "mini":
         return f'<a class="dl mini" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download")}</a>'
-    return (f'<p><a class="btn dl" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download (Korean)")}</a> '
+    종이 = 종이책쪽(w, v)
+    종이단추 = (f'<a class="btn on" href="{{R}}shop/{e(종이)}/">{T("종이책 주문", "Order print copy")}</a> ' if 종이 else "")
+    return (f'<p><a class="btn dl" href="{주소}" download>{권표(v)} {T("PDF 내려받기", "PDF download (Korean)")}</a> {종이단추}'
             f'<span class="mini">{"" if w.get("genre") == "psalter" else T("AI 집필판 · 신학 감수 전 · ", "AI-written · not yet theologically reviewed · ") if w.get("pdf_only") else T("AI 번역판 · 신학 감수 전 · ", "AI translation · not yet theologically reviewed · ")}{쪽}{크기} · CC0</span></p>')
 
 
@@ -1612,7 +1627,7 @@ def 서점쪽():
         사양 = [d["size"], f'{d["pages"]}{T("쪽", " pp.")}' if d["pages"] else "", d["binding"], d["color"]]
         사양 = " · ".join(e(v) for v in 사양 if v)
         갈래 = next((T(k, en) for i, k, en in 서점갈래 if i == d["kind"]), "")
-        단추 = (f'<a class="btn on buy" href="{e(d["url"])}" target="_blank" rel="noopener">{쇼핑백.format(n=15)}{T("부크크에서 주문", "Order at BOOKK")}</a>' if 판매
+        단추 = (f'<a class="btn on buy" href="{e(d["url"])}" target="_blank" rel="noopener">{쇼핑백.format(n=15)}{T("종이책 주문", "Order print copy")}</a>' if 판매
                else f'<span class="btn buy off" aria-disabled="true">{T("출간 준비 중", "Coming soon")}</span>')
         if d["pdf"]:
             단추 += f'<a class="btn" href="{e(d["pdf"])}">{T("PDF 무료", "Free PDF")}</a>'
@@ -1639,7 +1654,6 @@ def 서점쪽():
                 + "".join(f'<button type="button" class="chip" data-kind="{i}">{t}</button>' for i, t in 있는갈래) + '</div>')
     if not 칸:
         칸 = f'<p class="shop-empty">{T("첫 종이책을 준비하고 있습니다. 나오면 이곳과 소식란에 알립니다.", "The first print editions are being prepared. They will be announced here and in the news.")}</p>'
-    메일 = e(SITE["contact"]["email"])
     머리 = T(f'''<section class="shop-hero"><div class="shop-hero-t"><p class="shop-eyebrow">{쇼핑백.format(n=16)}KLCCL SHOP</p>
 <h1>종이책으로 받아 보기</h1>
 <p class="lead">KLCCL의 모든 번역은 도서관에서 PDF로 무료입니다. 곁에 두고 밑줄 그으며 읽고 싶은 분을 위해, 같은 책을 주문형 인쇄(POD) 종이책으로 준비했습니다.</p></div>
@@ -1652,11 +1666,9 @@ def 서점쪽():
 <ul class="shop-points"><li><b>PDFs stay free</b><span>Everything can be read and downloaded without buying a copy.</span></li>
 <li><b>Printed to order</b><span>Each copy is printed when ordered, so books never go out of stock.</span></li>
 <li><b>Proceeds support review</b><span>Income goes to theological review and running the library.</span></li></ul></section>''')
-    안내 = T(f'''<section class="shop-info"><div><h2>주문과 배송</h2><p>주문, 결제, 배송은 부크크에서 합니다. 주문을 받은 뒤 인쇄하므로 일반 서점 책보다 받기까지 며칠 더 걸릴 수 있습니다.</p></div>
-<div><h2>교회·학교 단체 주문</h2><p>여러 권이 필요하면 <a href="mailto:{메일}">{메일}</a>로 책 이름과 부수를 알려 주십시오.</p></div>
+    안내 = T(f'''<section class="shop-info"><div><h2>주문과 배송</h2><p>주문, 결제, 배송은 모두 부크크에서 합니다. 여러 권도 부크크에서 주문해 주십시오. 주문을 받은 뒤 인쇄하므로 일반 서점 책보다 받기까지 며칠 더 걸릴 수 있습니다.</p></div>
 <div><h2>감수 표시</h2><p>"AI 번역판 · 신학 감수 전" 표시가 있는 책은 신학 감수를 거치지 않은 번역입니다. 감수를 마친 책은 따로 표시합니다.</p></div></section>''',
-             f'''<section class="shop-info"><div><h2>Ordering</h2><p>Orders, payment, and shipping are handled by BOOKK. Copies are printed after ordering, so delivery may take a few days longer than usual.</p></div>
-<div><h2>Bulk orders</h2><p>For churches or schools, write to <a href="mailto:{메일}">{메일}</a> with the title and number of copies.</p></div>
+             f'''<section class="shop-info"><div><h2>Ordering</h2><p>Orders, payment, and shipping, including multiple copies, are all handled by BOOKK. Copies are printed after ordering, so delivery may take a few days longer than usual.</p></div>
 <div><h2>Review status</h2><p>Books marked "AI translation · not yet theologically reviewed" have not been reviewed. Reviewed editions are marked separately.</p></div></section>''')
     for d in 목록:
         if d.get("slug"):
@@ -1683,9 +1695,8 @@ def 서점상세(d, 안내):
             ("ISBN", d.get("isbn", "")), (T("출간일", "Published"), 날짜),
             (T("판매처", "Sold by"), T(f'{d["seller"]} (주문형 인쇄)', f'{d["seller"]} (print on demand)') if d["seller"] else "")]
     사양글 = "".join(f'<div><dt>{k}</dt><dd>{e(str(v))}</dd></div>' for k, v in 사양 if v)
-    판매처 = e(d["seller"] or T("부크크", "BOOKK"))
     단추 = (f'<a class="btn on buy" href="{e(d["url"])}" target="_blank" rel="noopener">{쇼핑백.format(n=17)}'
-           f'{T(판매처 + "에서 주문하기", "Order at " + 판매처)}</a>' if 판매
+           f'{T("종이책 주문", "Order print copy")}</a>' if 판매
            else f'<span class="btn buy off" aria-disabled="true">{T("출간 준비 중", "Coming soon")}</span>')
     곁단추 = ""
     if d["pdf"]:
