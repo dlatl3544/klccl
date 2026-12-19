@@ -1656,13 +1656,13 @@ def 서점쪽():
         칸 = f'<p class="shop-empty">{T("첫 종이책을 준비하고 있습니다. 나오면 이곳과 소식란에 알립니다.", "The first print editions are being prepared. They will be announced here and in the news.")}</p>'
     머리 = T(f'''<section class="shop-hero"><div class="shop-hero-t"><p class="shop-eyebrow">{쇼핑백.format(n=16)}KLCCL SHOP</p>
 <h1>종이책으로 받아 보기</h1>
-<p class="lead">KLCCL의 모든 번역은 도서관에서 PDF로 무료입니다. 곁에 두고 밑줄 그으며 읽고 싶은 분을 위해, 같은 책을 주문형 인쇄(POD) 종이책으로 준비했습니다. '1주문 1생산' 방식인 POD의 특성상 도서 가격이 대량으로 출판하는 일반 서적보다 높게 책정되고, 배송에 2~3일이 걸립니다. 이 점을 감안하여 주문해 주시기 바랍니다.</p></div>
+<p class="lead">KLCCL의 모든 번역문은 도서관에서 PDF 파일로 무료 제공됩니다. 종이책을 곁에 두고 밑줄 그으며 읽고 싶은 분을 위해, 같은 판을 주문형 인쇄(POD) 종이책으로 준비했습니다. '1주문 1생산' 방식인 부크크의 특성상 도서 가격이 대량으로 출판하는 일반 서적보다 높게 책정되고, 출고에 2~3일이 걸립니다. 이 점을 감안하여 주문해 주시기 바랍니다.</p></div>
 <ul class="shop-points"><li><b>PDF는 언제나 무료</b><span>종이책을 사지 않아도 모든 내용을 읽고 받을 수 있습니다.</span></li>
 <li><b>한 권부터 주문 제작</b><span>주문하면 인쇄해 보내는 방식이라 품절이 없습니다.</span></li>
 <li><b>수익은 감수와 운영에</b><span>번역의 신학 감수와 도서관 운영에 씁니다.</span></li></ul></section>''',
              f'''<section class="shop-hero"><div class="shop-hero-t"><p class="shop-eyebrow">{쇼핑백.format(n=16)}KLCCL SHOP</p>
 <h1>Print editions</h1>
-<p class="lead">Every KLCCL translation is free as a PDF in the library. For readers who want a copy to keep and mark up, the same books are available as print-on-demand paperbacks. Because each copy is printed only when ordered, prices are higher than for mass-printed books and delivery takes 2–3 days. Please keep this in mind when ordering.</p></div>
+<p class="lead">Every KLCCL translation is available free as a PDF file in the library. For readers who want a printed copy to keep and mark up, the same edition is available as a print-on-demand (POD) paperback. Because BOOKK prints each copy only when it is ordered, prices are higher than for mass-printed books and dispatch takes 2–3 days. Please keep this in mind when ordering.</p></div>
 <ul class="shop-points"><li><b>PDFs stay free</b><span>Everything can be read and downloaded without buying a copy.</span></li>
 <li><b>Printed to order</b><span>Each copy is printed when ordered, so books never go out of stock.</span></li>
 <li><b>Proceeds support review</b><span>Income goes to theological review and running the library.</span></li></ul></section>''')
