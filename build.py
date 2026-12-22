@@ -617,6 +617,8 @@ def 공유단추(꼴: str = "btn") -> str:
 def 권표(v) -> str:
     """권 표시: CO 권수에 28을 더한 CR(Corpus Reformatorum) 권수. CO 값이 없으면 저작 안의 권 번호"""
     co = v.get("co")
+    if v.get("part"):   # 한 권을 출판 두께(500–600쪽)에 맞추어 상·중·하로 나눈 경우
+        return T(f'{v["no"]}권 {v["part"]}', f'Vol. {v["no"]}, Part {"상중하".index(v["part"]) + 1 if v["part"] in "상중하" else v["part"]}')
     return f"CR {int(co) + 28}" if isinstance(co, int) or str(co).isdigit() else T(f'{v["no"]}권', f'Vol. {v["no"]}')
 
 
@@ -845,7 +847,7 @@ def 권꼬리표(w, v) -> str:
     """카드의 권 표시: CO 권은 'CR 59 (CO 31)', 그 밖은 '1권 · 1547년 바젤판'처럼"""
     if isinstance(v.get("co"), int):   # CO 권(저본 줄이 긴 설명으로 적힌 저작도 포함)
         return f'{권표(v)} (CO {v["co"]})'
-    앞 = T(f'{v["no"]}권 · ', f'Vol. {v["no"]} · ') if len(w["volumes"]) > 1 else ""
+    앞 = (권표(v) + " · ") if len(w["volumes"]) > 1 else ""
     return 앞 + w.get("source_short", "")
 
 

@@ -1,0 +1,95 @@
+{
+  "id": "tractationes-theologicae-3",
+  "author": "beza",
+  "series": "reformed",
+  "branch": "treatises",
+  "title": "신학 논고집 3",
+  "cite_title": "신학 논고집",
+  "orig_lang": "la",
+  "orig_label": "원문 (라틴어, 1582년 제네바판)",
+  "unit": "편",
+  "co": [],
+  "bible": [],
+  "source": "book",
+  "source_short": "1582년 제네바판",
+  "page_prefix": "원서 ",
+  "page_prefix_en": "p. ",
+  "page_suffix": "쪽",
+  "check_label": "라틴어 원서의 쪽",
+  "summary": "테오도르 베자의 『신학 논고집』 제3권(1582년 제네바판, 저자 교정 초판)입니다. 클로드 드 생트에 대한 셋째 답변, 토르가우 회합 기록에 대한 변론, 요한 파푸스와 나눈 위격적 연합 논의, 빌헬름 홀더·야코프 안드레에·요도쿠스 하르키우스에 대한 답변, 교회의 표지에 관한 논고, 신학 서신, 성찬 설교 두 편, 성례 문답, 「장 칼빈의 생애」, 라이투의 테오도로스의 소논문, 예정 교리에 관한 논고까지 열세 편과 권두·권말 자료를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 다시 편집하고 문장을 다듬었습니다(라틴어 원문과 문장 단위 대조는 하지 않음). PDF는 출판 두께에 맞추어 상·중·하 세 권으로 나누었습니다.",
+  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 다시 편집하고 문장을 다듬었습니다. 신학 감수를 거치지 않았으니, 인용할 때는 라틴어 원문(1582년 제네바판)의 해당 쪽을 확인해 주십시오.",
+  "notice_en": "This is an AI translation, re-edited and polished by KLCCL from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the Latin original (Geneva 1582).",
+  "translated_offline": "",
+  "missing": "",
+  "genre": "treatises",
+  "lang": "라틴어",
+  "volumes": [
+    {
+      "no": 3,
+      "part": "상",
+      "title": "신학 논고집 3 상 (1582년판 제3권 1–147쪽)",
+      "from": 1,
+      "to": 10,
+      "co": null,
+      "labels": [
+        "표제지",
+        "월터 밀드메이 경에게 드리는 헌정사",
+        "수록 목록",
+        "파리의 변호인 G. N.에게 보낸 서한",
+        "성찬 논쟁에 관한 클로드 드 생트의 첫 재론에 대한 답변",
+        "토르가우에서 열린 신학자 열다섯 명의 회합 기록에 대한 변론",
+        "그리스도의 두 본성의 위격적 연합과 그 결과에 관해 요한 파푸스와 나눈 논의",
+        "편재설과 빌헬름 홀더의 모욕에 맞서 그리스도의 참된 몸을 변호하는 답변",
+        "야코프 안드레에의 비방에 대한 답변",
+        "보편 교회의 참되고 가시적인 표지에 관한 논고"
+      ],
+      "pdf": "2612221615_베자의_신학논고집_3권_상_AI번역판.pdf",
+      "pdf_pages": 550,
+      "pdf_size": 2219490
+    },
+    {
+      "no": 3,
+      "part": "중",
+      "title": "신학 논고집 3 중 (1582년판 제3권 148–308쪽)",
+      "from": 11,
+      "to": 12,
+      "co": null,
+      "labels": [
+        "주의 성찬에 관하여 요도쿠스 하르키우스의 교설에 맞서 쓴 답변",
+        "신학 서신"
+      ],
+      "pdf": "2612221615_베자의_신학논고집_3권_중_AI번역판.pdf",
+      "pdf_pages": 537,
+      "pdf_size": 2187182
+    },
+    {
+      "no": 3,
+      "part": "하",
+      "title": "신학 논고집 3 하 (1582년판 제3권 309–447쪽과 색인)",
+      "from": 13,
+      "to": 19,
+      "co": null,
+      "labels": [
+        "주의 성찬에서 그리스도의 참된 임재를 변호하는 설교 두 편",
+        "기독교 문답집 제2부: 성례에 관하여",
+        "장 칼빈의 생애",
+        "라이투의 장로 테오도로스의 위격적 연합에 관한 소논문",
+        "그리스도의 두 본성의 위격적 연합에 관한 정통 교리의 요약",
+        "예정 교리와 그 참된 용법에 관한 종합 논고",
+        "주제와 견해의 색인, 성경 구절 색인"
+      ],
+      "pdf": "2612221615_베자의_신학논고집_3권_하_AI번역판.pdf",
+      "pdf_pages": 571,
+      "pdf_size": 2195199
+    }
+  ],
+  "source_note": "라틴어: Theodorus Beza, Tractationum theologicarum volumen tertium, Genevae: E. Vignon, 1582. 제네바 도서관 소장본(CP Bbe 1 (2)), e-rara 공개 스캔본(doi:10.3931/e-rara-6478)을 기계로 읽은 글자층. 바탕 자료: HEIMATSUCHE 블로그 「테오도르 베자 - 신학 논고집 전 3권」(https://heimatsuche.tistory.com/161)",
+  "base_sources": [
+    {
+      "from": 1,
+      "to": 19,
+      "title": "테오도르 베자 - 신학 논고집 전 3권",
+      "url": "https://heimatsuche.tistory.com/161"
+    }
+  ]
+}

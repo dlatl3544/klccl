@@ -1960,6 +1960,72 @@
    "blurb": "칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제2권입니다. 일부다처와 파혼·이혼에 관한 두 논고, 교회들의 평화에 관한 제언, 그리고 플라키우스 일리리쿠스·보두앵·젤네커·클로드 드 생트에 맞서 주의 만찬과 개혁 교회를 변호한 답변과 변론을 담았습니다.",
    "author_id": "beza",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/beza/tractationes-theologicae-3/pdf/*베자의_신학논고집_3권_상*.pdf",
+   "series": "개혁파 고전 · 테오도르 베자",
+   "vol": 3,
+   "part": "상",
+   "badge": "제3권 상",
+   "badge_b": "라틴어, 1582년 제네바판",
+   "title": "신학 논고집",
+   "title_b": [
+    "베자의",
+    "신학 논고집"
+   ],
+   "sub": [
+    "생트 · 토르가우 · 파푸스 · 홀더 · 안드레에에 대한 답변과 교회의 표지"
+   ],
+   "latin": "Tractationum theologicarum volumen tertium",
+   "author": "테오도르 베자 지음",
+   "source": "라틴어 저본: Tractationum theologicarum volumen tertium, Genevae 1582, 제네바 도서관 소장본 e-rara 스캔.",
+   "blurb": "칼빈의 후계자 테오도르 베자가 펴낸 『신학 논고집』 제3권의 앞부분입니다. 클로드 드 생트, 토르가우의 신학자들, 요한 파푸스, 빌헬름 홀더, 야코프 안드레에에 맞서 주의 만찬과 그리스도의 두 본성을 변호한 글과 교회의 참된 표지에 관한 논고를 담았습니다.",
+   "author_id": "beza",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집과 문장 다듬기) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/beza/tractationes-theologicae-3/pdf/*베자의_신학논고집_3권_중*.pdf",
+   "series": "개혁파 고전 · 테오도르 베자",
+   "vol": 3,
+   "part": "중",
+   "badge": "제3권 중",
+   "badge_b": "라틴어, 1582년 제네바판",
+   "title": "신학 논고집",
+   "title_b": [
+    "베자의",
+    "신학 논고집"
+   ],
+   "sub": [
+    "하르키우스에 대한 답변과 신학 서신"
+   ],
+   "latin": "Tractationum theologicarum volumen tertium",
+   "author": "테오도르 베자 지음",
+   "source": "라틴어 저본: Tractationum theologicarum volumen tertium, Genevae 1582, 제네바 도서관 소장본 e-rara 스캔.",
+   "blurb": "『신학 논고집』 제3권의 가운데 부분입니다. 요도쿠스 하르키우스의 성찬론에 대한 답변과, 베자가 여러 교회와 사람들과 주고받은 신학 서신을 담았습니다.",
+   "author_id": "beza",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집과 문장 다듬기) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/beza/tractationes-theologicae-3/pdf/*베자의_신학논고집_3권_하*.pdf",
+   "series": "개혁파 고전 · 테오도르 베자",
+   "vol": 3,
+   "part": "하",
+   "badge": "제3권 하",
+   "badge_b": "라틴어, 1582년 제네바판",
+   "title": "신학 논고집",
+   "title_b": [
+    "베자의",
+    "신학 논고집"
+   ],
+   "sub": [
+    "성찬 설교 · 성례 문답 · 칼빈의 생애 · 예정 논고"
+   ],
+   "latin": "Tractationum theologicarum volumen tertium",
+   "author": "테오도르 베자 지음",
+   "source": "라틴어 저본: Tractationum theologicarum volumen tertium, Genevae 1582, 제네바 도서관 소장본 e-rara 스캔.",
+   "blurb": "『신학 논고집』 제3권의 끝부분입니다. 성찬에 관한 설교 두 편, 성례에 관한 문답, 베자가 쓴 「장 칼빈의 생애」, 라이투의 테오도로스의 소논문, 그리고 예정 교리에 관한 논고를 담았습니다.",
+   "author_id": "beza",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집과 문장 다듬기) · 신학 감수 전"
   }
  ],
  "authors": {

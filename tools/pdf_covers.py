@@ -78,7 +78,7 @@ def 끝숫자(c):
 def 권번호(c) -> str:
     """여러 권으로 된 책이면 "제n권"을 돌려준다(설정 vol, 부제의 "제n권", 파일 이름의 "_n권", 제목 끝 숫자 차례로 찾음)"""
     if c.get("vol"):
-        return f"제{c['vol']}권"
+        return f"제{c['vol']}권" + (f" {c['part']}" if c.get("part") else "")
     m = re.search(r"(?:제\s?)?(\d{1,2})\s?권$", c["title"])
     if m:
         return f"제{m.group(1)}권"

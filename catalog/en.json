@@ -2537,6 +2537,18 @@
    "source_short": "Studied from original editions",
    "unit": "Chapter",
    "units": "chapters"
+  },
+  "beza/tractationes-theologicae-3": {
+   "title": "Theological Treatises, Vol. 3",
+   "cite_title": "Theological Treatises",
+   "summary": "Volume 3 of Beza's Tractationes theologicae (Geneva 1582): replies to Claude de Sainctes, the Torgau theologians, Johannes Pappus, Wilhelm Holder, Jakob Andreae and Jodocus Harchius, a treatise on the marks of the Church, theological letters, two sermons on the Lord's Supper, questions on the sacraments, the Life of John Calvin, Theodore of Raithu's treatise and the treatise on predestination. Re-edited and polished by KLCCL from AI translation material published on the HEIMATSUCHE blog (not checked sentence by sentence against the Latin). The PDF is split into three parts for print.",
+   "orig_label": "Original (Latin, Geneva 1582)",
+   "unit": "Treatise",
+   "units": "treatises",
+   "source_short": "Geneva 1582 edition",
+   "volumes": {
+    "3": "Theological Treatises, Vol. 3"
+   }
   }
  },
  "bible_books": {
