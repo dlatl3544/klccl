@@ -116,48 +116,6 @@
    "blurb": "마르틴 루터(1483–1546)가 1517년 비텐베르크에서 면벌부의 효력을 두고 학술 논쟁을 청하며 내건 라틴어 논제 95개입니다. 바이마르판 루터 전집 1권의 라틴어 원문에서 옮겼습니다."
   },
   {
-   "pdf": "content/calvin/psalms-commentary/pdf/*시편주석_1권*.pdf",
-   "series": "열린 제네바 총서 · 존 칼빈 주석 1",
-   "badge": "CR 59 (CO 31)",
-   "badge_b": "CR 59 · CO 31",
-   "title": "존 칼빈의 시편 주석",
-   "title_b": [
-    "존 칼빈의",
-    "시편 주석"
-   ],
-   "sub": [
-    "제1권 · 서문과 시편 1–90편"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 31",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 31 (Corpus Reformatorum 59), Brunsvigae 1887, coll. 13–842. 제네바 대학교 공개 스캔본(unige:650) 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈이 1557년 제네바에서 펴낸 라틴어 시편 주석의 첫째 권입니다. 자기 회심과 제네바 사역을 돌아보는 독자 서문과 시편 1–90편의 주석을 존 칼빈 전집(CO) 31권을 저본으로 라틴어 원문에서 옮겼습니다.",
-   "translator": "AI 번역(ChatGPT 번역 · Claude 검수) · 신학 감수 전"
-  },
-  {
-   "pdf": "content/calvin/psalms-commentary/pdf/*시편주석_2권*.pdf",
-   "also": "content/calvin/psalm-sermons/pdf/",
-   "series": "열린 제네바 총서 · 존 칼빈 주석 2",
-   "badge": "CR 60 (CO 32)",
-   "badge_b": "CR 60 · CO 32",
-   "title": "존 칼빈의 시편 주석",
-   "title_b": [
-    "존 칼빈의",
-    "시편 주석"
-   ],
-   "sub": [
-    "제2권 · 시편 91–150편",
-    "시편 115·124편 설교와 시편 119편 설교"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 32",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442, 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
-   "author_id": "calvin",
-   "translator": "AI 번역(주석·시편 115·124편 설교: ChatGPT 번역 · Claude 검수, 시편 119편 설교: Claude) · 신학 감수 전",
-   "blurb": "존 칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 존 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다."
-  },
-  {
    "pdf": "content/alexander/psalms-commentary/pdf/*_1권_*.pdf",
    "series": "개혁파 고전 · 시편 주해",
    "badge": "1850년 뉴욕판(전 3권)",
@@ -2201,6 +2159,95 @@
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 2 (Corpus Reformatorum 30), Brunsvigae 1864, coll. 1–1118. archive.org 구글 스캔본(ioanniscalvinio10calvgoog) OCR 기준, 빠진 쪽은 1869년 재간본(ioanniscalvinii00cunigoog)으로 보충.",
    "author_id": "calvin",
    "blurb": "존 칼빈이 마지막으로 크게 고쳐 네 권 80장으로 다시 짠 1559년 제네바판 『기독교 강요』를, 독자에게 드리는 글과 헌정 서문부터 제4권 제20장 국가 통치까지 존 칼빈 전집(CO) 2권의 단 순서대로 라틴어 원문에서 옮겼습니다.",
+   "part": "하",
+   "vol": 2
+  },
+  {
+   "pdf": "content/calvin/psalms-commentary/pdf/*_칼빈의_시편주석_1권_CO31_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 1",
+   "badge": "CR 59 (CO 31) · 상",
+   "badge_b": "CR 59 · CO 31",
+   "title": "존 칼빈의 시편 주석",
+   "title_b": [
+    "존 칼빈의",
+    "시편 주석"
+   ],
+   "sub": [
+    "서문과 시편 1–42편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 31",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 31 (Corpus Reformatorum 59), Brunsvigae 1887, coll. 13–842. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 1557년 제네바에서 펴낸 라틴어 시편 주석의 첫째 권입니다. 자기 회심과 제네바 사역을 돌아보는 독자 서문과 시편 1–90편의 주석을 존 칼빈 전집(CO) 31권을 저본으로 라틴어 원문에서 옮겼습니다.",
+   "translator": "AI 번역(ChatGPT 번역 · Claude 검수) · 신학 감수 전",
+   "part": "상",
+   "vol": 1
+  },
+  {
+   "pdf": "content/calvin/psalms-commentary/pdf/*_칼빈의_시편주석_1권_CO31_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 1",
+   "badge": "CR 59 (CO 31) · 하",
+   "badge_b": "CR 59 · CO 31",
+   "title": "존 칼빈의 시편 주석",
+   "title_b": [
+    "존 칼빈의",
+    "시편 주석"
+   ],
+   "sub": [
+    "시편 43–90편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 31",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 31 (Corpus Reformatorum 59), Brunsvigae 1887, coll. 13–842. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 1557년 제네바에서 펴낸 라틴어 시편 주석의 첫째 권입니다. 자기 회심과 제네바 사역을 돌아보는 독자 서문과 시편 1–90편의 주석을 존 칼빈 전집(CO) 31권을 저본으로 라틴어 원문에서 옮겼습니다.",
+   "translator": "AI 번역(ChatGPT 번역 · Claude 검수) · 신학 감수 전",
+   "part": "하",
+   "vol": 1
+  },
+  {
+   "pdf": "content/calvin/psalms-commentary/pdf/*_칼빈의_시편주석_2권_CO32_시편설교합본_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 2",
+   "badge": "CR 60 (CO 32) · 상",
+   "badge_b": "CR 60 · CO 32",
+   "title": "존 칼빈의 시편 주석",
+   "title_b": [
+    "존 칼빈의",
+    "시편 주석"
+   ],
+   "sub": [
+    "시편 91–132편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 32",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442, 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "author_id": "calvin",
+   "translator": "AI 번역(주석·시편 115·124편 설교: ChatGPT 번역 · Claude 검수, 시편 119편 설교: Claude) · 신학 감수 전",
+   "blurb": "존 칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 존 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다.",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "pdf": "content/calvin/psalms-commentary/pdf/*_칼빈의_시편주석_2권_CO32_시편설교합본_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 2",
+   "badge": "CR 60 (CO 32) · 하",
+   "badge_b": "CR 60 · CO 32",
+   "title": "존 칼빈의 시편 주석",
+   "title_b": [
+    "존 칼빈의",
+    "시편 주석"
+   ],
+   "sub": [
+    "시편 133–150편",
+    "시편 115·124편 설교와 시편 119편 설교"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 32",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442, 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "author_id": "calvin",
+   "translator": "AI 번역(주석·시편 115·124편 설교: ChatGPT 번역 · Claude 검수, 시편 119편 설교: Claude) · 신학 감수 전",
+   "blurb": "존 칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 존 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다.",
    "part": "하",
    "vol": 2
   }
