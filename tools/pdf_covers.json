@@ -40,25 +40,6 @@
    "blurb": "존 칼빈이 마지막으로 크게 고쳐 네 권 80장으로 다시 짠 1559년 제네바판 『기독교 강요』를, 독자에게 드리는 글과 헌정 서문부터 제4권 제20장 국가 통치까지 존 칼빈 전집(CO) 2권의 단 순서대로 라틴어 원문에서 옮겼습니다."
   },
   {
-   "pdf": "content/calvin/co08-tractatus/pdf/*.pdf",
-   "series": "열린 제네바 총서 · 존 칼빈 논고 4",
-   "badge": "CR 36 (CO 8)",
-   "badge_b": "CR 36 · CO 8",
-   "title": "존 칼빈의 논고 4",
-   "title_b": [
-    "존 칼빈의",
-    "논고 4"
-   ],
-   "sub": [
-    "존 칼빈 전집 8권"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 8",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 8 (Corpus Reformatorum 36), Brunsvigae 1870, coll. 1–872. archive.org 구글 스캔본(ioanniscalvinio02reusgoog) OCR 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈 전집(CO) 8권의 「걸림돌에 관하여」(1550), 「영원한 선택에 관한 회합」(1551), 볼세크 재판 기록, 「하나님의 영원한 예정에 관하여」(1552), 「설교 네 편」(1552), 「삼위일체에 관한 정통 신앙의 변호」(1554), 세르베투스의 편지와 재판 기록을 원문에서 옮겼습니다."
-  },
-  {
    "pdf": "content/schilder/wat-is-de-hel/pdf/*.pdf",
    "series": "개혁파 고전 · 교리·논고 1",
    "badge": "1932년 제3판",
@@ -2094,6 +2075,46 @@
    "blurb": "존 칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 존 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "하",
    "vol": 3
+  },
+  {
+   "pdf": "content/calvin/co08-tractatus/pdf/*_칼빈의_논고4_CO8_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 존 칼빈 논고 4",
+   "badge": "CR 36 (CO 8) · 상",
+   "badge_b": "CR 36 · CO 8",
+   "title": "존 칼빈의 논고 4",
+   "title_b": [
+    "존 칼빈의",
+    "논고 4"
+   ],
+   "sub": [
+    "존 칼빈 전집 8권"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 8",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 8 (Corpus Reformatorum 36), Brunsvigae 1870, coll. 1–872. archive.org 구글 스캔본(ioanniscalvinio02reusgoog) OCR 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈 전집(CO) 8권의 「걸림돌에 관하여」(1550), 「영원한 선택에 관한 회합」(1551), 볼세크 재판 기록, 「하나님의 영원한 예정에 관하여」(1552), 「설교 네 편」(1552), 「삼위일체에 관한 정통 신앙의 변호」(1554), 세르베투스의 편지와 재판 기록을 원문에서 옮겼습니다.",
+   "part": "상"
+  },
+  {
+   "pdf": "content/calvin/co08-tractatus/pdf/*_칼빈의_논고4_CO8_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 존 칼빈 논고 4",
+   "badge": "CR 36 (CO 8) · 하",
+   "badge_b": "CR 36 · CO 8",
+   "title": "존 칼빈의 논고 4",
+   "title_b": [
+    "존 칼빈의",
+    "논고 4"
+   ],
+   "sub": [
+    "존 칼빈 전집 8권"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 8",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 8 (Corpus Reformatorum 36), Brunsvigae 1870, coll. 1–872. archive.org 구글 스캔본(ioanniscalvinio02reusgoog) OCR 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈 전집(CO) 8권의 「걸림돌에 관하여」(1550), 「영원한 선택에 관한 회합」(1551), 볼세크 재판 기록, 「하나님의 영원한 예정에 관하여」(1552), 「설교 네 편」(1552), 「삼위일체에 관한 정통 신앙의 변호」(1554), 세르베투스의 편지와 재판 기록을 원문에서 옮겼습니다.",
+   "part": "하"
   }
  ],
  "authors": {
