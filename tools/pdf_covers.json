@@ -3,60 +3,60 @@
  "covers": [
   {
    "pdf": "content/calvin/co01-institutio/pdf/*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 논고 1",
+   "series": "열린 제네바 총서 · 존 칼빈 논고 1",
    "badge": "CR 29 (CO 1)",
    "badge_b": "CR 29 · CO 1",
-   "title": "칼빈의 기독교강요 1권",
+   "title": "존 칼빈의 기독교강요 1권",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "기독교강요 1권"
    ],
    "sub": [
-    "1536년판, 1539–1554년판 · 칼빈 전집 1권"
+    "1536년판, 1539–1554년판 · 존 칼빈 전집 1권"
    ],
    "latin": "Ioannis Calvini Opera, vol. 1",
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 1 (Corpus Reformatorum 29), Brunsvigae 1863, coll. 1–1152. archive.org 구글 스캔본(ioanniscalvinio05calvgoog) OCR 기준.",
    "author_id": "calvin",
-   "blurb": "1536년 바젤 초판 『기독교 강요』(프랑수아 1세에게 드리는 헌정 서문과 6장)와, 1539년 스트라스부르판에 1543·1545·1550·1553·1554년판에서 더한 글을 합쳐 실은 1539–1554년판을 칼빈 전집(CO) 1권의 단 순서대로 라틴어 원문에서 옮겼습니다."
+   "blurb": "1536년 바젤 초판 『기독교 강요』(프랑수아 1세에게 드리는 헌정 서문과 6장)와, 1539년 스트라스부르판에 1543·1545·1550·1553·1554년판에서 더한 글을 합쳐 실은 1539–1554년판을 존 칼빈 전집(CO) 1권의 단 순서대로 라틴어 원문에서 옮겼습니다."
   },
   {
    "pdf": "content/calvin/co02-institutio/pdf/*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 논고 2",
+   "series": "열린 제네바 총서 · 존 칼빈 논고 2",
    "badge": "CR 30 (CO 2)",
    "badge_b": "CR 30 · CO 2",
-   "title": "칼빈의 기독교강요 2권",
+   "title": "존 칼빈의 기독교강요 2권",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "기독교강요 2권"
    ],
    "sub": [
-    "1559년판 · 칼빈 전집 2권"
+    "1559년판 · 존 칼빈 전집 2권"
    ],
    "latin": "Ioannis Calvini Opera, vol. 2",
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 2 (Corpus Reformatorum 30), Brunsvigae 1864, coll. 1–1118. archive.org 구글 스캔본(ioanniscalvinio10calvgoog) OCR 기준, 빠진 쪽은 1869년 재간본(ioanniscalvinii00cunigoog)으로 보충.",
    "author_id": "calvin",
-   "blurb": "칼빈이 마지막으로 크게 고쳐 네 권 80장으로 다시 짠 1559년 제네바판 『기독교 강요』를, 독자에게 드리는 글과 헌정 서문부터 제4권 제20장 국가 통치까지 칼빈 전집(CO) 2권의 단 순서대로 라틴어 원문에서 옮겼습니다."
+   "blurb": "존 칼빈이 마지막으로 크게 고쳐 네 권 80장으로 다시 짠 1559년 제네바판 『기독교 강요』를, 독자에게 드리는 글과 헌정 서문부터 제4권 제20장 국가 통치까지 존 칼빈 전집(CO) 2권의 단 순서대로 라틴어 원문에서 옮겼습니다."
   },
   {
    "pdf": "content/calvin/co08-tractatus/pdf/*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 논고 4",
+   "series": "열린 제네바 총서 · 존 칼빈 논고 4",
    "badge": "CR 36 (CO 8)",
    "badge_b": "CR 36 · CO 8",
-   "title": "칼빈의 논고 4",
+   "title": "존 칼빈의 논고 4",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "논고 4"
    ],
    "sub": [
-    "칼빈 전집 8권"
+    "존 칼빈 전집 8권"
    ],
    "latin": "Ioannis Calvini Opera, vol. 8",
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 8 (Corpus Reformatorum 36), Brunsvigae 1870, coll. 1–872. archive.org 구글 스캔본(ioanniscalvinio02reusgoog) OCR 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈 전집(CO) 8권의 「걸림돌에 관하여」(1550), 「영원한 선택에 관한 회합」(1551), 볼세크 재판 기록, 「하나님의 영원한 예정에 관하여」(1552), 「설교 네 편」(1552), 「삼위일체에 관한 정통 신앙의 변호」(1554), 세르베투스의 편지와 재판 기록을 원문에서 옮겼습니다."
+   "blurb": "존 칼빈 전집(CO) 8권의 「걸림돌에 관하여」(1550), 「영원한 선택에 관한 회합」(1551), 볼세크 재판 기록, 「하나님의 영원한 예정에 관하여」(1552), 「설교 네 편」(1552), 「삼위일체에 관한 정통 신앙의 변호」(1554), 세르베투스의 편지와 재판 기록을 원문에서 옮겼습니다."
   },
   {
    "pdf": "content/schilder/wat-is-de-hel/pdf/*.pdf",
@@ -174,12 +174,12 @@
   },
   {
    "pdf": "content/calvin/psalms-commentary/pdf/*시편주석_1권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 1",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 1",
    "badge": "CR 59 (CO 31)",
    "badge_b": "CR 59 · CO 31",
-   "title": "칼빈의 시편 주석",
+   "title": "존 칼빈의 시편 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "시편 주석"
    ],
    "sub": [
@@ -189,18 +189,18 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 31 (Corpus Reformatorum 59), Brunsvigae 1887, coll. 13–842. 제네바 대학교 공개 스캔본(unige:650) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 1557년 제네바에서 펴낸 라틴어 시편 주석의 첫째 권입니다. 자기 회심과 제네바 사역을 돌아보는 독자 서문과 시편 1–90편의 주석을 칼빈 전집(CO) 31권을 저본으로 라틴어 원문에서 옮겼습니다.",
+   "blurb": "존 칼빈이 1557년 제네바에서 펴낸 라틴어 시편 주석의 첫째 권입니다. 자기 회심과 제네바 사역을 돌아보는 독자 서문과 시편 1–90편의 주석을 존 칼빈 전집(CO) 31권을 저본으로 라틴어 원문에서 옮겼습니다.",
    "translator": "AI 번역(ChatGPT 번역 · Claude 검수) · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/psalms-commentary/pdf/*시편주석_2권*.pdf",
    "also": "content/calvin/psalm-sermons/pdf/",
-   "series": "열린 제네바 총서 · 칼빈 주석 2",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 2",
    "badge": "CR 60 (CO 32)",
    "badge_b": "CR 60 · CO 32",
-   "title": "칼빈의 시편 주석",
+   "title": "존 칼빈의 시편 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "시편 주석"
    ],
    "sub": [
@@ -212,7 +212,7 @@
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442, 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
    "author_id": "calvin",
    "translator": "AI 번역(주석·시편 115·124편 설교: ChatGPT 번역 · Claude 검수, 시편 119편 설교: Claude) · 신학 감수 전",
-   "blurb": "칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다."
+   "blurb": "존 칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 존 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다."
   },
   {
    "pdf": "content/alexander/psalms-commentary/pdf/*_1권_*.pdf",
@@ -854,7 +854,7 @@
    "author": "헤르만 바빙크 지음",
    "source": "네덜란드어 저본: De Algemeene Genade, 1894년판.",
    "author_id": "bavinck",
-   "blurb": "바빙크가 1894년 캄펀 신학교 총장직을 넘기며 한 연설입니다. 칼빈이 밝힌 일반은총 교리가 성경에 근거하고 로마의 체계와 다르며 오늘에도 중요함을 논합니다. 원주 38개를 실었습니다.",
+   "blurb": "바빙크가 1894년 캄펀 신학교 총장직을 넘기며 한 연설입니다. 존 칼빈이 밝힌 일반은총 교리가 성경에 근거하고 로마의 체계와 다르며 오늘에도 중요함을 논합니다. 원주 38개를 실었습니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   },
   {
@@ -1025,7 +1025,7 @@
    "author": "헤르만 바빙크 지음",
    "source": "네덜란드어 저본: Johannes Calvijn, 1909년판.",
    "author_id": "bavinck",
-   "blurb": "칼빈 탄생 400주년(1909)을 맞아 바빙크가 한 강연입니다. 칼빈의 교육과 회심, 『기독교 강요』, 제네바의 개혁, 그 국제적 사역과 교회·국가·사회에 남긴 영향을 그립니다.",
+   "blurb": "존 칼빈 탄생 400주년(1909)을 맞아 바빙크가 한 강연입니다. 존 칼빈의 교육과 회심, 『기독교 강요』, 제네바의 개혁, 그 국제적 사역과 교회·국가·사회에 남긴 영향을 그립니다.",
    "translator": "AI 번역(KLCCL 새 번역) · 신학 감수 전"
   },
   {
@@ -1164,12 +1164,12 @@
   },
   {
    "pdf": "content/calvin/co36-isaiah-commentary-1/pdf/*이사야주석_1권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 8",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 8",
    "badge": "CR 64 (CO 36)",
    "badge_b": "CR 64 · CO 36",
-   "title": "칼빈의 이사야 주석 1",
+   "title": "존 칼빈의 이사야 주석 1",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "이사야 주석 1"
    ],
    "sub": [
@@ -1180,17 +1180,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 36 (Corpus Reformatorum 64), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0064calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 이사야 주석(1559년판) 가운데 서문과 1–39장입니다. 각 장마다 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 칼빈 전집(CO) 36권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 이사야 주석(1559년판) 가운데 서문과 1–39장입니다. 각 장마다 존 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 존 칼빈 전집(CO) 36권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co37-isaiah-commentary-2/pdf/*이사야주석_2권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 9",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 9",
    "badge": "CR 65 (CO 37)",
    "badge_b": "CR 65 · CO 37",
-   "title": "칼빈의 이사야 주석 2",
+   "title": "존 칼빈의 이사야 주석 2",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "이사야 주석 2"
    ],
    "sub": [
@@ -1200,17 +1200,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 37 (Corpus Reformatorum 65), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0065calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 이사야 주석(1559년판) 가운데 40–66장입니다. 각 장마다 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 칼빈 전집(CO) 37권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 이사야 주석(1559년판) 가운데 40–66장입니다. 각 장마다 존 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 존 칼빈 전집(CO) 37권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co37-jeremiah-lectures-1/pdf/*예레미야강해_1권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 10",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 10",
    "badge": "CR 65 (CO 37)",
    "badge_b": "CR 65 · CO 37",
-   "title": "칼빈의 예레미야 강해 1",
+   "title": "존 칼빈의 예레미야 강해 1",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "예레미야 강해 1"
    ],
    "sub": [
@@ -1220,17 +1220,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 37 (Corpus Reformatorum 65), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0065calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 예레미야 강의(1563년 간행) 가운데 서론과 예레미야 1–7장입니다. 칼빈 전집(CO) 37권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 예레미야 강의(1563년 간행) 가운데 서론과 예레미야 1–7장입니다. 존 칼빈 전집(CO) 37권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co38-jeremiah-lectures-2/pdf/*예레미야강해_2권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 11",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 11",
    "badge": "CR 66 (CO 38)",
    "badge_b": "CR 66 · CO 38",
-   "title": "칼빈의 예레미야 강해 2",
+   "title": "존 칼빈의 예레미야 강해 2",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "예레미야 강해 2"
    ],
    "sub": [
@@ -1240,17 +1240,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 38 (Corpus Reformatorum 66), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0066calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 예레미야 강의(1563년 간행) 가운데 예레미야 8–31장입니다. 칼빈 전집(CO) 38권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 예레미야 강의(1563년 간행) 가운데 예레미야 8–31장입니다. 존 칼빈 전집(CO) 38권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co39-jeremiah-lectures-3/pdf/*예레미야강해_3권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 12",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 12",
    "badge": "CR 67 (CO 39)",
    "badge_b": "CR 67 · CO 39",
-   "title": "칼빈의 예레미야 강해 3",
+   "title": "존 칼빈의 예레미야 강해 3",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "예레미야 강해 3"
    ],
    "sub": [
@@ -1260,17 +1260,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 39 (Corpus Reformatorum 67), Brunsvigae 1889. 인터넷 아카이브 공개 스캔본(operaquaesupersu0067calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 예레미야 강의(1563년 간행) 가운데 예레미야 32–52장과 예레미야애가입니다. 칼빈 전집(CO) 39권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 예레미야 강의(1563년 간행) 가운데 예레미야 32–52장과 예레미야애가입니다. 존 칼빈 전집(CO) 39권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co40-daniel-lectures-1/pdf/*다니엘강해_1권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 13",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 13",
    "badge": "CR 68 (CO 40)",
    "badge_b": "CR 68 · CO 40",
-   "title": "칼빈의 다니엘 강해 1",
+   "title": "존 칼빈의 다니엘 강해 1",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "다니엘 강해 1"
    ],
    "sub": [
@@ -1280,17 +1280,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 40 (Corpus Reformatorum 68), Brunsvigae 1889. 인터넷 아카이브 공개 스캔본(operaquaesupersu0068calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 다니엘 강의(1561년 간행) 가운데 서론과 다니엘 1–5장입니다. 칼빈 전집(CO) 40권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 다니엘 강의(1561년 간행) 가운데 서론과 다니엘 1–5장입니다. 존 칼빈 전집(CO) 40권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co41-daniel-lectures-2/pdf/*다니엘강해_2권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 14",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 14",
    "badge": "CR 69 (CO 41)",
    "badge_b": "CR 69 · CO 41",
-   "title": "칼빈의 다니엘 강해 2",
+   "title": "존 칼빈의 다니엘 강해 2",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "다니엘 강해 2"
    ],
    "sub": [
@@ -1300,17 +1300,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 41 (Corpus Reformatorum 69), Brunsvigae 1889. 인터넷 아카이브 공개 스캔본(operaquaesupersu0069calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 다니엘 강의(1561년 간행) 가운데 다니엘 6–12장입니다. 칼빈 전집(CO) 41권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 다니엘 강의(1561년 간행) 가운데 다니엘 6–12장입니다. 존 칼빈 전집(CO) 41권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co42-minor-prophets-lectures-1/pdf/*소선지서강해_1권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 15",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 15",
    "badge": "CR 70 (CO 42)",
    "badge_b": "CR 70 · CO 42",
-   "title": "칼빈의 소선지서 강해 1",
+   "title": "존 칼빈의 소선지서 강해 1",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "소선지서 강해 1"
    ],
    "sub": [
@@ -1320,17 +1320,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 42 (Corpus Reformatorum 70), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0070calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 호세아·요엘입니다. 칼빈 전집(CO) 42권을 저본으로, 호세아는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 서문과 요엘은 라틴어 원문에서 직접 옮겼습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 호세아·요엘입니다. 존 칼빈 전집(CO) 42권을 저본으로, 호세아는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 서문과 요엘은 라틴어 원문에서 직접 옮겼습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co43-minor-prophets-lectures-2/pdf/*소선지서강해_2권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 16",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 16",
    "badge": "CR 71 (CO 43)",
    "badge_b": "CR 71 · CO 43",
-   "title": "칼빈의 소선지서 강해 2",
+   "title": "존 칼빈의 소선지서 강해 2",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "소선지서 강해 2"
    ],
    "sub": [
@@ -1341,17 +1341,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 43 (Corpus Reformatorum 71), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0071calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 아모스부터 하박국까지입니다. 칼빈 전집(CO) 43권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 아모스부터 하박국까지입니다. 존 칼빈 전집(CO) 43권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co44-minor-prophets-lectures-3/pdf/*소선지서강해_3권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 17",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 17",
    "badge": "CR 72 (CO 44)",
    "badge_b": "CR 72 · CO 44",
-   "title": "칼빈의 소선지서 강해 3",
+   "title": "존 칼빈의 소선지서 강해 3",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "소선지서 강해 3"
    ],
    "sub": [
@@ -1361,7 +1361,7 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 44 (Corpus Reformatorum 72), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0072calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 스바냐부터 말라기까지입니다. 칼빈 전집(CO) 44권을 저본으로, 스바냐·학개·스가랴는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 말라기는 라틴어 원문에서 직접 옮겼습니다.",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 스바냐부터 말라기까지입니다. 존 칼빈 전집(CO) 44권을 저본으로, 스바냐·학개·스가랴는 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 말라기는 라틴어 원문에서 직접 옮겼습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
@@ -1401,7 +1401,7 @@
    "author": "테오도르 베자 지음",
    "source": "Theodorus Beza, Tractatus pius et moderatus de vera excommunicatione, & Christiano presbyterio, Londini 1590. 인터넷 아카이브 공개 스캔본(tractatuspiusetm00bzet) 기준.",
    "author_id": "beza",
-   "blurb": "테오도르 베자(1519–1605)는 칼빈의 뒤를 이어 제네바 교회와 아카데미를 이끈 종교개혁자입니다. 이 논고는 교회의 출교와 장로회가 하나님의 말씀에 근거한 제도임을 밝히며, 교회의 권징을 국가 통치자에게 맡기려 한 토마스 에라스투스의 논제를 하나씩 반박합니다.",
+   "blurb": "테오도르 베자(1519–1605)는 존 칼빈의 뒤를 이어 제네바 교회와 아카데미를 이끈 종교개혁자입니다. 이 논고는 교회의 출교와 장로회가 하나님의 말씀에 근거한 제도임을 밝히며, 교회의 권징을 국가 통치자에게 맡기려 한 토마스 에라스투스의 논제를 하나씩 반박합니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
@@ -1425,12 +1425,12 @@
    "pdf": "content/luther/bondage-of-the-will/pdf/*.pdf"
   },
   {
-   "series": "열린 제네바 총서 · 칼빈 주석 18",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 18",
    "badge": "CR 79 (CO 51)",
    "badge_b": "CR 79 · CO 51",
-   "title": "칼빈의 에베소서 주석",
+   "title": "존 칼빈의 에베소서 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "에베소서 주석"
    ],
    "sub": [
@@ -1440,7 +1440,7 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 51 (Corpus Reformatorum 79), Brunsvigae 1895. 제네바 대학 아카이브(unige:650) 공개 PDF 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 에베소서 주석입니다. 칼빈 전집(CO) 51권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 에베소서 주석입니다. 존 칼빈 전집(CO) 51권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "pdf": "content/calvin/co51-ephesians-commentary/pdf/*.pdf"
   },
@@ -1485,12 +1485,12 @@
   },
   {
    "pdf": "content/calvin/co45-harmony-gospels/pdf/*공관복음조화주석_CO45*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 18",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 18",
    "badge": "CR 73 (CO 45)",
    "badge_b": "CR 73 · CO 45",
-   "title": "칼빈의 공관복음 조화 주석",
+   "title": "존 칼빈의 공관복음 조화 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "공관복음 조화 주석"
    ],
    "sub": [
@@ -1500,7 +1500,7 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. 인터넷 아카이브 공개 스캔본(ioanniscalviniop0045vari) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 칼빈 전집(CO) 45권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 존 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 존 칼빈 전집(CO) 45권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
@@ -1584,12 +1584,12 @@
   },
   {
    "pdf": "content/calvin/co47-john-commentary/pdf/*요한복음주석_CO47*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 19",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 19",
    "badge": "CR 75 (CO 47)",
    "badge_b": "CR 75 · CO 47",
-   "title": "칼빈의 요한복음 주석",
+   "title": "존 칼빈의 요한복음 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "요한복음 주석"
    ],
    "sub": [
@@ -1599,17 +1599,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 47 (Corpus Reformatorum 75), Brunsvigae 1892. 인터넷 아카이브 공개 스캔본(operaquaesupersu0075calv) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 요한복음 주석(In Evangelium Ioannis commentarius, 1553년, 칼빈 전집 47권 VII–VIII쪽, 1–460단)으로, 논지와 1–21장의 주석을 담았습니다. 칼빈 전집(CO) 47권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 요한복음 주석(In Evangelium Ioannis commentarius, 1553년, 존 칼빈 전집 47권 VII–VIII쪽, 1–460단)으로, 논지와 1–21장의 주석을 담았습니다. 존 칼빈 전집(CO) 47권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co48-acts-commentary/pdf/*사도행전주석_CO48*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 20",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 20",
    "badge": "CR 76 (CO 48)",
    "badge_b": "CR 76 · CO 48",
-   "title": "칼빈의 사도행전 주석",
+   "title": "존 칼빈의 사도행전 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "사도행전 주석"
    ],
    "sub": [
@@ -1619,7 +1619,7 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 48 (Corpus Reformatorum 76), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 칼빈 전집(CO) 48권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 존 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 존 칼빈 전집(CO) 48권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
@@ -1663,12 +1663,12 @@
   },
   {
    "pdf": "content/calvin/co49-romans-1corinthians/pdf/*로마서고린도전서주석_CO49*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 21",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 21",
    "badge": "CR 77 (CO 49)",
    "badge_b": "CR 77 · CO 49",
-   "title": "칼빈의 로마서·고린도전서 주석",
+   "title": "존 칼빈의 로마서·고린도전서 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "로마서·고린도전서 주석"
    ],
    "sub": [
@@ -1678,17 +1678,17 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 49 (Corpus Reformatorum 77), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 칼빈 전집 49권 1–574단을 담았습니다. 칼빈 전집(CO) 49권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 존 칼빈 전집 49권 1–574단을 담았습니다. 존 칼빈 전집(CO) 49권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co50-2corinthians-galatians/pdf/*고린도후서갈라디아서주석_CO50*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 22",
+   "series": "열린 제네바 총서 · 존 칼빈 주석 22",
    "badge": "CR 78 (CO 50)",
    "badge_b": "CR 78 · CO 50",
-   "title": "칼빈의 고린도후서·갈라디아서 주석",
+   "title": "존 칼빈의 고린도후서·갈라디아서 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "고린도후서·갈라디아서 주석"
    ],
    "sub": [
@@ -1698,7 +1698,7 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 50 (Corpus Reformatorum 78), Brunsvigae 1893. 인터넷 아카이브 공개 스캔본(operaquaesupersu0050calv_c6j3) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 라틴어 고린도후서 주석과 갈라디아서 주석(1548년)으로, 칼빈 전집 50권 5–268단을 담았습니다. 칼빈 전집(CO) 50권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈의 라틴어 고린도후서 주석과 갈라디아서 주석(1548년)으로, 존 칼빈 전집 50권 5–268단을 담았습니다. 존 칼빈 전집(CO) 50권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
@@ -1741,103 +1741,103 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "series": "열린 제네바 총서 · 칼빈 주석",
+   "series": "열린 제네바 총서 · 존 칼빈 주석",
    "badge": "CR 51 (CO 23)",
    "badge_b": "CR 51 · CO 23",
    "latin": "Ioannis Calvini Opera, vol. 23",
    "author": "존 칼빈 지음",
    "author_id": "calvin",
    "pdf": "content/calvin/co23-genesis-commentary/pdf/*.pdf",
-   "title": "칼빈의 창세기 주석",
+   "title": "존 칼빈의 창세기 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "창세기 주석"
    ],
    "sub": [
     "모세의 첫째 책 창세기"
    ],
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 23 (Corpus Reformatorum 51), Brunsvigae 1882. 인터넷 아카이브 공개 스캔본(operaquaesupersu0051calv) 기준.",
-   "blurb": "칼빈 전집 23권에 실린 라틴어 창세기 주석(1554)으로, 논지와 1–50장을 장마다 풀이합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈 전집 23권에 실린 라틴어 창세기 주석(1554)으로, 논지와 1–50장을 장마다 풀이합니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "series": "열린 제네바 총서 · 칼빈 주석",
+   "series": "열린 제네바 총서 · 존 칼빈 주석",
    "badge": "CR 52 (CO 24)",
    "badge_b": "CR 52 · CO 24",
    "latin": "Ioannis Calvini Opera, vol. 24",
    "author": "존 칼빈 지음",
    "author_id": "calvin",
    "pdf": "content/calvin/co24-harmony-moses-1/pdf/*.pdf",
-   "title": "칼빈의 모세오경 조화 주석 1",
+   "title": "존 칼빈의 모세오경 조화 주석 1",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "모세오경 조화 주석 1"
    ],
    "sub": [
     "출애굽기 · 레위기 · 민수기 · 신명기 — 역사와 십계명"
    ],
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 24 (Corpus Reformatorum 52), Brunsvigae 1882. 인터넷 아카이브 공개 스캔본(operaquaesupersu0052calv) 기준.",
-   "blurb": "칼빈이 모세의 마지막 네 책(출애굽기~신명기)을 조화 형식으로 엮은 라틴어 주석의 첫째 권(칼빈 전집 24권)으로, 서문, 출애굽기 1–19장의 역사, 율법 서론과 십계명 및 그 부록을 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 모세의 마지막 네 책(출애굽기~신명기)을 조화 형식으로 엮은 라틴어 주석의 첫째 권(존 칼빈 전집 24권)으로, 서문, 출애굽기 1–19장의 역사, 율법 서론과 십계명 및 그 부록을 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "series": "열린 제네바 총서 · 칼빈 주석",
+   "series": "열린 제네바 총서 · 존 칼빈 주석",
    "badge": "CR 53 (CO 25)",
    "badge_b": "CR 53 · CO 25",
    "latin": "Ioannis Calvini Opera, vol. 25",
    "author": "존 칼빈 지음",
    "author_id": "calvin",
    "pdf": "content/calvin/co25-harmony-moses-2/pdf/*.pdf",
-   "title": "칼빈의 모세오경 조화 주석 2",
+   "title": "존 칼빈의 모세오경 조화 주석 2",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "모세오경 조화 주석 2"
    ],
    "sub": [
     "출애굽기 · 레위기 · 민수기 · 신명기 — 역사와 십계명"
    ],
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 25 (Corpus Reformatorum 53), Brunsvigae 1882. 인터넷 아카이브 공개 스캔본(operaquaesupersu0053calv) 기준.",
-   "blurb": "칼빈이 모세의 마지막 네 책(출애굽기~신명기)을 조화 형식으로 엮은 라틴어 주석의 둘째 권(칼빈 전집 25권)으로, 율법의 제재(약속과 위협)와 출애굽기 후반에서 신명기 끝(모세의 죽음)까지의 역사를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈이 모세의 마지막 네 책(출애굽기~신명기)을 조화 형식으로 엮은 라틴어 주석의 둘째 권(존 칼빈 전집 25권)으로, 율법의 제재(약속과 위협)와 출애굽기 후반에서 신명기 끝(모세의 죽음)까지의 역사를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "series": "열린 제네바 총서 · 칼빈 주석",
+   "series": "열린 제네바 총서 · 존 칼빈 주석",
    "badge": "CR 80 (CO 52)",
    "badge_b": "CR 80 · CO 52",
    "latin": "Ioannis Calvini Opera, vol. 52",
    "author": "존 칼빈 지음",
    "author_id": "calvin",
    "pdf": "content/calvin/co52-pauline-commentary/pdf/*.pdf",
-   "title": "칼빈의 바울서신 주석",
+   "title": "존 칼빈의 바울서신 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "바울서신 주석"
    ],
    "sub": [
     "빌립보서 · 골로새서 · 데살로니가전후서 · 디모데전후서 · 디도서 · 빌레몬서"
    ],
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 52 (Corpus Reformatorum 80), Brunsvigae 1895. 인터넷 아카이브 공개 스캔본(operaquaesupersu0080calv) 기준.",
-   "blurb": "칼빈 전집 52권에 실린 라틴어 주석으로, 빌립보서·골로새서·데살로니가전후서·디모데전후서·디도서·빌레몬서를 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈 전집 52권에 실린 라틴어 주석으로, 빌립보서·골로새서·데살로니가전후서·디모데전후서·디도서·빌레몬서를 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "series": "열린 제네바 총서 · 칼빈 주석",
+   "series": "열린 제네바 총서 · 존 칼빈 주석",
    "badge": "CR 83 (CO 55)",
    "badge_b": "CR 83 · CO 55",
    "latin": "Ioannis Calvini Opera, vol. 55",
    "author": "존 칼빈 지음",
    "author_id": "calvin",
    "pdf": "content/calvin/co55-hebrews-catholic-epistles/pdf/*.pdf",
-   "title": "칼빈의 히브리서·공동서신 주석",
+   "title": "존 칼빈의 히브리서·공동서신 주석",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "히브리서·공동서신 주석"
    ],
    "sub": [
     "히브리서 · 베드로전서 · 요한일서 · 야고보서 · 베드로후서 · 유다서"
    ],
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 55 (Corpus Reformatorum 83), Brunsvigae 1896. 인터넷 아카이브 공개 스캔본(operaquaesupersu0083calv) 기준.",
-   "blurb": "칼빈 전집 55권에 실린 라틴어 주석으로, 히브리서와 공동서신(베드로전서·요한일서·야고보서·베드로후서·유다서)을 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "존 칼빈 전집 55권에 실린 라틴어 주석으로, 히브리서와 공동서신(베드로전서·요한일서·야고보서·베드로후서·유다서)을 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
@@ -1877,7 +1877,7 @@
    "latin": "Tractationum theologicarum volumen primum",
    "author": "테오도르 베자 지음",
    "source": "라틴어 저본: Tractationum theologicarum volumen primum, Genevae 1582(제2판), 취리히 중앙도서관 소장본 e-rara 스캔.",
-   "blurb": "칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제1권입니다. 「기독교 신앙고백」과 「기독교 문답 소책자」, 이단자 처벌에 관한 논고, 예정의 도표, 주의 만찬과 그리스도의 두 본성을 둘러싼 루터파 신학자들과의 논쟁, 카스텔리옹에 대한 답변을 담았습니다.",
+   "blurb": "존 칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제1권입니다. 「기독교 신앙고백」과 「기독교 문답 소책자」, 이단자 처벌에 관한 논고, 예정의 도표, 주의 만찬과 그리스도의 두 본성을 둘러싼 루터파 신학자들과의 논쟁, 카스텔리옹에 대한 답변을 담았습니다.",
    "author_id": "beza",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   },
@@ -1898,7 +1898,7 @@
    "latin": "Tractationum theologicarum volumen alterum",
    "author": "테오도르 베자 지음",
    "source": "라틴어 저본: Tractationum theologicarum volumen alterum, Genevae 1582(제2판), 취리히 중앙도서관 소장본 e-rara 스캔.",
-   "blurb": "칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제2권입니다. 일부다처와 파혼·이혼에 관한 두 논고, 교회들의 평화에 관한 제언, 그리고 플라키우스 일리리쿠스·보두앵·젤네커·클로드 드 생트에 맞서 주의 만찬과 개혁 교회를 변호한 답변과 변론을 담았습니다.",
+   "blurb": "존 칼빈의 후계자 테오도르 베자가 스스로 고쳐 펴낸 『신학 논고집』 제2권입니다. 일부다처와 파혼·이혼에 관한 두 논고, 교회들의 평화에 관한 제언, 그리고 플라키우스 일리리쿠스·보두앵·젤네커·클로드 드 생트에 맞서 주의 만찬과 개혁 교회를 변호한 답변과 변론을 담았습니다.",
    "author_id": "beza",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전"
   },
@@ -1920,7 +1920,7 @@
    "latin": "Tractationum theologicarum volumen tertium",
    "author": "테오도르 베자 지음",
    "source": "라틴어 저본: Tractationum theologicarum volumen tertium, Genevae 1582, 제네바 도서관 소장본 e-rara 스캔.",
-   "blurb": "칼빈의 후계자 테오도르 베자가 펴낸 『신학 논고집』 제3권의 앞부분입니다. 클로드 드 생트, 토르가우의 신학자들, 요한 파푸스, 빌헬름 홀더, 야코프 안드레에에 맞서 주의 만찬과 그리스도의 두 본성을 변호한 글과 교회의 참된 표지에 관한 논고를 담았습니다.",
+   "blurb": "존 칼빈의 후계자 테오도르 베자가 펴낸 『신학 논고집』 제3권의 앞부분입니다. 클로드 드 생트, 토르가우의 신학자들, 요한 파푸스, 빌헬름 홀더, 야코프 안드레에에 맞서 주의 만찬과 그리스도의 두 본성을 변호한 글과 교회의 참된 표지에 관한 논고를 담았습니다.",
    "author_id": "beza",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집과 문장 다듬기) · 신학 감수 전"
   },
@@ -1959,7 +1959,7 @@
     "신학 논고집"
    ],
    "sub": [
-    "성찬 설교 · 성례 문답 · 칼빈의 생애 · 예정 논고"
+    "성찬 설교 · 성례 문답 · 존 칼빈의 생애 · 예정 논고"
    ],
    "latin": "Tractationum theologicarum volumen tertium",
    "author": "테오도르 베자 지음",
@@ -1970,12 +1970,12 @@
   },
   {
    "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_1권_CO33_상_AI번역판.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 1",
+   "series": "열린 제네바 총서 · 존 칼빈 설교 1",
    "badge": "CR 61 (CO 33) · 상",
    "badge_b": "CR 61 · CO 33",
-   "title": "칼빈의 욥기 설교",
+   "title": "존 칼빈의 욥기 설교",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "욥기 설교"
    ],
    "sub": [
@@ -1985,18 +1985,18 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 33 (Corpus Reformatorum 61), Brunsvigae 1887, pp. 21–768. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 결락 부분(45–46쪽)은 1563년 제네바 초판으로 보충.",
    "author_id": "calvin",
-   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제1–61편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 33권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "blurb": "존 칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제1–61편입니다. 1563년 제네바에서 처음 간행된 설교를 존 칼빈 전집(CO) 33권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "상",
    "vol": 1
   },
   {
    "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_1권_CO33_하_AI번역판.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 1",
+   "series": "열린 제네바 총서 · 존 칼빈 설교 1",
    "badge": "CR 61 (CO 33) · 하",
    "badge_b": "CR 61 · CO 33",
-   "title": "칼빈의 욥기 설교",
+   "title": "존 칼빈의 욥기 설교",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "욥기 설교"
    ],
    "sub": [
@@ -2006,18 +2006,18 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 33 (Corpus Reformatorum 61), Brunsvigae 1887, pp. 21–768. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 결락 부분(45–46쪽)은 1563년 제네바 초판으로 보충.",
    "author_id": "calvin",
-   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제1–61편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 33권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "blurb": "존 칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제1–61편입니다. 1563년 제네바에서 처음 간행된 설교를 존 칼빈 전집(CO) 33권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "하",
    "vol": 1
   },
   {
    "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_2권_CO34_상_AI번역판.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 2",
+   "series": "열린 제네바 총서 · 존 칼빈 설교 2",
    "badge": "CR 62 (CO 34) · 상",
    "badge_b": "CR 62 · CO 34",
-   "title": "칼빈의 욥기 설교",
+   "title": "존 칼빈의 욥기 설교",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "욥기 설교"
    ],
    "sub": [
@@ -2027,18 +2027,18 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 34 (Corpus Reformatorum 62), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 판독이 의심스러운 곳은 1563년 제네바 초판으로 확인.",
    "author_id": "calvin",
-   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "blurb": "존 칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 존 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "상",
    "vol": 2
   },
   {
    "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_2권_CO34_하_AI번역판.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 2",
+   "series": "열린 제네바 총서 · 존 칼빈 설교 2",
    "badge": "CR 62 (CO 34) · 하",
    "badge_b": "CR 62 · CO 34",
-   "title": "칼빈의 욥기 설교",
+   "title": "존 칼빈의 욥기 설교",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "욥기 설교"
    ],
    "sub": [
@@ -2048,18 +2048,18 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 34 (Corpus Reformatorum 62), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 판독이 의심스러운 곳은 1563년 제네바 초판으로 확인.",
    "author_id": "calvin",
-   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "blurb": "존 칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 존 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "하",
    "vol": 2
   },
   {
    "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_3권_CO35_히스기야이사야설교합본_상_AI번역판.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 3",
+   "series": "열린 제네바 총서 · 존 칼빈 설교 3",
    "badge": "CR 63 (CO 35) · 상",
    "badge_b": "CR 63 · CO 35",
-   "title": "칼빈의 욥기 설교",
+   "title": "존 칼빈의 욥기 설교",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "욥기 설교"
    ],
    "sub": [
@@ -2069,18 +2069,18 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 35 (Corpus Reformatorum 63), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "blurb": "존 칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 존 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "상",
    "vol": 3
   },
   {
    "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_3권_CO35_히스기야이사야설교합본_하_AI번역판.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 3",
+   "series": "열린 제네바 총서 · 존 칼빈 설교 3",
    "badge": "CR 63 (CO 35) · 하",
    "badge_b": "CR 63 · CO 35",
-   "title": "칼빈의 욥기 설교",
+   "title": "존 칼빈의 욥기 설교",
    "title_b": [
-    "칼빈의",
+    "존 칼빈의",
     "욥기 설교"
    ],
    "sub": [
@@ -2091,7 +2091,7 @@
    "author": "존 칼빈 지음",
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 35 (Corpus Reformatorum 63), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준.",
    "author_id": "calvin",
-   "blurb": "칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "blurb": "존 칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 존 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "하",
    "vol": 3
   }

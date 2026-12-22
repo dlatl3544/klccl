@@ -14,7 +14,7 @@
   "bible": [
     "단"
   ],
-  "summary": "칼빈의 라틴어 다니엘 강해(Praelectiones in Danielem, 1561년)의 1권(칼빈 전집 40권 529–722단)으로, 서론과 다니엘 1–5장의 강해를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "summary": "존 칼빈의 라틴어 다니엘 강해(Praelectiones in Danielem, 1561년)의 1권(존 칼빈 전집 40권 529–722단)으로, 서론과 다니엘 1–5장의 강해를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 40 (Corpus Reformatorum 68), Brunsvigae 1889. Internet Archive operaquaesupersu0068calv 스캔본.",
   "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 40 권:쪽)을 확인해 주십시오.",
   "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
@@ -48,7 +48,7 @@
     {
       "from": 1,
       "to": 6,
-      "title": "칼빈 다니엘서 주석",
+      "title": "존 칼빈 다니엘서 주석",
       "url": "https://heimatsuche.tistory.com/72"
     }
   ]

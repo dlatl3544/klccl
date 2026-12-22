@@ -21,7 +21,7 @@
    {"title": "일치신조 요약", "en": "The Formula of Concord (Epitome)", "year": "1576/1584", "lang": "라틴어", "source": "Schaff 3권", "en_year": "1576/1584", "en_lang": "Latin", "en_source": "Schaff vol. 3", "work": "lutheran/formula-of-concord-epitome", "no": 1},
    {"title": "작센 시찰 조항", "en": "The Saxon Visitation Articles", "year": "1592", "lang": "독일어·라틴어", "source": "Schaff 3권", "en_year": "1592", "en_lang": "German & Latin", "en_source": "Schaff vol. 3", "work": "lutheran/saxon-visitation-articles", "no": 1}
   ]},
-  {"id": "geneva", "name": "칼빈과 제네바", "en": "Calvin and Geneva", "items": [
+  {"id": "geneva", "name": "존 칼빈과 제네바", "en": "Calvin and Geneva", "items": [
    {"title": "제네바 교리 교육과 신앙고백", "en": "Geneva Instruction and Confession of Faith", "year": "1537", "lang": "프랑스어", "source": "CO 22", "en_year": "1537", "en_lang": "French", "en_source": "CO 22"},
    {"title": "제네바 교리문답", "en": "Geneva Catechism", "year": "1542/1545", "lang": "프랑스어·라틴어", "source": "CO 6", "en_year": "1542/1545", "en_lang": "French & Latin", "en_source": "CO 6"},
    {"title": "취리히 합의", "en": "Consensus Tigurinus", "year": "1549", "lang": "라틴어", "source": "CO 7", "en_year": "1549", "en_lang": "Latin", "en_source": "CO 7"},

@@ -17,7 +17,7 @@
     "슥",
     "말"
   ],
-  "summary": "칼빈의 라틴어 소선지서 강해(Praelectiones in duodecim prophetas minores, 1559년)의 3권(칼빈 전집 44권 1–498단)으로, 스바냐·학개·스가랴·말라기의 강해를 담았습니다. 스바냐·학개·스가랴 부분은 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 말라기 부분은 라틴어 원문에서 직접 옮겼습니다.",
+  "summary": "존 칼빈의 라틴어 소선지서 강해(Praelectiones in duodecim prophetas minores, 1559년)의 3권(존 칼빈 전집 44권 1–498단)으로, 스바냐·학개·스가랴·말라기의 강해를 담았습니다. 스바냐·학개·스가랴 부분은 HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했고, 말라기 부분은 라틴어 원문에서 직접 옮겼습니다.",
   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 44 (Corpus Reformatorum 72), Brunsvigae 1890. Internet Archive operaquaesupersu0072calv 스캔본.",
   "notice": "AI로 옮긴 번역입니다. 스바냐·학개·스가랴 부분은 HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했고, 말라기 부분은 라틴어 원문에서 직접 옮겼습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 44 권:쪽)을 확인해 주십시오.",
   "notice_en": "This is an AI translation. Zephaniah, Haggai and Zechariah were re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com); Malachi was translated directly from the Latin. It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
@@ -71,19 +71,19 @@
     {
       "from": 1,
       "to": 3,
-      "title": "칼빈 스바냐서 강해",
+      "title": "존 칼빈 스바냐서 강해",
       "url": "https://heimatsuche.tistory.com/112"
     },
     {
       "from": 4,
       "to": 6,
-      "title": "칼빈 학개서 강해",
+      "title": "존 칼빈 학개서 강해",
       "url": "https://heimatsuche.tistory.com/113"
     },
     {
       "from": 7,
       "to": 21,
-      "title": "칼빈 스가랴서 강해",
+      "title": "존 칼빈 스가랴서 강해",
       "url": "https://heimatsuche.tistory.com/114"
     }
   ]

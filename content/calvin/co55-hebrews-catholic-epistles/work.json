@@ -19,7 +19,7 @@
     "벧후",
     "유"
   ],
-  "summary": "칼빈 전집 55권에 실린 라틴어 주석으로, 히브리서와 공동서신(베드로전서·요한일서·야고보서·베드로후서·유다서)을 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "summary": "존 칼빈 전집 55권에 실린 라틴어 주석으로, 히브리서와 공동서신(베드로전서·요한일서·야고보서·베드로후서·유다서)을 장마다 풀이합니다. 서신마다 붙인 논지도 함께 실었습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 55 (Corpus Reformatorum 83), Brunsvigae 1896. Internet Archive operaquaesupersu0083calv 스캔본.",
   "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 55 권:쪽)을 확인해 주십시오.",
   "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
@@ -79,37 +79,37 @@
     {
       "from": 1,
       "to": 13,
-      "title": "칼빈 히브리서 주석",
+      "title": "존 칼빈 히브리서 주석",
       "url": "https://heimatsuche.tistory.com/187"
     },
     {
       "from": 14,
       "to": 18,
-      "title": "칼빈 베드로전서 주석",
+      "title": "존 칼빈 베드로전서 주석",
       "url": "https://heimatsuche.tistory.com/104"
     },
     {
       "from": 19,
       "to": 23,
-      "title": "칼빈 요한1서 주석",
+      "title": "존 칼빈 요한1서 주석",
       "url": "https://heimatsuche.tistory.com/106"
     },
     {
       "from": 24,
       "to": 28,
-      "title": "칼빈 - 야고보서 주석",
+      "title": "존 칼빈 - 야고보서 주석",
       "url": "https://heimatsuche.tistory.com/67"
     },
     {
       "from": 29,
       "to": 31,
-      "title": "칼빈 베드로후서 주석",
+      "title": "존 칼빈 베드로후서 주석",
       "url": "https://heimatsuche.tistory.com/105"
     },
     {
       "from": 32,
       "to": 32,
-      "title": "칼빈 유다서 주석",
+      "title": "존 칼빈 유다서 주석",
       "url": "https://heimatsuche.tistory.com/107"
     }
   ]

@@ -15,7 +15,7 @@
     "렘",
     "애"
   ],
-  "summary": "칼빈의 라틴어 예레미야 강해(Praelectiones in Ieremiam, 1563년)의 3권(칼빈 전집 39권 1–646단)으로, 예레미야 32–52장과 예레미야애가의 강해를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+  "summary": "존 칼빈의 라틴어 예레미야 강해(Praelectiones in Ieremiam, 1563년)의 3권(존 칼빈 전집 39권 1–646단)으로, 예레미야 32–52장과 예레미야애가의 강해를 담았습니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 39 (Corpus Reformatorum 67), Brunsvigae 1889. Internet Archive operaquaesupersu0067calv 스캔본.",
   "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 원문(CO 39 권:쪽)을 확인해 주십시오.",
   "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the original (CO volume:column).",
@@ -70,13 +70,13 @@
     {
       "from": 1,
       "to": 21,
-      "title": "칼빈 예레미야서 강해",
+      "title": "존 칼빈 예레미야서 강해",
       "url": "https://heimatsuche.tistory.com/80"
     },
     {
       "from": 22,
       "to": 27,
-      "title": "칼빈 예레미야애가 강해",
+      "title": "존 칼빈 예레미야애가 강해",
       "url": "https://heimatsuche.tistory.com/91"
     }
   ]
