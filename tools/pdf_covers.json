@@ -2,27 +2,6 @@
  "_note": "권별 PDF 표지 자료. tools/pdf_covers.py 가 앞에 1면 겉표지·2면 공백·3면 내표지, 뒤에 공백·펴낸 곳 정보·공백·뒷표지를 붙인다. 겉표지·뒷표지 바탕색은 authors 의 저자별 색을 따른다.",
  "covers": [
   {
-   "pdf": "content/calvin/job-sermons/pdf/*욥기설교_3권*.pdf",
-   "also": "content/calvin/hezekiah-isaiah-sermons/pdf/",
-   "series": "열린 제네바 총서 · 칼빈 설교 3",
-   "badge": "CR 63 (CO 35)",
-   "badge_b": "CR 63 · CO 35",
-   "title": "칼빈의 욥기 설교",
-   "title_b": [
-    "칼빈의",
-    "욥기 설교"
-   ],
-   "sub": [
-    "제3권 · 욥기 설교 제119–159편",
-    "히스기야의 노래와 이사야 53장 설교"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 35",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 35 (Corpus Reformatorum 63), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준.",
-   "author_id": "calvin",
-   "blurb": "칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다."
-  },
-  {
    "pdf": "content/calvin/co01-institutio/pdf/*.pdf",
    "series": "열린 제네바 총서 · 칼빈 논고 1",
    "badge": "CR 29 (CO 1)",
@@ -2072,6 +2051,49 @@
    "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다.",
    "part": "하",
    "vol": 2
+  },
+  {
+   "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_3권_CO35_히스기야이사야설교합본_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 설교 3",
+   "badge": "CR 63 (CO 35) · 상",
+   "badge_b": "CR 63 · CO 35",
+   "title": "칼빈의 욥기 설교",
+   "title_b": [
+    "칼빈의",
+    "욥기 설교"
+   ],
+   "sub": [
+    "제3권 · 욥기 설교 제119–145편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 35",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 35 (Corpus Reformatorum 63), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "part": "상",
+   "vol": 3
+  },
+  {
+   "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_3권_CO35_히스기야이사야설교합본_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 설교 3",
+   "badge": "CR 63 (CO 35) · 하",
+   "badge_b": "CR 63 · CO 35",
+   "title": "칼빈의 욥기 설교",
+   "title_b": [
+    "칼빈의",
+    "욥기 설교"
+   ],
+   "sub": [
+    "제3권 · 욥기 설교 제146–159편",
+    "히스기야의 노래와 이사야 53장 설교"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 35",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 35 (Corpus Reformatorum 63), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준.",
+   "author_id": "calvin",
+   "blurb": "칼빈의 욥기 설교 159편 가운데 마지막 제119–159편과, 히스기야의 노래(사 38장) 설교 4편, 이사야 53장 설교 7편, 두 모음집의 초판 머리말을 함께 묶었습니다. 칼빈 전집(CO) 35권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "part": "하",
+   "vol": 3
   }
  ],
  "authors": {
