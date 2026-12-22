@@ -1,0 +1,73 @@
+#번호: 1
+#제목: 책 소개
+#CO:
+---
+## 이 책
+
+이 책은 존 칼빈의 『기독교 강요』(Institutio christianae religionis) 라틴어 최종판을 옮긴 것입니다. 1559년 제네바에서 나온 이 판의 표제는 책을 이제 처음으로 네 권으로 정리하고 분명한 장들로 나누었으며, 거의 새 저작이라 할 만큼 크게 늘렸다고 밝힙니다.[^이 책의 표제. 원문 표제는 바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XXXIX쪽에도 옮겨 적혀 있습니다 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인).] 저본은 스트라스부르의 신학자 바움(G. Baum), 쿠니츠(E. Cunitz), 로이스(E. Reuss)가 엮어 1864년 브라운슈바이크에서 낸 존 칼빈 전집 제2권(Corpus Reformatorum 총서 제30권)의 1–1118단입니다.[^Ioannis Calvini Opera quae supersunt omnia 제2권(Braunschweig, 1864) 표제지 (archive.org, https://archive.org/details/ioanniscalvinio10calvgoog, 2026-12-22 확인). 전집 제2권이 1559년판을 1–1118쪽(단)에 싣는다는 것은 Philip Schaff, History of the Christian Church 제8권 9장(CCEL, https://ccel.org/s/schaff/history/8_ch09.htm, 2026-12-22 확인)도 같습니다. 간행 해는 CiNii 서지(https://ci.nii.ac.jp/ncid/BA29289075?l=en, 2026-12-22 확인)가 제1–2권을 1863–1864년으로 적는 것과 맞습니다.]
+
+실린 글은 표제, 「존 칼빈이 독자에게」, 알파벳 차례의 주요 항목표, 프랑스 왕 프랑수아 1세에게 드리는 헌정 서문, 그리고 본문 네 권입니다. 네 권은 차례로 18장, 17장, 25장, 20장, 모두 80장입니다.[^이 책의 차례. 장 수는 바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XL쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인)과 Francis Higman, "Calvin, Jean", Dictionnaire historique de la Suisse(https://hls-dhs-dss.ch/fr/articles/011069/2009-09-17/, 2026-12-22 확인)도 같습니다. Musée protestant, "Jean Calvin (1509-1564)"(https://museeprotestant.org/en/notice/jean-calvin-1509-1564/?parc=56871, 2026-12-22 확인)도 네 권 80장으로 적습니다.] CO 편집자의 서문과 이문 각주, 색인, 정오표는 옮기지 않았습니다.[^이 책의 일러두기.]
+
+## 저자 존 칼빈(1509–1564)
+
+존 칼빈은 1509년 7월 10일 프랑스 피카르디의 누아용에서 태어났습니다. 파리에서 인문학을, 오를레앙과 부르주에서 법학을 공부했고, 1533년 말에는 종교개혁에 온전히 서서 파리를 떠났습니다. 1536년 바젤에서 『기독교 강요』 첫 판을 낸 뒤 제네바에서 기욤 파렐에게 붙들려 일하게 되었습니다. 1538년 파렐과 함께 추방되어 스트라스부르의 프랑스어권 피난민 교회를 목회했고, 1541년 제네바로 돌아와 1564년 5월 27일 그곳에서 죽을 때까지 일했습니다.[^Francis Higman, "Calvin, Jean", Dictionnaire historique de la Suisse(https://hls-dhs-dss.ch/fr/articles/011069/2009-09-17/, 2026-12-22 확인). 태어난 날, 파리·오를레앙·부르주에서의 공부, 1536년 제네바의 목사가 된 일은 Philip Schaff, History of the Christian Church 제8권 9장(CCEL, https://ccel.org/s/schaff/history/8_ch09.htm, 2026-12-22 확인), 1538년의 추방과 스트라스부르 시절은 Philip Schaff, History of the Christian Church 제8권 11장(CCEL, https://ccel.org/s/schaff/history/8_ch11.htm, 2026-12-22 확인), 돌아온 때(1541년 9월)와 죽은 날은 Philip Schaff, History of the Christian Church 제8권 18장(CCEL, https://ccel.org/s/schaff/history/8_ch18.htm, 2026-12-22 확인)도 같습니다.]
+
+이 판이 나온 1559년은 여러 일이 겹친 해였습니다. 그해 6월 5일 제네바 아카데미가 생피에르 교회에서 문을 열었습니다. Schaff에 따르면 시의회와 목사들, 학생 600명이 모인 자리에서 존 칼빈이 하나님의 복을 빌었고, 테오도르 베자가 학장으로 선포되었습니다.[^Philip Schaff, History of the Christian Church 제8권 §161 「제네바 아카데미」(CCEL, https://ccel.org/ccel/schaff/hcc8/hcc8.iv.xvii.iii.html, 2026-12-22 확인). 아카데미가 1559년에 세워졌다는 것은 Francis Higman, "Calvin, Jean", Dictionnaire historique de la Suisse(https://hls-dhs-dss.ch/fr/articles/011069/2009-09-17/, 2026-12-22 확인)도 같습니다.] 존 칼빈은 이해에야 제네바의 시민권을 얻었습니다.[^Philip Schaff, History of the Christian Church 제8권 13장(CCEL, https://ccel.org/s/schaff/history/8_ch13.htm, 2026-12-22 확인); Musée protestant, "Jean Calvin (1509-1564)"(https://museeprotestant.org/en/notice/jean-calvin-1509-1564/?parc=56871, 2026-12-22 확인); Christian History Institute, "Christian History Timeline: John Calvin"(https://christianhistoryinstitute.org/magazine/article/john-calvin-timeline, 2026-12-22 확인).] 말년의 그는 두통, 천식, 소화불량, 열병, 결석, 통풍 같은 병이 겹쳐 있었고, Schaff는 그런 가운데서도 일을 멈추지 않았다고 적습니다.[^Philip Schaff, History of the Christian Church 제8권 「존 칼빈의 마지막 날들과 죽음」(CCEL, https://ccel.org/ccel/schaff/hcc8/hcc8.iv.xviii.i.html, 2026-12-22 확인). 여러 병으로 쇠약해졌다는 것은 Francis Higman, "Calvin, Jean", Dictionnaire historique de la Suisse(https://hls-dhs-dss.ch/fr/articles/011069/2009-09-17/, 2026-12-22 확인)도 같습니다.]
+
+## 1559년 최종판이 나오기까지
+
+### 앞 판들
+
+CO 편집자들이 아는 한, 존 칼빈 생전의 라틴어판은 열 가지입니다. CO 편집자들은 이를 세 갈래로 나눕니다. 여섯 장으로 된 1536년 바젤 초판, 1539년 스트라스부르판에서 1554년 제네바판까지의 여러 판, 그리고 1559년판과 그것을 그대로 따른 1561년의 두 판입니다.[^바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XXII쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인).] 둘째 판은 17장, 셋째 판은 21장이었습니다.[^Philip Schaff, History of the Christian Church 제8권 9장(CCEL, https://ccel.org/s/schaff/history/8_ch09.htm, 2026-12-22 확인). 바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XXII–XXIII쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인)에서 1539년판과 1543년판을 둘째 갈래의 서로 다른 단계로 다룹니다.] 1536년판과 1539–1554년판은 이 시리즈의 앞 권에 따로 옮겼습니다.
+
+### 병중의 개정
+
+존 칼빈은 1559년 8월 1일 자로 쓴 「독자에게」에서, 판을 거듭할 때마다 덧붙였지만 지금의 차례로 정리하기까지는 한 번도 스스로 만족하지 못했다고 말합니다.[^이 책 「존 칼빈이 독자에게」, CO 2:1. 글 끝에 "제네바에서, 1559년 8월 1일"이라 적혀 있습니다. 날짜는 바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XXXIX쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인)도 같습니다.] 그리고 이렇게 씁니다. "지난겨울 저는 사일열이 제게 죽음을 알린다고 생각했는데, 병이 저를 몰아칠수록 저는 저 자신을 더욱 아끼지 않았습니다."(「독자에게」, CO 2:1) 같은 글은, 이 편지가 이미 인쇄에 들어간 뒤에 제국 의회가 열리던 아우크스부르크에서 자신이 교황제로 돌아섰다는 소문이 퍼졌음을 알게 되었다고도 전합니다.[^이 책 「존 칼빈이 독자에게」, CO 2:1–4. 사일열을 앓으며 책을 마쳤다는 대목은 Philip Schaff, History of the Christian Church 제8권 9장(CCEL, https://ccel.org/s/schaff/history/8_ch09.htm, 2026-12-22 확인)에 실린 영어 번역에도 있습니다.]
+
+로잔에서 가르쳤던 니콜라 콜라동은 1576년에 낸 판의 서문에서 작업 모습을 전합니다. 존 칼빈은 거의 새 책이 된 라틴어 원고에 맞추어 프랑스어 번역을 준비하면서, 형제 앙투안과 서기 노릇을 하는 하인에게 많은 부분을 받아쓰게 하고 앞선 프랑스어 인쇄본의 낱장을 여러 곳에 끼워 넣었습니다. 그 때문에 원고는 지우고 덧붙인 곳이 얽혀 읽기 어려웠고, 콜라동이 앙투안의 부탁으로 라틴어와 프랑스어 원고를 다시 읽어 바로잡았습니다. 콜라동에 따르면 프랑스어판은 앙투안의 비용으로 장 크레스팽이 곧 찍을 참이었습니다.[^바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XLI쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인)에 옮겨 실린 콜라동의 글. 프랑스어판 인쇄업자가 원고의 복잡함을 알린 글은 바움·쿠니츠·로이스, Introduction, 같은 전집 제3권(1865) XXXVIII쪽 (archive.org, https://archive.org/details/ioanniscalvinio01unkngoog, 2026-12-22 확인)에 있습니다.]
+
+### 1559년 제네바판
+
+라틴어 최종판은 제네바에서 로베르 에스티엔(Robert Estienne)이 2절판으로 찍었습니다. 책 끝의 간기는 1559년 9월 초하루 전 열일곱째 날, 곧 8월 16일로 되어 있습니다. CO 편집자들은 이것이 로베르 에스티엔의 마지막 일이었고 그가 며칠 뒤인 9월에 죽었다고 적습니다.[^바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XXXIX쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인)(표제, 2절판, 간기 "XVII. Cal. Septembr."). 인쇄업자와 해는 Philip Schaff, History of the Christian Church 제8권 9장(CCEL, https://ccel.org/s/schaff/history/8_ch09.htm, 2026-12-22 확인)에 옮겨 적힌 표제("Oliva Roberti Stephani. Genevae. M. D. LIX.")로도 확인됩니다. 로베르 에스티엔이 1559년 9월 7일 제네바에서 죽었다는 것은 "Estienne, Robert", Dictionnaire historique de la Suisse(https://hls-dhs-dss.ch/fr/articles/015869, 2026-12-22 확인)도 같습니다.]
+
+### 1560년 프랑스어판
+
+이듬해인 1560년에는 제네바의 장 크레스팽(Jean Crespin)이 프랑스어판을 2절판으로 냈습니다. 표제는 이 책이 네 권으로 새로 나뉘었고 거의 새 책이라 할 만큼 늘었다고 알립니다.[^바움·쿠니츠·로이스, Introduction, 같은 전집 제3권(1865) XXXVII쪽 (archive.org, https://archive.org/details/ioanniscalvinio01unkngoog, 2026-12-22 확인). 1560년 프랑스어판이 네 권 80장이라는 것은 Francis Higman, "Calvin, Jean", Dictionnaire historique de la Suisse(https://hls-dhs-dss.ch/fr/articles/011069/2009-09-17/, 2026-12-22 확인), 1560년에 크레스팽이 찍었다는 것은 Fonts In Use, "Calvin's Institutes of the Christian Religion, Jean Crespin edition, 1560"(https://fontsinuse.com/uses/18278/calvin-s-institutes-of-the-christian-religion, 2026-12-22 확인)도 같습니다. 크레스팽이 인쇄를 맡았다는 것은 Prolegomena XLI쪽의 콜라동 글에도 있습니다.] CO 편집자들은 이 프랑스어 본문이 1559년 라틴어판을 옮긴 것이지만, 제1권 앞 일곱 장의 새 번역을 빼면 늘어난 부분의 번역을 존 칼빈의 붓에서 나온 것으로 볼 수 없으며 부정확한 곳이 많다고 판단했습니다. 이것은 CO 편집자들의 의견입니다.[^바움·쿠니츠·로이스, Introduction, 같은 전집 제3권(1865) XXV–XXVII쪽과 XXXVIII쪽 (archive.org, https://archive.org/details/ioanniscalvinio01unkngoog, 2026-12-22 확인).]
+
+## 책의 짜임과 저자의 신학
+
+아래 인용은 모두 이 책의 번역문이며, 괄호에 권과 장, CO 제2권의 단 번호를 적었습니다.
+
+### 제1권 창조주 하나님을 아는 지식
+
+첫 문장은 이렇습니다. "우리의 지혜, 곧 마침내 참되고 견고한 지혜로 여겨져야 할 지혜의 거의 전부는 두 부분으로 이루어집니다. 하나님을 아는 지식과 우리 자신을 아는 지식입니다."(1권 1장, CO 2:29) 이어 하나님께서 먼저는 창조주로, 다음으로는 그리스도의 얼굴에서 구속자로 나타나시므로 "여기서 그분을 아는 이중의 지식이 생겨납니다"라고 말합니다(1권 2장, CO 2:33).
+
+성경에 대해서는 안경의 비유를 듭니다. "성경은, 그렇지 않으면 우리 마음속에 혼란하게 있는 하나님 지식을 모아서, 어둠을 흩어 버리고 우리에게 참 하나님을 분명하게 보여 줍니다."(1권 6장, CO 2:53) 성경의 권위에 대해서는 "성령의 증언이 모든 이성보다 뛰어나다"고 대답합니다(1권 7장, CO 2:59). 섭리에 대해서는 "성경이 전하는 하나님의 섭리는 운수와 우연한 일들에 맞서 있다"고 씁니다(1권 16장, CO 2:145).
+
+### 제2권 그리스도 안에서 구속자 하나님을 아는 지식
+
+원죄의 정의는 이렇습니다. "원죄란 우리 본성의 유전된 비뚤어짐과 부패로서, 영혼의 모든 부분에 퍼져 있으며, 먼저 우리를 하나님의 진노 아래 죄책 있는 자로 만들고, 다음으로 성경이 육체의 일이라고 부르는 일들을 우리 안에 내놓는 것으로 보입니다(갈 5:19)."(2권 1장, CO 2:181) 그리스도의 직분에 대해서는 "그리스도라는 칭호가 이 세 직분에 해당한다는 것을 알아 두어야 합니다"라고 하며 선지자, 왕, 제사장의 직분을 다룹니다(2권 15장, CO 2:361).
+
+### 제3권 그리스도의 은혜를 받는 방식
+
+셋째 권은 이렇게 시작합니다. "그리스도께서 우리 밖에 계시고 우리가 그분에게서 떨어져 있는 동안에는, 그분이 인류의 구원을 위해 당하시고 행하신 모든 것이 우리에게 쓸모없고 아무 값어치도 없습니다."(3권 1장, CO 2:389) 같은 장은 "성령께서는 그리스도께서 우리를 당신께 효력 있게 묶으시는 띠이십니다"라고 말합니다. 믿음은 이렇게 정의합니다. "믿음이란 우리를 향한 하나님의 호의를 아는 굳고 확실한 지식으로서, 그리스도 안에서 값없이 주신 약속의 진실함에 기초를 두고, 성령으로 말미암아 우리 정신에 계시되고 우리 마음에 인 쳐지는 것입니다."(3권 2장, CO 2:403)
+
+그리스도인의 삶에서는 "우리는 우리 자신의 것이 아닙니다. 그러므로 우리의 이성이나 의지가 우리의 계획과 행위를 지배하지 않게 합시다."라고 권합니다(3권 7장, CO 2:505). 칭의는 "하나님께서 우리를 은혜 안에 받아들이시어 의인으로 여기시는 받아들이심"이며 "죄 용서와 그리스도의 의의 전가에 있다"고 풀이합니다(3권 11장, CO 2:533). 예정은 이렇게 말합니다. "하나님께서 각 사람에게 무슨 일이 일어나기를 원하시는지를 당신 안에 정해 두신 영원한 작정, 우리는 이것을 예정이라고 부릅니다. 모든 사람이 같은 조건으로 창조되는 것이 아니라, 어떤 이들에게는 영원한 생명이, 다른 이들에게는 영원한 정죄가 미리 정해지기 때문입니다."(3권 21장, CO 2:683)
+
+### 제4권 외적 수단
+
+넷째 권의 표제는 "하나님께서 우리를 그리스도와의 사귐으로 초대하시고 그 안에 붙들어 두시는 바깥 수단 또는 도움에 관하여"입니다(CO 2:745). 교회의 표지에 대해서는 "하나님의 말씀이 순수하게 전파되고 들려지는 곳, 성례가 그리스도의 제정대로 시행되는 것을 우리가 보는 곳이면 어디든, 거기에 하나님의 교회가 어떤 모양으로든 있다는 것을 결코 의심해서는 안 됩니다"라고 씁니다(4권 1장, CO 2:753). 성례는 "주께서 우리를 향한 당신의 인자하심의 약속들을 우리 양심에 인치시어 우리 믿음의 연약함을 붙들어 주시는 외적인 상징"이며, 우리 편에서 그분을 향한 경건을 증언하는 것이라고 정의합니다(4권 14장, CO 2:941). 성찬을 다루는 장에서는 "성령께서 장소로는 떨어져 있는 것들을 참으로 하나 되게 하신다는 것"을 믿음이 받아들이게 하자고 말합니다(4권 17장, CO 2:1009). 마지막 장은 국가 통치를 다루며, 영혼 안에 자리 잡고 영원한 생명을 바라보는 통치와 시민적이고 외적인 행실의 의를 세우는 통치를 구별합니다(4권 20장, CO 2:1091). 책은 "하나님께 찬양을."이라는 말로 끝납니다.
+
+헌정 서문은 1536년 초판부터 이 책에 붙어 온 글이며, 이 판에서는 "바젤에서, 1536년 8월 1일"로 끝납니다. CO 편집자들은 이 날짜를 착오로 봅니다. 초판에는 해 없이 9월 초하루 전 열째 날, 곧 8월 23일로 적혀 있고, 편집자들은 이를 1535년의 날짜로 봅니다.[^이 책 헌정 서문 끝, CO 2:29–30. 바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XXVII–XXVIII쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인); Philip Schaff, History of the Christian Church 제8권 9장(CCEL, https://ccel.org/s/schaff/history/8_ch09.htm, 2026-12-22 확인).]
+
+## 그 뒤의 역사
+
+1561년에 라틴어판이 두 번 다시 나왔습니다. 하나는 스트라스부르의 리헬 판, 하나는 제네바의 판입니다. CO 편집자들은 이것들을 1559년판을 그대로 옮긴 판으로 봅니다.[^바움·쿠니츠·로이스, Prolegomena, Ioannis Calvini Opera quae supersunt omnia 제1권(Braunschweig, 1863) XXII쪽과 XLII쪽 (archive.org, https://archive.org/details/ioanniscalvinio05calvgoog, 2026-12-22 확인). 1561년에 두 번 다시 나왔다는 것은 바움·쿠니츠·로이스, Introduction, 같은 전집 제3권(1865) XXVIII쪽 (archive.org, https://archive.org/details/ioanniscalvinio01unkngoog, 2026-12-22 확인)도 같습니다.] CO 제2권 편집자들은 1559년 초판을 본문으로 삼고, 그보다 앞선 판에 없던 마지막 덧붙임은 기울임꼴로 찍었으며, 1561년 제네바판의 다른 읽기를 난외에 적었습니다.[^Ioannis Calvini Opera quae supersunt omnia 제2권(Braunschweig, 1864) Praemonenda (archive.org, https://archive.org/details/ioanniscalvinio10calvgoog, 2026-12-22 확인).]
+
+토머스 노턴(Thomas Norton)이 옮긴 영어 첫 판은 1561년(간기 5월 6일) 런던에서 나왔습니다.[^텍사스 A&M 대학교 도서관 서지(https://libcat.library.tamu.edu/Record/in00004227004/Description, 2026-12-22 확인); Sotheby's 경매 목록(https://www.sothebys.com/en/auctions/ecatalogue/2016/bible-collection-of-charles-caldwell-ryrie-n09539/lot.161.html), Bauman Rare Books(https://www.baumanrarebooks.com/rare-books/calvin-john/institution-of-christian-religion/108464.aspx)도 1561년 판을 영어 첫 판으로 적습니다(2026-12-22 확인). 브리드웰 도서관 전시(https://bridwell.omeka.net/exhibits/show/calvin/1562institutes)는 1562년 판을 다룹니다. 노턴이 런던의 인쇄업자들의 부탁으로 라틴어에서 옮겼다는 것은 CCEL의 Beveridge 번역본에 실린 노턴의 서문(https://ccel.org/ccel/calvin/institutes/institutes.ii.iii.html, 2026-12-22 확인)에 있습니다.]
+
+## 이 번역에 대하여
+
+이 번역의 저본은 존 칼빈 전집 제2권(1864)의 1–1118단으로, archive.org에 공개된 구글 스캔본의 기계 판독(OCR) 본문을 원문으로 삼았습니다. 스캔에 빠진 쪽은 같은 판을 다시 찍은 1869년 재간본에서 옮기고 그 자리에 각주로 밝혔습니다. OCR 오류는 문맥으로 바로잡아 읽었고, 뜻이 갈리거나 읽기 어려운 곳은 [원문의심] 각주로 밝혔습니다. OCR에서는 CO의 기울임꼴 구별이 남지 않았으므로, 어느 문장이 1559년에 새로 더해진 것인지는 이 번역만으로 가릴 수 없습니다.
+
+AI가 옮기고 문장 다듬기를 거친 번역판이며, 아직 신학 감수를 거치지 않았습니다. 본문의 "CO 11" 같은 작은 표시는 전집 제2권의 단 번호입니다. 한 쪽에 두 단이 있어 홀수만 적었습니다(CO 11은 11–12단). 위의 인용에 붙인 단 번호도 인용문이 있는 홀수 표시를 가리키므로, 인용하실 때에는 원문의 권과 단을 확인해 주십시오. 신학 판단이 필요한 쟁점과 적용안, 용어 대조표, 색인은 책 뒤의 부록에 있습니다.[^이 책의 일러두기.]
