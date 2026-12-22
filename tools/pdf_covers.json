@@ -1014,9 +1014,9 @@
    "series": "개혁파 고전 · 헤르만 바빙크",
    "badge": "네덜란드어 원문 대조",
    "badge_b": "네덜란드어, 1909년판",
-   "title": "요하네스 칼빈",
+   "title": "존 칼빈",
    "title_b": [
-    "요하네스 칼빈"
+    "존 칼빈"
    ],
    "sub": [
     "1909년판"
@@ -1420,7 +1420,7 @@
    "author": "마르틴 루터 지음",
    "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 18. Band, Weimar 1908, 600–787쪽(WA 18:600–787) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege18luthuoft).",
    "author_id": "luther",
-   "blurb": "마르틴 루터가 1525년 에라스뮈스의 『자유의지론』에 답하여 쓴 라틴어 논고입니다. 바이마르판 루터 전집 18권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
+   "blurb": "마르틴 루터가 1525년 에라스무스의 『자유의지론』에 답하여 쓴 라틴어 논고입니다. 바이마르판 루터 전집 18권을 저본으로, HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 KLCCL이 라틴어 원문과 대조해 다시 편집했습니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "pdf": "content/luther/bondage-of-the-will/pdf/*.pdf"
   },
@@ -1964,7 +1964,7 @@
    "latin": "Tractationum theologicarum volumen tertium",
    "author": "테오도르 베자 지음",
    "source": "라틴어 저본: Tractationum theologicarum volumen tertium, Genevae 1582, 제네바 도서관 소장본 e-rara 스캔.",
-   "blurb": "『신학 논고집』 제3권의 끝부분입니다. 성찬에 관한 설교 두 편, 성례에 관한 문답, 베자가 쓴 「장 칼빈의 생애」, 라이투의 테오도로스의 소논문, 그리고 예정 교리에 관한 논고를 담았습니다.",
+   "blurb": "『신학 논고집』 제3권의 끝부분입니다. 성찬에 관한 설교 두 편, 성례에 관한 문답, 베자가 쓴 「존 칼빈의 생애」, 라이투의 테오도로스의 소논문, 그리고 예정 교리에 관한 논고를 담았습니다.",
    "author_id": "beza",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집과 문장 다듬기) · 신학 감수 전"
   },

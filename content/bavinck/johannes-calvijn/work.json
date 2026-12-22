@@ -3,8 +3,8 @@
   "author": "bavinck",
   "series": "reformed",
   "branch": "treatises",
-  "title": "요하네스 칼빈",
-  "cite_title": "요하네스 칼빈",
+  "title": "존 칼빈",
+  "cite_title": "존 칼빈",
   "orig_lang": "nl",
   "orig_label": "원문 (네덜란드어, 1909년판)",
   "unit": "편",
@@ -26,12 +26,12 @@
   "volumes": [
     {
       "no": 1,
-      "title": "요하네스 칼빈",
+      "title": "존 칼빈",
       "from": 1,
       "to": 1,
       "co": null,
       "labels": [
-        "요하네스 칼빈: 탄생 400주년 기념 강연"
+        "존 칼빈: 탄생 400주년 기념 강연"
       ],
       "pdf": "2612080616_바빙크의_요하네스칼빈_AI번역판.pdf",
       "pdf_pages": 42,
