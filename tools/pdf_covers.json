@@ -2,44 +2,6 @@
  "_note": "권별 PDF 표지 자료. tools/pdf_covers.py 가 앞에 1면 겉표지·2면 공백·3면 내표지, 뒤에 공백·펴낸 곳 정보·공백·뒷표지를 붙인다. 겉표지·뒷표지 바탕색은 authors 의 저자별 색을 따른다.",
  "covers": [
   {
-   "pdf": "content/calvin/job-sermons/pdf/*욥기설교_1권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 1",
-   "badge": "CR 61 (CO 33)",
-   "badge_b": "CR 61 · CO 33",
-   "title": "칼빈의 욥기 설교",
-   "title_b": [
-    "칼빈의",
-    "욥기 설교"
-   ],
-   "sub": [
-    "제1권 · 설교 제1–61편"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 33",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 33 (Corpus Reformatorum 61), Brunsvigae 1887, pp. 21–768. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 결락 부분(45–46쪽)은 1563년 제네바 초판으로 보충.",
-   "author_id": "calvin",
-   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제1–61편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 33권을 저본으로 프랑스어 원문에서 옮겼습니다."
-  },
-  {
-   "pdf": "content/calvin/job-sermons/pdf/*욥기설교_2권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 설교 2",
-   "badge": "CR 62 (CO 34)",
-   "badge_b": "CR 62 · CO 34",
-   "title": "칼빈의 욥기 설교",
-   "title_b": [
-    "칼빈의",
-    "욥기 설교"
-   ],
-   "sub": [
-    "제2권 · 설교 제62–118편"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 34",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 34 (Corpus Reformatorum 62), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 판독이 의심스러운 곳은 1563년 제네바 초판으로 확인.",
-   "author_id": "calvin",
-   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다."
-  },
-  {
    "pdf": "content/calvin/job-sermons/pdf/*욥기설교_3권*.pdf",
    "also": "content/calvin/hezekiah-isaiah-sermons/pdf/",
    "series": "열린 제네바 총서 · 칼빈 설교 3",
@@ -2026,6 +1988,90 @@
    "blurb": "『신학 논고집』 제3권의 끝부분입니다. 성찬에 관한 설교 두 편, 성례에 관한 문답, 베자가 쓴 「장 칼빈의 생애」, 라이투의 테오도로스의 소논문, 그리고 예정 교리에 관한 논고를 담았습니다.",
    "author_id": "beza",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집과 문장 다듬기) · 신학 감수 전"
+  },
+  {
+   "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_1권_CO33_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 설교 1",
+   "badge": "CR 61 (CO 33) · 상",
+   "badge_b": "CR 61 · CO 33",
+   "title": "칼빈의 욥기 설교",
+   "title_b": [
+    "칼빈의",
+    "욥기 설교"
+   ],
+   "sub": [
+    "제1권 · 설교 제1–32편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 33",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 33 (Corpus Reformatorum 61), Brunsvigae 1887, pp. 21–768. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 결락 부분(45–46쪽)은 1563년 제네바 초판으로 보충.",
+   "author_id": "calvin",
+   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제1–61편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 33권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "part": "상",
+   "vol": 1
+  },
+  {
+   "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_1권_CO33_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 설교 1",
+   "badge": "CR 61 (CO 33) · 하",
+   "badge_b": "CR 61 · CO 33",
+   "title": "칼빈의 욥기 설교",
+   "title_b": [
+    "칼빈의",
+    "욥기 설교"
+   ],
+   "sub": [
+    "제1권 · 설교 제33–61편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 33",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 33 (Corpus Reformatorum 61), Brunsvigae 1887, pp. 21–768. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 결락 부분(45–46쪽)은 1563년 제네바 초판으로 보충.",
+   "author_id": "calvin",
+   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제1–61편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 33권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "part": "하",
+   "vol": 1
+  },
+  {
+   "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_2권_CO34_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 설교 2",
+   "badge": "CR 62 (CO 34) · 상",
+   "badge_b": "CR 62 · CO 34",
+   "title": "칼빈의 욥기 설교",
+   "title_b": [
+    "칼빈의",
+    "욥기 설교"
+   ],
+   "sub": [
+    "제2권 · 설교 제62–90편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 34",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 34 (Corpus Reformatorum 62), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 판독이 의심스러운 곳은 1563년 제네바 초판으로 확인.",
+   "author_id": "calvin",
+   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "pdf": "content/calvin/job-sermons/pdf/*_칼빈의_욥기설교_2권_CO34_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 설교 2",
+   "badge": "CR 62 (CO 34) · 하",
+   "badge_b": "CR 62 · CO 34",
+   "title": "칼빈의 욥기 설교",
+   "title_b": [
+    "칼빈의",
+    "욥기 설교"
+   ],
+   "sub": [
+    "제2권 · 설교 제91–118편"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 34",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 34 (Corpus Reformatorum 62), Brunsvigae 1887. CCEL 디지털본(ccel.org/ccel/calvin/sermons) 기준, 판독이 의심스러운 곳은 1563년 제네바 초판으로 확인.",
+   "author_id": "calvin",
+   "blurb": "칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편 가운데 제62–118편입니다. 1563년 제네바에서 처음 간행된 설교를 칼빈 전집(CO) 34권을 저본으로 프랑스어 원문에서 옮겼습니다.",
+   "part": "하",
+   "vol": 2
   }
  ],
  "authors": {
