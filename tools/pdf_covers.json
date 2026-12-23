@@ -796,82 +796,6 @@
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
   },
   {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-1/pdf/*.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조",
-   "badge_b": "네덜란드어, 제2판(1906",
-   "title": "개혁교의학 제1권",
-   "title_b": [
-    "개혁교의학 제1권"
-   ],
-   "sub": [
-    "제2판(1906"
-   ],
-   "latin": "Gereformeerde Dogmatiek I",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Gereformeerde Dogmatiek I, 제2판(1906.",
-   "author_id": "bavinck",
-   "blurb": "바빙크의 주저 『개혁교의학』 제2판 제1권입니다. 교의학의 개념과 방법, 교의학의 역사, 신학의 원리(계시와 성경, 신앙)를 다룹니다(1–160항). 네덜란드어 원문과 항 단위로 나란히 읽습니다.",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-2/pdf/*.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조",
-   "badge_b": "네덜란드어, 제2판(1908",
-   "title": "개혁교의학 제2권",
-   "title_b": [
-    "개혁교의학 제2권"
-   ],
-   "sub": [
-    "제2판(1908"
-   ],
-   "latin": "Gereformeerde Dogmatiek II",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Gereformeerde Dogmatiek II, 제2판(1908.",
-   "author_id": "bavinck",
-   "blurb": "『개혁교의학』 제2판 제2권입니다. 하나님에 관하여(불가해성, 인식 가능성, 이름과 속성, 삼위일체), 작정, 창조와 섭리, 사람의 본성과 목적을 다룹니다(161–306항).",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-3/pdf/*.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조",
-   "badge_b": "네덜란드어, 제2판(1910",
-   "title": "개혁교의학 제3권",
-   "title_b": [
-    "개혁교의학 제3권"
-   ],
-   "sub": [
-    "제2판(1910"
-   ],
-   "latin": "Gereformeerde Dogmatiek III",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Gereformeerde Dogmatiek III, 제2판(1910.",
-   "author_id": "bavinck",
-   "blurb": "『개혁교의학』 제2판 제3권입니다. 죄의 기원과 본질과 형벌, 은혜언약, 그리스도의 인격과 사역, 구원의 서정의 시작을 다룹니다(307–432항).",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-4/pdf/*.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조",
-   "badge_b": "네덜란드어, 제2판(1911",
-   "title": "개혁교의학 제4권",
-   "title_b": [
-    "개혁교의학 제4권"
-   ],
-   "sub": [
-    "제2판(1911"
-   ],
-   "latin": "Gereformeerde Dogmatiek IV",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Gereformeerde Dogmatiek IV, 제2판(1911.",
-   "author_id": "bavinck",
-   "blurb": "『개혁교의학』 제2판 제4권입니다. 소명과 중생, 믿음과 회심, 칭의, 성화와 견인, 교회, 은혜의 방편(말씀과 성례), 마지막 일들을 다룹니다. 원주 1,448개를 모두 실었습니다.",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
    "pdf": "content/bavinck/hedendaagsche-moraal/pdf/*.pdf",
    "series": "개혁파 고전 · 헤르만 바빙크",
    "badge": "네덜란드어 원문 대조",
@@ -1022,26 +946,6 @@
    "author_id": "bavinck",
    "blurb": "바빙크가 1908년 프린스턴 신학교에서 한 스톤 강연입니다. 계시와 철학, 자연, 역사, 종교, 기독교, 종교적 경험, 문화, 미래의 관계를 다룬 강연 10편과 저자 주석입니다.",
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
-   "pdf": "content/schaff/creeds-of-christendom-3/pdf/*.pdf",
-   "series": "신조 · 샤프 기독교 신조집",
-   "badge": "Schaff 3권",
-   "badge_b": "The Creeds of Christendom · Vol. III",
-   "title": "기독교 신조집 3권",
-   "title_b": [
-    "기독교 신조집",
-    "3권"
-   ],
-   "sub": [
-    "복음적 개신교 신조"
-   ],
-   "latin": "The Evangelical Protestant Creeds",
-   "author": "필립 샤프 엮음",
-   "source": "Philip Schaff, The Creeds of Christendom, Vol. III, 4th ed. (1919).",
-   "author_id": "schaff",
-   "blurb": "필립 샤프의 『기독교 신조집』 제3권에 실린 신조 38편을 원어 본문에서 옮겨 한 권에 모았습니다. 아우크스부르크 신앙고백과 일치신조 요약, 하이델베르크 요리문답과 도르트 신조, 39개 신조와 웨스트민스터 신앙고백·소요리문답, 사보이 선언과 감리교 신앙 조항까지, 루터교회와 개혁교회와 근대 개신교회의 고백을 Schaff의 차례대로 담았습니다.",
-   "translator": "AI 번역(Claude) · 신학 감수 전"
   },
   {
    "pdf": "content/calvin/co37-isaiah-commentary-2/pdf/*이사야주석_2권*.pdf",
@@ -2518,6 +2422,218 @@
    "blurb": "존 칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 존 칼빈 전집 49권 1–574단을 담았습니다. 존 칼빈이 성경 전체를 깨닫는 길을 여는 책으로 본 로마서의 칭의와 은혜의 교리, 그리고 고린도 교회의 분열과 성찬, 은사, 부활에 관한 가르침을 한 절씩 풉니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "part": "하"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-2/pdf/*_바빙크의_개혁교의학제2권_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 상",
+   "badge_b": "네덜란드어, 제2판(1908)",
+   "title": "개혁교의학 제2권",
+   "title_b": [
+    "개혁교의학 제2권"
+   ],
+   "sub": [
+    "제2판(1908)"
+   ],
+   "latin": "Gereformeerde Dogmatiek II",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek II, 제2판(1908).",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제2권입니다. 하나님에 관하여(불가해성, 인식 가능성, 이름과 속성, 삼위일체), 작정, 창조와 섭리, 사람의 본성과 목적을 다룹니다(161–306항).",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-2/pdf/*_바빙크의_개혁교의학제2권_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 하",
+   "badge_b": "네덜란드어, 제2판(1908)",
+   "title": "개혁교의학 제2권",
+   "title_b": [
+    "개혁교의학 제2권"
+   ],
+   "sub": [
+    "제2판(1908)"
+   ],
+   "latin": "Gereformeerde Dogmatiek II",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek II, 제2판(1908).",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제2권입니다. 하나님에 관하여(불가해성, 인식 가능성, 이름과 속성, 삼위일체), 작정, 창조와 섭리, 사람의 본성과 목적을 다룹니다(161–306항).",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "하",
+   "vol": 2
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-3/pdf/*_바빙크의_개혁교의학제3권_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 상",
+   "badge_b": "네덜란드어, 제2판(1910)",
+   "title": "개혁교의학 제3권",
+   "title_b": [
+    "개혁교의학 제3권"
+   ],
+   "sub": [
+    "제2판(1910)"
+   ],
+   "latin": "Gereformeerde Dogmatiek III",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek III, 제2판(1910).",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제3권입니다. 죄의 기원과 본질과 형벌, 은혜언약, 그리스도의 인격과 사역, 구원의 서정의 시작을 다룹니다(307–432항).",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "상",
+   "vol": 3
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-3/pdf/*_바빙크의_개혁교의학제3권_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 하",
+   "badge_b": "네덜란드어, 제2판(1910)",
+   "title": "개혁교의학 제3권",
+   "title_b": [
+    "개혁교의학 제3권"
+   ],
+   "sub": [
+    "제2판(1910)"
+   ],
+   "latin": "Gereformeerde Dogmatiek III",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek III, 제2판(1910).",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제3권입니다. 죄의 기원과 본질과 형벌, 은혜언약, 그리스도의 인격과 사역, 구원의 서정의 시작을 다룹니다(307–432항).",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "하",
+   "vol": 3
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-1/pdf/*_바빙크의_개혁교의학제1권_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 상",
+   "badge_b": "네덜란드어, 제2판(1906)",
+   "title": "개혁교의학 제1권",
+   "title_b": [
+    "개혁교의학 제1권"
+   ],
+   "sub": [
+    "제2판(1906)"
+   ],
+   "latin": "Gereformeerde Dogmatiek I",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek I, 제2판(1906).",
+   "author_id": "bavinck",
+   "blurb": "바빙크의 주저 『개혁교의학』 제2판 제1권입니다. 교의학의 개념과 방법, 교의학의 역사, 신학의 원리(계시와 성경, 신앙)를 다룹니다(1–160항). 네덜란드어 원문과 항 단위로 나란히 읽습니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "vol": 1,
+   "part": "상"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-1/pdf/*_바빙크의_개혁교의학제1권_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 하",
+   "badge_b": "네덜란드어, 제2판(1906)",
+   "title": "개혁교의학 제1권",
+   "title_b": [
+    "개혁교의학 제1권"
+   ],
+   "sub": [
+    "제2판(1906)"
+   ],
+   "latin": "Gereformeerde Dogmatiek I",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek I, 제2판(1906).",
+   "author_id": "bavinck",
+   "blurb": "바빙크의 주저 『개혁교의학』 제2판 제1권입니다. 교의학의 개념과 방법, 교의학의 역사, 신학의 원리(계시와 성경, 신앙)를 다룹니다(1–160항). 네덜란드어 원문과 항 단위로 나란히 읽습니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "vol": 1,
+   "part": "하"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-4/pdf/*_바빙크의_개혁교의학제4권_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 상",
+   "badge_b": "네덜란드어, 제2판(1911)",
+   "title": "개혁교의학 제4권",
+   "title_b": [
+    "개혁교의학 제4권"
+   ],
+   "sub": [
+    "제2판(1911)"
+   ],
+   "latin": "Gereformeerde Dogmatiek IV",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek IV, 제2판(1911).",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제4권입니다. 소명과 중생, 믿음과 회심, 칭의, 성화와 견인, 교회, 은혜의 방편(말씀과 성례), 마지막 일들을 다룹니다. 저자의 원주를 모두 실었습니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "vol": 4,
+   "part": "상"
+  },
+  {
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-4/pdf/*_바빙크의_개혁교의학제4권_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 하",
+   "badge_b": "네덜란드어, 제2판(1911)",
+   "title": "개혁교의학 제4권",
+   "title_b": [
+    "개혁교의학 제4권"
+   ],
+   "sub": [
+    "제2판(1911)"
+   ],
+   "latin": "Gereformeerde Dogmatiek IV",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Gereformeerde Dogmatiek IV, 제2판(1911).",
+   "author_id": "bavinck",
+   "blurb": "『개혁교의학』 제2판 제4권입니다. 소명과 중생, 믿음과 회심, 칭의, 성화와 견인, 교회, 은혜의 방편(말씀과 성례), 마지막 일들을 다룹니다. 저자의 원주를 모두 실었습니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "vol": 4,
+   "part": "하"
+  },
+  {
+   "pdf": "content/schaff/creeds-of-christendom-3/pdf/*_샤프의_기독교신조집3_상_AI번역판.pdf",
+   "series": "신조 · 샤프 기독교 신조집",
+   "badge": "Schaff 3권 · 상",
+   "badge_b": "The Creeds of Christendom · Vol. III",
+   "title": "기독교 신조집 3권",
+   "title_b": [
+    "기독교 신조집",
+    "3권"
+   ],
+   "sub": [
+    "복음적 개신교 신조"
+   ],
+   "latin": "The Evangelical Protestant Creeds",
+   "author": "필립 샤프 엮음",
+   "source": "Philip Schaff, The Creeds of Christendom, Vol. III, 4th ed. (1919).",
+   "author_id": "schaff",
+   "blurb": "필립 샤프의 『기독교 신조집』 제3권에 실린 신조 38편을 원어 본문에서 옮겨 한 권에 모았습니다. 아우크스부르크 신앙고백과 일치신조 요약, 하이델베르크 요리문답과 도르트 신조, 39개 신조와 웨스트민스터 신앙고백·소요리문답, 사보이 선언과 감리교 신앙 조항까지, 루터교회와 개혁교회와 근대 개신교회의 고백을 Schaff의 차례대로 담았습니다.",
+   "translator": "AI 번역(Claude) · 신학 감수 전",
+   "part": "상",
+   "vol": 3
+  },
+  {
+   "pdf": "content/schaff/creeds-of-christendom-3/pdf/*_샤프의_기독교신조집3_하_AI번역판.pdf",
+   "series": "신조 · 샤프 기독교 신조집",
+   "badge": "Schaff 3권 · 하",
+   "badge_b": "The Creeds of Christendom · Vol. III",
+   "title": "기독교 신조집 3권",
+   "title_b": [
+    "기독교 신조집",
+    "3권"
+   ],
+   "sub": [
+    "복음적 개신교 신조"
+   ],
+   "latin": "The Evangelical Protestant Creeds",
+   "author": "필립 샤프 엮음",
+   "source": "Philip Schaff, The Creeds of Christendom, Vol. III, 4th ed. (1919).",
+   "author_id": "schaff",
+   "blurb": "필립 샤프의 『기독교 신조집』 제3권에 실린 신조 38편을 원어 본문에서 옮겨 한 권에 모았습니다. 아우크스부르크 신앙고백과 일치신조 요약, 하이델베르크 요리문답과 도르트 신조, 39개 신조와 웨스트민스터 신앙고백·소요리문답, 사보이 선언과 감리교 신앙 조항까지, 루터교회와 개혁교회와 근대 개신교회의 고백을 Schaff의 차례대로 담았습니다.",
+   "translator": "AI 번역(Claude) · 신학 감수 전",
+   "part": "하",
+   "vol": 3
   }
  ],
  "authors": {
