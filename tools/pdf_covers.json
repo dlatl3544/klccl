@@ -1362,26 +1362,6 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "pdf": "content/calvin/co48-acts-commentary/pdf/*사도행전주석_CO48*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 20",
-   "badge": "CR 76 (CO 48)",
-   "badge_b": "CR 76 · CO 48",
-   "title": "칼빈의 사도행전 주석",
-   "title_b": [
-    "칼빈의",
-    "사도행전 주석"
-   ],
-   "sub": [
-    "사도행전"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 48",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 48 (Corpus Reformatorum 76), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 존 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 성령 강림과 초대 교회의 성장, 스데반의 순교, 바울의 회심과 전도 여행을 풀며, 말씀이 어떻게 세상 끝까지 퍼져 갔는지를 보여 줍니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
    "pdf": "content/turretin/institutio-elencticae-2/pdf/*투레티누스의_논박신학강요_2권*.pdf",
    "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
    "badge": "2부 · 제11–17주제",
@@ -2472,6 +2452,48 @@
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. 인터넷 아카이브 공개 스캔본(ioanniscalviniop0045vari) 기준.",
    "author_id": "calvin",
    "blurb": "존 칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 존 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 세 복음서를 나란히 놓고 그리스도의 생애와 가르침을 한 흐름으로 읽게 하여, 복음서 사이의 차이와 조화를 함께 살피게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하"
+  },
+  {
+   "pdf": "content/calvin/co48-acts-commentary/pdf/*_칼빈의_사도행전주석_CO48_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 20",
+   "badge": "CR 76 (CO 48) · 상",
+   "badge_b": "CR 76 · CO 48",
+   "title": "칼빈의 사도행전 주석",
+   "title_b": [
+    "칼빈의",
+    "사도행전 주석"
+   ],
+   "sub": [
+    "사도행전"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 48",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 48 (Corpus Reformatorum 76), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 존 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 성령 강림과 초대 교회의 성장, 스데반의 순교, 바울의 회심과 전도 여행을 풀며, 말씀이 어떻게 세상 끝까지 퍼져 갔는지를 보여 줍니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상"
+  },
+  {
+   "pdf": "content/calvin/co48-acts-commentary/pdf/*_칼빈의_사도행전주석_CO48_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 20",
+   "badge": "CR 76 (CO 48) · 하",
+   "badge_b": "CR 76 · CO 48",
+   "title": "칼빈의 사도행전 주석",
+   "title_b": [
+    "칼빈의",
+    "사도행전 주석"
+   ],
+   "sub": [
+    "사도행전"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 48",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 48 (Corpus Reformatorum 76), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 존 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 성령 강림과 초대 교회의 성장, 스데반의 순교, 바울의 회심과 전도 여행을 풀며, 말씀이 어떻게 세상 끝까지 퍼져 갔는지를 보여 줍니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "part": "하"
   }

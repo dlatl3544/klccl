@@ -25,10 +25,14 @@
  "volumes": [
   {
    "no": 1,
-   "title": "사도행전 주석 (CO 48)",
+   "title": "사도행전 주석 (CO 48) 상",
    "from": 1,
-   "to": 28,
+   "to": 13,
    "co": 48,
+   "pdf": "2612232026_칼빈의_사도행전주석_CO48_상_AI번역판.pdf",
+   "pdf_pages": 587,
+   "pdf_size": 2544446,
+   "part": "상",
    "labels": [
     "사도행전 1장",
     "사도행전 2장",
@@ -42,7 +46,20 @@
     "사도행전 10장",
     "사도행전 11장",
     "사도행전 12장",
-    "사도행전 13장",
+    "사도행전 13장"
+   ]
+  },
+  {
+   "no": 1,
+   "title": "사도행전 주석 (CO 48) 하",
+   "from": 14,
+   "to": 28,
+   "co": 48,
+   "pdf": "2612232026_칼빈의_사도행전주석_CO48_하_AI번역판.pdf",
+   "pdf_pages": 466,
+   "pdf_size": 2162663,
+   "part": "하",
+   "labels": [
     "사도행전 14장",
     "사도행전 15장",
     "사도행전 16장",
@@ -58,11 +75,7 @@
     "사도행전 26장",
     "사도행전 27장",
     "사도행전 28장"
-   ],
-   "pdf": "2612080616_칼빈의_사도행전주석_CO48_AI번역판.pdf",
-   "pdf_pages": 1016,
-   "pdf_url": "https://www.dropbox.com/scl/fi/rkrrni6mfk5ukifdhpnjs/0080_-_-_CO48.pdf?rlkey=p887b5ns98siajv1g46bg3o58&raw=1",
-   "pdf_size": 3798270
+   ]
   }
  ],
  "source_note": "라틴어: 칼빈 전집 48권. 바탕 자료: HEIMATSUCHE 블로그 「칼빈 사도행전 주석」(https://heimatsuche.tistory.com/71)",
