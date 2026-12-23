@@ -164,6 +164,8 @@ def 원고읽기(경로: Path) -> dict:
         각주.append(m.group(1))
         return f"⁣FN{len(각주)}⁣"
 
+    # 역자 주([^역자 주: …])는 조판한 PDF에만 싣고 웹에는 싣지 않는다(사용자 결정 2026-12-23)
+    몸 = re.sub(r"\[\^역자 주:(?:[^\[\]]|\[[^\]]*\])*\]", "", 몸)
     몸 = re.sub(r"\[\^((?:[^\[\]]|\[[^\]]*\])*)\]", 각주바꿈, 몸)
     쪽별, 현재 = {}, None
     for 문단 in [p.strip() for p in re.split(r"\n\s*\n", 몸) if p.strip()]:
@@ -750,8 +752,8 @@ def 홈():
     it = 모든항목()
     c = 집계(it)
     # 공개된 도서 권수: 공유 PDF(Dropbox 공개 링크, work.json의 pdf_url)가 있는 권의 수.
-    # 신조(catechisms)와 시편찬송(psalter)은 따로 세므로 넣지 않는다. 웹 본문 없이 PDF로만 공개한 집필서도 센다.
-    공개권 = sum(1 for w in WORKS if w.get("genre") not in ("catechisms", "psalter") for v in w["volumes"] if v.get("pdf_url"))
+    # 신조(catechisms)는 따로 세므로 넣지 않는다. 제네바 시편가 PDF는 도서 탭에 있으므로 센다. 웹 본문 없이 PDF로만 공개한 집필서도 센다.
+    공개권 = sum(1 for w in WORKS if w.get("genre") != "catechisms" for v in w["volumes"] if v.get("pdf_url"))   # 도서 탭 위의 PDF 수와 같은 셈(사용자 결정 2026-12-23: PDF 파일 총수)
     # 웹에 공개된 시편찬송 곡수: 나눠 부르는 시편은 부분마다 한 곡(장)으로 센다(시편 150편 → 186장)
     공개시편 = sum(len(x["parts"]) if x.get("parts") else 1 for x in PSALTER if x.get("verses"))
     # 웹에 공개된 신조 편수 (신조는 도서 권수에 넣지 않고 따로 센다)
@@ -801,7 +803,7 @@ def 홈():
 <p class="lead">{e(SITE['tagline'])}</p>
 <div class="stats">
 <div class="stat"><b>{len([a for a in LIB['authors'] if a['ready']])}</b><span>도서관에 오른 저자</span></div>
-<div class="stat"><b>{공개권}</b><span>PDF로 공개된 도서 권수</span></div>
+<div class="stat"><b>{공개권}</b><span>PDF로 공개된 도서 파일 수</span></div>
 <div class="stat"><b>{공개신조}</b><span>웹에 공개된 신조 편수</span></div>
 <div class="stat"><b>{len(COLUMNS)}</b><span>웹에 공개된 칼럼 수</span></div>
 <div class="stat"><b>{공개시편}</b><span>웹에 공개된 시편찬송 곡수</span></div></div></div>
@@ -851,6 +853,56 @@ def 권꼬리표(w, v) -> str:
     return 앞 + w.get("source_short", "")
 
 
+def 책묶음() -> list:
+    """도서 탭 카드 묶음. 번역서는 책 하나에 카드 한 장이다: 한 저작의 여러 권(상·하 포함)을 한 장으로,
+    같은 저자의 '청교도 역사 1·2·3'처럼 권마다 따로 된 저작들도 제목 끝 권 번호를 떼어 한 장으로 묶는다.
+    연구서(저자 klccl: 시편찬송의 역사, 시편 원문에서 읽다)는 권마다 따로 둔다(사용자 결정 2026-12-23)"""
+    def 줄기(t):
+        t = re.sub(r"\s*\(CO \d+\)", "", t).strip()
+        return re.sub(r"\s*(?:제\s?)?\d{1,2}\s?권?$", "", t).strip(), t
+    묶음, 차례 = {}, []
+    for w in WORKS:
+        if w.get("genre") == "catechisms":
+            continue
+        if w["author"] == "klccl":
+            for v in w["volumes"]:
+                k = ("연구", w["id"], v["no"]); 차례.append(k)
+                묶음[k] = {"works": [w], "vols": [v], "연구서": True, "title": 권이름(v)[0]}
+            continue
+        기, 원 = 줄기(w["title"])
+        k = (w["author"], 기) if 기 != 원 else (w["author"], "id:" + w["id"])
+        if k not in 묶음:
+            차례.append(k); 묶음[k] = {"works": [], "vols": [], "연구서": False, "title": 기}
+        묶음[k]["works"].append(w)
+    out = []
+    for k in 차례:
+        b = 묶음[k]
+        if not b["연구서"]:
+            b["works"].sort(key=lambda w: min((v["co"] if isinstance(v.get("co"), int) else v["no"]) for v in w["volumes"]))
+            b["vols"] = [v for w in b["works"] for v in w["volumes"]]
+        b["권수"] = sum(len({v["no"] for v in w["volumes"]}) for w in b["works"]) if not b["연구서"] else 1
+        b["책수"] = len(b["vols"])
+        out.append(b)
+    return out
+
+
+def 묶음꼬리표(b) -> str:
+    """묶음 카드의 권 표시: 'CO 33–35 · 3권 5책', 'WA 3–4 · 2권', 'CO 8 · 상·하'"""
+    w, vs = b["works"][0], b["vols"]
+    if b["책수"] == 1:
+        return 권꼬리표(w, vs[0])
+    co = sorted({v["co"] for v in vs if isinstance(v.get("co"), int)})
+    앞 = (f"CO {co[0]}–{co[-1]}" if len(co) > 1 else f"CO {co[0]}") if co else ""
+    if not 앞:
+        wa = sorted({int(m.group(1)) for x in b["works"] for m in [re.search(r"WA (\d+)", x.get("source_short", ""))] if m})
+        앞 = (f"WA {wa[0]}–{wa[-1]}" if len(wa) > 1 else f"WA {wa[0]}") if wa else ""
+    if b["권수"] == 1:
+        뒤 = T("·".join(v.get("part") or "" for v in vs), f'{b["책수"]} parts')
+    else:
+        뒤 = T(f'{b["권수"]}권' + (f' {b["책수"]}책' if b["책수"] != b["권수"] else ""), f'{b["권수"]} vols')
+    return " · ".join(x for x in (앞, 뒤) if x)
+
+
 def 성경코드(w) -> str:
     """주석·설교만 다룬 성경 권의 코드를 빈칸으로 이어 돌려준다(예: 'psa'). 다른 갈래는 빈 값"""
     if w.get("genre") not in ("commentaries", "sermons"):
@@ -868,21 +920,32 @@ def 서가쪽():
     저자순 = sorted([x for x in LIB["authors"] if x["id"] in 있는저자],
                  key=lambda x: (0 if x["id"] == "luther" else 1 if x["id"] == "calvin" else 2))
     차례 = {x["id"]: i for i, x in enumerate(저자순)}
-    권들 = sorted([(w, v) for w in 도서들 for v in w["volumes"]],
-                key=lambda t: (차례[t[0]["author"]], t[1]["co"] if isinstance(t[1].get("co"), int) else 9999, 도서들.index(t[0]), t[1]["no"]))
-    for w, v in 권들:
+    # 책 하나에 카드 한 장(책묶음). 연구서만 권마다 한 장
+    def 첫co(b):
+        cs = [v["co"] for v in b["vols"] if isinstance(v.get("co"), int)]
+        return min(cs) if cs else 9999
+    묶음들 = sorted(책묶음(), key=lambda b: (차례[b["works"][0]["author"]], 첫co(b), 도서들.index(b["works"][0]), b["vols"][0]["no"]))
+    for b in 묶음들:
+        w = b["works"][0]; v = b["vols"][0]
         a = 저자이름[w["author"]]
+        성경 = " ".join(sorted({c for x in b["works"] for c in 성경코드(x).split()}))
+        # data-v: 원문 기준 권수(상·하로 나눈 것은 한 권), data-n: 이 카드에 든 공개 PDF 파일 수(도서 탭 위의 수는 카드 수가 아니라 PDF 수를 더해 보인다. 홈의 공개권과 같은 셈)
+        n = sum(1 for x in b["vols"] if x.get("pdf_url"))
         속성 = (f'href="{{R}}{저작주소(w)}" data-genre="{w.get("genre", "")}" data-era="{a["era"]}" '
-              f'data-lang="{e(w.get("lang", ""))}" data-author="{w["author"]}" data-bible="{e(성경코드(w))}"')
+              f'data-lang="{e(w.get("lang", ""))}" data-author="{w["author"]}" data-bible="{e(성경)}" data-n="{n}" data-v="{b["권수"]}"')
         머리 = f'<div class="g">{e(a["name"])} · {e(갈래이름.get(w.get("genre"), ""))} · {e(w.get("lang", ""))}</div>'
-        그림 = 표지그림(w, v)
-        제목, 덧 = 권이름(v)
+        if b["연구서"]:
+            그림 = 표지그림(w, v); 제목, 덧 = 권이름(v)
+        else:   # 묶음 표지(tools/shelf_covers.py 가 PDF 겉표지 꼴로 권 표시 없이 그린 그림)
+            그림 = "shelf.jpg" if (뿌리 / "content" / w["author"] / w["id"] / "cover" / "shelf.jpg").exists() else 표지그림(w, v)
+            제목 = b["title"]
+            덧 = 권이름(v)[1] if b["책수"] == 1 else ""
         if 그림:
             표지 = f'<img src="{{A}}{저작주소(w)}cover/{e(그림)}" alt="" loading="lazy" width="360" height="510">'
         else:   # 표지 그림이 없으면 PDF 겉표지 꼴(저자 색, 금색 이중 테두리)을 CSS로 그린다
             표지 = (f'<div class="fake c-{w["author"]}"><span>{e(a["name"])}</span><b>{e(제목)}</b><i>KLCCL</i></div>')
         칸 += (f'<a class="bk wk" {속성} title="{e(w["summary"])}">{머리}<div class="cv">{표지}</div>'
-              f'<div class="vb">{e(권꼬리표(w, v))}</div>'
+              f'<div class="vb">{e(묶음꼬리표(b) if not b["연구서"] else 권꼬리표(w, v))}</div>'
               f'<h3>{T(f"「{e(제목)}」", f"<i>{e(제목)}</i>")}</h3>'
               + (f'<div class="sub">{e(덧)}</div>' if 덧 else "") + '</a>')
     def 칩(종류, 목록):
@@ -1868,12 +1931,29 @@ def 책소개(w) -> str:
             f'<div lang="ko">{h}</div></details>')
 
 
+_묶음캐시 = None
+
+
+def 같은책권들(w) -> str:
+    """도서 탭에서 한 장으로 묶인 책(청교도 역사 1·2·3 등)이 여러 저작으로 되어 있으면, 상세 쪽 위에 권마다 가는 단추를 단다"""
+    global _묶음캐시
+    if _묶음캐시 is None:
+        _묶음캐시 = {(x["author"], x["id"]): b for b in 책묶음() if not b["연구서"] and len(b["works"]) > 1 for x in b["works"]}
+    b = _묶음캐시.get((w["author"], w["id"]))
+    if not b:
+        return ""
+    단추 = "".join(
+        f'<a class="btn{" on" if x["id"] == w["id"] else ""}" href="{{R}}{저작주소(x)}">{e(x["title"])}</a>' for x in b["works"])
+    return (f'<div class="chips" style="margin:10px 0 4px"><span class="mini" style="margin-right:6px">'
+            f'{T(f"이 책은 {len(b['works'])}권입니다", f"{len(b['works'])} volumes")}</span>{단추}</div>')
+
+
 def 저작쪽(w):
     경로 = 저작주소(w) + "index.html"
     a = 저자이름[w["author"]]
     제목 = T("「" + e(w["title"]) + "」", "<i>" + e(w["title"]) + "</i>")
     본문 = (f'<div class="title-row"><h1>{e(a["name"])}, {제목}</h1>{공유단추()}</div>'
-            f'<p class="lead">{e(w["summary"])}</p>') + 책소개(w)
+            f'<p class="lead">{e(w["summary"])}</p>') + 책소개(w) + 같은책권들(w)
     if w.get("pdf_only"):
         본문 += T('<p class="mini">이 책은 웹 본문 없이 권별 PDF로 공개합니다. 각주에 원전 판본과 쪽을 적었습니다.</p>',
                  '<p class="mini">This book is published as PDF volumes only (in Korean), with the original editions and pages given in the notes.</p>')

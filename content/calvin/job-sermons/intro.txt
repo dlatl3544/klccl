@@ -8,7 +8,7 @@
 
 번역의 저본은 스트라스부르의 신학자 바움(Baum), 쿠니츠(Cunitz), 로이스(Reuss)가 편집한 『존 칼빈 전집』(Ioannis Calvini Opera quae supersunt omnia) 제33–35권(1887년)의 프랑스어 본문입니다.[^CO 33(Corpus Reformatorum 61)의 「예비 해설」(Notice préliminaire), Internet Archive(https://archive.org/details/operaquaesupersu0061calv, 2026-12-22 확인). 표제지에 편집자 세 사람과 1887년이 적혀 있고, 성경 주석·설교 부분의 편집자로 로이스의 이름이 따로 있습니다. 1887년은 각 권의 저본 표기도 같습니다.]
 
-제3권에는 이사야서 본문에 대한 두 설교 묶음이 함께 실려 있습니다. 「히스기야의 노래」(사 38:9–20) 설교 4편과 「이사야 53장」(사 52:13–53:12) 설교 7편이며, 각 묶음의 초판 머리말도 옮겼습니다.[^3권의 일러두기와 히스기야의 노래·이사야 53장 설교 1–13번 글.]
+히스기야의 노래와 이사야 53장 설교는 따로 한 권으로 펴냈습니다.
 
 ## 저자 존 칼빈(1509–1564)
 
@@ -30,10 +30,6 @@
 
 설교집은 1563년 제네바에서 큰 판형(폴리오)으로 나왔습니다. 인쇄를 맡긴 사람은 앙투안 뱅상이었습니다.[^CO 33(Corpus Reformatorum 61)의 「예비 해설」(Notice préliminaire), Internet Archive(https://archive.org/details/operaquaesupersu0061calv, 2026-12-22 확인)(1563년 7월 19일 종비예가 볼프에게 보낸 편지: 뱅상이 여러 해 전 한 필사자가 받아 적은 욥기 설교를 인쇄하게 했다는 내용; 1563년 폴리오판 서지); Ad Fontes(Joel R. Beeke), "Sermons on Job: A Review"(https://adfontesjournal.com/church-history/sermons-on-job-a-review/, 2026-12-22 확인)(1563년).] 초판 머리말(1563년 6월 1일, 제네바)은 몇몇 선한 사람들이 이 설교를 세상에 내놓았으며, 설교한 존 칼빈 자신은 다른 설교들처럼 이것도 출판되는 것을 힘껏 마다했다고 밝힙니다. 또 지금의 시대 형편에서 사람들에게 인내를 배우는 일이 필요하다고 말합니다.[^CO 33(Corpus Reformatorum 61)의 「예비 해설」(Notice préliminaire), Internet Archive(https://archive.org/details/operaquaesupersu0061calv, 2026-12-22 확인)에 실린 머리말 'A tous lecteurs debonnaires salut'. 날짜는 해설의 'préface datée du 1er Juin 1563'을 따랐습니다(문자판의 머리말 끝 연도는 판독이 불분명합니다). KLCCL 번역에는 이 머리말이 실려 있지 않습니다.]
 
-「히스기야의 노래」 설교는 존 칼빈이 이사야서를 차례로 설교하던 1557년에 한 것입니다.[^OPC, New Horizons 2025년 10월호, "Anne Vaughan Lock: Forgotten English Reformer"(https://www.opc.org/nh.html?article_id=1209, 2026-12-22 확인)(1557년 11월); CO 35(Corpus Reformatorum 63)의 히스기야 노래 설교 「예비 해설」, Internet Archive(https://archive.org/details/operaquaesupersu0063calv, 2026-12-22 확인)(이사야 30–42장 설교는 1557년 8월 4일–12월 30일).] 프랑스어 소책자는 1562년 제네바에서 나왔습니다. 머리말을 쓴 자크 루는 존 칼빈의 허락을 큰 어려움 끝에 얻었다고 적었습니다.[^CO 35(Corpus Reformatorum 63)의 히스기야 노래 설교 「예비 해설」, Internet Archive(https://archive.org/details/operaquaesupersu0063calv, 2026-12-22 확인)(1562년, 프랑수아 에티엔 인쇄); Foundation for Reformed Theology, "Calvin's Preaching: Introduction to His Sermons"(https://foundationrt.org/resource/calvins-preaching-an-introduction-to-his-sermons/, 2026-12-22 확인)(1562년 루의 머리말); 본서 히스기야의 노래 설교 머리말(1번 글).]
-
-「이사야 53장」 설교는 콘라드 바디우스가 1558년 7월 14일 인쇄를 마친 존 칼빈 설교 모음집에 실렸습니다. 전집 편집자는 인쇄 날짜가 이사야서 설교 시기와 겹치는 것으로 보아 이때 처음 출판된 것으로 추정합니다.[^CO 35의 이사야 53장 설교 「예비 해설」, Internet Archive(https://archive.org/details/operaquaesupersu0063calv, 2026-12-22 확인)(책 끝의 인쇄 완료일 1558년 7월 14일). 이사야서 연속 설교가 1556–1559년에 있었다는 것은 Foundation for Reformed Theology, "Calvin's Preaching: Introduction to His Sermons"(https://foundationrt.org/resource/calvins-preaching-an-introduction-to-his-sermons/, 2026-12-22 확인)도 같습니다.] 바디우스의 머리말은 이 출판이 저자의 뜻이나 동의로 한 일이 아니며, 존 칼빈은 자기 설교가 자기 양 떼보다 멀리 퍼지지 않기를 바랐다고 밝힙니다.[^본서 이사야 53장 설교 머리말(6번 글).]
-
 ## 내용과 저자의 신학
 
 ### 욥기의 요지
@@ -52,20 +48,12 @@
 
 욥기 19장의 구속자 고백(욥 19:25)을 다루면서 존 칼빈은 욥이 "여기서 부활을 명시적으로, 그리고 단순하게 말하는 것은 아닙니다."(설교 72, CO 34:129)라고 하면서, 죽음밖에 보이지 않을 때에도 "우리 주님께서는 여전히 우리 보증인이시며 우리는 그분의 것이니 그분의 보호로 지켜지리라고 굳게 확신해야 한다는 것입니다."(설교 72, CO 34:130)라고 말합니다. 마지막 설교에서는 회개를 이렇게 말합니다. "회개는 우리를 완전히 부끄럽게 해야 하며, 우리를 완전히 짓누를 하나님의 진노를 알 때 우리를 두려움으로 사로잡아야 합니다."(설교 159, CO 35:502) 그리고 욥이 친구들을 위해 기도한 일에서 그리스도께로 나아갑니다. "그러니 하나님의 아들께서 당신의 인격으로 우리를 속량하시려고, 우리의 모든 허물을 없애시려고 당신을 드리셨고, 이제 우리를 위해 간구하기를 그치지 않으시니, 우리가 그분의 이름으로 용서를 얻지 못하고 하나님께 늘 온갖 인자하심과 은혜로 받아들여지지 않을까 두려워해야 하겠습니까?"(설교 159, CO 35:506)
 
-### 히스기야의 노래와 이사야 53장
-
-히스기야의 노래 설교는 병에서 나은 왕의 글을 따라 두려움과 원망, 기도와 감사를 다룹니다. 존 칼빈은 하나님께서 우리를 거칠게 대하실 때 "우리를 괴롭히시는 것이 그분의 손임을 알 뿐 아니라, 그때 그분이 우리에게 소송을 거시고 우리가 저지른 범죄로 우리를 꾸짖으신다는 것"을 알아야 한다고 말합니다(히스기야의 노래 설교 3, CO 35:561).
-
-이사야 53장 설교는 그리스도의 낮아지심과 죽음, 그리고 그 열매를 절을 따라 풀어 갑니다. "우리가 하나님께 너무 가증해서 그분 자신이 당신 아들의 인격으로 오셔서 그것에 대한 속상을 이루시고 우리 죄악을 고치셔야 한다는 것, 그 수단으로 우리가 그분과 화목하게 하셔야 한다는 것"을 알아야 한다고 말합니다(이사야 53장 설교 2, CO 35:619). 마지막 설교에서는 그리스도께서 "우리를 당신 아버지 하나님과 화목하게 하는 것 말고는 구하지 않으셨다는 것을 보여 주시려고 자원하는 제사를 드리셨다"고 합니다(이사야 53장 설교 7, CO 35:677).
-
 ## 그 뒤의 역사
 
 욥기 설교의 프랑스어판은 1569년과 1611년에 제네바에서 다시 나왔습니다.[^CO 33(Corpus Reformatorum 61)의 「예비 해설」(Notice préliminaire), Internet Archive(https://archive.org/details/operaquaesupersu0061calv, 2026-12-22 확인)(1569년 페랭판, 1611년 베르종판); Ad Fontes(Joel R. Beeke), "Sermons on Job: A Review"(https://adfontesjournal.com/church-history/sermons-on-job-a-review/, 2026-12-22 확인)(1569년 재판, 1611년 셋째 판).] 아서 골딩의 영어 번역은 1574년에 나왔고, 1993년 배너 오브 트루스가 영인본으로 다시 냈습니다.[^Ad Fontes(Joel R. Beeke), "Sermons on Job: A Review"(https://adfontesjournal.com/church-history/sermons-on-job-a-review/, 2026-12-22 확인); Banner of Truth, "Sermons on Job"(https://banneroftruth.org/us/store/sermons-and-expositions/sermons-on-job/, 2026-12-22 확인).] 1587–1588년에는 독일어 번역이, 1593년에는 테오도르 베자의 머리말을 붙인 라틴어 번역이 나왔습니다.[^Ad Fontes(Joel R. Beeke), "Sermons on Job: A Review"(https://adfontesjournal.com/church-history/sermons-on-job-a-review/, 2026-12-22 확인); 라틴어판과 베자의 머리말(1593년 8월 14일)은 CO 33(Corpus Reformatorum 61)의 「예비 해설」(Notice préliminaire), Internet Archive(https://archive.org/details/operaquaesupersu0061calv, 2026-12-22 확인)에 실려 있습니다.] 롭 로이 맥그리거의 새 영어 완역은 2022년 배너 오브 트루스에서 세 권으로 나왔습니다.[^Ad Fontes(Joel R. Beeke), "Sermons on Job: A Review"(https://adfontesjournal.com/church-history/sermons-on-job-a-review/, 2026-12-22 확인); Affinity, Foundations 87호, "Book Review: Sermons on Job"(https://www.affinity.org.uk/foundations/issue-87-winter-2024/book-review-sermons-on-job/, 2026-12-22 확인).]
-
-「히스기야의 노래」 설교는 프랑스어 소책자보다 앞선 1560년에 앤 록(Anne Lock)의 영어 번역으로 런던에서 나왔습니다.[^Folgerpedia, "A Meditation of a Penitent Sinner STC 4450"(https://folgerpedia.folger.edu/A_Meditation_of_a_Penitent_Sinner_STC_4450, 2026-12-22 확인); OPC, New Horizons 2025년 10월호, "Anne Vaughan Lock: Forgotten English Reformer"(https://www.opc.org/nh.html?article_id=1209, 2026-12-22 확인).] 이사야 53장 설교는 파커(T. H. L. Parker)의 영어 번역이 1956년에 나왔습니다.[^제네바 대학교, "Calvin prédicateur: bibliographie sélective"(https://www.unige.ch/theologie/calvin-sermons/application/files/5314/5580/7858/Bibliographie_Calvin_predicateur_2016.pdf, 2026-12-22 확인)(출간 연도); James Clarke & Co(현행판 정보), "Sermons on Isaiah's Prophecy of the Death and Passion of Christ"(https://www.jamesclarke.co/product/sermons-on-isaiahs-prophecy-of-the-death-and-passion-of-christ/, 2026-12-22 확인).]
 
 ## 이 번역에 대하여
 
 번역의 저본은 『존 칼빈 전집』 제33–35권의 16세기 프랑스어 본문이며, CCEL의 디지털본(ccel.org/ccel/calvin/sermons)을 썼습니다. CCEL 디지털본에 빠진 제33권 45–46쪽(제2편의 끝과 제3편의 첫머리)은 1563년 제네바 초판(e-rara-5810)을 직접 판독해 옮겼습니다. 판독이 의심스러운 곳을 초판으로 확인하고 바로잡은 경우는 각주에 밝혔습니다.[^각 권의 일러두기와 저본 표기.] 전집 편집자는 초판을 직접 갖고 있지 않아 1569년판과 1611년판을 썼으며, 본문은 초판과 같다고 보았습니다.[^CO 33(Corpus Reformatorum 61)의 「예비 해설」(Notice préliminaire), Internet Archive(https://archive.org/details/operaquaesupersu0061calv, 2026-12-22 확인).]
 
-이 번역은 AI로 옮긴 것이며 신학 감수를 거치지 않았습니다. 원문과 대조해 고치고 문장을 다듬었지만, 인용할 때는 원문(CO 권:쪽)을 확인해 주십시오. 본문의 작은 쪽 표시는 전집의 해당 권 쪽수이며, 표시 뒤의 내용부터 그 쪽에 실려 있습니다. 히스기야의 노래와 이사야 53장 설교의 머리말, 일부 설교 첫머리처럼 저본에 쪽 표시가 없는 곳은 각주에 밝혔습니다.[^본서 히스기야·이사야 1·2·6·7번 글의 첫 각주.] 설교 안의 성경 인용은 존 칼빈이 읽은 프랑스어 본문을 옮긴 것이고, 장절은 개역한글판을 따랐습니다. 설교 끝의 기도는 원문이 줄인 곳은 줄인 대로 옮겼습니다.[^각 권의 일러두기.]
+이 번역은 AI로 옮긴 것이며 신학 감수를 거치지 않았습니다. 원문과 대조해 고치고 문장을 다듬었지만, 인용할 때는 원문(CO 권:쪽)을 확인해 주십시오. 본문의 작은 쪽 표시는 전집의 해당 권 쪽수이며, 표시 뒤의 내용부터 그 쪽에 실려 있습니다. 설교 안의 성경 인용은 존 칼빈이 읽은 프랑스어 본문을 옮긴 것이고, 장절은 개역한글판을 따랐습니다. 설교 끝의 기도는 원문이 줄인 곳은 줄인 대로 옮겼습니다.[^각 권의 일러두기.]

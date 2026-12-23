@@ -87,14 +87,15 @@
   if (works) {
     const sel = {};
     function runFilter() {
-      let n = 0;
+      let n = 0, k = 0, v = 0;
       works.querySelectorAll('.wk').forEach(c => {
         // 성경 권은 한 책이 여러 권을 다룰 수 있어 빈칸으로 나눈 목록 안에 있는지 본다
         const ok = Object.entries(sel).every(([k, v]) => !v || (k === 'bible' ? (c.dataset.bible || '').split(' ').includes(v) : c.dataset[k] === v));
-        c.hidden = !ok; if (ok) n++;
+        // v: 보이는 카드의 원문 권수 합(data-v), n: 공개 PDF 파일 수 합(data-n), k: 보이는 카드 수
+        c.hidden = !ok; if (ok) { k++; n += +(c.dataset.n || 0); v += +(c.dataset.v || 1); }
       });
-      $('#count').textContent = T(`${n}권`, `${n} book${n === 1 ? '' : 's'}`);
-      $('#empty').hidden = n > 0;
+      $('#count').textContent = T(`${v}권 - ${n} PDF`, `${v} vols - ${n} PDFs`);
+      $('#empty').hidden = k > 0;
     }
     document.querySelectorAll('.chips[data-filter]').forEach(g => g.addEventListener('click', ev => {
       const b = ev.target.closest('button'); if (!b) return;
