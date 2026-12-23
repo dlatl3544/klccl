@@ -2043,9 +2043,9 @@
    "vol": 1
   },
   {
-   "pdf": "content/calvin/psalms-commentary/pdf/*_칼빈의_시편주석_2권_CO32_시편설교합본_상_AI번역판.pdf",
+   "pdf": "content/calvin/psalms-commentary/pdf/*_칼빈의_시편주석_2권_CO32_AI번역판.pdf",
    "series": "열린 제네바 총서 · 칼빈 주석 2",
-   "badge": "CR 60 (CO 32) · 상",
+   "badge": "CR 60 (CO 32)",
    "badge_b": "CR 60 · CO 32",
    "title": "칼빈의 시편 주석",
    "title_b": [
@@ -2053,39 +2053,35 @@
     "시편 주석"
    ],
    "sub": [
-    "시편 91–132편"
+    "시편 91–150편"
    ],
    "latin": "Ioannis Calvini Opera, vol. 32",
    "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442, 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442. 제네바 대학교 공개 스캔본(unige:650) 기준.",
    "author_id": "calvin",
-   "translator": "AI 번역(주석·시편 115·124편 설교: ChatGPT 번역 · Claude 검수, 시편 119편 설교: Claude) · 신학 감수 전",
-   "blurb": "존 칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 존 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다.",
-   "part": "상",
+   "translator": "AI 번역(ChatGPT 번역 · Claude 검수) · 신학 감수 전",
+   "blurb": "존 칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 한 편 한 편의 논지와 절마다의 풀이를 존 칼빈 전집(CO) 32권을 저본으로 라틴어 원문에서 옮겼습니다.",
    "vol": 2
   },
   {
-   "pdf": "content/calvin/psalms-commentary/pdf/*_칼빈의_시편주석_2권_CO32_시편설교합본_하_AI번역판.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 2",
-   "badge": "CR 60 (CO 32) · 하",
+   "pdf": "content/calvin/psalm-sermons/pdf/*_칼빈의_시편설교_CO32_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 설교",
+   "badge": "CR 60 (CO 32)",
    "badge_b": "CR 60 · CO 32",
-   "title": "칼빈의 시편 주석",
+   "title": "칼빈의 시편 설교",
    "title_b": [
     "칼빈의",
-    "시편 주석"
+    "시편 설교"
    ],
    "sub": [
-    "시편 133–150편",
-    "시편 115·124편 설교와 시편 119편 설교"
+    "시편 115·124편 설교 · 시편 119편 설교 22편"
    ],
    "latin": "Ioannis Calvini Opera, vol. 32",
    "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 1–442, 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 32 (Corpus Reformatorum 60), Brunsvigae 1887, coll. 455–752. 제네바 대학교 공개 스캔본(unige:650) 기준.",
    "author_id": "calvin",
-   "translator": "AI 번역(주석·시편 115·124편 설교: ChatGPT 번역 · Claude 검수, 시편 119편 설교: Claude) · 신학 감수 전",
-   "blurb": "존 칼빈이 1557년에 펴낸 라틴어 시편 주석의 둘째 권으로 시편 91–150편을 담았습니다. 시편 115편과 124편 설교, 1553년에 주일마다 한 시편 119편 설교 22편을 함께 묶었습니다. 존 칼빈 전집(CO) 32권을 저본으로 라틴어와 프랑스어 원문에서 옮겼습니다.",
-   "part": "하",
-   "vol": 2
+   "translator": "AI 번역(시편 115·124편: ChatGPT 번역 · Claude 검수, 시편 119편: Claude) · 신학 감수 전",
+   "blurb": "존 칼빈이 제네바 회중 앞에서 한 프랑스어 시편 설교입니다. 1545년 기도의 날에 한 시편 115편과 124편 설교, 1553년 주일 오후마다 시편 119편을 여덟 절씩 풀어 간 설교 22편을 담았습니다. 말씀을 회중의 삶에 바로 닿게 하는 설교자 존 칼빈의 목소리를 들을 수 있습니다."
   },
   {
    "pdf": "content/musculus/psalms-commentary/pdf/*_무스쿨루스의_시편주해_4권_상_AI번역판.pdf",
