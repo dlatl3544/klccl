@@ -1186,26 +1186,6 @@
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
   },
   {
-   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 1",
-   "badge": "WA 3",
-   "badge_b": "WA 3 · 11–652쪽",
-   "title": "첫 시편 강해 1",
-   "title_b": [
-    "루터의",
-    "첫 시편 강해 1"
-   ],
-   "sub": [
-    "Dictata super Psalterium · 서문, 시편 1–84편"
-   ],
-   "latin": "Dictata super Psalterium · 1513–1516",
-   "author": "마르틴 루터 지음",
-   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 3. Band, Weimar 1885, 11–652쪽(WA 3:11–652) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege03luthuoft).",
-   "author_id": "luther",
-   "blurb": "마르틴 루터가 1513–1516년 비텐베르크에서 한 첫 시편 강의의 1권(서문, 시편 1–84편)입니다. 시편을 그리스도와 교회를 노래한 책으로 읽은 젊은 루터의 강의로, 종교개혁 이전 루터의 성경 해석과 신학이 자라 가는 모습을 볼 수 있습니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
-   "pdf": "content/luther/dictata-psalterium-1/pdf/*.pdf"
-  },
-  {
    "series": "개혁파 고전 · 대니얼 닐",
    "badge": "제1권 · 1732",
    "badge_b": "영어, 1732년판",
@@ -1342,26 +1322,6 @@
    "blurb": "투레티누스의 『논박신학 강요』 제3부입니다. 교회의 본질과 표지와 권세, 세례와 성찬을 비롯한 성례, 죽음과 부활과 심판과 영생 같은 마지막 일들을 78문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
    "author_id": "turretin",
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
-   "pdf": "content/luther/dictata-psalterium-2/pdf/*.pdf",
-   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 2",
-   "badge": "WA 4",
-   "badge_b": "WA 4 · 1–462쪽",
-   "title": "첫 시편 강해 2",
-   "title_b": [
-    "루터의",
-    "첫 시편 강해 2"
-   ],
-   "sub": [
-    "시편 85–150편 · 1513–1516년"
-   ],
-   "latin": "Dictata super Psalterium · Wittenberg 1513–1516",
-   "author": "마르틴 루터 지음",
-   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 4. Band, Weimar 1886, 1–462쪽(WA 4:1–462) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege04luthuoft).",
-   "author_id": "luther",
-   "blurb": "마르틴 루터가 비텐베르크 대학에서 처음 한 시편 강의(1513–1516)의 뒷부분입니다. 시편 85–150편을 그리스도와 교회에 비추어 풀며, 겸손과 믿음, 말씀과 은혜에 관한 젊은 루터의 묵상을 따라 읽을 수 있습니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
    "series": "열린 제네바 총서 · 칼빈 주석",
@@ -2634,6 +2594,94 @@
    "translator": "AI 번역(Claude) · 신학 감수 전",
    "part": "하",
    "vol": 3
+  },
+  {
+   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 1",
+   "badge": "WA 3 · 상",
+   "badge_b": "WA 3 · 11–652쪽",
+   "title": "첫 시편 강해 1",
+   "title_b": [
+    "루터의",
+    "첫 시편 강해 1"
+   ],
+   "sub": [
+    "Dictata super Psalterium · 서문, 시편 1–84편"
+   ],
+   "latin": "Dictata super Psalterium · 1513–1516",
+   "author": "마르틴 루터 지음",
+   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 3. Band, Weimar 1885, 11–652쪽(WA 3:11–652) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege03luthuoft).",
+   "author_id": "luther",
+   "blurb": "마르틴 루터가 1513–1516년 비텐베르크에서 한 첫 시편 강의의 1권(서문, 시편 1–84편)입니다. 시편을 그리스도와 교회를 노래한 책으로 읽은 젊은 루터의 강의로, 종교개혁 이전 루터의 성경 해석과 신학이 자라 가는 모습을 볼 수 있습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "pdf": "content/luther/dictata-psalterium-1/pdf/*_루터의_첫시편강해_1권_WA03_상_AI번역판.pdf",
+   "part": "상",
+   "vol": 1
+  },
+  {
+   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 1",
+   "badge": "WA 3 · 하",
+   "badge_b": "WA 3 · 11–652쪽",
+   "title": "첫 시편 강해 1",
+   "title_b": [
+    "루터의",
+    "첫 시편 강해 1"
+   ],
+   "sub": [
+    "Dictata super Psalterium · 서문, 시편 1–84편"
+   ],
+   "latin": "Dictata super Psalterium · 1513–1516",
+   "author": "마르틴 루터 지음",
+   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 3. Band, Weimar 1885, 11–652쪽(WA 3:11–652) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege03luthuoft).",
+   "author_id": "luther",
+   "blurb": "마르틴 루터가 1513–1516년 비텐베르크에서 한 첫 시편 강의의 1권(서문, 시편 1–84편)입니다. 시편을 그리스도와 교회를 노래한 책으로 읽은 젊은 루터의 강의로, 종교개혁 이전 루터의 성경 해석과 신학이 자라 가는 모습을 볼 수 있습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "pdf": "content/luther/dictata-psalterium-1/pdf/*_루터의_첫시편강해_1권_WA03_하_AI번역판.pdf",
+   "part": "하",
+   "vol": 1
+  },
+  {
+   "pdf": "content/luther/dictata-psalterium-2/pdf/*_루터의_첫시편강해_2권_WA04_상_AI번역판.pdf",
+   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 2",
+   "badge": "WA 4 · 상",
+   "badge_b": "WA 4 · 1–462쪽",
+   "title": "첫 시편 강해 2",
+   "title_b": [
+    "루터의",
+    "첫 시편 강해 2"
+   ],
+   "sub": [
+    "시편 85–150편 · 1513–1516년"
+   ],
+   "latin": "Dictata super Psalterium · Wittenberg 1513–1516",
+   "author": "마르틴 루터 지음",
+   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 4. Band, Weimar 1886, 1–462쪽(WA 4:1–462) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege04luthuoft).",
+   "author_id": "luther",
+   "blurb": "마르틴 루터가 비텐베르크 대학에서 처음 한 시편 강의(1513–1516)의 뒷부분입니다. 시편 85–150편을 그리스도와 교회에 비추어 풀며, 겸손과 믿음, 말씀과 은혜에 관한 젊은 루터의 묵상을 따라 읽을 수 있습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "pdf": "content/luther/dictata-psalterium-2/pdf/*_루터의_첫시편강해_2권_WA04_하_AI번역판.pdf",
+   "series": "종교개혁 고전 · 루터 저작 · 루터 강의 2",
+   "badge": "WA 4 · 하",
+   "badge_b": "WA 4 · 1–462쪽",
+   "title": "첫 시편 강해 2",
+   "title_b": [
+    "루터의",
+    "첫 시편 강해 2"
+   ],
+   "sub": [
+    "시편 85–150편 · 1513–1516년"
+   ],
+   "latin": "Dictata super Psalterium · Wittenberg 1513–1516",
+   "author": "마르틴 루터 지음",
+   "source": "D. Martin Luthers Werke. Kritische Gesamtausgabe, 4. Band, Weimar 1886, 1–462쪽(WA 4:1–462) 기준. 인터넷 아카이브 공개 스캔본(werkekritischege04luthuoft).",
+   "author_id": "luther",
+   "blurb": "마르틴 루터가 비텐베르크 대학에서 처음 한 시편 강의(1513–1516)의 뒷부분입니다. 시편 85–150편을 그리스도와 교회에 비추어 풀며, 겸손과 믿음, 말씀과 은혜에 관한 젊은 루터의 묵상을 따라 읽을 수 있습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하",
+   "vol": 2
   }
  ],
  "authors": {
