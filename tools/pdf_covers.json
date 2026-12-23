@@ -1144,27 +1144,6 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "pdf": "content/calvin/co43-minor-prophets-lectures-2/pdf/*소선지서강해_2권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 16",
-   "badge": "CR 71 (CO 43)",
-   "badge_b": "CR 71 · CO 43",
-   "title": "칼빈의 소선지서 강해 2",
-   "title_b": [
-    "칼빈의",
-    "소선지서 강해 2"
-   ],
-   "sub": [
-    "아모스·오바댜·요나",
-    "미가·나훔·하박국"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 43",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 43 (Corpus Reformatorum 71), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0071calv) 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 아모스부터 하박국까지입니다. 공의를 외친 아모스, 에돔을 꾸짖은 오바댜, 도망친 선지자 요나, 메시아의 베들레헴 탄생을 말한 미가, 니느웨를 향한 나훔, \"의인은 믿음으로 살리라\"를 전한 하박국을 함께 읽습니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
    "pdf": "content/calvin/co44-minor-prophets-lectures-3/pdf/*소선지서강해_3권*.pdf",
    "series": "열린 제네바 총서 · 칼빈 주석 17",
    "badge": "CR 72 (CO 44)",
@@ -2382,6 +2361,52 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "part": "하",
    "vol": 3
+  },
+  {
+   "pdf": "content/calvin/co43-minor-prophets-lectures-2/pdf/*_칼빈의_소선지서강해_2권_CO43_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 16",
+   "badge": "CR 71 (CO 43) · 상",
+   "badge_b": "CR 71 · CO 43",
+   "title": "칼빈의 소선지서 강해 2",
+   "title_b": [
+    "칼빈의",
+    "소선지서 강해 2"
+   ],
+   "sub": [
+    "아모스·오바댜·요나",
+    "미가·나훔·하박국"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 43",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 43 (Corpus Reformatorum 71), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0071calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 아모스부터 하박국까지입니다. 공의를 외친 아모스, 에돔을 꾸짖은 오바댜, 도망친 선지자 요나, 메시아의 베들레헴 탄생을 말한 미가, 니느웨를 향한 나훔, \"의인은 믿음으로 살리라\"를 전한 하박국을 함께 읽습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "pdf": "content/calvin/co43-minor-prophets-lectures-2/pdf/*_칼빈의_소선지서강해_2권_CO43_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 16",
+   "badge": "CR 71 (CO 43) · 하",
+   "badge_b": "CR 71 · CO 43",
+   "title": "칼빈의 소선지서 강해 2",
+   "title_b": [
+    "칼빈의",
+    "소선지서 강해 2"
+   ],
+   "sub": [
+    "아모스·오바댜·요나",
+    "미가·나훔·하박국"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 43",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 43 (Corpus Reformatorum 71), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0071calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 아모스부터 하박국까지입니다. 공의를 외친 아모스, 에돔을 꾸짖은 오바댜, 도망친 선지자 요나, 메시아의 베들레헴 탄생을 말한 미가, 니느웨를 향한 나훔, \"의인은 믿음으로 살리라\"를 전한 하박국을 함께 읽습니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하",
+   "vol": 2
   }
  ],
  "authors": {
