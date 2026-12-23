@@ -1263,26 +1263,6 @@
    "pdf": "content/machen/virgin-birth-of-christ/pdf/*.pdf"
   },
   {
-   "pdf": "content/calvin/co45-harmony-gospels/pdf/*공관복음조화주석_CO45*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 18",
-   "badge": "CR 73 (CO 45)",
-   "badge_b": "CR 73 · CO 45",
-   "title": "칼빈의 공관복음 조화 주석",
-   "title_b": [
-    "칼빈의",
-    "공관복음 조화 주석"
-   ],
-   "sub": [
-    "마태·마가·누가복음"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 45",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. 인터넷 아카이브 공개 스캔본(ioanniscalviniop0045vari) 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 존 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 세 복음서를 나란히 놓고 그리스도의 생애와 가르침을 한 흐름으로 읽게 하여, 복음서 사이의 차이와 조화를 함께 살피게 합니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
    "pdf": "content/turretin/institutio-elencticae-1/pdf/*투레티누스의_논박신학강요_1권*.pdf",
    "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
    "badge": "1부 · 제1–10주제",
@@ -2431,6 +2411,69 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "part": "하",
    "vol": 3
+  },
+  {
+   "pdf": "content/calvin/co45-harmony-gospels/pdf/*_칼빈의_공관복음조화주석_CO45_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 18",
+   "badge": "CR 73 (CO 45) · 상",
+   "badge_b": "CR 73 · CO 45",
+   "title": "칼빈의 공관복음 조화 주석",
+   "title_b": [
+    "칼빈의",
+    "공관복음 조화 주석"
+   ],
+   "sub": [
+    "마태·마가·누가복음"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 45",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. 인터넷 아카이브 공개 스캔본(ioanniscalviniop0045vari) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 존 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 세 복음서를 나란히 놓고 그리스도의 생애와 가르침을 한 흐름으로 읽게 하여, 복음서 사이의 차이와 조화를 함께 살피게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상"
+  },
+  {
+   "pdf": "content/calvin/co45-harmony-gospels/pdf/*_칼빈의_공관복음조화주석_CO45_중_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 18",
+   "badge": "CR 73 (CO 45) · 중",
+   "badge_b": "CR 73 · CO 45",
+   "title": "칼빈의 공관복음 조화 주석",
+   "title_b": [
+    "칼빈의",
+    "공관복음 조화 주석"
+   ],
+   "sub": [
+    "마태·마가·누가복음"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 45",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. 인터넷 아카이브 공개 스캔본(ioanniscalviniop0045vari) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 존 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 세 복음서를 나란히 놓고 그리스도의 생애와 가르침을 한 흐름으로 읽게 하여, 복음서 사이의 차이와 조화를 함께 살피게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "중"
+  },
+  {
+   "pdf": "content/calvin/co45-harmony-gospels/pdf/*_칼빈의_공관복음조화주석_CO45_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 18",
+   "badge": "CR 73 (CO 45) · 하",
+   "badge_b": "CR 73 · CO 45",
+   "title": "칼빈의 공관복음 조화 주석",
+   "title_b": [
+    "칼빈의",
+    "공관복음 조화 주석"
+   ],
+   "sub": [
+    "마태·마가·누가복음"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 45",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 45 (Corpus Reformatorum 73), Brunsvigae 1891. 인터넷 아카이브 공개 스캔본(ioanniscalviniop0045vari) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 공관복음 조화 주석(Harmonia ex tribus Evangelistis composita, 1555년, 존 칼빈 전집 45권 1–830단)으로, 마태·마가·누가복음을 하나로 엮어 풀이한 주석입니다. 세 복음서를 나란히 놓고 그리스도의 생애와 가르침을 한 흐름으로 읽게 하여, 복음서 사이의 차이와 조화를 함께 살피게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하"
   }
  ],
  "authors": {
