@@ -25,10 +25,14 @@
  "volumes": [
   {
    "no": 1,
-   "title": "이사야 주석 1권 (CO 36)",
+   "title": "이사야 주석 1권 (CO 36) 상",
    "from": 1,
-   "to": 40,
+   "to": 20,
    "co": 36,
+   "pdf": "2612231118_칼빈의_이사야주석_1권_CO36_상_AI번역판.pdf",
+   "pdf_pages": 595,
+   "pdf_size": 2528130,
+   "part": "상",
    "labels": [
     "서문",
     "1장",
@@ -49,7 +53,21 @@
     "16장",
     "17장",
     "18장",
-    "19장",
+    "19장"
+   ],
+   "pdf_url": "https://www.dropbox.com/scl/fi/xwme4w41w21uv7ol6ohkm/0069_A_-_-_1-_CO36_.pdf?rlkey=e0caouvgycd1uvzni1b7oygz5&raw=1"
+  },
+  {
+   "no": 1,
+   "title": "이사야 주석 1권 (CO 36) 하",
+   "from": 21,
+   "to": 40,
+   "co": 36,
+   "pdf": "2612231118_칼빈의_이사야주석_1권_CO36_하_AI번역판.pdf",
+   "pdf_pages": 569,
+   "pdf_size": 2445707,
+   "part": "하",
+   "labels": [
     "20장",
     "21장",
     "22장",
@@ -71,10 +89,7 @@
     "38장",
     "39장"
    ],
-   "pdf": "2612080349_칼빈의_이사야주석_1권_CO36_AI번역판.pdf",
-   "pdf_pages": 1132,
-   "pdf_url": "https://www.dropbox.com/scl/fi/s587do1mjh4odehzbrz7j/0069_-_-_1-_CO36.pdf?rlkey=7qy6ys742hnd3tookqzog2e64&raw=1",
-   "pdf_size": 4019045
+   "pdf_url": "https://www.dropbox.com/scl/fi/1dy8k9e61is1hzpsctq28/0069_B_-_-_1-_CO36_.pdf?rlkey=jnhiw48bw037mw3qxl4dz71gd&raw=1"
   }
  ],
  "source_note": "라틴어: 칼빈 전집 36권(인터넷 아카이브 스캔본). 바탕 자료: HEIMATSUCHE 블로그 「칼빈 이사야서 주석」(https://heimatsuche.tistory.com/69)",
