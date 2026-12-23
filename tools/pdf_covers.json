@@ -1401,26 +1401,6 @@
    "pdf": "content/neal/history-of-the-puritans-3/pdf/*.pdf"
   },
   {
-   "pdf": "content/calvin/co49-romans-1corinthians/pdf/*로마서고린도전서주석_CO49*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 21",
-   "badge": "CR 77 (CO 49)",
-   "badge_b": "CR 77 · CO 49",
-   "title": "칼빈의 로마서·고린도전서 주석",
-   "title_b": [
-    "칼빈의",
-    "로마서·고린도전서 주석"
-   ],
-   "sub": [
-    "로마서 · 고린도전서"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 49",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 49 (Corpus Reformatorum 77), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 존 칼빈 전집 49권 1–574단을 담았습니다. 존 칼빈이 성경 전체를 깨닫는 길을 여는 책으로 본 로마서의 칭의와 은혜의 교리, 그리고 고린도 교회의 분열과 성찬, 은사, 부활에 관한 가르침을 한 절씩 풉니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
    "pdf": "content/calvin/co50-2corinthians-galatians/pdf/*고린도후서갈라디아서주석_CO50*.pdf",
    "series": "열린 제네바 총서 · 칼빈 주석 22",
    "badge": "CR 78 (CO 50)",
@@ -2494,6 +2474,48 @@
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 48 (Corpus Reformatorum 76), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
    "author_id": "calvin",
    "blurb": "존 칼빈의 라틴어 사도행전 주석(Commentarii in Acta Apostolorum, 1552·1554년, 존 칼빈 전집 48권 VII–VIII쪽, 1–574단)으로, 논지와 1–28장의 주석을 담았습니다. 성령 강림과 초대 교회의 성장, 스데반의 순교, 바울의 회심과 전도 여행을 풀며, 말씀이 어떻게 세상 끝까지 퍼져 갔는지를 보여 줍니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하"
+  },
+  {
+   "pdf": "content/calvin/co49-romans-1corinthians/pdf/*_칼빈의_로마서고린도전서주석_CO49_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 21",
+   "badge": "CR 77 (CO 49) · 상",
+   "badge_b": "CR 77 · CO 49",
+   "title": "칼빈의 로마서·고린도전서 주석",
+   "title_b": [
+    "칼빈의",
+    "로마서·고린도전서 주석"
+   ],
+   "sub": [
+    "로마서 · 고린도전서"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 49",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 49 (Corpus Reformatorum 77), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 존 칼빈 전집 49권 1–574단을 담았습니다. 존 칼빈이 성경 전체를 깨닫는 길을 여는 책으로 본 로마서의 칭의와 은혜의 교리, 그리고 고린도 교회의 분열과 성찬, 은사, 부활에 관한 가르침을 한 절씩 풉니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상"
+  },
+  {
+   "pdf": "content/calvin/co49-romans-1corinthians/pdf/*_칼빈의_로마서고린도전서주석_CO49_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 21",
+   "badge": "CR 77 (CO 49) · 하",
+   "badge_b": "CR 77 · CO 49",
+   "title": "칼빈의 로마서·고린도전서 주석",
+   "title_b": [
+    "칼빈의",
+    "로마서·고린도전서 주석"
+   ],
+   "sub": [
+    "로마서 · 고린도전서"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 49",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 49 (Corpus Reformatorum 77), Brunsvigae 1892. 제네바 대학 공개 아카이브(unige:650) 스캔본 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 로마서 주석(1540년)과 고린도전서 주석(1546년)으로, 존 칼빈 전집 49권 1–574단을 담았습니다. 존 칼빈이 성경 전체를 깨닫는 길을 여는 책으로 본 로마서의 칭의와 은혜의 교리, 그리고 고린도 교회의 분열과 성찬, 은사, 부활에 관한 가르침을 한 절씩 풉니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "part": "하"
   }

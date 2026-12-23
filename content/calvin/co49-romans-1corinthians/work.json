@@ -26,10 +26,14 @@
  "volumes": [
   {
    "no": 1,
-   "title": "로마서·고린도전서 주석 (CO 49)",
+   "title": "로마서·고린도전서 주석 (CO 49) 상",
    "from": 1,
-   "to": 32,
+   "to": 16,
    "co": 49,
+   "pdf": "2612232103_칼빈의_로마서고린도전서주석_CO49_상_AI번역판.pdf",
+   "pdf_pages": 527,
+   "pdf_size": 2305335,
+   "part": "상",
    "labels": [
     "로마서 1장",
     "로마서 2장",
@@ -46,7 +50,20 @@
     "로마서 13장",
     "로마서 14장",
     "로마서 15장",
-    "로마서 16장",
+    "로마서 16장"
+   ]
+  },
+  {
+   "no": 1,
+   "title": "로마서·고린도전서 주석 (CO 49) 하",
+   "from": 17,
+   "to": 32,
+   "co": 49,
+   "pdf": "2612232103_칼빈의_로마서고린도전서주석_CO49_하_AI번역판.pdf",
+   "pdf_pages": 507,
+   "pdf_size": 2242751,
+   "part": "하",
+   "labels": [
     "고린도전서 1장",
     "고린도전서 2장",
     "고린도전서 3장",
@@ -63,11 +80,7 @@
     "고린도전서 14장",
     "고린도전서 15장",
     "고린도전서 16장"
-   ],
-   "pdf": "2612080616_칼빈의_로마서고린도전서주석_CO49_AI번역판.pdf",
-   "pdf_pages": 1000,
-   "pdf_size": 3642739,
-   "pdf_url": "https://www.dropbox.com/scl/fi/b27yyk3pspqe22n4vzcsk/0081_-_-_CO49.pdf?rlkey=s8qjg99i0wd9w94ki3b5mp205&raw=1"
+   ]
   }
  ],
  "source_note": "라틴어: 칼빈 전집 49권. 바탕 자료: HEIMATSUCHE 블로그 「칼빈 로마서 주석」(https://heimatsuche.tistory.com/18), 「칼빈 고린도전서 주석」(https://heimatsuche.tistory.com/94)",
