@@ -1144,26 +1144,6 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "pdf": "content/calvin/co44-minor-prophets-lectures-3/pdf/*소선지서강해_3권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 17",
-   "badge": "CR 72 (CO 44)",
-   "badge_b": "CR 72 · CO 44",
-   "title": "칼빈의 소선지서 강해 3",
-   "title_b": [
-    "칼빈의",
-    "소선지서 강해 3"
-   ],
-   "sub": [
-    "스바냐·학개·스가랴·말라기"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 44",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 44 (Corpus Reformatorum 72), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0072calv) 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 스바냐부터 말라기까지입니다. 성전 재건을 독려한 학개와 스가랴의 환상, 남은 자의 회복을 노래한 스바냐, 구약의 마지막 선지자 말라기를 풀며, 오실 그리스도를 바라보게 합니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
    "pdf": "content/machen/origin-of-pauls-religion/pdf/*.pdf",
    "series": "개혁파 고전 · J. 그레셤 메이첸",
    "badge": "영어 원문 대조",
@@ -2407,6 +2387,50 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "part": "하",
    "vol": 2
+  },
+  {
+   "pdf": "content/calvin/co44-minor-prophets-lectures-3/pdf/*_칼빈의_소선지서강해_3권_CO44_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 17",
+   "badge": "CR 72 (CO 44) · 상",
+   "badge_b": "CR 72 · CO 44",
+   "title": "칼빈의 소선지서 강해 3",
+   "title_b": [
+    "칼빈의",
+    "소선지서 강해 3"
+   ],
+   "sub": [
+    "스바냐·학개·스가랴·말라기"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 44",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 44 (Corpus Reformatorum 72), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0072calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 스바냐부터 말라기까지입니다. 성전 재건을 독려한 학개와 스가랴의 환상, 남은 자의 회복을 노래한 스바냐, 구약의 마지막 선지자 말라기를 풀며, 오실 그리스도를 바라보게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상",
+   "vol": 3
+  },
+  {
+   "pdf": "content/calvin/co44-minor-prophets-lectures-3/pdf/*_칼빈의_소선지서강해_3권_CO44_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 17",
+   "badge": "CR 72 (CO 44) · 하",
+   "badge_b": "CR 72 · CO 44",
+   "title": "칼빈의 소선지서 강해 3",
+   "title_b": [
+    "칼빈의",
+    "소선지서 강해 3"
+   ],
+   "sub": [
+    "스바냐·학개·스가랴·말라기"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 44",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 44 (Corpus Reformatorum 72), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0072calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 스바냐부터 말라기까지입니다. 성전 재건을 독려한 학개와 스가랴의 환상, 남은 자의 회복을 노래한 스바냐, 구약의 마지막 선지자 말라기를 풀며, 오실 그리스도를 바라보게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하",
+   "vol": 3
   }
  ],
  "authors": {
