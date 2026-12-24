@@ -176,10 +176,10 @@ def 내표지(c) -> str:
 </div></div>"""
 
 
-# 판 번호(KST yymmddhhmm): 환경변수 KLCCL_판이 있으면 그것(공유 PDF·출판용 PDF 파일 이름의 날짜와 맞춘다), 없으면 지금 시각
+# 판 번호(KST yymmddhhmm): 환경변수 KLCCL_PAN이 있으면 그것(공유 PDF·출판용 PDF 파일 이름의 날짜와 맞춘다), 없으면 지금 시각
 import os as _os
 from datetime import datetime as _dt, timezone as _tz, timedelta as _td
-판번호 = _os.environ.get("KLCCL_판") or _dt.now(_tz(_td(hours=9))).strftime("%y%m%d%H%M")
+판번호 = _os.environ.get("KLCCL_PAN") or _dt.now(_tz(_td(hours=9))).strftime("%y%m%d%H%M")
 정본문 = "최신 정본은 klccl.org에서 확인하십시오."
 이름문 = "‘KLCCL’과 ‘한국어 기독교 고전 도서관’이라는 이름, 로고, 표지 디자인은 CC0 공개에 포함되지 않으며 허락 없이 쓸 수 없습니다."
 
