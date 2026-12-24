@@ -181,7 +181,10 @@ import os as _os
 from datetime import datetime as _dt, timezone as _tz, timedelta as _td
 판번호 = _os.environ.get("KLCCL_PAN") or _dt.now(_tz(_td(hours=9))).strftime("%y%m%d%H%M")
 정본문 = "최신 정본은 klccl.org에서 확인하십시오."
-이름문 = "‘KLCCL’과 ‘한국어 기독교 고전 도서관’이라는 이름, 로고, 표지 디자인은 CC0 공개에 포함되지 않으며 허락 없이 쓸 수 없습니다."
+# 상표 상태(08_조판지침 3-7항): 출원하면 "상표등록을 출원한 표장(출원번호 40-…)", 등록되면 "등록상표(제40-…호)"로 고친다
+상표상태 = "상표등록 출원을 준비 중인 표장"
+이름문 = ("‘KLCCL’과 ‘한국어 기독교 고전 도서관’이라는 이름, 로고, 표지 디자인은 CC0 공개에 포함되지 않습니다. "
+         f"‘KLCCL’은 {상표상태}이므로, 허락 없이 쓰거나 이와 혼동되는 이름·로고를 쓰지 마십시오.")
 
 
 def 판권(c, 펴낸날: str) -> str:
