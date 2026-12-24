@@ -36,6 +36,9 @@
    "from": 0,
    "to": 72,
    "co": null,
+   "pdf": "2612242103_킴히의_시편주석_1권_AI번역판.pdf",
+   "pdf_pages": 510,
+   "pdf_size": 2113864,
    "labels": [
     "서론",
     "1",
@@ -111,9 +114,6 @@
     "71",
     "72"
    ],
-   "pdf": "2612241023_킴히의_시편주석_1권_AI번역판.pdf",
-   "pdf_pages": 497,
-   "pdf_size": 2064093,
    "pdf_url": "https://www.dropbox.com/scl/fi/2g7vox5qgiv83z90bqwdd/0033_-_-_1.pdf?rlkey=1ib4z9k36bqejpxpaq5j06zqy&raw=1"
   },
   {
@@ -122,6 +122,9 @@
    "from": 73,
    "to": 150,
    "co": null,
+   "pdf": "2612242103_킴히의_시편주석_2권_AI번역판.pdf",
+   "pdf_pages": 430,
+   "pdf_size": 1763928,
    "labels": [
     "73",
     "74",
@@ -202,9 +205,6 @@
     "149",
     "150"
    ],
-   "pdf": "2612241023_킴히의_시편주석_2권_AI번역판.pdf",
-   "pdf_pages": 418,
-   "pdf_size": 1714121,
    "pdf_url": "https://www.dropbox.com/scl/fi/fi7icoewjvilyt7n92uyl/0034_-_-_2.pdf?rlkey=f9rxtp3blhoqhlway8v2eermb&raw=1"
   }
  ],
