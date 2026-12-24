@@ -27,6 +27,9 @@
    "from": 0,
    "to": 32,
    "co": null,
+   "pdf": "2612241428_스킬더_하이델베르크요리문답해설1_AI번역판.pdf",
+   "pdf_pages": 728,
+   "pdf_size": 3220698,
    "labels": [
     "머리말",
     "§1",
@@ -62,9 +65,6 @@
     "§31",
     "§32"
    ],
-   "pdf": "2612241023_스킬더_하이델베르크요리문답해설1_AI번역판.pdf",
-   "pdf_pages": 724,
-   "pdf_size": 3176177,
    "pdf_url": "https://www.dropbox.com/scl/fi/xi3sm7ljj19rlypw6ezm8/0009_-_-_1.pdf?rlkey=nrdezhveua50c310gmwupkbuk&raw=1"
   },
   {
@@ -73,6 +73,9 @@
    "from": 33,
    "to": 57,
    "co": null,
+   "pdf": "2612241429_스킬더_하이델베르크요리문답해설2_AI번역판.pdf",
+   "pdf_pages": 880,
+   "pdf_size": 4079896,
    "labels": [
     "§33",
     "§34",
@@ -100,9 +103,6 @@
     "§56",
     "§57"
    ],
-   "pdf": "2612241023_스킬더_하이델베르크요리문답해설2_AI번역판.pdf",
-   "pdf_pages": 869,
-   "pdf_size": 4034548,
    "pdf_url": "https://www.dropbox.com/scl/fi/dol3wglczq7ihv3cnfave/0010_-_-_2.pdf?rlkey=wjdeiomuv0hix9plh86i8hwfz&raw=1"
   },
   {
@@ -111,6 +111,9 @@
    "from": 58,
    "to": 71,
    "co": null,
+   "pdf": "2612241429_스킬더_하이델베르크요리문답해설3_AI번역판.pdf",
+   "pdf_pages": 713,
+   "pdf_size": 3536495,
    "labels": [
     "§58",
     "§59",
@@ -127,9 +130,6 @@
     "§70",
     "§71"
    ],
-   "pdf": "2612241023_스킬더_하이델베르크요리문답해설3_AI번역판.pdf",
-   "pdf_pages": 708,
-   "pdf_size": 3508577,
    "pdf_url": "https://www.dropbox.com/scl/fi/19sn4lzepocdw0sckzpa5/0011_-_-_3.pdf?rlkey=ypr1bp2vhwwdlrgfimo2t3not&raw=1"
   },
   {
@@ -138,6 +138,9 @@
    "from": 72,
    "to": 82,
    "co": null,
+   "pdf": "2612241430_스킬더_하이델베르크요리문답해설4_AI번역판.pdf",
+   "pdf_pages": 440,
+   "pdf_size": 2487405,
    "labels": [
     "§72",
     "§73",
@@ -151,9 +154,6 @@
     "§81",
     "§82"
    ],
-   "pdf": "2612241023_스킬더_하이델베르크요리문답해설4_AI번역판.pdf",
-   "pdf_pages": 435,
-   "pdf_size": 2462791,
    "pdf_url": "https://www.dropbox.com/scl/fi/gynh52ri712e7vsrguuyq/0012_-_-_4.pdf?rlkey=0bj8tppxbg2higcnzp31g6znv&raw=1"
   }
  ],
