@@ -1,84 +1,84 @@
 {
- "id": "job-sermons",
- "author": "calvin",
- "series": "geneva",
- "branch": "sermons",
- "title": "욥기 설교",
- "cite_title": "욥기 설교",
- "orig_lang": "fr",
- "orig_label": "원문 (프랑스어, 1563)",
- "unit": "편",
- "co": [
-  33,
-  34,
-  35
- ],
- "bible": [
-  "욥"
- ],
- "summary": "존 칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편. 1563년 제네바에서 처음 간행되었습니다.",
- "volumes": [
-  {
-   "no": 1,
-   "title": "욥기 설교 1 상",
-   "from": 1,
-   "to": 32,
-   "co": 33,
-   "pdf": "2612231726_칼빈의_욥기설교_1권_CO33_상_AI번역판.pdf",
-   "pdf_pages": 553,
-   "pdf_size": 2236465,
-   "part": "상",
-   "pdf_url": "https://www.dropbox.com/scl/fi/q3p4n93xsus8nrdvnx1fu/0001_A_-_-_1-_CO33_.pdf?rlkey=wy6gwg394ymdcdgf4021ylj58&raw=1"
-  },
-  {
-   "no": 1,
-   "title": "욥기 설교 1 하",
-   "from": 33,
-   "to": 61,
-   "co": 33,
-   "pdf": "2612231726_칼빈의_욥기설교_1권_CO33_하_AI번역판.pdf",
-   "pdf_pages": 523,
-   "pdf_size": 2116536,
-   "part": "하",
-   "pdf_url": "https://www.dropbox.com/scl/fi/6tk7zqfj11ycv1ccshxjy/0001_B_-_-_1-_CO33_.pdf?rlkey=pnze2p9af6ghsxy9mw63dgos9&raw=1"
-  },
-  {
-   "no": 2,
-   "title": "욥기 설교 2 상",
-   "from": 62,
-   "to": 90,
-   "co": 34,
-   "pdf": "2612231726_칼빈의_욥기설교_2권_CO34_상_AI번역판.pdf",
-   "pdf_pages": 522,
-   "pdf_size": 2134245,
-   "part": "상",
-   "pdf_url": "https://www.dropbox.com/scl/fi/bvb5xyhk2ibkf2cmjqgki/0002_A_-_-_2-_CO34_.pdf?rlkey=2g7z6qj97der2n0q90vi5rfw8&raw=1"
-  },
-  {
-   "no": 2,
-   "title": "욥기 설교 2 하",
-   "from": 91,
-   "to": 118,
-   "co": 34,
-   "pdf": "2612231726_칼빈의_욥기설교_2권_CO34_하_AI번역판.pdf",
-   "pdf_pages": 494,
-   "pdf_size": 2020007,
-   "part": "하",
-   "pdf_url": "https://www.dropbox.com/scl/fi/vo7at3721dw9v64h0ex9i/0002_B_-_-_2-_CO34_.pdf?rlkey=8stufhtabsm15nfmj8q896qex&raw=1"
-  },
-  {
-   "no": 3,
-   "title": "욥기 설교 3",
-   "from": 119,
-   "to": 159,
-   "co": 35,
-   "pdf": "2612231726_칼빈의_욥기설교_3권_CO35_AI번역판.pdf",
-   "pdf_pages": 736,
-   "pdf_size": 2744917,
-   "pdf_url": "https://www.dropbox.com/scl/fi/9wasz6ffia1if2sl35zqy/0003_-_-_3-_CO35.pdf?rlkey=cd2skozvauohy8ebr8l53maip&raw=1"
-  }
- ],
- "krv_book": "욥",
- "genre": "sermons",
- "lang": "프랑스어"
+  "id": "job-sermons",
+  "author": "calvin",
+  "series": "geneva",
+  "branch": "sermons",
+  "title": "욥기 설교",
+  "cite_title": "욥기 설교",
+  "orig_lang": "fr",
+  "orig_label": "원문 (프랑스어, 1563)",
+  "unit": "편",
+  "co": [
+    33,
+    34,
+    35
+  ],
+  "bible": [
+    "욥"
+  ],
+  "summary": "존 칼빈이 1554–1555년 제네바에서 욥기 전체를 차례로 풀어 설교한 159편. 1563년 제네바에서 처음 간행되었습니다.",
+  "volumes": [
+    {
+      "no": 1,
+      "title": "욥기 설교 1 상",
+      "from": 1,
+      "to": 32,
+      "co": 33,
+      "pdf": "2612240947_칼빈의_욥기설교_1권_CO33_상_AI번역판.pdf",
+      "pdf_pages": 555,
+      "pdf_size": 2203503,
+      "part": "상",
+      "pdf_url": "https://www.dropbox.com/scl/fi/q3p4n93xsus8nrdvnx1fu/0001_A_-_-_1-_CO33_.pdf?rlkey=wy6gwg394ymdcdgf4021ylj58&raw=1"
+    },
+    {
+      "no": 1,
+      "title": "욥기 설교 1 하",
+      "from": 33,
+      "to": 61,
+      "co": 33,
+      "pdf": "2612240947_칼빈의_욥기설교_1권_CO33_하_AI번역판.pdf",
+      "pdf_pages": 524,
+      "pdf_size": 2086312,
+      "part": "하",
+      "pdf_url": "https://www.dropbox.com/scl/fi/6tk7zqfj11ycv1ccshxjy/0001_B_-_-_1-_CO33_.pdf?rlkey=pnze2p9af6ghsxy9mw63dgos9&raw=1"
+    },
+    {
+      "no": 2,
+      "title": "욥기 설교 2 상",
+      "from": 62,
+      "to": 90,
+      "co": 34,
+      "pdf": "2612240948_칼빈의_욥기설교_2권_CO34_상_AI번역판.pdf",
+      "pdf_pages": 524,
+      "pdf_size": 2101261,
+      "part": "상",
+      "pdf_url": "https://www.dropbox.com/scl/fi/bvb5xyhk2ibkf2cmjqgki/0002_A_-_-_2-_CO34_.pdf?rlkey=2g7z6qj97der2n0q90vi5rfw8&raw=1"
+    },
+    {
+      "no": 2,
+      "title": "욥기 설교 2 하",
+      "from": 91,
+      "to": 118,
+      "co": 34,
+      "pdf": "2612240948_칼빈의_욥기설교_2권_CO34_하_AI번역판.pdf",
+      "pdf_pages": 495,
+      "pdf_size": 1992562,
+      "part": "하",
+      "pdf_url": "https://www.dropbox.com/scl/fi/vo7at3721dw9v64h0ex9i/0002_B_-_-_2-_CO34_.pdf?rlkey=8stufhtabsm15nfmj8q896qex&raw=1"
+    },
+    {
+      "no": 3,
+      "title": "욥기 설교 3",
+      "from": 119,
+      "to": 159,
+      "co": 35,
+      "pdf": "2612240949_칼빈의_욥기설교_3권_CO35_AI번역판.pdf",
+      "pdf_pages": 737,
+      "pdf_size": 2712900,
+      "pdf_url": "https://www.dropbox.com/scl/fi/9wasz6ffia1if2sl35zqy/0003_-_-_3-_CO35.pdf?rlkey=cd2skozvauohy8ebr8l53maip&raw=1"
+    }
+  ],
+  "krv_book": "욥",
+  "genre": "sermons",
+  "lang": "프랑스어"
 }
