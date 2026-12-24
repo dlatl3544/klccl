@@ -929,26 +929,6 @@
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
   },
   {
-   "pdf": "content/calvin/co37-isaiah-commentary-2/pdf/*이사야주석_2권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 9",
-   "badge": "CR 65 (CO 37)",
-   "badge_b": "CR 65 · CO 37",
-   "title": "칼빈의 이사야 주석 2",
-   "title_b": [
-    "칼빈의",
-    "이사야 주석 2"
-   ],
-   "sub": [
-    "이사야 40–66장"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 37",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 37 (Corpus Reformatorum 65), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0065calv) 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈의 라틴어 이사야 주석(1559년판) 가운데 40–66장입니다. 각 장마다 존 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 포로 귀환의 위로, 여호와의 종의 고난, 새 하늘과 새 땅의 약속을 한 절씩 풀며, 구속의 소망을 교회에 비추어 읽게 합니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
    "pdf": "content/calvin/co37-jeremiah-lectures-1/pdf/*예레미야강해_1권*.pdf",
    "series": "열린 제네바 총서 · 칼빈 주석 10",
    "badge": "CR 65 (CO 37)",
@@ -1006,26 +986,6 @@
    "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 41 (Corpus Reformatorum 69), Brunsvigae 1889. 인터넷 아카이브 공개 스캔본(operaquaesupersu0069calv) 기준.",
    "author_id": "calvin",
    "blurb": "존 칼빈이 제네바에서 한 라틴어 다니엘 강의(1561년 간행) 가운데 다니엘 6–12장입니다. 사자 굴의 다니엘과 네 짐승의 환상, 일흔 이레, 마지막 날의 예언을 풀며, 박해 아래 있는 교회에 그리스도의 나라가 끝내 이긴다는 소망을 줍니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
-   "pdf": "content/calvin/co42-minor-prophets-lectures-1/pdf/*소선지서강해_1권*.pdf",
-   "series": "열린 제네바 총서 · 칼빈 주석 15",
-   "badge": "CR 70 (CO 42)",
-   "badge_b": "CR 70 · CO 42",
-   "title": "칼빈의 소선지서 강해 1",
-   "title_b": [
-    "칼빈의",
-    "소선지서 강해 1"
-   ],
-   "sub": [
-    "호세아·요엘"
-   ],
-   "latin": "Ioannis Calvini Opera, vol. 42",
-   "author": "존 칼빈 지음",
-   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 42 (Corpus Reformatorum 70), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0070calv) 기준.",
-   "author_id": "calvin",
-   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 호세아·요엘입니다. 음란한 아내를 맞은 선지자의 삶으로 하나님의 변함없는 사랑을 그린 호세아와, 여호와의 날과 성령 부어 주심을 약속한 요엘을 한 절씩 풉니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
@@ -2840,6 +2800,94 @@
    "blurb": "개혁파 신앙고백에 따라 기독교 신앙을 평신도와 젊은이를 위해 풀어 쓴 교본(1909, 제2판 1931)입니다. 최고선에서 영원한 생명까지 25장입니다.",
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
    "part": "하"
+  },
+  {
+   "pdf": "content/calvin/co37-isaiah-commentary-2/pdf/*_칼빈의_이사야주석_2권_CO37_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 9",
+   "badge": "CR 65 (CO 37) · 상",
+   "badge_b": "CR 65 · CO 37",
+   "title": "칼빈의 이사야 주석 2",
+   "title_b": [
+    "칼빈의",
+    "이사야 주석 2"
+   ],
+   "sub": [
+    "이사야 40–66장"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 37",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 37 (Corpus Reformatorum 65), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0065calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 이사야 주석(1559년판) 가운데 40–66장입니다. 각 장마다 존 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 포로 귀환의 위로, 여호와의 종의 고난, 새 하늘과 새 땅의 약속을 한 절씩 풀며, 구속의 소망을 교회에 비추어 읽게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "pdf": "content/calvin/co37-isaiah-commentary-2/pdf/*_칼빈의_이사야주석_2권_CO37_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 9",
+   "badge": "CR 65 (CO 37) · 하",
+   "badge_b": "CR 65 · CO 37",
+   "title": "칼빈의 이사야 주석 2",
+   "title_b": [
+    "칼빈의",
+    "이사야 주석 2"
+   ],
+   "sub": [
+    "이사야 40–66장"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 37",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 37 (Corpus Reformatorum 65), Brunsvigae 1888. 인터넷 아카이브 공개 스캔본(operaquaesupersu0065calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈의 라틴어 이사야 주석(1559년판) 가운데 40–66장입니다. 각 장마다 존 칼빈이 라틴어로 옮긴 본문과 절별 주석을 실었습니다. 포로 귀환의 위로, 여호와의 종의 고난, 새 하늘과 새 땅의 약속을 한 절씩 풀며, 구속의 소망을 교회에 비추어 읽게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하",
+   "vol": 2
+  },
+  {
+   "pdf": "content/calvin/co42-minor-prophets-lectures-1/pdf/*_칼빈의_소선지서강해_1권_CO42_상_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 15",
+   "badge": "CR 70 (CO 42) · 상",
+   "badge_b": "CR 70 · CO 42",
+   "title": "칼빈의 소선지서 강해 1",
+   "title_b": [
+    "칼빈의",
+    "소선지서 강해 1"
+   ],
+   "sub": [
+    "호세아·요엘"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 42",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 42 (Corpus Reformatorum 70), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0070calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 호세아·요엘입니다. 음란한 아내를 맞은 선지자의 삶으로 하나님의 변함없는 사랑을 그린 호세아와, 여호와의 날과 성령 부어 주심을 약속한 요엘을 한 절씩 풉니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상",
+   "vol": 1
+  },
+  {
+   "pdf": "content/calvin/co42-minor-prophets-lectures-1/pdf/*_칼빈의_소선지서강해_1권_CO42_하_AI번역판.pdf",
+   "series": "열린 제네바 총서 · 칼빈 주석 15",
+   "badge": "CR 70 (CO 42) · 하",
+   "badge_b": "CR 70 · CO 42",
+   "title": "칼빈의 소선지서 강해 1",
+   "title_b": [
+    "칼빈의",
+    "소선지서 강해 1"
+   ],
+   "sub": [
+    "호세아·요엘"
+   ],
+   "latin": "Ioannis Calvini Opera, vol. 42",
+   "author": "존 칼빈 지음",
+   "source": "Ioannis Calvini Opera quae supersunt omnia, vol. 42 (Corpus Reformatorum 70), Brunsvigae 1890. 인터넷 아카이브 공개 스캔본(operaquaesupersu0070calv) 기준.",
+   "author_id": "calvin",
+   "blurb": "존 칼빈이 제네바에서 한 라틴어 소선지서 강의(1559년 간행) 가운데 호세아·요엘입니다. 음란한 아내를 맞은 선지자의 삶으로 하나님의 변함없는 사랑을 그린 호세아와, 여호와의 날과 성령 부어 주심을 약속한 요엘을 한 절씩 풉니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하",
+   "vol": 1
   }
  ],
  "authors": {
