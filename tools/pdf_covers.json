@@ -853,25 +853,6 @@
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
   },
   {
-   "pdf": "content/bavinck/magnalia-dei/pdf/*.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조",
-   "badge_b": "네덜란드어, 제2판(1931",
-   "title": "하나님의 큰 일",
-   "title_b": [
-    "하나님의 큰 일"
-   ],
-   "sub": [
-    "제2판(1931"
-   ],
-   "latin": "Magnalia Dei",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Magnalia Dei, 제2판(1931.",
-   "author_id": "bavinck",
-   "blurb": "개혁파 신앙고백에 따라 기독교 신앙을 평신도와 젊은이를 위해 풀어 쓴 교본(1909, 제2판 1931)입니다. 최고선에서 영원한 생명까지 25장입니다.",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
    "pdf": "content/bavinck/modernisme-en-orthodoxie/pdf/*.pdf",
    "series": "개혁파 고전 · 헤르만 바빙크",
    "badge": "네덜란드어 원문 대조",
@@ -2819,6 +2800,46 @@
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
    "part": "하",
    "vol": 3
+  },
+  {
+   "pdf": "content/bavinck/magnalia-dei/pdf/*_바빙크의_하나님의큰일_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 상",
+   "badge_b": "네덜란드어, 제2판(1931",
+   "title": "하나님의 큰 일",
+   "title_b": [
+    "하나님의 큰 일"
+   ],
+   "sub": [
+    "제2판(1931"
+   ],
+   "latin": "Magnalia Dei",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Magnalia Dei, 제2판(1931.",
+   "author_id": "bavinck",
+   "blurb": "개혁파 신앙고백에 따라 기독교 신앙을 평신도와 젊은이를 위해 풀어 쓴 교본(1909, 제2판 1931)입니다. 최고선에서 영원한 생명까지 25장입니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "상"
+  },
+  {
+   "pdf": "content/bavinck/magnalia-dei/pdf/*_바빙크의_하나님의큰일_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 헤르만 바빙크",
+   "badge": "네덜란드어 원문 대조 · 하",
+   "badge_b": "네덜란드어, 제2판(1931",
+   "title": "하나님의 큰 일",
+   "title_b": [
+    "하나님의 큰 일"
+   ],
+   "sub": [
+    "제2판(1931"
+   ],
+   "latin": "Magnalia Dei",
+   "author": "헤르만 바빙크 지음",
+   "source": "네덜란드어 저본: Magnalia Dei, 제2판(1931.",
+   "author_id": "bavinck",
+   "blurb": "개혁파 신앙고백에 따라 기독교 신앙을 평신도와 젊은이를 위해 풀어 쓴 교본(1909, 제2판 1931)입니다. 최고선에서 영원한 생명까지 25장입니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "하"
   }
  ],
  "authors": {

@@ -26,12 +26,13 @@
  "volumes": [
   {
    "no": 1,
-   "title": "하나님의 큰 일",
+   "title": "하나님의 큰 일 상",
    "from": 1,
-   "to": 28,
-   "pdf": "2612250105_바빙크의_하나님의큰일_AI번역판.pdf",
-   "pdf_pages": 834,
-   "pdf_size": 3552791,
+   "to": 17,
+   "pdf": "2612250105_바빙크의_하나님의큰일_상_AI번역판.pdf",
+   "pdf_pages": 423,
+   "pdf_size": 2000810,
+   "part": "상",
    "labels": [
     "저자 서문",
     "제2판 서문",
@@ -49,7 +50,19 @@
     "제12장 인간의 기원과 본질과 목적",
     "제13장 죄와 죽음",
     "제14장 은혜언약",
-    "제15장 언약의 중보자",
+    "제15장 언약의 중보자"
+   ]
+  },
+  {
+   "no": 1,
+   "title": "하나님의 큰 일 하",
+   "from": 18,
+   "to": 28,
+   "pdf": "2612250105_바빙크의_하나님의큰일_하_AI번역판.pdf",
+   "pdf_pages": 434,
+   "pdf_size": 2129487,
+   "part": "하",
+   "labels": [
     "제16장 그리스도의 신성과 인성",
     "제17장 낮아지신 그리스도의 사역",
     "제18장 높아지신 그리스도의 사역",
@@ -61,8 +74,7 @@
     "제24장 봉사와 직분",
     "제25장 영원한 생명",
     "색인"
-   ],
-   "pdf_url": "https://www.dropbox.com/scl/fi/2er8rauiyftvfcn0ph6dc/0060_-_.pdf?rlkey=2r4pk63oqvs7rc3jiziy28znb&raw=1"
+   ]
   }
  ],
  "source_note": "네덜란드어: sources.neocalvinism.org 전사본과 원서 PDF(제2판(1931)). 바탕 자료: HEIMATSUCHE 블로그 「하나님의 큰 일」(https://heimatsuche.tistory.com/)"
