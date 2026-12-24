@@ -33,6 +33,9 @@
    "from": 0,
    "to": 41,
    "co": null,
+   "pdf": "2612241620_부처의_시편주해_1권_AI번역판.pdf",
+   "pdf_pages": 784,
+   "pdf_size": 3007931,
    "labels": [
     "머리말",
     "1",
@@ -77,9 +80,6 @@
     "40",
     "41"
    ],
-   "pdf": "2612241023_부처의_시편주해_1권_AI번역판.pdf",
-   "pdf_pages": 773,
-   "pdf_size": 2973651,
    "pdf_url": "https://www.dropbox.com/scl/fi/98wqu4v0pnzodnkaucr98/0020_-_-_1.pdf?rlkey=khvx09zmglua57xamegqqdwsz&raw=1"
   },
   {
@@ -88,6 +88,9 @@
    "from": 42,
    "to": 150,
    "co": null,
+   "pdf": "2612241621_부처의_시편주해_2권_AI번역판.pdf",
+   "pdf_pages": 780,
+   "pdf_size": 2904225,
    "labels": [
     "42",
     "43",
@@ -199,9 +202,6 @@
     "149",
     "150"
    ],
-   "pdf": "2612241023_부처의_시편주해_2권_AI번역판.pdf",
-   "pdf_pages": 767,
-   "pdf_size": 2854662,
    "pdf_url": "https://www.dropbox.com/scl/fi/xx0b3chjubyqf4joigw40/0021_-_-_2.pdf?rlkey=butnau3i4aqfagp4j1g3iua7m&raw=1"
   }
  ]
