@@ -297,7 +297,7 @@ def 옛판(원본: Path) -> bool:
 
 
 def 시각() -> str:
-    return datetime.now(KST).strftime("%y%m%d%H%M")
+    return _os.environ.get("KLCCL_PAN") or datetime.now(KST).strftime("%y%m%d%H%M")
 
 
 def main():
