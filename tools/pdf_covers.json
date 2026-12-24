@@ -2285,9 +2285,9 @@
    "part": "하"
   },
   {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-2/pdf/*_바빙크의_개혁교의학제2권_상_AI번역판.pdf",
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-2/pdf/*_바빙크의_개혁교의학제2권_AI번역판.pdf",
    "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조 · 상",
+   "badge": "네덜란드어 원문 대조",
    "badge_b": "네덜란드어, 제2판(1908)",
    "title": "개혁교의학 제2권",
    "title_b": [
@@ -2302,34 +2302,12 @@
    "author_id": "bavinck",
    "blurb": "『개혁교의학』 제2판 제2권입니다. 하나님에 관하여(불가해성, 인식 가능성, 이름과 속성, 삼위일체), 작정, 창조와 섭리, 사람의 본성과 목적을 다룹니다(161–306항).",
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
-   "part": "상",
    "vol": 2
   },
   {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-2/pdf/*_바빙크의_개혁교의학제2권_하_AI번역판.pdf",
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-3/pdf/*_바빙크의_개혁교의학제3권_AI번역판.pdf",
    "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조 · 하",
-   "badge_b": "네덜란드어, 제2판(1908)",
-   "title": "개혁교의학 제2권",
-   "title_b": [
-    "개혁교의학 제2권"
-   ],
-   "sub": [
-    "제2판(1908)"
-   ],
-   "latin": "Gereformeerde Dogmatiek II",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Gereformeerde Dogmatiek II, 제2판(1908).",
-   "author_id": "bavinck",
-   "blurb": "『개혁교의학』 제2판 제2권입니다. 하나님에 관하여(불가해성, 인식 가능성, 이름과 속성, 삼위일체), 작정, 창조와 섭리, 사람의 본성과 목적을 다룹니다(161–306항).",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
-   "part": "하",
-   "vol": 2
-  },
-  {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-3/pdf/*_바빙크의_개혁교의학제3권_상_AI번역판.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조 · 상",
+   "badge": "네덜란드어 원문 대조",
    "badge_b": "네덜란드어, 제2판(1910)",
    "title": "개혁교의학 제3권",
    "title_b": [
@@ -2344,34 +2322,12 @@
    "author_id": "bavinck",
    "blurb": "『개혁교의학』 제2판 제3권입니다. 죄의 기원과 본질과 형벌, 은혜언약, 그리스도의 인격과 사역, 구원의 서정의 시작을 다룹니다(307–432항).",
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
-   "part": "상",
    "vol": 3
   },
   {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-3/pdf/*_바빙크의_개혁교의학제3권_하_AI번역판.pdf",
+   "pdf": "content/bavinck/gereformeerde-dogmatiek-1/pdf/*_바빙크의_개혁교의학제1권_AI번역판.pdf",
    "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조 · 하",
-   "badge_b": "네덜란드어, 제2판(1910)",
-   "title": "개혁교의학 제3권",
-   "title_b": [
-    "개혁교의학 제3권"
-   ],
-   "sub": [
-    "제2판(1910)"
-   ],
-   "latin": "Gereformeerde Dogmatiek III",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Gereformeerde Dogmatiek III, 제2판(1910).",
-   "author_id": "bavinck",
-   "blurb": "『개혁교의학』 제2판 제3권입니다. 죄의 기원과 본질과 형벌, 은혜언약, 그리스도의 인격과 사역, 구원의 서정의 시작을 다룹니다(307–432항).",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
-   "part": "하",
-   "vol": 3
-  },
-  {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-1/pdf/*_바빙크의_개혁교의학제1권_상_AI번역판.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조 · 상",
+   "badge": "네덜란드어 원문 대조",
    "badge_b": "네덜란드어, 제2판(1906)",
    "title": "개혁교의학 제1권",
    "title_b": [
@@ -2386,29 +2342,7 @@
    "author_id": "bavinck",
    "blurb": "바빙크의 주저 『개혁교의학』 제2판 제1권입니다. 교의학의 개념과 방법, 교의학의 역사, 신학의 원리(계시와 성경, 신앙)를 다룹니다(1–160항). 네덜란드어 원문과 항 단위로 나란히 읽습니다.",
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
-   "vol": 1,
-   "part": "상"
-  },
-  {
-   "pdf": "content/bavinck/gereformeerde-dogmatiek-1/pdf/*_바빙크의_개혁교의학제1권_하_AI번역판.pdf",
-   "series": "개혁파 고전 · 헤르만 바빙크",
-   "badge": "네덜란드어 원문 대조 · 하",
-   "badge_b": "네덜란드어, 제2판(1906)",
-   "title": "개혁교의학 제1권",
-   "title_b": [
-    "개혁교의학 제1권"
-   ],
-   "sub": [
-    "제2판(1906)"
-   ],
-   "latin": "Gereformeerde Dogmatiek I",
-   "author": "헤르만 바빙크 지음",
-   "source": "네덜란드어 저본: Gereformeerde Dogmatiek I, 제2판(1906).",
-   "author_id": "bavinck",
-   "blurb": "바빙크의 주저 『개혁교의학』 제2판 제1권입니다. 교의학의 개념과 방법, 교의학의 역사, 신학의 원리(계시와 성경, 신앙)를 다룹니다(1–160항). 네덜란드어 원문과 항 단위로 나란히 읽습니다.",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
-   "vol": 1,
-   "part": "하"
+   "vol": 1
   },
   {
    "pdf": "content/bavinck/gereformeerde-dogmatiek-4/pdf/*_바빙크의_개혁교의학제4권_상_AI번역판.pdf",

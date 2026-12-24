@@ -8,7 +8,7 @@
 
 쪽수는 원서(1929년 제3판) 인쇄 쪽이며 본문의 〔숫자〕 표지와 같습니다. 항목은 원서의 알파벳 순서를 따랐습니다.
 
-친화성(Affiniteit) 59, 62. 알스테트(Alsted) 46, 57, 59, 64. 아리스토텔레스(Aristoteles) 45, 54, 67. 원자론자(Atomisten) 38. 계몽주의(Aufklärung) 104. 아우구스티누스(Augustinus) 27. 자율(Autonomie) 77, 102. 아베나리우스(Avenarius) 23.
+친화성(Affiniteit) 59, 62. 알스테트[^역자 주: 요한 하인리히 알스테트(1588–1638)는 헤르보른에서 가르친 독일의 개혁파 신학자로, 방대한 백과전서를 펴냈습니다.](Alsted) 46, 57, 59, 64. 아리스토텔레스(Aristoteles) 45, 54, 67. 원자론자(Atomisten) 38. 계몽주의(Aufklärung) 104. 아우구스티누스(Augustinus) 27. 자율(Autonomie) 77, 102. 아베나리우스(Avenarius) 23.
 
 K. E. 폰 베어(Baer) 47, 67. 생물학(Biologie) 39. 외부 세계에 대한 믿음(Buitenwereld, geloof aan de) 17.
 
@@ -16,7 +16,7 @@ K. E. 폰 베어(Baer) 47, 67. 생물학(Biologie) 39. 외부 세계에 대한 �
 
 다윈주의(Darwinisme) 53, 67, 84. 사유와 존재(Denken en zijn) 15. 합목적성(Doelmatigheid) 54, 65, 67, 99. 한스 드리슈(Driesch) 54. 이원론(Dualisme) 82. 역동체(Dynamiden) 43. 역동적 세계관(Dynamische wereldbeschouwing) 40.
 
-통일성과 다양성(Eenheid en veelheid) 37. 성질, 질적(Eigenschappen, qualitatieve) 20. 경험론(Empirisme) 15. 경험비판론(Empiriocriticisme) 23, 43. 하나님의 에너지(Energie Gods) 57. 에너지들(Energieën) 41. 특수 에너지(Energie, specifieke) 20, 22. 에너지론적 세계관(Energetische wereldbeschouwing) 40. 프리드리히 엥겔스(Engels) 79. 사물의 본질과 실존(Essentie en existentie der dingen) 56. 오이켄(Eucken) 75, 93. 복음과 율법(Evangelie en wet) 89. 진화(Evolutie) 58. 공개 교설과 비밀 교설(Exoterische en esoterische leer) 35.
+통일성과 다양성(Eenheid en veelheid) 37. 성질, 질적(Eigenschappen, qualitatieve) 20. 경험론(Empirisme) 15. 경험비판론(Empiriocriticisme) 23, 43. 하나님의 에너지(Energie Gods) 57. 에너지들(Energieën) 41. 특수 에너지(Energie, specifieke) 20, 22. 에너지론적 세계관(Energetische wereldbeschouwing) 40. 프리드리히 엥겔스(Engels) 79. 사물의 본질과 실존(Essentie en existentie der dingen) 56. 오이켄[^역자 주: 루돌프 오이켄(1846–1926)은 바젤을 거쳐 1874년부터 예나 대학에서 가르친 독일 철학자로, 1908년 노벨 문학상을 받았습니다.](Eucken) 75, 93. 복음과 율법(Evangelie en wet) 89. 진화(Evolutie) 58. 공개 교설과 비밀 교설(Exoterische en esoterische leer) 35.
 
 목적성(Finaliteit) 54, 65, 67, 99. 실체적 형상(Formae substantiales) 54, 55, 65, 66.
 
@@ -30,7 +30,7 @@ K. E. 폰 베어(Baer) 47, 67. 생물학(Biologie) 39. 외부 세계에 대한 �
 
 칸트(Kant) 72, 73, 74, 81, 87. 칸트와 개신교(Kant en het Protestantisme) 103 이하. 근대 인식론(Kenleer, moderne) 24. 크로폿킨(Kropotkin) 84.
 
-락탄티우스(Lactantius) 36. 리프만(Liebmann) 53, 58, 67, 70, 81, 83.
+락탄티우스[^역자 주: 3–4세기의 라틴 교부로, 『신적 교훈』을 써서 기독교를 변호했습니다.](Lactantius) 36. 리프만(Liebmann) 53, 58, 67, 70, 81, 83.
 
 마흐(Mach) 23, 25, 43. 마르크스(Marx) 79. 유물론(Materialisme) 38, 91. 기계적인 것과 유기적인 것(Mechanisch en organisch) 50, 61. 기계론적 세계 설명(Mechanische wereldverklaring) 38 이하, 46. 일원론(Monisme) 47, 91. 돌연변이설(Mutatieleer) 64.
 
