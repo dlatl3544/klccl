@@ -33,6 +33,9 @@
    "from": 0,
    "to": 50,
    "co": null,
+   "pdf": "2612241646_딕슨의_시편해설_1권_AI번역판.pdf",
+   "pdf_pages": 453,
+   "pdf_size": 1796361,
    "labels": [
     "머리말",
     "1",
@@ -86,9 +89,6 @@
     "49",
     "50"
    ],
-   "pdf": "2612241023_딕슨의_시편해설_1권_AI번역판.pdf",
-   "pdf_pages": 451,
-   "pdf_size": 1782826,
    "pdf_url": "https://www.dropbox.com/scl/fi/w7nmy0resdxn28mdzyaq4/0022_-_-_1.pdf?rlkey=q2xgkehz8rrn8bj54li6fhvdi&raw=1"
   },
   {
@@ -97,6 +97,9 @@
    "from": 51,
    "to": 100,
    "co": null,
+   "pdf": "2612241646_딕슨의_시편해설_2권_AI번역판.pdf",
+   "pdf_pages": 545,
+   "pdf_size": 2055242,
    "labels": [
     "51",
     "52",
@@ -149,9 +152,6 @@
     "99",
     "100"
    ],
-   "pdf": "2612241023_딕슨의_시편해설_2권_AI번역판.pdf",
-   "pdf_pages": 543,
-   "pdf_size": 2041093,
    "pdf_url": "https://www.dropbox.com/scl/fi/0tqqar1u6j3mhgro8kwtj/0023_-_-_2.pdf?rlkey=6jjjjobtvye7b31ueuw97bihs&raw=1"
   },
   {
@@ -160,6 +160,9 @@
    "from": 101,
    "to": 150,
    "co": null,
+   "pdf": "2612241647_딕슨의_시편해설_3권_AI번역판.pdf",
+   "pdf_pages": 477,
+   "pdf_size": 1826100,
    "labels": [
     "101",
     "102",
@@ -212,9 +215,6 @@
     "149",
     "150"
    ],
-   "pdf": "2612241023_딕슨의_시편해설_3권_AI번역판.pdf",
-   "pdf_pages": 475,
-   "pdf_size": 1806353,
    "pdf_url": "https://www.dropbox.com/scl/fi/59sz256yelk6ioq36b10u/0024_-_-_3.pdf?rlkey=om76dx35x1yny0ygpuzfo2aw2&raw=1"
   }
  ]
