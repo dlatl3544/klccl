@@ -176,13 +176,22 @@ def 내표지(c) -> str:
 </div></div>"""
 
 
+# 판 번호(KST yymmddhhmm): 환경변수 KLCCL_판이 있으면 그것(공유 PDF·출판용 PDF 파일 이름의 날짜와 맞춘다), 없으면 지금 시각
+import os as _os
+from datetime import datetime as _dt, timezone as _tz, timedelta as _td
+판번호 = _os.environ.get("KLCCL_판") or _dt.now(_tz(_td(hours=9))).strftime("%y%m%d%H%M")
+정본문 = "최신 정본은 klccl.org에서 확인하십시오."
+이름문 = "‘KLCCL’과 ‘한국어 기독교 고전 도서관’이라는 이름, 로고, 표지 디자인은 CC0 공개에 포함되지 않으며 허락 없이 쓸 수 없습니다."
+
+
 def 판권(c, 펴낸날: str) -> str:
     """펴낸 곳 정보 쪽(판권면). 아래쪽에 모아 둔다"""
     줄 = [("총서", c["series"]), ("지은이", 저자색[c["author_id"]]["name"]),
          ("옮김", c.get("translator", "AI 번역(Claude) · 신학 감수 전")), ("저본", c["source"]),
-         ("펴낸 날", f"{펴낸날} (이 판)"), ("펴낸 곳", "KLCCL 한국어 기독교 고전 도서관"),
+         ("펴낸 날", f"{펴낸날} ({판번호}판)"), ("정본", 정본문 + " 다른 곳에서 받은 파일이나 다시 찍은 책은 옛 판일 수 있습니다."), ("펴낸 곳", "KLCCL 한국어 기독교 고전 도서관"),
          ("누리집", "https://klccl.org"), ("오류 제보", "klccl.org@gmail.com"),
-         ("이용 조건", "번역문은 CC0 1.0 퍼블릭 도메인으로 공개합니다. 누구나 허락 없이 복제, 배포, 수정, 출판할 수 있습니다.")]
+         ("이용 조건", "번역문은 CC0 1.0 퍼블릭 도메인으로 공개합니다. 누구나 허락 없이 복제, 배포, 수정, 출판할 수 있습니다."),
+         ("이름·로고", 이름문)]
     표 = "".join(f'<tr><td style="width:64px;vertical-align:top;padding:4px 10px 4px 0;color:#7a6a52;white-space:nowrap">{e(k)}</td>'
                 f'<td style="vertical-align:top;padding:4px 0;color:#2b2620">{e(v)}</td></tr>' for k, v in 줄)
     부제 = " · ".join(부제들(c))
