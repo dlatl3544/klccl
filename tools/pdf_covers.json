@@ -1167,25 +1167,6 @@
    "pdf": "content/machen/virgin-birth-of-christ/pdf/*.pdf"
   },
   {
-   "pdf": "content/turretin/institutio-elencticae-1/pdf/*투레티누스의_논박신학강요_1권*.pdf",
-   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
-   "badge": "1부 · 제1–10주제",
-   "badge_b": "라틴어, 1847년판",
-   "title": "논박신학 강요 1",
-   "title_b": [
-    "논박신학 강요 1"
-   ],
-   "sub": [
-    "신학·성경·하나님·작정·창조·섭리·천사·인간·죄·자유의지"
-   ],
-   "latin": "Institutio Theologiae Elencticae, Pars Prima",
-   "author": "프란키스쿠스 투레티누스 지음",
-   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제1권.",
-   "blurb": "투레티누스의 『논박신학 강요』 제1부입니다. 신학과 성경, 하나님과 삼위일체, 작정과 예정, 창조와 섭리, 천사, 타락 이전 인간과 자연언약, 죄와 자유의지를 143문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
-   "author_id": "turretin",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
    "series": "개혁파 고전 · 대니얼 닐",
    "badge": "제1권 · 1732",
    "badge_b": "영어, 1732년판",
@@ -1246,25 +1227,6 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "pdf": "content/turretin/institutio-elencticae-2/pdf/*투레티누스의_논박신학강요_2권*.pdf",
-   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
-   "badge": "2부 · 제11–17주제",
-   "badge_b": "라틴어, 1847년판",
-   "title": "논박신학 강요 2",
-   "title_b": [
-    "논박신학 강요 2"
-   ],
-   "sub": [
-    "율법·은혜언약·그리스도·중보직·소명과 믿음·칭의·성화"
-   ],
-   "latin": "Institutio Theologiae Elencticae, Pars Secunda",
-   "author": "프란키스쿠스 투레티누스 지음",
-   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제2권.",
-   "blurb": "투레티누스의 『논박신학 강요』 제2부입니다. 하나님의 율법, 은혜언약과 그 두 경륜, 그리스도의 위격과 상태와 중보직, 소명과 믿음, 칭의, 성화와 선행을 107문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
-   "author_id": "turretin",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
-  },
-  {
    "series": "개혁파 고전 · 대니얼 닐",
    "badge": "제3권 · 1736",
    "badge_b": "영어, 1736년판",
@@ -1303,25 +1265,6 @@
    "author_id": "calvin",
    "blurb": "존 칼빈의 라틴어 고린도후서 주석과 갈라디아서 주석(1548년)으로, 존 칼빈 전집 50권 5–268단을 담았습니다. 약함 가운데 드러나는 사역자의 능력을 말하는 고린도후서와, 율법의 행위가 아니라 믿음으로 의롭게 된다는 갈라디아서의 복음을 풉니다.",
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
-   "pdf": "content/turretin/institutio-elencticae-3/pdf/*투레티누스의_논박신학강요_3권*.pdf",
-   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
-   "badge": "3부 · 제18–20주제",
-   "badge_b": "라틴어, 1847년판",
-   "title": "논박신학 강요 3",
-   "title_b": [
-    "논박신학 강요 3"
-   ],
-   "sub": [
-    "교회·성례·마지막 일들"
-   ],
-   "latin": "Institutio Theologiae Elencticae, Pars Tertia",
-   "author": "프란키스쿠스 투레티누스 지음",
-   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제3권.",
-   "blurb": "투레티누스의 『논박신학 강요』 제3부입니다. 교회의 본질과 표지와 권세, 세례와 성찬을 비롯한 성례, 죽음과 부활과 심판과 영생 같은 마지막 일들을 78문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
-   "author_id": "turretin",
-   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전"
   },
   {
    "series": "열린 제네바 총서 · 칼빈 주석",
@@ -2750,6 +2693,132 @@
    "author_id": "beza",
    "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
    "part": "하"
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-1/pdf/*_투레티누스의_논박신학강요_1권_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "1부 · 제1–10주제 · 상",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 1",
+   "title_b": [
+    "논박신학 강요 1"
+   ],
+   "sub": [
+    "신학·성경·하나님·작정·창조·섭리·천사·인간·죄·자유의지"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Prima",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제1권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제1부입니다. 신학과 성경, 하나님과 삼위일체, 작정과 예정, 창조와 섭리, 천사, 타락 이전 인간과 자연언약, 죄와 자유의지를 143문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "상",
+   "vol": 1
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-1/pdf/*_투레티누스의_논박신학강요_1권_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "1부 · 제1–10주제 · 하",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 1",
+   "title_b": [
+    "논박신학 강요 1"
+   ],
+   "sub": [
+    "신학·성경·하나님·작정·창조·섭리·천사·인간·죄·자유의지"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Prima",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제1권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제1부입니다. 신학과 성경, 하나님과 삼위일체, 작정과 예정, 창조와 섭리, 천사, 타락 이전 인간과 자연언약, 죄와 자유의지를 143문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "하",
+   "vol": 1
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-2/pdf/*_투레티누스의_논박신학강요_2권_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "2부 · 제11–17주제 · 상",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 2",
+   "title_b": [
+    "논박신학 강요 2"
+   ],
+   "sub": [
+    "율법·은혜언약·그리스도·중보직·소명과 믿음·칭의·성화"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Secunda",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제2권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제2부입니다. 하나님의 율법, 은혜언약과 그 두 경륜, 그리스도의 위격과 상태와 중보직, 소명과 믿음, 칭의, 성화와 선행을 107문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-2/pdf/*_투레티누스의_논박신학강요_2권_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "2부 · 제11–17주제 · 하",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 2",
+   "title_b": [
+    "논박신학 강요 2"
+   ],
+   "sub": [
+    "율법·은혜언약·그리스도·중보직·소명과 믿음·칭의·성화"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Secunda",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제2권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제2부입니다. 하나님의 율법, 은혜언약과 그 두 경륜, 그리스도의 위격과 상태와 중보직, 소명과 믿음, 칭의, 성화와 선행을 107문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "하",
+   "vol": 2
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-3/pdf/*_투레티누스의_논박신학강요_3권_상_AI번역판.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "3부 · 제18–20주제 · 상",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 3",
+   "title_b": [
+    "논박신학 강요 3"
+   ],
+   "sub": [
+    "교회·성례·마지막 일들"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Tertia",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제3권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제3부입니다. 교회의 본질과 표지와 권세, 세례와 성찬을 비롯한 성례, 죽음과 부활과 심판과 영생 같은 마지막 일들을 78문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "상",
+   "vol": 3
+  },
+  {
+   "pdf": "content/turretin/institutio-elencticae-3/pdf/*_투레티누스의_논박신학강요_3권_하_AI번역판.pdf",
+   "series": "개혁파 고전 · 프란키스쿠스 투레티누스",
+   "badge": "3부 · 제18–20주제 · 하",
+   "badge_b": "라틴어, 1847년판",
+   "title": "논박신학 강요 3",
+   "title_b": [
+    "논박신학 강요 3"
+   ],
+   "sub": [
+    "교회·성례·마지막 일들"
+   ],
+   "latin": "Institutio Theologiae Elencticae, Pars Tertia",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "source": "라틴어 저본: Institutio Theologiae Elencticae, Edinburgi 1847, 제3권.",
+   "blurb": "투레티누스의 『논박신학 강요』 제3부입니다. 교회의 본질과 표지와 권세, 세례와 성찬을 비롯한 성례, 죽음과 부활과 심판과 영생 같은 마지막 일들을 78문항으로 다루며, 문항마다 문제의 상태를 밝히고 반대자들의 반론에 답합니다.",
+   "author_id": "turretin",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "part": "하",
+   "vol": 3
   }
  ],
  "authors": {
