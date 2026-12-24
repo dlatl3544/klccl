@@ -26,13 +26,14 @@
  "volumes": [
   {
    "no": 1,
-   "title": "개혁교의학 제2권",
+   "title": "개혁교의학 제2권 상",
    "from": 1,
-   "to": 22,
+   "to": 14,
    "co": null,
-   "pdf": "2612250105_바빙크의_개혁교의학제2권_AI번역판.pdf",
-   "pdf_pages": 937,
-   "pdf_size": 3863621,
+   "pdf": "2612250105_바빙크의_개혁교의학제2권_상_AI번역판.pdf",
+   "pdf_pages": 527,
+   "pdf_size": 2433603,
+   "part": "상",
    "labels": [
     "제23절 하나님의 불가해성",
     "제24절 하나님의 인식 가능성 (타고난 하나님 인식)",
@@ -47,7 +48,20 @@
     "C. 도덕적 속성",
     "D. 주권의 속성",
     "E. 완전성, 복되심, 영광",
-    "제31절 거룩한 삼위일체",
+    "제31절 거룩한 삼위일체"
+   ]
+  },
+  {
+   "no": 1,
+   "title": "개혁교의학 제2권 하",
+   "from": 15,
+   "to": 22,
+   "co": null,
+   "pdf": "2612250105_바빙크의_개혁교의학제2권_하_AI번역판.pdf",
+   "pdf_pages": 428,
+   "pdf_size": 2055762,
+   "part": "하",
+   "labels": [
     "제32절 하나님의 작정",
     "제33절 창조",
     "제34절 영적 세계",
@@ -56,8 +70,7 @@
     "제37절 인간의 본질",
     "제38절 인간의 목적",
     "제39절 섭리"
-   ],
-   "pdf_url": "https://www.dropbox.com/scl/fi/f8v8zyslst9z1ei1d644f/0054_-_-_2.pdf?rlkey=5lkq6cm3kop2xsl96acby5s2d&raw=1"
+   ]
   }
  ],
  "source_note": "네덜란드어: sources.neocalvinism.org 전사본과 원서 PDF(제2판(1908)). 바탕 자료: HEIMATSUCHE 블로그 「바빙크 개혁교의학」 새 번역(https://heimatsuche.tistory.com/217)"

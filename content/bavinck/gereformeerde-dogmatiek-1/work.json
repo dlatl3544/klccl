@@ -26,13 +26,14 @@
  "volumes": [
   {
    "no": 1,
-   "title": "개혁교의학 제1권",
+   "title": "개혁교의학 제1권 상",
    "from": 1,
-   "to": 29,
+   "to": 16,
    "co": null,
-   "pdf": "2612250105_바빙크의_개혁교의학제1권_AI번역판.pdf",
-   "pdf_pages": 885,
-   "pdf_size": 3505911,
+   "pdf": "2612250105_바빙크의_개혁교의학제1권_상_AI번역판.pdf",
+   "pdf_pages": 455,
+   "pdf_size": 2055681,
+   "part": "상",
    "labels": [
     "제2판 머리말",
     "제1절 교의학의 명칭과 개념",
@@ -49,7 +50,20 @@
     "제7절 학문에서의 원리",
     "제8절 종교에서의 원리",
     "제9절 계시의 본질과 개념",
-    "제10절 일반계시",
+    "제10절 일반계시"
+   ]
+  },
+  {
+   "no": 1,
+   "title": "개혁교의학 제1권 하",
+   "from": 17,
+   "to": 29,
+   "co": null,
+   "pdf": "2612250105_바빙크의_개혁교의학제1권_하_AI번역판.pdf",
+   "pdf_pages": 445,
+   "pdf_size": 2058026,
+   "part": "하",
+   "labels": [
     "제11절 특별계시",
     "제12절 계시와 자연",
     "제13절 계시와 성경",
@@ -63,8 +77,7 @@
     "제20절 신앙",
     "제21절 신앙의 근거",
     "제22절 신앙과 신학"
-   ],
-   "pdf_url": "https://www.dropbox.com/scl/fi/z17hn3uqh4s780b89g56k/0053_-_-_1.pdf?rlkey=6o2dh1f5svi4v5yzc8tye4sd4&raw=1"
+   ]
   }
  ],
  "source_note": "네덜란드어: sources.neocalvinism.org 전사본과 원서 PDF(제2판(1906)). 바탕 자료: HEIMATSUCHE 블로그 「바빙크 개혁교의학」 새 번역(https://heimatsuche.tistory.com/217)"
