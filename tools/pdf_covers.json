@@ -3149,6 +3149,90 @@
    "blurb": "아브라함 카이퍼(1837–1920)가 개혁파 원리에서 신학을 학문으로 세우려고 쓴 『거룩한 신학 백과』 제3권 각론입니다. 신학의 분과들을 성경학적·교회학적·교의학적·직무학적 분과군으로 나누어 하나씩 다룹니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/kuyper/encyclopaedie-3/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제1권 · 1902",
+   "badge_b": "네덜란드어, 1902년판",
+   "title": "일반은총 1",
+   "title_b": [
+    "일반은총",
+    "제1권 역사편"
+   ],
+   "sub": [
+    "역사편"
+   ],
+   "latin": "De Gemeene Gratie",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: De Gemeene Gratie, eerste deel, Leiden: D. Donner, 1902.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『일반은총』 제1권 역사편입니다. 노아 언약에서 출발해 낙원과 타락, 홍수와 바벨, 아브라함과 이스라엘, 이방 세계를 거쳐 이 삶과 영원한 삶의 관계까지 성경의 역사를 따라 일반은총을 살핍니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/common-grace-1/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제3권 · 1904",
+   "badge_b": "네덜란드어, 1904년판",
+   "title": "일반은총 3",
+   "title_b": [
+    "일반은총",
+    "제3권 실천편"
+   ],
+   "sub": [
+    "실천편"
+   ],
+   "latin": "De Gemeene Gratie",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: De Gemeene Gratie, derde deel, Amsterdam·Pretoria: Höveker & Wormser, 1904.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『일반은총』 제3권 실천편입니다. 일반은총이 국가와 정부, 교회와 국가, 가정, 교육, 사회에서 어떻게 작용하는지 살피고, 보충편으로 학문과 예술 속의 일반은총(1905) 열 장을 더했습니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/common-grace-3/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제2권 · 1903 · 상",
+   "badge_b": "네덜란드어, 1903년판",
+   "title": "일반은총 2",
+   "title_b": [
+    "일반은총",
+    "제2권 교리편"
+   ],
+   "sub": [
+    "교리편"
+   ],
+   "latin": "De Gemeene Gratie",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: De Gemeene Gratie, tweede deel, Amsterdam·Pretoria: Höveker & Wormser, 1903.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『일반은총』 제2권 교리편입니다. 일반은총을 교리로 다루어, 죄와 저주의 억제, 예정과 창조, 그리스도와 일반은총, 은혜의 삶과 교회, 섭리, 고난과 그 극복, 역사의 완성까지 풀어 갑니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/common-grace-2/pdf/*_카이퍼의_일반은총_2권_상_AI번역판.pdf",
+   "part": "상",
+   "vol": 2
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제2권 · 1903 · 하",
+   "badge_b": "네덜란드어, 1903년판",
+   "title": "일반은총 2",
+   "title_b": [
+    "일반은총",
+    "제2권 교리편"
+   ],
+   "sub": [
+    "교리편"
+   ],
+   "latin": "De Gemeene Gratie",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: De Gemeene Gratie, tweede deel, Amsterdam·Pretoria: Höveker & Wormser, 1903.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『일반은총』 제2권 교리편입니다. 일반은총을 교리로 다루어, 죄와 저주의 억제, 예정과 창조, 그리스도와 일반은총, 은혜의 삶과 교회, 섭리, 고난과 그 극복, 역사의 완성까지 풀어 갑니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/common-grace-2/pdf/*_카이퍼의_일반은총_2권_하_AI번역판.pdf",
+   "part": "하",
+   "vol": 2
   }
  ],
  "authors": {

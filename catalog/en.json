@@ -991,7 +991,10 @@
   "도서 「청교도 역사 4」(닐, 1738) 공개: 찰스 1세의 죽음부터 1689년 관용법까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 4 (Neal, 1738) — from the death of King Charles I to the Act of Toleration in 1689, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「거룩한 신학 백과 1」(카이퍼, 1894) 공개: 서론편을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 1 (Kuyper, 1894) — Introduction, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「거룩한 신학 백과 2」(카이퍼, 1909) 공개: 일반편을 네덜란드어 원문(개정 제2판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 2 (Kuyper, 1909) — General part, side by side with the Dutch revised second edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「거룩한 신학 백과 3」(카이퍼, 1909) 공개: 각론을 네덜란드어 원문(개정 제2판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 3 (Kuyper, 1909) — Special part, side by side with the Dutch revised second edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「거룩한 신학 백과 3」(카이퍼, 1909) 공개: 각론을 네덜란드어 원문(개정 제2판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 3 (Kuyper, 1909) — Special part, side by side with the Dutch revised second edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「일반은총 1」(카이퍼, 1902) 공개: 역사편을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Common Grace, vol. 1 (Kuyper, 1902) — Historical part, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「일반은총 2」(카이퍼, 1903) 공개: 교리편을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Common Grace, vol. 2 (Kuyper, 1903) — Doctrinal part, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「일반은총 3」(카이퍼, 1904) 공개: 실천편을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Common Grace, vol. 3 (Kuyper, 1904) — Practical part, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2600,6 +2603,42 @@
    "source_short": "1909 edition",
    "volumes": {
     "1": "Encyclopaedia of Sacred Theology, vol. 3"
+   }
+  },
+  "kuyper/common-grace-1": {
+   "title": "Common Grace, vol. 1",
+   "cite_title": "De Gemeene Gratie",
+   "summary": "Volume 1 (1902, first edition) of Abraham Kuyper's De Gemeene Gratie. Historical part: common grace traced through biblical history from the Noahic covenant, paradise and the fall, the flood and Babel, Abraham, Israel and the nations, to the relation between this life and eternal life. Re-edited by KLCCL against the Dutch original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Dutch, 1902)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1902 edition",
+   "volumes": {
+    "1": "Common Grace, vol. 1"
+   }
+  },
+  "kuyper/common-grace-2": {
+   "title": "Common Grace, vol. 2",
+   "cite_title": "De Gemeene Gratie",
+   "summary": "Volume 2 (1903, first edition) of Abraham Kuyper's De Gemeene Gratie. Doctrinal part: the restraint of sin and the curse, predestination and creation, Christ and common grace, the life of grace and the church, providence, suffering, and the consummation. Re-edited by KLCCL against the Dutch original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Dutch, 1903)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1903 edition",
+   "volumes": {
+    "1": "Common Grace, vol. 2"
+   }
+  },
+  "kuyper/common-grace-3": {
+   "title": "Common Grace, vol. 3",
+   "cite_title": "De Gemeene Gratie",
+   "summary": "Volume 3 (1904, first edition) of Abraham Kuyper's De Gemeene Gratie. Practical part: common grace in state and government, church and state, the family, education and society, with the supplement on common grace in science and art (1905). Re-edited by KLCCL against the Dutch original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Dutch, 1904)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1904 edition",
+   "volumes": {
+    "1": "Common Grace, vol. 3"
    }
   }
  },
