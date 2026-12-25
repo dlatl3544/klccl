@@ -3045,6 +3045,50 @@
    "pdf": "content/neal/history-of-the-puritans-3/pdf/*_닐의_청교도역사_3권_하_AI번역판.pdf",
    "part": "하",
    "vol": 3
+  },
+  {
+   "series": "개혁파 고전 · 대니얼 닐",
+   "badge": "제4권 · 1738 · 상",
+   "badge_b": "영어, 1738년판",
+   "title": "청교도 역사 4",
+   "title_b": [
+    "청교도 역사",
+    "제4권"
+   ],
+   "sub": [
+    "찰스 1세의 죽음부터 1689년 관용법까지"
+   ],
+   "latin": "The History of the Puritans",
+   "author": "대니얼 닐 지음",
+   "source": "영어 저본: The History of the Puritans, vol. 4, London: Richard Hett, 1738.",
+   "author_id": "neal",
+   "blurb": "대니얼 닐(1678–1743)이 비국교도의 처지에서 쓴 『청교도 역사』 제4권입니다. 찰스 1세의 죽음부터 1689년 관용법까지 청교도들이 예배와 교회 정치의 개혁을 위해 겪은 논쟁과 박해를 당대 문서와 함께 서술합니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/neal/history-of-the-puritans-4/pdf/*_닐의_청교도역사_4권_상_AI번역판.pdf",
+   "part": "상",
+   "vol": 4
+  },
+  {
+   "series": "개혁파 고전 · 대니얼 닐",
+   "badge": "제4권 · 1738 · 하",
+   "badge_b": "영어, 1738년판",
+   "title": "청교도 역사 4",
+   "title_b": [
+    "청교도 역사",
+    "제4권"
+   ],
+   "sub": [
+    "찰스 1세의 죽음부터 1689년 관용법까지"
+   ],
+   "latin": "The History of the Puritans",
+   "author": "대니얼 닐 지음",
+   "source": "영어 저본: The History of the Puritans, vol. 4, London: Richard Hett, 1738.",
+   "author_id": "neal",
+   "blurb": "대니얼 닐(1678–1743)이 비국교도의 처지에서 쓴 『청교도 역사』 제4권입니다. 찰스 1세의 죽음부터 1689년 관용법까지 청교도들이 예배와 교회 정치의 개혁을 위해 겪은 논쟁과 박해를 당대 문서와 함께 서술합니다.",
+   "translator": "AI 번역(KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/neal/history-of-the-puritans-4/pdf/*_닐의_청교도역사_4권_하_AI번역판.pdf",
+   "part": "하",
+   "vol": 4
   }
  ],
  "authors": {

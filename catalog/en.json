@@ -987,7 +987,8 @@
   "신조 세 편 공개: 「우르시누스 소요리문답」(1562, 라틴어 108문), 「크레이그 요리문답」(1581, 스코틀랜드, 1581년 왕의 신앙고백 포함), 「간추린 하이델베르크」(Kort Begrip, 1608/1611, 네덜란드어 74문). 각 책에 저자와 시대 배경, 신학을 다룬 책 소개를 붙임": "Three catechisms published: Ursinus' Catechesis minor (1562, Latin, 108 questions), Craig's Catechism (1581, Scotland, with the King's Confession of 1581), and the Kort Begrip (1608/1611, Dutch, 74 questions), each with an introduction to the author, historical background, and theology",
   "도서 「베자의 신학 논고집 2」 공개: 1582년 제네바판 제2권의 논고 열 편(일부다처, 파혼과 이혼, 교회들의 평화, 플라키우스·보두앵·젤네커·생트에 대한 답변)과 권두·권말 자료를 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 다시 편집함(PDF PAGES쪽, 책 소개와 부록 4종)": "Book: Beza's Theological Treatises, Vol. 2 published: the ten treatises of the 1582 Geneva edition (polygamy, repudiation and divorce, peace of the churches, replies to Flacius, Baudouin, Selnecker and de Sainctes) with front and back matter, alongside the Latin original. Re-edited from AI translation material published on the HEIMATSUCHE blog (PDF PAGES pages, book introduction and four appendices)",
   "총서 「기독교 시편찬송의 역사」 1권 「성전에서 수도원까지」 공개: 시편집의 형성에서 종교개혁 전야까지 14장과 총서 서론, 연표·사료 목록·찾아보기를 원전 판면으로 확인해 집필(PDF 351쪽, AI 집필판 · 신학 감수 전)": "Series A History of Christian Psalmody, Volume 1, From the Temple to the Cloister, published: fourteen chapters from the formation of the Psalter to the eve of the Reformation, with a series introduction, chronology, source list and index, written from the original editions (PDF, 351 pages; AI-written, not yet theologically reviewed)",
-  "「시편, 원문에서 읽다」 1권(본문과 개관)을 종이책으로 펴냈습니다. 주문형 인쇄(POD)로 SHOP에서 주문할 수 있고, PDF는 그대로 무료입니다.": "The Psalms, Read from the Hebrew, Vol. 1 (Text and Overviews), is now available in print. Order a print-on-demand copy from the SHOP; the PDF remains free."
+  "「시편, 원문에서 읽다」 1권(본문과 개관)을 종이책으로 펴냈습니다. 주문형 인쇄(POD)로 SHOP에서 주문할 수 있고, PDF는 그대로 무료입니다.": "The Psalms, Read from the Hebrew, Vol. 1 (Text and Overviews), is now available in print. Order a print-on-demand copy from the SHOP; the PDF remains free.",
+  "도서 「청교도 역사 4」(닐, 1738) 공개: 찰스 1세의 죽음부터 1689년 관용법까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 4 (Neal, 1738) — from the death of King Charles I to the Act of Toleration in 1689, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2548,6 +2549,18 @@
    "source_short": "Geneva 1582 edition",
    "volumes": {
     "3": "Theological Treatises, Vol. 3"
+   }
+  },
+  "neal/history-of-the-puritans-4": {
+   "title": "The History of the Puritans, vol. 4",
+   "cite_title": "The History of the Puritans",
+   "summary": "Volume 4 (1738) of Daniel Neal's History of the Puritans, from the death of King Charles I to the Act of Toleration in 1689. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1738)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1738 edition",
+   "volumes": {
+    "1": "The History of the Puritans, vol. 4"
    }
   }
  },
