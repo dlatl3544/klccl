@@ -3089,6 +3089,26 @@
    "pdf": "content/neal/history-of-the-puritans-4/pdf/*_닐의_청교도역사_4권_하_AI번역판.pdf",
    "part": "하",
    "vol": 4
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제1권 · 1894",
+   "badge_b": "네덜란드어, 1894년판",
+   "title": "거룩한 신학 백과 1",
+   "title_b": [
+    "거룩한 신학 백과",
+    "제1권 서론편"
+   ],
+   "sub": [
+    "서론편"
+   ],
+   "latin": "Encyclopaedie der Heilige Godgeleerdheid",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: Encyclopaedie der Heilige Godgeleerdheid, deel 1, Amsterdam: J. A. Wormser, 1894.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 개혁파 원리에서 신학을 학문으로 세우려고 쓴 『거룩한 신학 백과』 제1권 서론편입니다. 신학 백과라는 이름과 이념과 개념을 밝히고, 오리게네스부터 19세기 말까지 신학 백과의 역사를 세 시기로 살핍니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/encyclopaedie-1/pdf/*.pdf"
   }
  ],
  "authors": {
@@ -3171,6 +3191,11 @@
    "name": "대니얼 닐",
    "bg": "#1e3328",
    "line": "#566b60"
+  },
+  "kuyper": {
+   "name": "아브라함 카이퍼",
+   "bg": "#2b2f4a",
+   "line": "#6a6f8f"
   }
  }
 }

@@ -620,7 +620,7 @@
   },
   "kuyper": {
    "name": "Abraham Kuyper",
-   "desc": "Dutch theologian and statesman who founded the Free University of Amsterdam, author of Common Grace and the Lectures on Calvinism.",
+   "desc": "Dutch Reformed theologian, founder of the Free University of Amsterdam, journalist and statesman.",
    "life": "1837–1920"
   },
   "orr": {
@@ -988,7 +988,8 @@
   "도서 「베자의 신학 논고집 2」 공개: 1582년 제네바판 제2권의 논고 열 편(일부다처, 파혼과 이혼, 교회들의 평화, 플라키우스·보두앵·젤네커·생트에 대한 답변)과 권두·권말 자료를 라틴어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 다시 편집함(PDF PAGES쪽, 책 소개와 부록 4종)": "Book: Beza's Theological Treatises, Vol. 2 published: the ten treatises of the 1582 Geneva edition (polygamy, repudiation and divorce, peace of the churches, replies to Flacius, Baudouin, Selnecker and de Sainctes) with front and back matter, alongside the Latin original. Re-edited from AI translation material published on the HEIMATSUCHE blog (PDF PAGES pages, book introduction and four appendices)",
   "총서 「기독교 시편찬송의 역사」 1권 「성전에서 수도원까지」 공개: 시편집의 형성에서 종교개혁 전야까지 14장과 총서 서론, 연표·사료 목록·찾아보기를 원전 판면으로 확인해 집필(PDF 351쪽, AI 집필판 · 신학 감수 전)": "Series A History of Christian Psalmody, Volume 1, From the Temple to the Cloister, published: fourteen chapters from the formation of the Psalter to the eve of the Reformation, with a series introduction, chronology, source list and index, written from the original editions (PDF, 351 pages; AI-written, not yet theologically reviewed)",
   "「시편, 원문에서 읽다」 1권(본문과 개관)을 종이책으로 펴냈습니다. 주문형 인쇄(POD)로 SHOP에서 주문할 수 있고, PDF는 그대로 무료입니다.": "The Psalms, Read from the Hebrew, Vol. 1 (Text and Overviews), is now available in print. Order a print-on-demand copy from the SHOP; the PDF remains free.",
-  "도서 「청교도 역사 4」(닐, 1738) 공개: 찰스 1세의 죽음부터 1689년 관용법까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 4 (Neal, 1738) — from the death of King Charles I to the Act of Toleration in 1689, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「청교도 역사 4」(닐, 1738) 공개: 찰스 1세의 죽음부터 1689년 관용법까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 4 (Neal, 1738) — from the death of King Charles I to the Act of Toleration in 1689, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「거룩한 신학 백과 1」(카이퍼, 1894) 공개: 서론편을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 1 (Kuyper, 1894) — Introduction, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2561,6 +2562,18 @@
    "source_short": "1738 edition",
    "volumes": {
     "1": "The History of the Puritans, vol. 4"
+   }
+  },
+  "kuyper/encyclopaedie-1": {
+   "title": "Encyclopaedia of Sacred Theology, vol. 1",
+   "cite_title": "Encyclopaedie der Heilige Godgeleerdheid",
+   "summary": "Volume 1 (1894, first edition) of Abraham Kuyper's Encyclopaedie der Heilige Godgeleerdheid. Introduction: the name, idea and concept of encyclopedia and of theological encyclopedia, and its history from Origen to the late nineteenth century. Re-edited by KLCCL against the Dutch original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Dutch, 1894)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1894 edition",
+   "volumes": {
+    "1": "Encyclopaedia of Sacred Theology, vol. 1"
    }
   }
  },

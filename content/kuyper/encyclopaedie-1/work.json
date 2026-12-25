@@ -1,0 +1,61 @@
+{
+ "id": "encyclopaedie-1",
+ "author": "kuyper",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "거룩한 신학 백과 1",
+ "cite_title": "거룩한 신학 백과 1",
+ "orig_lang": "nl",
+ "orig_label": "원문 (네덜란드어, 1894년판)",
+ "unit": "장",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1894년판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1894년 원서의 쪽",
+ "summary": "아브라함 카이퍼의 『거룩한 신학 백과』(Encyclopaedie der Heilige Godgeleerdheid, 전 3권) 제1권 서론편(1894년 초판)으로, 신학 백과라는 이름과 이념과 개념을 밝히고, 오리게네스부터 19세기 말까지 신학 백과의 역사를 세 시기로 살핍니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1894년 원서의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1894 original.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "네덜란드어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "거룩한 신학 백과 1",
+   "from": 1,
+   "to": 12,
+   "co": null,
+   "pdf": "2612251929_카이퍼의_거룩한신학백과_1권_AI번역판.pdf",
+   "pdf_pages": 604,
+   "pdf_size": 2710978,
+   "labels": [
+    "서문",
+    "제1부 제1장 백과라는 명칭",
+    "제1부 제2장 백과의 이념",
+    "제1부 제3장 백과의 개념",
+    "제2부 제1장 신학 백과의 개념",
+    "제2부 제2장 신학 백과의 구분",
+    "제2부 제3장 신학 백과의 역사: 제1시기 르네상스 이전",
+    "제2시기 르네상스부터 근대 철학까지 (1)",
+    "제2시기 르네상스부터 근대 철학까지 (2)",
+    "제3시기 근대 철학: A. 근대 철학의 간접적 영향",
+    "제3시기 근대 철학: B. 근대 철학의 직접적 영향 (1)",
+    "제3시기 근대 철학: B. 근대 철학의 직접적 영향 (2)"
+   ]
+  }
+ ],
+ "source_note": "네덜란드어: Abraham Kuyper, Encyclopaedie der Heilige Godgeleerdheid, deel 1: Inleidend deel (Amsterdam: J. A. Wormser, 1894), 초판, 인터넷 아카이브 스캔본(encyclopaedieder01kuyp). 바탕 자료: HEIMATSUCHE 블로그 「아브라함 카이퍼 - 거룩한 신학의 백과사전 (학문체계론)」(https://heimatsuche.tistory.com/19)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 12,
+   "title": "아브라함 카이퍼 - 거룩한 신학의 백과사전 (학문체계론)",
+   "url": "https://heimatsuche.tistory.com/19"
+  }
+ ]
+}
