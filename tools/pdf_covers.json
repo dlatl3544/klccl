@@ -3109,6 +3109,26 @@
    "blurb": "아브라함 카이퍼(1837–1920)가 개혁파 원리에서 신학을 학문으로 세우려고 쓴 『거룩한 신학 백과』 제1권 서론편입니다. 신학 백과라는 이름과 이념과 개념을 밝히고, 오리게네스부터 19세기 말까지 신학 백과의 역사를 세 시기로 살핍니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/kuyper/encyclopaedie-1/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제2권 · 1909",
+   "badge_b": "네덜란드어, 1909년판",
+   "title": "거룩한 신학 백과 2",
+   "title_b": [
+    "거룩한 신학 백과",
+    "제2권 일반편"
+   ],
+   "sub": [
+    "일반편"
+   ],
+   "latin": "Encyclopaedie der Heilige Godgeleerdheid",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: Encyclopaedie der Heilige Godgeleerdheid, deel 2, Kampen: J. H. Kok, 1909.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 개혁파 원리에서 신학을 학문으로 세우려고 쓴 『거룩한 신학 백과』 제2권 일반편입니다. 학문의 유기체와 죄로 교란된 학문, 두 갈래 학문을 다루고, 신학의 개념·원리·방법·유기체·역사를 밝힙니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/encyclopaedie-2/pdf/*.pdf"
   }
  ],
  "authors": {
