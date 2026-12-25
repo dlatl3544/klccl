@@ -3233,6 +3233,66 @@
    "pdf": "content/kuyper/common-grace-2/pdf/*_카이퍼의_일반은총_2권_하_AI번역판.pdf",
    "part": "하",
    "vol": 2
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제1권 · 1911",
+   "badge_b": "네덜란드어, 1911년판",
+   "title": "왕을 위하여 1",
+   "title_b": [
+    "왕을 위하여",
+    "제1권"
+   ],
+   "sub": [
+    "그 위엄 가운데 있는 그리스도의 왕권"
+   ],
+   "latin": "Pro Rege",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: Pro Rege of het Koningschap van Christus, eerste deel, Kampen: J. H. Kok, 1911.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『왕을 위하여』 제1권 「그 위엄 가운데 있는 그리스도의 왕권」입니다. 이슬람의 무함마드 공경과 견주어 기독교 세계에서 그리스도의 왕권이 어두워지고 잠식된 모습을 살피고, 성경에 따라 중보자이신 그리스도의 왕권을 풀어 갑니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/pro-rege-1/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제2권 · 1911",
+   "badge_b": "네덜란드어, 1911년판",
+   "title": "왕을 위하여 2",
+   "title_b": [
+    "왕을 위하여",
+    "제2권"
+   ],
+   "sub": [
+    "그 활동 가운데 있는 그리스도의 왕권"
+   ],
+   "latin": "Pro Rege",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: Pro Rege of het Koningschap van Christus, tweede deel, Kampen: J. H. Kok, 1911.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『왕을 위하여』 제2권 「그 활동 가운데 있는 그리스도의 왕권」입니다. 그리스도의 왕권이 그 신민인 신자들, 그분의 교회, 그리고 가정에서 어떻게 작용하는지 살핍니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/pro-rege-2/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 아브라함 카이퍼",
+   "badge": "제3권 · 1912",
+   "badge_b": "네덜란드어, 1912년판",
+   "title": "왕을 위하여 3",
+   "title_b": [
+    "왕을 위하여",
+    "제3권"
+   ],
+   "sub": [
+    "그 활동 가운데 있는 그리스도의 왕권"
+   ],
+   "latin": "Pro Rege",
+   "author": "아브라함 카이퍼 지음",
+   "source": "네덜란드어 저본: Pro Rege of het Koningschap van Christus, derde deel, Kampen: J. H. Kok, 1912.",
+   "author_id": "kuyper",
+   "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『왕을 위하여』 제3권 「그 활동 가운데 있는 그리스도의 왕권」입니다. 그리스도의 왕권이 사회와 국가, 학문과 예술에서 어떻게 작용하는지 살피고 맺는말로 세 권을 마칩니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/kuyper/pro-rege-3/pdf/*.pdf"
   }
  ],
  "authors": {
