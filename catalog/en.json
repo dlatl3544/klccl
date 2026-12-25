@@ -990,7 +990,8 @@
   "「시편, 원문에서 읽다」 1권(본문과 개관)을 종이책으로 펴냈습니다. 주문형 인쇄(POD)로 SHOP에서 주문할 수 있고, PDF는 그대로 무료입니다.": "The Psalms, Read from the Hebrew, Vol. 1 (Text and Overviews), is now available in print. Order a print-on-demand copy from the SHOP; the PDF remains free.",
   "도서 「청교도 역사 4」(닐, 1738) 공개: 찰스 1세의 죽음부터 1689년 관용법까지의 청교도 역사를 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The History of the Puritans, vol. 4 (Neal, 1738) — from the death of King Charles I to the Act of Toleration in 1689, side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「거룩한 신학 백과 1」(카이퍼, 1894) 공개: 서론편을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 1 (Kuyper, 1894) — Introduction, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「거룩한 신학 백과 2」(카이퍼, 1909) 공개: 일반편을 네덜란드어 원문(개정 제2판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 2 (Kuyper, 1909) — General part, side by side with the Dutch revised second edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「거룩한 신학 백과 2」(카이퍼, 1909) 공개: 일반편을 네덜란드어 원문(개정 제2판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 2 (Kuyper, 1909) — General part, side by side with the Dutch revised second edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「거룩한 신학 백과 3」(카이퍼, 1909) 공개: 각론을 네덜란드어 원문(개정 제2판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Encyclopaedia of Sacred Theology, vol. 3 (Kuyper, 1909) — Special part, side by side with the Dutch revised second edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2587,6 +2588,18 @@
    "source_short": "1909 edition",
    "volumes": {
     "1": "Encyclopaedia of Sacred Theology, vol. 2"
+   }
+  },
+  "kuyper/encyclopaedie-3": {
+   "title": "Encyclopaedia of Sacred Theology, vol. 3",
+   "cite_title": "Encyclopaedie der Heilige Godgeleerdheid",
+   "summary": "Volume 3 (1909, revised second edition) of Abraham Kuyper's Encyclopaedie der Heilige Godgeleerdheid. Special part: the theological disciplines in the bibliological, ecclesiological, dogmatological and diaconological groups. Re-edited by KLCCL against the Dutch original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (Dutch, 1909)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1909 edition",
+   "volumes": {
+    "1": "Encyclopaedia of Sacred Theology, vol. 3"
    }
   }
  },

@@ -1,0 +1,64 @@
+{
+ "id": "encyclopaedie-3",
+ "author": "kuyper",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "거룩한 신학 백과 3",
+ "cite_title": "거룩한 신학 백과 3",
+ "orig_lang": "nl",
+ "orig_label": "원문 (네덜란드어, 1909년판)",
+ "unit": "장",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1909년판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1909년 원서의 쪽",
+ "summary": "아브라함 카이퍼의 『거룩한 신학 백과』(Encyclopaedie der Heilige Godgeleerdheid, 전 3권) 제3권 각론(1909년 개정 제2판)으로, 신학의 분과들을 성경학적·교회학적·교의학적·직무학적 분과군으로 나누어 하나씩 다룹니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 네덜란드어 원문과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1909년 원서의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1909 original.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "네덜란드어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "거룩한 신학 백과 3",
+   "from": 1,
+   "to": 15,
+   "co": null,
+   "pdf": "2612252023_카이퍼의_거룩한신학백과_3권_AI번역판.pdf",
+   "pdf_pages": 623,
+   "pdf_size": 2527646,
+   "labels": [
+    "서문",
+    "서론과 제1부 성경학적 분과군",
+    "제1부 제1장 정경학적 분과",
+    "제1부 제2장 주해학적 분과",
+    "제1부 제3장 프라그마적 분과",
+    "제2부 교회학적 분과군: 제1장 제도적 분과",
+    "제2부 제2장 유기적 분과",
+    "제3부 교의학적 분과군: 제1장 구성론적 분과",
+    "제3부 제2장 정립적 분과",
+    "제3부 제3장 반정립적 분과",
+    "제4부 직무학적 분과군: 제1장 교사직 분과",
+    "제4부 제2장 장로직 분과",
+    "제4부 제3장 집사직 분과",
+    "제4부 제4장 평신도 분과",
+    "부록 신학의 유기체와 긴밀한 연관이 있는 비신학적 분과"
+   ]
+  }
+ ],
+ "source_note": "네덜란드어: Abraham Kuyper, Encyclopaedie der Heilige Godgeleerdheid, deel 3: Bijzonder deel (Kampen: J. H. Kok, 1909), 개정 제2판, 인터넷 아카이브 스캔본(encyclopdieder03kuyp). 바탕 자료: HEIMATSUCHE 블로그 「아브라함 카이퍼 - 거룩한 신학의 백과사전 (학문체계론)」(https://heimatsuche.tistory.com/19)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 15,
+   "title": "아브라함 카이퍼 - 거룩한 신학의 백과사전 (학문체계론)",
+   "url": "https://heimatsuche.tistory.com/19"
+  }
+ ]
+}
