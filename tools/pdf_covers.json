@@ -1268,26 +1268,6 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
   },
   {
-   "series": "개혁파 고전 · 투레티누스",
-   "badge": "1696년판",
-   "badge_b": "1696년판",
-   "latin": "De satisfactione Christi disputationes (1696)",
-   "author": "프란키스쿠스 투레티누스 지음",
-   "author_id": "turretin",
-   "pdf": "content/turretin/de-satisfactione-christi/pdf/*.pdf",
-   "title": "투레티누스의 그리스도의 속상에 관한 논쟁집",
-   "title_b": [
-    "투레티누스의",
-    "그리스도의 속상에 관한 논쟁집"
-   ],
-   "sub": [
-    "열두 신학 논쟁"
-   ],
-   "source": "Franciscus Turrettinus, De satisfactione Christi disputationes (Lugduni Batavorum: Fredericus Haring, 1696; 1691년 제네바판과 쪽이 같음). 인터넷 아카이브 공개 스캔본(desatisfc00turr) 기준.",
-   "blurb": "투레티누스가 제네바 아카데미에서 소키누스파에 맞서 연 열두 신학 논쟁입니다. 그리스도의 속상이 필연적인지, 참으로 이루어졌는지, 완전한지를 하나님의 본성과 율법, 그리스도의 중보 직분, 이사야 53장과 구약 제사, 교부들의 증언으로 논증하고 반대자들의 이의에 답합니다. 그리스도께서 우리를 대신해 하나님의 공의를 만족시키셨다는 속상 교리를 성경과 이성으로 정밀하게 세워, 복음의 중심을 단단히 붙들게 합니다.",
-   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전"
-  },
-  {
    "pdf": "content/beza/tractationes-theologicae-3/pdf/*베자의_신학논고집_3권_상*.pdf",
    "series": "개혁파 고전 · 테오도르 베자",
    "vol": 3,
@@ -2951,6 +2931,48 @@
    "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
    "part": "하",
    "vol": 1
+  },
+  {
+   "series": "개혁파 고전 · 투레티누스",
+   "badge": "1696년판 · 상",
+   "badge_b": "1696년판",
+   "latin": "De satisfactione Christi disputationes (1696)",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "author_id": "turretin",
+   "pdf": "content/turretin/de-satisfactione-christi/pdf/*_투레티누스의_그리스도의속상논쟁_상_AI번역판.pdf",
+   "title": "투레티누스의 그리스도의 속상에 관한 논쟁집",
+   "title_b": [
+    "투레티누스의",
+    "그리스도의 속상에 관한 논쟁집"
+   ],
+   "sub": [
+    "열두 신학 논쟁"
+   ],
+   "source": "Franciscus Turrettinus, De satisfactione Christi disputationes (Lugduni Batavorum: Fredericus Haring, 1696; 1691년 제네바판과 쪽이 같음). 인터넷 아카이브 공개 스캔본(desatisfc00turr) 기준.",
+   "blurb": "투레티누스가 제네바 아카데미에서 소키누스파에 맞서 연 열두 신학 논쟁입니다. 그리스도의 속상이 필연적인지, 참으로 이루어졌는지, 완전한지를 하나님의 본성과 율법, 그리스도의 중보 직분, 이사야 53장과 구약 제사, 교부들의 증언으로 논증하고 반대자들의 이의에 답합니다. 그리스도께서 우리를 대신해 하나님의 공의를 만족시키셨다는 속상 교리를 성경과 이성으로 정밀하게 세워, 복음의 중심을 단단히 붙들게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "상"
+  },
+  {
+   "series": "개혁파 고전 · 투레티누스",
+   "badge": "1696년판 · 하",
+   "badge_b": "1696년판",
+   "latin": "De satisfactione Christi disputationes (1696)",
+   "author": "프란키스쿠스 투레티누스 지음",
+   "author_id": "turretin",
+   "pdf": "content/turretin/de-satisfactione-christi/pdf/*_투레티누스의_그리스도의속상논쟁_하_AI번역판.pdf",
+   "title": "투레티누스의 그리스도의 속상에 관한 논쟁집",
+   "title_b": [
+    "투레티누스의",
+    "그리스도의 속상에 관한 논쟁집"
+   ],
+   "sub": [
+    "열두 신학 논쟁"
+   ],
+   "source": "Franciscus Turrettinus, De satisfactione Christi disputationes (Lugduni Batavorum: Fredericus Haring, 1696; 1691년 제네바판과 쪽이 같음). 인터넷 아카이브 공개 스캔본(desatisfc00turr) 기준.",
+   "blurb": "투레티누스가 제네바 아카데미에서 소키누스파에 맞서 연 열두 신학 논쟁입니다. 그리스도의 속상이 필연적인지, 참으로 이루어졌는지, 완전한지를 하나님의 본성과 율법, 그리스도의 중보 직분, 이사야 53장과 구약 제사, 교부들의 증언으로 논증하고 반대자들의 이의에 답합니다. 그리스도께서 우리를 대신해 하나님의 공의를 만족시키셨다는 속상 교리를 성경과 이성으로 정밀하게 세워, 복음의 중심을 단단히 붙들게 합니다.",
+   "translator": "AI 번역 · KLCCL 재편집 · 신학 감수 전",
+   "part": "하"
   }
  ],
  "authors": {
