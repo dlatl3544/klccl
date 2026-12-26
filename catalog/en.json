@@ -630,7 +630,7 @@
   },
   "warfield": {
    "name": "B. B. Warfield",
-   "desc": "Professor at Princeton who defended the inspiration and authority of Scripture, author of The Plan of Salvation.",
+   "desc": "Professor of didactic and polemic theology at Princeton Theological Seminary (1887–1921), defender of the inspiration of Scripture and of Reformed theology.",
    "life": "1851–1921"
   },
   "vos": {
@@ -997,7 +997,10 @@
   "도서 「일반은총 3」(카이퍼, 1904) 공개: 실천편을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Common Grace, vol. 3 (Kuyper, 1904) — Practical part, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「왕을 위하여 1」(카이퍼, 1911) 공개: 그 위엄 가운데 있는 그리스도의 왕권을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Pro Rege, vol. 1 (Kuyper, 1911) — The Kingship of Christ in its majesty, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「왕을 위하여 2」(카이퍼, 1911) 공개: 그 활동 가운데 있는 그리스도의 왕권을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Pro Rege, vol. 2 (Kuyper, 1911) — The Kingship of Christ in its working, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「왕을 위하여 3」(카이퍼, 1912) 공개: 그 활동 가운데 있는 그리스도의 왕권을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Pro Rege, vol. 3 (Kuyper, 1912) — The Kingship of Christ in its working, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「왕을 위하여 3」(카이퍼, 1912) 공개: 그 활동 가운데 있는 그리스도의 왕권을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Pro Rege, vol. 3 (Kuyper, 1912) — The Kingship of Christ in its working, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「테르툴리아누스와 아우구스티누스 연구」(워필드, 1930) 공개: 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Studies in Tertullian and Augustine (Warfield, 1930), side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「거짓 기적」(워필드, 1918) 공개: 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Counterfeit Miracles (Warfield, 1918), side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「구원의 계획」(워필드, 1915) 공개: 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Plan of Salvation (Warfield, 1915), side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2678,6 +2681,42 @@
    "source_short": "1912 edition",
    "volumes": {
     "1": "Pro Rege, vol. 3"
+   }
+  },
+  "warfield/tertullian-and-augustine": {
+   "title": "Studies in Tertullian and Augustine",
+   "cite_title": "Studies in Tertullian and Augustine",
+   "summary": "Studies in Tertullian and Augustine (1930) by Benjamin B. Warfield: Warfield's five studies on Tertullian's doctrine of the Trinity and on Augustine (life, doctrine of knowledge and authority, the Confessions, the Pelagian controversy), volume 4 of his collected works. Re-edited by KLCCL against the English first edition from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1930)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1930 edition",
+   "volumes": {
+    "1": "Studies in Tertullian and Augustine"
+   }
+  },
+  "warfield/counterfeit-miracles": {
+   "title": "Counterfeit Miracles",
+   "cite_title": "Counterfeit Miracles",
+   "summary": "Counterfeit Miracles (1918) by Benjamin B. Warfield: the Thomas Smyth Lectures of 1917 on the cessation of the charismata, patristic and medieval marvels, Roman Catholic miracles, Irvingite gifts, faith-healing and mind-cure. Re-edited by KLCCL against the English first edition from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1918)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1918 edition",
+   "volumes": {
+    "1": "Counterfeit Miracles"
+   }
+  },
+  "warfield/plan-of-salvation": {
+   "title": "The Plan of Salvation",
+   "cite_title": "The Plan of Salvation",
+   "summary": "The Plan of Salvation (1915) by Benjamin B. Warfield: five lectures of 1914 comparing autosoterism, sacerdotalism, universalism and Calvinism as conceptions of the plan of salvation. Re-edited by KLCCL against the English first edition from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1915)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1915 edition",
+   "volumes": {
+    "1": "The Plan of Salvation"
    }
   }
  },

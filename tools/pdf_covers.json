@@ -3293,6 +3293,63 @@
    "blurb": "아브라함 카이퍼(1837–1920)가 『더 헤라우트』에 연재해 엮은 『왕을 위하여』 제3권 「그 활동 가운데 있는 그리스도의 왕권」입니다. 그리스도의 왕권이 사회와 국가, 학문과 예술에서 어떻게 작용하는지 살피고 맺는말로 세 권을 마칩니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/kuyper/pro-rege-3/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · B. B. 워필드",
+   "badge": "1930년 초판",
+   "badge_b": "영어, 1930년판",
+   "title": "테르툴리아누스와 아우구스티누스 연구",
+   "title_b": [
+    "테르툴리아누스와 아우구스티누스 연구"
+   ],
+   "sub": [
+    "테르툴리아누스와 아우구스티누스에 관한 다섯 편의 글"
+   ],
+   "latin": "Studies in Tertullian and Augustine",
+   "author": "벤저민 B. 워필드 지음",
+   "source": "영어 저본: Studies in Tertullian and Augustine, New York: Oxford University Press, 1930.",
+   "author_id": "warfield",
+   "blurb": "벤저민 브레킨리지 워필드(1851–1921)의 『테르툴리아누스와 아우구스티누스 연구』입니다. 워필드가 테르툴리아누스와 아우구스티누스에 관해 잡지와 사전에 쓴 다섯 편의 글(삼위일체 교리의 시작, 아우구스티누스 항목, 지식론과 권위론, 『고백록』, 펠라기우스 논쟁)을 모은 유고 저작집 제4권입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/warfield/tertullian-and-augustine/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · B. B. 워필드",
+   "badge": "1918년 초판",
+   "badge_b": "영어, 1918년판",
+   "title": "거짓 기적",
+   "title_b": [
+    "거짓 기적"
+   ],
+   "sub": [
+    "토머스 스미스 강좌 1917–1918"
+   ],
+   "latin": "Counterfeit Miracles",
+   "author": "벤저민 B. 워필드 지음",
+   "source": "영어 저본: Counterfeit Miracles, New York: Charles Scribner's Sons, 1918.",
+   "author_id": "warfield",
+   "blurb": "벤저민 브레킨리지 워필드(1851–1921)의 『거짓 기적』입니다. 1917년 컬럼비아 신학교 토머스 스미스 강좌의 여섯 강의로, 사도 시대 뒤의 교부·중세 기적 이야기, 로마 가톨릭의 기적, 어빙파의 은사, 신앙 치유와 정신 치유를 검토하는 책입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/warfield/counterfeit-miracles/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · B. B. 워필드",
+   "badge": "1915년 초판",
+   "badge_b": "영어, 1915년판",
+   "title": "구원의 계획",
+   "title_b": [
+    "구원의 계획"
+   ],
+   "sub": [
+    "프린스턴 신학 하기학교 다섯 강의"
+   ],
+   "latin": "The Plan of Salvation",
+   "author": "벤저민 B. 워필드 지음",
+   "source": "영어 저본: The Plan of Salvation, Philadelphia: Presbyterian Board of Publication, 1915.",
+   "author_id": "warfield",
+   "blurb": "벤저민 브레킨리지 워필드(1851–1921)의 『구원의 계획』입니다. 1914년 프린스턴 신학 하기학교의 다섯 강의로, 자력구원론·사제주의·보편주의·칼빈주의를 견주며 구원에 관한 견해들을 차례로 살피는 책입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/warfield/plan-of-salvation/pdf/*.pdf"
   }
  ],
  "authors": {
@@ -3380,6 +3437,11 @@
    "name": "아브라함 카이퍼",
    "bg": "#2b2f4a",
    "line": "#6a6f8f"
+  },
+  "warfield": {
+   "name": "B. B. 워필드",
+   "bg": "#2a3340",
+   "line": "#5f6b78"
   }
  }
 }

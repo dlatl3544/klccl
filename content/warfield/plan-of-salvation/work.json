@@ -1,0 +1,56 @@
+{
+ "id": "plan-of-salvation",
+ "author": "warfield",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "구원의 계획",
+ "cite_title": "구원의 계획",
+ "orig_lang": "en",
+ "orig_label": "원문 (영어, 1915년판)",
+ "unit": "강",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1915년판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1915년 원서의 쪽",
+ "summary": "벤저민 B. 워필드의 『구원의 계획』(The Plan of Salvation, 1915년 초판)으로, 1914년 프린스턴 신학 하기학교의 다섯 강의로, 자력구원론·사제주의·보편주의·칼빈주의를 견주며 구원에 관한 견해들을 차례로 살피는 책입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1915년 원서의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1915 original.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "영어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "구원의 계획",
+   "from": 1,
+   "to": 7,
+   "co": null,
+   "pdf": "2612270510_워필드의_구원의계획_AI번역판.pdf",
+   "pdf_pages": 129,
+   "pdf_size": 907596,
+   "labels": [
+    "헌사",
+    "제1강 서로 다른 견해들",
+    "제2강 자력구원론",
+    "제3강 사제주의",
+    "제4강 보편주의",
+    "제5강 칼빈주의",
+    "주"
+   ]
+  }
+ ],
+ "source_note": "영어: Benjamin B. Warfield, The Plan of Salvation (Philadelphia: Presbyterian Board of Publication, 1915), 초판, 인터넷 아카이브 스캔본(plansalvationfi00warfgoog). 바탕 자료: HEIMATSUCHE 블로그 「벤자민 워필드 - 구원의 계획」(https://heimatsuche.tistory.com/79)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 7,
+   "title": "벤자민 워필드 - 구원의 계획",
+   "url": "https://heimatsuche.tistory.com/79"
+  }
+ ]
+}

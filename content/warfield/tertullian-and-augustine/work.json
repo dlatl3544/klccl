@@ -1,0 +1,58 @@
+{
+ "id": "tertullian-and-augustine",
+ "author": "warfield",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "테르툴리아누스와 아우구스티누스 연구",
+ "cite_title": "테르툴리아누스와 아우구스티누스 연구",
+ "orig_lang": "en",
+ "orig_label": "원문 (영어, 1930년판)",
+ "unit": "편",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1930년판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1930년 원서의 쪽",
+ "summary": "벤저민 B. 워필드의 『테르툴리아누스와 아우구스티누스 연구』(Studies in Tertullian and Augustine, 1930년 초판)으로, 워필드가 테르툴리아누스와 아우구스티누스에 관해 잡지와 사전에 쓴 다섯 편의 글(삼위일체 교리의 시작, 아우구스티누스 항목, 지식론과 권위론, 『고백록』, 펠라기우스 논쟁)을 모은 유고 저작집 제4권입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1930년 원서의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1930 original.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "영어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "테르툴리아누스와 아우구스티누스 연구",
+   "from": 1,
+   "to": 9,
+   "co": null,
+   "pdf": "2612270510_워필드의_테르툴리아누스와아우구스티누스연구_AI번역판.pdf",
+   "pdf_pages": 485,
+   "pdf_size": 2369384,
+   "labels": [
+    "머리말",
+    "제1편 테르툴리아누스와 삼위일체 교리의 시작 ― 제1논문",
+    "제1편 테르툴리아누스와 삼위일체 교리의 시작 ― 제2논문",
+    "제1편 테르툴리아누스와 삼위일체 교리의 시작 ― 제3논문",
+    "제2편 아우구스티누스",
+    "제3편 아우구스티누스의 지식론과 권위론 ― 제1논문",
+    "제3편 아우구스티누스의 지식론과 권위론 ― 제2논문",
+    "제4편 아우구스티누스와 그의 『고백록』",
+    "제5편 아우구스티누스와 펠라기우스 논쟁"
+   ]
+  }
+ ],
+ "source_note": "영어: Benjamin B. Warfield, Studies in Tertullian and Augustine (New York: Oxford University Press, 1930), 초판, 인터넷 아카이브 스캔본(studiesintertull00warf). 바탕 자료: HEIMATSUCHE 블로그 「B. B. 워필드 - 테르툴리아누스와 아우구스티누스 연구」(https://heimatsuche.tistory.com/22)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 9,
+   "title": "B. B. 워필드 - 테르툴리아누스와 아우구스티누스 연구",
+   "url": "https://heimatsuche.tistory.com/22"
+  }
+ ]
+}
