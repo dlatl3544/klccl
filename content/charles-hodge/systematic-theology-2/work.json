@@ -1,0 +1,86 @@
+{
+ "id": "systematic-theology-2",
+ "author": "charles-hodge",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "조직신학 제2권",
+ "cite_title": "조직신학 제2권",
+ "orig_lang": "en",
+ "orig_label": "원문 (영어, 1872년판)",
+ "unit": "장",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1872년판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1872년 원서의 쪽",
+ "summary": "찰스 핫지의 『조직신학 제2권』(Systematic Theology, Vol. II, 1872년판)으로, 제2부 인간론(인간의 기원, 본성, 영혼의 기원, 인류의 단일성, 최초 상태, 행위 언약, 타락, 죄, 자유로운 행위 능력)과 제3부 구원론의 첫 열네 장(구원의 계획, 은혜 언약, 그리스도의 위격과 세 직분, 속상, 속죄 이론들, 비하와 승귀, 소명)을 담은 세 권짜리 『조직신학』의 둘째 권입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1872년 원서의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1872 original.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "영어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "조직신학 제2권 상",
+   "from": 1,
+   "to": 11,
+   "co": null,
+   "pdf": "2612280304_핫지의_조직신학_2권_상_AI번역판.pdf",
+   "pdf_pages": 544,
+   "part": "상",
+   "pdf_size": 2391454,
+   "labels": [
+    "제2부 인간론 제1장 인간의 기원",
+    "제2부 인간론 제2장 인간의 본성",
+    "제2부 인간론 제3장 영혼의 기원",
+    "제2부 인간론 제4장 인류의 단일성",
+    "제2부 인간론 제5장 인간의 최초 상태",
+    "제2부 인간론 제6장 행위 언약",
+    "제2부 인간론 제7장 타락",
+    "제2부 인간론 제8장 죄",
+    "제2부 인간론 제9장 자유로운 행위 능력",
+    "제3부 구원론 제1장 구원의 계획",
+    "제3부 구원론 제2장 은혜 언약"
+   ]
+  },
+  {
+   "no": 1,
+   "title": "조직신학 제2권 하",
+   "from": 12,
+   "to": 23,
+   "co": null,
+   "pdf": "2612280304_핫지의_조직신학_2권_하_AI번역판.pdf",
+   "pdf_pages": 538,
+   "part": "하",
+   "pdf_size": 2381996,
+   "labels": [
+    "제3부 구원론 제3장 그리스도의 위격",
+    "제3부 구원론 제4장 그리스도의 중보 사역",
+    "제3부 구원론 제5장 선지자직",
+    "제3부 구원론 제6장 제사장직",
+    "제3부 구원론 제7장 그리스도의 속상",
+    "제3부 구원론 제8장 그리스도께서는 누구를 위하여 죽으셨는가",
+    "제3부 구원론 제9장 속죄 이론들",
+    "제3부 구원론 제10장 그리스도의 중보기도",
+    "제3부 구원론 제11장 그리스도의 왕직",
+    "제3부 구원론 제12장 그리스도의 비하",
+    "제3부 구원론 제13장 그리스도의 승귀",
+    "제3부 구원론 제14장 소명"
+   ]
+  }
+ ],
+ "source_note": "영어: Charles Hodge, Systematic Theology, Vol. II (New York: Charles Scribner and Company, 1872), 인터넷 아카이브 스캔본(systematictheolo02hodg). 바탕 자료: HEIMATSUCHE 블로그 「찰스 핫지 - 조직신학 전권」(https://heimatsuche.tistory.com/139)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 23,
+   "title": "찰스 핫지 - 조직신학 전권",
+   "url": "https://heimatsuche.tistory.com/139"
+  }
+ ]
+}

@@ -1010,7 +1010,8 @@
   "도서 「미국 장로교회 헌정사 제2부」(찰스 핫지, 1840) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Constitutional History of the Presbyterian Church, Part II (Charles Hodge, 1840), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「장로교란 무엇인가」(찰스 핫지, 1855) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: What is Presbyterianism? (Charles Hodge, 1855), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「장로교회법이란 무엇인가」(J. A. 핫지, 1894) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: What is Presbyterian Law? (J. Aspinwall Hodge, 1894), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「조직신학 제1권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. I (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「조직신학 제1권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. I (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「조직신학 제2권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. II (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2787,6 +2788,18 @@
    "source_short": "1872 edition",
    "volumes": {
     "1": "Systematic Theology, Vol. I"
+   }
+  },
+  "charles-hodge/systematic-theology-2": {
+   "title": "Systematic Theology, Vol. II",
+   "cite_title": "Systematic Theology, Vol. II",
+   "summary": "Systematic Theology, Vol. II (1872) by Charles Hodge: the second volume of his three-volume Systematic Theology: Part II, Anthropology, and Part III, Soteriology, chapters I–XIV (from the plan of salvation and the person and work of Christ to vocation). Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1872)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1872 edition",
+   "volumes": {
+    "1": "Systematic Theology, Vol. II"
    }
   }
  },
