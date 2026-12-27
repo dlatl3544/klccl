@@ -1,54 +1,55 @@
 {
-  "id": "constitutional-history-2",
-  "author": "charles-hodge",
-  "series": "reformed",
-  "branch": "treatises",
-  "title": "미국 장로교회 헌정사 제2부",
-  "cite_title": "미국 장로교회 헌정사 제2부",
-  "orig_lang": "en",
-  "orig_label": "원문 (영어, 1840년판)",
-  "unit": "장",
-  "co": [],
-  "bible": [],
-  "source": "book",
-  "source_short": "1840년판",
-  "page_prefix": "원서 ",
-  "page_prefix_en": "p. ",
-  "page_suffix": "쪽",
-  "check_label": "1840년 원서의 쪽",
-  "summary": "찰스 핫지의 『미국 장로교회 헌정사 제2부』(The Constitutional History of the Presbyterian Church in the United States of America, Part II, 1840년판)으로, 1740년대의 대부흥과 1741년 분열, 분열 기간의 두 대회, 1758년의 재연합부터 1788년 총회 조직까지를 회의록으로 밝히고 대회 회원 명단을 붙인 역사서입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문과 대조해 다시 편집했습니다.",
-  "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1840년 원서의 해당 쪽을 확인해 주십시오.",
-  "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1840 original.",
-  "translated_offline": "",
-  "missing": "",
-  "genre": "treatises",
-  "lang": "영어",
-  "volumes": [
-    {
-      "no": 1,
-      "title": "미국 장로교회 헌정사 제2부",
-      "from": 1,
-      "to": 6,
-      "co": null,
-      "labels": [
-        "머리말",
-        "제4장 신앙의 대부흥, 1740–1745년",
-        "제5장 분열, 1741년",
-        "제6장 분열 기간의 교회 역사, 1741–1758년",
-        "제7장 뉴욕 필라델피아 대회, 1758–1788년",
-        "뉴욕 필라델피아 대회 회원 명단, 1758–1788년"
-      ],
-      "pdf": "2612270946_핫지의_미국장로교회헌정사_2권_AI번역판.pdf",
-      "pdf_pages": 487
-    }
-  ],
-  "source_note": "영어: Charles Hodge, The Constitutional History of the Presbyterian Church in the United States of America, Part II (Philadelphia: William S. Martien, 1840), 인터넷 아카이브 스캔본(constitutional02hodg). 바탕 자료: HEIMATSUCHE 블로그 「찰스 핫지 - 미국 장로교회의 헌정사」(https://heimatsuche.tistory.com/24)",
-  "base_sources": [
-    {
-      "from": 1,
-      "to": 6,
-      "title": "찰스 핫지 - 미국 장로교회의 헌정사",
-      "url": "https://heimatsuche.tistory.com/24"
-    }
-  ]
+ "id": "constitutional-history-2",
+ "author": "charles-hodge",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "미국 장로교회 헌정사 제2부",
+ "cite_title": "미국 장로교회 헌정사 제2부",
+ "orig_lang": "en",
+ "orig_label": "원문 (영어, 1840년판)",
+ "unit": "장",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1840년판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1840년 원서의 쪽",
+ "summary": "찰스 핫지의 『미국 장로교회 헌정사 제2부』(The Constitutional History of the Presbyterian Church in the United States of America, Part II, 1840년판)으로, 1740년대의 대부흥과 1741년 분열, 분열 기간의 두 대회, 1758년의 재연합부터 1788년 총회 조직까지를 회의록으로 밝히고 대회 회원 명단을 붙인 역사서입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1840년 원서의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1840 original.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "영어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "미국 장로교회 헌정사 제2부",
+   "from": 1,
+   "to": 6,
+   "co": null,
+   "labels": [
+    "머리말",
+    "제4장 신앙의 대부흥, 1740–1745년",
+    "제5장 분열, 1741년",
+    "제6장 분열 기간의 교회 역사, 1741–1758년",
+    "제7장 뉴욕 필라델피아 대회, 1758–1788년",
+    "뉴욕 필라델피아 대회 회원 명단, 1758–1788년"
+   ],
+   "pdf": "2612270946_핫지의_미국장로교회헌정사_2권_AI번역판.pdf",
+   "pdf_pages": 487,
+   "pdf_url": "https://www.dropbox.com/scl/fi/sz5hdw0nw2xkqpzdx1zf3/0117_-_-_2.pdf?rlkey=et9h8oo9fm2dvifu15obnrhdr&dl=0"
+  }
+ ],
+ "source_note": "영어: Charles Hodge, The Constitutional History of the Presbyterian Church in the United States of America, Part II (Philadelphia: William S. Martien, 1840), 인터넷 아카이브 스캔본(constitutional02hodg). 바탕 자료: HEIMATSUCHE 블로그 「찰스 핫지 - 미국 장로교회의 헌정사」(https://heimatsuche.tistory.com/24)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 6,
+   "title": "찰스 핫지 - 미국 장로교회의 헌정사",
+   "url": "https://heimatsuche.tistory.com/24"
+  }
+ ]
 }
