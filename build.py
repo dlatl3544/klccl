@@ -232,6 +232,7 @@ def 저작읽기() -> list:
                                    "title": w["units"][n]["title"] if n in w["units"] else ""})
                 if w.get("pdf_only"):   # 웹 본문 없이 PDF로만 공개하는 집필서(시리즈 총서 등)
                     v["items"][-1]["pdf"] = True
+                    v["items"][-1]["unit"] = w.get("unit", "장")   # 요약에 쓸 단위(장, 권 등)
         w["author_dir"] = 폴더.parent.name
         저작들.append(w)
     return 저작들
@@ -573,7 +574,8 @@ def 요약(items) -> str:
     if not items:
         return T("준비 중", "In preparation")
     if all(x.get("pdf") for x in items):
-        return T(f"{len(items)}장 · PDF로 공개", f"{len(items)} chapters · published as PDF")
+        u = items[0].get("unit", "장")
+        return T(f"{len(items)}{u} · PDF로 공개", f"{len(items)} {'books' if u == '권' else 'chapters'} · published as PDF")
     # 0번은 서문이다. 본문 편수(예: 시편 150편)에 섞어 세지 않고 따로 표시한다.
     서문 = [x for x in items if x.get("no") == 0]
     본문 = [x for x in items if x.get("no") != 0] or items
@@ -1955,8 +1957,8 @@ def 저작쪽(w):
     본문 = (f'<div class="title-row"><h1>{e(a["name"])}, {제목}</h1>{공유단추()}</div>'
             f'<p class="lead">{e(w["summary"])}</p>') + 책소개(w) + 같은책권들(w)
     if w.get("pdf_only"):
-        본문 += T('<p class="mini">이 책은 웹 본문 없이 권별 PDF로 공개합니다. 각주에 원전 판본과 쪽을 적었습니다.</p>',
-                 '<p class="mini">This book is published as PDF volumes only (in Korean), with the original editions and pages given in the notes.</p>')
+        본문 += T(f'<p class="mini">{e(w.get("pdf_note", "이 책은 웹 본문 없이 권별 PDF로 공개합니다. 각주에 원전 판본과 쪽을 적었습니다."))}</p>',
+                 f'<p class="mini">{e(w.get("pdf_note_en", "This book is published as PDF volumes only (in Korean), with the original editions and pages given in the notes."))}</p>')
     elif LANG == "en":
         본문 += '<p class="mini">The texts below are Korean translations, shown side by side with the original.</p>'
     if w.get("collection"):   # 여러 신조를 한 권으로 묶은 책(Schaff 3권 등): PDF와, 신조마다 따로 읽는 차례

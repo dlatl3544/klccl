@@ -902,6 +902,16 @@
      "note": "Each chapter has a reading of key sources and a summary of what is confirmed, provisional and unknown; an independent reviewer checked the notes against the sources."
     }
    }
+  },
+  "klccl-bible": {
+   "name": "One Chapter at a Time, toward Christ",
+   "desc": "A KLCCL guide for reading all 66 books and 1,189 chapters of the Bible one chapter a day over a year, from a Reformed, redemptive-historical perspective. Each chapter has commentary, review questions, its date in the one-year plan and a QR code to an audio reading; published in three A4 volumes.",
+   "branches": {
+    "reading": {
+     "name": "Bible Reading Guide",
+     "note": "For every chapter: summary, redemptive-historical meaning, doctrine and application, key verses, five review questions and a reflection question."
+    }
+   }
   }
  },
  "sources": {
@@ -920,6 +930,7 @@
   }
  },
  "news": {
+  "총서 「한 장씩, 그리스도께로」 세 권 공개: 성경 66권 1,189장을 한 장씩 읽는 개혁주의 구속사적 성경 읽기 길잡이. 1권 구약 상(창세기~욥기, PDF 768쪽), 2권 구약 하(시편~말라기, PDF 770쪽), 3권 신약(PDF 594쪽). 장마다 해설과 확인 문제, 2027년 1년 1독 날짜, 낭독 영상 QR코드(AI 집필판 · 신학 감수 전)": "Series One Chapter at a Time, toward Christ published in three volumes: a Reformed, redemptive-historical guide for reading the 66 books and 1,189 chapters of the Bible one chapter at a time. Vol. 1, Old Testament I (Genesis–Job, PDF, 768 pages); Vol. 2, Old Testament II (Psalms–Malachi, PDF, 770 pages); Vol. 3, New Testament (PDF, 594 pages). Each chapter has commentary and review questions, its date in the 2027 one-year plan and a QR code to an audio reading (AI-written, not yet theologically reviewed)",
   "총서 「기독교 시편찬송의 역사」 2~4권 공개: 2권 「제네바와 대륙의 개혁교회」(17장, PDF 277쪽), 3권 「영어권의 시편가」(16장, PDF 559쪽), 4권 「현대와 한국」(11장, PDF 337쪽, 20세기 시편찬송 논쟁과 회복 운동, 한국의 시편찬송, 총서의 결론 포함)으로 총서 네 권 완간(AI 집필판 · 신학 감수 전)": "Series A History of Christian Psalmody, Volumes 2–4, published: Vol. 2, Geneva and the Continental Reformed Churches (17 chapters, PDF, 277 pages); Vol. 3, The Psalters of the English-Speaking World (16 chapters, PDF, 559 pages); Vol. 4, The Modern Era and Korea (11 chapters, PDF, 337 pages, covering twentieth-century debates and recovery movements, Korean psalters and the conclusion of the series), completing the four-volume series (AI-written, not yet theologically reviewed)",
   "신조 탭 신설. 첫 문서로 고대 교회 신경 5편(사도신경, 니케아-콘스탄티노플 신경 동방·서방 공인본, 칼케돈 신앙 정의, 아타나시우스 신경)을 Schaff 판 원문과 조항 단위 대역으로 공개": "New Creeds tab. The first documents: five ancient creeds (the Apostles' Creed, the Niceno-Constantinopolitan Creed in its Eastern and Western received forms, the Definition of Chalcedon, and the Athanasian Creed), published article by article alongside the original text in Schaff's edition",
   "PDF 7권 새 판: KLCCL 표지 적용(앞 겉표지·공백·내표지, 뒤 공백·펴낸 곳 정보·공백·뒷표지, 저자별 표지 색). 본문과 차례는 그대로": "New editions of seven PDFs with KLCCL covers (front: outer cover, blank, title page; back: blank, colophon, blank, back cover; cover color by author). Text and table of contents unchanged",
@@ -2813,6 +2824,19 @@
    "source_short": "1873 edition",
    "volumes": {
     "1": "Systematic Theology, Vol. III"
+   }
+  },
+  "klccl/one-chapter": {
+   "title": "One Chapter at a Time, toward Christ",
+   "cite_title": "One Chapter at a Time, toward Christ",
+   "summary": "A Reformed, redemptive-historical guide for reading the 66 books and 1,189 chapters of the Bible one chapter at a time over a year, so that readers grasp God's work of redemption in Christ as one story. Its standard of interpretation is the Reformed theology confessed in the Westminster Standards. Each book opens with a one-page overview and a book introduction (author, date and purpose, historical setting, maps and timelines, structure, redemptive-historical meaning, reading plan). Each chapter has a summary, its redemptive-historical meaning, doctrine and application (Westminster Confession and Shorter Catechism), key verses, five review questions and a reflection question, with its date in the 2027 one-year plan and a QR code to an audio reading. Published in Korean as three A4 PDF volumes (Vol. 1 Genesis–Job, Vol. 2 Psalms–Malachi, Vol. 3 New Testament).",
+   "source_short": "Reformed redemptive-historical Bible reading",
+   "unit": "Book",
+   "units": "books",
+   "volumes": {
+    "1": "One Chapter at a Time, Vol. 1 (Old Testament I · Genesis–Job)",
+    "2": "One Chapter at a Time, Vol. 2 (Old Testament II · Psalms–Malachi)",
+    "3": "One Chapter at a Time, Vol. 3 (New Testament)"
    }
   }
  },
