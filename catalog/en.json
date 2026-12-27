@@ -1011,7 +1011,8 @@
   "도서 「장로교란 무엇인가」(찰스 핫지, 1855) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: What is Presbyterianism? (Charles Hodge, 1855), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「장로교회법이란 무엇인가」(J. A. 핫지, 1894) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: What is Presbyterian Law? (J. Aspinwall Hodge, 1894), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「조직신학 제1권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. I (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「조직신학 제2권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. II (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「조직신학 제2권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. II (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「조직신학 제3권」(찰스 핫지, 1873) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. III (Charles Hodge, 1873), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2800,6 +2801,18 @@
    "source_short": "1872 edition",
    "volumes": {
     "1": "Systematic Theology, Vol. II"
+   }
+  },
+  "charles-hodge/systematic-theology-3": {
+   "title": "Systematic Theology, Vol. III",
+   "cite_title": "Systematic Theology, Vol. III",
+   "summary": "Systematic Theology, Vol. III (1873) by Charles Hodge: the third volume of his three-volume Systematic Theology: Part III, Soteriology, chapters XV–XX (regeneration, faith, justification, sanctification, the law, and the means of grace), and Part IV, Eschatology. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1873)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1873 edition",
+   "volumes": {
+    "1": "Systematic Theology, Vol. III"
    }
   }
  },

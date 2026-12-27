@@ -3487,6 +3487,48 @@
    "pdf": "content/charles-hodge/systematic-theology-2/pdf/*_핫지의_조직신학_2권_하_AI번역판.pdf",
    "part": "하",
    "vol": 2
+  },
+  {
+   "series": "개혁파 고전 · 찰스 핫지",
+   "badge": "1873년판 · 상",
+   "badge_b": "영어, 1873년판",
+   "title": "조직신학 제3권",
+   "title_b": [
+    "조직신학 제3권"
+   ],
+   "sub": [
+    "제3부 구원론(제15–20장) · 제4부 종말론"
+   ],
+   "latin": "Systematic Theology, Vol. III",
+   "author": "찰스 핫지 지음",
+   "source": "영어 저본: Systematic Theology, Vol. III, New York: Scribner, Armstrong, and Co., 1873.",
+   "author_id": "charles-hodge",
+   "blurb": "찰스 핫지(1797–1878)의 『조직신학 제3권』입니다. 제3부 구원론의 나머지 여섯 장(중생, 믿음, 칭의, 성화, 십계명을 풀이한 율법, 말씀·성례·기도를 다룬 은혜의 방편)과 제4부 종말론(사후 영혼의 상태, 부활, 재림, 재림에 따르는 일들)을 담은 세 권짜리 『조직신학』의 셋째 권입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/charles-hodge/systematic-theology-3/pdf/*_핫지의_조직신학_3권_상_AI번역판.pdf",
+   "part": "상",
+   "vol": 3
+  },
+  {
+   "series": "개혁파 고전 · 찰스 핫지",
+   "badge": "1873년판 · 하",
+   "badge_b": "영어, 1873년판",
+   "title": "조직신학 제3권",
+   "title_b": [
+    "조직신학 제3권"
+   ],
+   "sub": [
+    "제3부 구원론(제15–20장) · 제4부 종말론"
+   ],
+   "latin": "Systematic Theology, Vol. III",
+   "author": "찰스 핫지 지음",
+   "source": "영어 저본: Systematic Theology, Vol. III, New York: Scribner, Armstrong, and Co., 1873.",
+   "author_id": "charles-hodge",
+   "blurb": "찰스 핫지(1797–1878)의 『조직신학 제3권』입니다. 제3부 구원론의 나머지 여섯 장(중생, 믿음, 칭의, 성화, 십계명을 풀이한 율법, 말씀·성례·기도를 다룬 은혜의 방편)과 제4부 종말론(사후 영혼의 상태, 부활, 재림, 재림에 따르는 일들)을 담은 세 권짜리 『조직신학』의 셋째 권입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/charles-hodge/systematic-theology-3/pdf/*_핫지의_조직신학_3권_하_AI번역판.pdf",
+   "part": "하",
+   "vol": 3
   }
  ],
  "authors": {
