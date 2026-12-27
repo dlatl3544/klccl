@@ -3426,6 +3426,25 @@
    "blurb": "J. 애스핀월 핫지(1831–1901)의 『장로교회법이란 무엇인가』입니다. 미국 장로교회 「정치」의 장과 조를 따라 묻고 답하며 1894년까지의 총회 해석과 결정을 모은 교회법 해설서입니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/ja-hodge/what-is-presbyterian-law/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 찰스 핫지",
+   "badge": "1872년판",
+   "badge_b": "영어, 1872년판",
+   "title": "조직신학 제1권",
+   "title_b": [
+    "조직신학 제1권"
+   ],
+   "sub": [
+    "서론 · 제1부 신론"
+   ],
+   "latin": "Systematic Theology, Vol. I",
+   "author": "찰스 핫지 지음",
+   "source": "영어 저본: Systematic Theology, Vol. I, New York: Charles Scribner and Company, 1872.",
+   "author_id": "charles-hodge",
+   "blurb": "찰스 핫지(1797–1878)의 『조직신학 제1권』입니다. 서론(신학의 방법, 합리주의, 신비주의, 로마 가톨릭교회와 개신교의 신앙 규범)과 제1부 신론(유신론, 반유신론, 하나님에 대한 지식, 속성, 삼위일체, 그리스도의 신성, 성령, 작정, 창조, 섭리, 기적, 천사)을 담은 세 권짜리 『조직신학』의 첫째 권입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/charles-hodge/systematic-theology-1/pdf/*.pdf"
   }
  ],
  "authors": {
