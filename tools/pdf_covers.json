@@ -3350,6 +3350,82 @@
    "blurb": "벤저민 브레킨리지 워필드(1851–1921)의 『구원의 계획』입니다. 1914년 프린스턴 신학 하기학교의 다섯 강의로, 자력구원론·사제주의·보편주의·칼빈주의를 견주며 구원에 관한 견해들을 차례로 살피는 책입니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/warfield/plan-of-salvation/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 찰스 핫지",
+   "badge": "1839년판",
+   "badge_b": "영어, 1839년판",
+   "title": "미국 장로교회 헌정사 제1부",
+   "title_b": [
+    "미국 장로교회 헌정사 제1부"
+   ],
+   "sub": [
+    "1705–1741"
+   ],
+   "latin": "The Constitutional History of the Presbyterian Church, Part I",
+   "author": "찰스 핫지 지음",
+   "source": "영어 저본: The Constitutional History of the Presbyterian Church in the United States of America, Part I, Philadelphia: William S. Martien, 1839.",
+   "author_id": "charles-hodge",
+   "blurb": "찰스 핫지(1797–1878)의 『미국 장로교회 헌정사 제1부』입니다. 1705년 무렵 첫 노회의 조직부터 1729년 웨스트민스터 신앙고백 채택 결의를 거쳐 1741년 분열까지, 미국 장로교회의 기원과 성격을 회의록으로 밝히는 역사서입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/charles-hodge/constitutional-history-1/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 찰스 핫지",
+   "badge": "1840년판",
+   "badge_b": "영어, 1840년판",
+   "title": "미국 장로교회 헌정사 제2부",
+   "title_b": [
+    "미국 장로교회 헌정사 제2부"
+   ],
+   "sub": [
+    "1741–1788"
+   ],
+   "latin": "The Constitutional History of the Presbyterian Church, Part II",
+   "author": "찰스 핫지 지음",
+   "source": "영어 저본: The Constitutional History of the Presbyterian Church in the United States of America, Part II, Philadelphia: William S. Martien, 1840.",
+   "author_id": "charles-hodge",
+   "blurb": "찰스 핫지(1797–1878)의 『미국 장로교회 헌정사 제2부』입니다. 1740년대의 대부흥과 1741년 분열, 분열 기간의 두 대회, 1758년의 재연합부터 1788년 총회 조직까지를 회의록으로 밝히고 대회 회원 명단을 붙인 역사서입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/charles-hodge/constitutional-history-2/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 찰스 핫지",
+   "badge": "1855년판",
+   "badge_b": "영어, 1855년판",
+   "title": "장로교란 무엇인가",
+   "title_b": [
+    "장로교란 무엇인가"
+   ],
+   "sub": [
+    "장로교 역사학회 강연, 1855"
+   ],
+   "latin": "What is Presbyterianism?",
+   "author": "찰스 핫지 지음",
+   "source": "영어 저본: What is Presbyterianism?, Philadelphia: Presbyterian Board of Publication, 1855.",
+   "author_id": "charles-hodge",
+   "blurb": "찰스 핫지(1797–1878)의 『장로교란 무엇인가』입니다. 1855년 장로교 역사학회 연례 모임에서 한 강연으로, 교회 정치의 네 이론 가운데 장로교 제도의 원리를 설명하는 글입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/charles-hodge/what-is-presbyterianism/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · J. A. 핫지",
+   "badge": "1894년 제7판",
+   "badge_b": "영어, 1894년판",
+   "title": "장로교회법이란 무엇인가",
+   "title_b": [
+    "장로교회법이란 무엇인가"
+   ],
+   "sub": [
+    "제7판, 1894년까지의 총회 결정"
+   ],
+   "latin": "What is Presbyterian Law?",
+   "author": "J. 애스핀월 핫지 지음",
+   "source": "영어 저본: What is Presbyterian Law as Defined by the Church Courts?, Philadelphia: Presbyterian Board of Publication and Sabbath-School Work, 1894.",
+   "author_id": "ja-hodge",
+   "blurb": "J. 애스핀월 핫지(1831–1901)의 『장로교회법이란 무엇인가』입니다. 미국 장로교회 「정치」의 장과 조를 따라 묻고 답하며 1894년까지의 총회 해석과 결정을 모은 교회법 해설서입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/ja-hodge/what-is-presbyterian-law/pdf/*.pdf"
   }
  ],
  "authors": {
@@ -3442,6 +3518,16 @@
    "name": "B. B. 워필드",
    "bg": "#2a3340",
    "line": "#5f6b78"
+  },
+  "charles-hodge": {
+   "name": "찰스 핫지",
+   "bg": "#3a2f2a",
+   "line": "#6e625a"
+  },
+  "ja-hodge": {
+   "name": "J. A. 핫지",
+   "bg": "#2f3a30",
+   "line": "#62705f"
   }
  }
 }

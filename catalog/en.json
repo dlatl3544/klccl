@@ -565,7 +565,7 @@
   },
   "charles-hodge": {
    "name": "Charles Hodge",
-   "desc": "Professor at Princeton Theological Seminary, author of the three-volume Systematic Theology and a commentary on Romans.",
+   "desc": "Professor at Princeton Theological Seminary (1822–1878), leading exponent of the Princeton theology, author of the three-volume Systematic Theology and a constitutional history of the American Presbyterian Church.",
    "life": "1797–1878"
   },
   "groen": {
@@ -682,6 +682,11 @@
    "name": "Anthony Hoekema",
    "desc": "Professor of systematic theology at Calvin Theological Seminary, author of The Bible and the Future.",
    "life": "1913–1988"
+  },
+  "ja-hodge": {
+   "name": "J. Aspinwall Hodge",
+   "desc": "Presbyterian pastor in Hartford, Connecticut (1866–1892) and professor of the English Bible at Lincoln University, Pennsylvania (1893–1901), nephew of Charles Hodge, author of What is Presbyterian Law?",
+   "life": "1831–1901"
   }
  },
  "eras": {
@@ -1000,7 +1005,11 @@
   "도서 「왕을 위하여 3」(카이퍼, 1912) 공개: 그 활동 가운데 있는 그리스도의 왕권을 네덜란드어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Pro Rege, vol. 3 (Kuyper, 1912) — The Kingship of Christ in its working, side by side with the Dutch first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「테르툴리아누스와 아우구스티누스 연구」(워필드, 1930) 공개: 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Studies in Tertullian and Augustine (Warfield, 1930), side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「거짓 기적」(워필드, 1918) 공개: 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Counterfeit Miracles (Warfield, 1918), side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「구원의 계획」(워필드, 1915) 공개: 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Plan of Salvation (Warfield, 1915), side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「구원의 계획」(워필드, 1915) 공개: 영어 원문(초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Plan of Salvation (Warfield, 1915), side by side with the English first edition. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「미국 장로교회 헌정사 제1부」(찰스 핫지, 1839) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Constitutional History of the Presbyterian Church, Part I (Charles Hodge, 1839), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「미국 장로교회 헌정사 제2부」(찰스 핫지, 1840) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Constitutional History of the Presbyterian Church, Part II (Charles Hodge, 1840), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「장로교란 무엇인가」(찰스 핫지, 1855) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: What is Presbyterianism? (Charles Hodge, 1855), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「장로교회법이란 무엇인가」(J. A. 핫지, 1894) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: What is Presbyterian Law? (J. Aspinwall Hodge, 1894), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2717,6 +2726,54 @@
    "source_short": "1915 edition",
    "volumes": {
     "1": "The Plan of Salvation"
+   }
+  },
+  "charles-hodge/constitutional-history-1": {
+   "title": "The Constitutional History of the Presbyterian Church in the United States of America, Part I",
+   "cite_title": "The Constitutional History of the Presbyterian Church in the United States of America, Part I",
+   "summary": "The Constitutional History of the Presbyterian Church in the United States of America, Part I (1839) by Charles Hodge: the documentary history of the American Presbyterian Church from the first presbytery to the schism of 1741, including the Adopting Act of 1729. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1839)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1839 edition",
+   "volumes": {
+    "1": "The Constitutional History of the Presbyterian Church in the United States of America, Part I"
+   }
+  },
+  "charles-hodge/constitutional-history-2": {
+   "title": "The Constitutional History of the Presbyterian Church in the United States of America, Part II",
+   "cite_title": "The Constitutional History of the Presbyterian Church in the United States of America, Part II",
+   "summary": "The Constitutional History of the Presbyterian Church in the United States of America, Part II (1840) by Charles Hodge: the Great Awakening, the schism of 1741, the divided synods and their reunion in 1758, and the Synod of New York and Philadelphia to 1788, with a list of its members. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1840)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1840 edition",
+   "volumes": {
+    "1": "The Constitutional History of the Presbyterian Church in the United States of America, Part II"
+   }
+  },
+  "charles-hodge/what-is-presbyterianism": {
+   "title": "What is Presbyterianism?",
+   "cite_title": "What is Presbyterianism?",
+   "summary": "What is Presbyterianism? (1855) by Charles Hodge: an address of 1855 before the Presbyterian Historical Society explaining the principles of Presbyterian church government. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1855)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1855 edition",
+   "volumes": {
+    "1": "What is Presbyterianism?"
+   }
+  },
+  "ja-hodge/what-is-presbyterian-law": {
+   "title": "What is Presbyterian Law as Defined by the Church Courts?",
+   "cite_title": "What is Presbyterian Law as Defined by the Church Courts?",
+   "summary": "What is Presbyterian Law as Defined by the Church Courts? (1894) by J. Aspinwall Hodge: a question-and-answer manual following the Form of Government of the Presbyterian Church in the U.S.A., with the decisions of the General Assembly to 1894. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1894)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1894 edition",
+   "volumes": {
+    "1": "What is Presbyterian Law as Defined by the Church Courts?"
    }
   }
  },

@@ -1,0 +1,327 @@
+#번호: 6
+#제목: 뉴욕 필라델피아 대회 회원 명단, 1758–1788년
+#CO: 511–516
+---
+{CO 511}## 뉴욕 필라델피아 대회 회원 명단, 1758–1788년
+
+명단에 적은 연도는 새 회원의 이름이 회의록에 처음 나타난 때를 가리키는데, 많은 경우 그것은 그들이 안수받은 지 몇 해 뒤였습니다. P.라는 글자는 뉴저지 프린스턴에 있는 대학 졸업생의 이름 뒤에, Y.는 예일 졸업생의 이름 뒤에, H.는 하버드 졸업생의 이름 뒤에 붙였습니다. "영입"(received)이라는 말은 다른 교회에서 안수받은 목사로서 받아들여진 이들의 이름 뒤에 붙였으며, 어디에서 영입했는지는 회의록에 밝혀져 있는 경우마다 적었습니다.[^회의록에 적힌 이름의 철자가 매우 다양하고, 결석 회원의 전체 기록이 자주 빠져 있으며, 그 밖에도 여러 가지 곤란한 사정이 있어, 여기에 제시한 회원 명단을 작성하기가 매우 어려웠습니다.]
+
+◇ 1758년
+
+필라델피아 노회: 길버트 테넌트(Gilbert Tennent), 찰스 비티(Charles Beatty), 리처드 트리트(Richard Treat) Y., 헨리 마틴(Henry Martin) P., 로버트 크로스(Robert Cross), 프랜시스 앨리슨(Francis Alison), 벤저민 체스넛(Benjamin Chesnut) P., 앤드루 헌터(Andrew Hunter), 느헤미야 그린먼(Nehemiah Greenman) Y., 윌리엄 램지(William Ramsey) P., 데이비드 로런스(David Laurence), 존 킨케드(John Kinkead), 존 그리피스(John Griffiths)
+
+뉴캐슬 노회: 조지 길레스피(George Gillespie), 존 로저스(John Rodgers), 애덤 보이드(Adam Boyd), 새뮤얼 핀리(Samuel Finley), 헥터 앨리슨(Hector Alison), 대니얼 세인(Daniel Thane) P., 찰스 테넌트(Charles Tennent), 윌리엄 매케넌(William McKennan), 알렉산더 맥다월(Alexander McDowell), 제임스 핀리(James Finley), 존 블레어(John Blair), 알렉산더 허치슨(Alexander Hucheson), 앤드루 스털링(Andrew Sterling), 앤드루 데이(Andrew Day)
+
+뉴욕 노회: 데이비드 보스트윅(David Bostwick), 앤드루 키틀타스(Andrew Kittletas) Y., 에런 리처즈(Aaron Richards) Y., {CO 512}너새니얼 휘터커(Nathaniel Whitaker) P., 케일럽 스미스(Caleb Smith), 알렉산더 커밍스(Alexander Cummings), 존 브레이너드(John Brainerd) Y., 존 피어슨(John Pierson) Y., 티머시 존스(Timothy Jones) Y., 제이컵 그린(Jacob Green) H., 조너선 엘모어(Jonathan Elmore) Y., 사이먼 호턴(Simon Horton) Y., 존 스미스(John Smith), 촌시 그레이엄(Chauncy Graham) Y., 이노스 에이어스(Enos Ayres) P., 존 모팻(John Moffat) P., 존 다비(John Darby), 티머시 앨런(Timothy Allen) Y., 존 몰트비(John Maltby) Y., 휴 녹스(Hugh Knox) P., 사일러스 레너드(Silas Leonard) Y.
+
+서퍽 노회: 에버니저 프라임(Ebenezer Prime) Y., 벤저민 탤미지(Benjamin Talmage) Y., 애브너 리브스(Abner Reeves) Y., 제임스 브라운(James Brown) Y., 실베이너스 화이트(Sylvanus White), 새뮤얼 뷰얼(Samuel Buel) Y., 새뮤얼 새킷(Samuel Sackett), 엘리팔렛 볼(Eliphalet Ball) Y., 토머스 루이스(Thomas Lewis) Y.
+
+뉴브런즈윅 노회: 윌리엄 테넌트(William Tennent), 새뮤얼 케네디(Samuel Kennedy) P., 찰스 맥나이트(Charles McKnight), 벤저민 헤이트(Benjamin Hait) P., 데이비드 카월(David Cowell) H., 존 길드(John Guild) H., 조브 프러드런(Job Pruddren) Y., 이스라엘 리드(Israel Read) P., 일라이휴 스펜서(Elihu Spencer) Y., 제임스 매크레이(James McCrea), 콘라두스 워츠(Conradus Wurtz), 새뮤얼 하커(Samuel Harker)
+
+도니골 노회: 조지프 테이트(Joseph Tate), 조지 더필드(George Duffield) P., 존 스틸(John Steel), 존 로언(John Rowan), 존 엘더(John Elder), 샘슨 스미스(Samson Smith), 로버트 맥머디(Robert McMurdie), 새뮤얼 톰프슨(Samuel Thompson), 로버트 스미스(Robert Smith), 존 호그(John Hoge) P.
+
+루이스 노회: 매슈 윌슨(Matthew Wilson), 존 밀러(John Miller), 휴 헨리(Hugh Henry) P., 모지스 터틀(Moses Tuttle) Y., 존 해리스(John Harris) P.
+
+하노버 노회: 새뮤얼 데이비스(Samuel Davies), 로버트 헨리(Robert Henry) P., 알렉산더 크레이그헤드(Alexander Creaghead), 새뮤얼 블랙(Samuel Black), 존 크레이그(John Craig), 알렉산더 밀러(Alexander Miller), 존 라이트(John Wright), 존 브라운(John Brown) P., 존 마틴(John Martin), 휴 매캐든(Hugh McCadden) P., 리처드 생키(Richard Sankey), 존 토드(John Todd) P.
+
+◇ 1759년
+
+서퍽 노회: 모지스 볼드윈(Moses Baldwin) P.
+
+뉴욕 노회: 애브너 브러시(Abner Brush) P., 벤저민 우드러프(Benjamin Woodruff) P.
+
+하노버 노회: 헨리 패틸로(Henry Patillo), 윌리엄 리처드슨(William Richardson)
+
+◇ 1760년
+
+뉴캐슬 노회: 존 유잉(John Ewing) P.
+
+필라델피아 노회: 제임스 래타(James Latta)
+
+뉴브런즈윅 노회: 윌리엄 커크패트릭(William Kirkpatrick) P., 알렉산더 맥워터(Alexander McWhorter) P.
+
+◇ 1761년
+
+뉴브런즈윅 노회: 제임스 콜드웰(James Caldwell) P., 존 클라크(John Clark) P., 제임스 헌트(James Hunt) P., 존 해나(John Hanna) P.
+
+필라델피아 노회: 존 사이먼턴(John Simonton), 존 비어드(John Beard)
+
+뉴캐슬 노회: 존 스트레인(John Strain) P., 존 카마이클(John Carmichael) P.
+
+서퍽 노회: 에즈라 리브스(Ezra Reeves) Y.
+
+{CO 513}◇ 1762년
+
+뉴욕 노회: 아젤 로(Azel Roe) P.
+
+뉴브런즈윅 노회: 새뮤얼 파크허스트(Samuel Parkhurst) P., 조지프 트리트(Joseph Treat) P., 윌리엄 밀스(William Mills) P.
+
+루이스 노회: 조지프 몽고메리(Joseph Montgomery) P.
+
+◇ 1763년
+
+뉴브런즈윅 노회: 윌리엄 테넌트 2세(William Tennent, jun'r.) P., 이녹 그린(Enoch Green) P.
+
+하노버 노회: 제임스 워델(James Waddel)
+
+더치스 노회: 엘리샤 켄트(Elisha Kent) Y.(1729년), 솔로몬 미드(Solomon Mead) Y., 존 펙(John Peck)
+
+◇ 1764년
+
+서퍽 노회: 토머스 페인(Thomas Payne) Y., 영입, 느헤미야 베이커(Nehemiah Baker) Y.(1742년)
+
+뉴브런즈윅 노회: 에이머스 톰프슨(Amos Thompson) P., 제이컵 커(Jacob Ker) P., 네이선 커(Nathan Ker) P., 토머스 스미스(Thomas Smith) P.
+
+◇ 1765년
+
+서퍽 노회: 샘슨 오컴(Samson Occam) 아메리카 원주민, 벤저민 골드스미스(Benjamin Goldsmith) Y.
+
+뉴욕 노회: 프랜시스 페퍼드(Francis Peppard) P.
+
+뉴브런즈윅 노회: 제임스 라이언(James Lyon) P., 존 로즈버러(John Roseborough) P., 조너선 레빗(Jonathan Leavitt) Y., 뉴잉글랜드에서 영입
+
+하노버 노회: 데이비드 라이스(David Rice) P.
+
+루이스 노회: 알렉산더 휴스턴(Alexander Houston) P.
+
+◇ 1766년
+
+도니골 노회: 존 슬레먼스(John Slemons) P., 로버트 쿠퍼(Robert Cooper) P.
+
+필라델피아 노회: 존 머리(John Murray)[^대회가 영입하지 않았습니다.]
+
+뉴캐슬 노회: 새뮤얼 블레어(Samuel Blair) P.
+
+서퍽 노회: 데이비드 로즈(David Rose) Y.
+
+뉴브런즈윅 노회: 데이비드 콜드웰(David Caldwell) P.
+
+제2필라델피아 노회: 패트릭 앨리슨(Patrick Alison)
+
+더치스 노회: 새뮤얼 던랩(Samuel Dunlap), 휠러 케이스(Wheeler Case) P.
+
+◇ 1767년
+
+서퍽 노회: 일럼 포터(Elam Potter) Y., 존 클로즈(John Close) P.
+
+뉴욕 노회: 제디디아 채프먼(Jedediah Chapman) Y.
+
+◇ 1768년
+
+뉴브런즈윅 노회: 제러마이아 홀지(Jeremiah Halsey) P.
+
+도니골 노회: 존 크레이그헤드(John Craighead) P.
+
+제2필라델피아 노회: 제임스 랭(James Lang)
+
+루이스 노회: 토머스 매크래킨(Thomas McCrackin) P., 존 베이컨(John Bacon) P.
+
+◇ 1769년
+
+제1필라델피아 노회: 알렉산더 미첼(Alexander Mitchell) P., 제임스 스프라우트(James Sproat) Y., 뉴잉글랜드에서 영입
+
+뉴캐슬 노회: 존 매크리어리(John McCreary) P., 윌리엄 포스터(William Foster) P., 조지프 스미스(Joseph Smith) P., 대니얼 매클릴랜드(Daniel McClealand) 영입
+
+뉴욕 노회: 제임스 터틀(James Tuttle) P.
+
+뉴브런즈윅 노회: 존 위더스푼(John Witherspoon) 스코틀랜드에서 영입
+
+하노버 노회: 제임스 크레스웰(James Creswell), 찰스 커밍스(Charles Cummings), 조지프 알렉산더(Joseph Alexander) P., 토머스 잭슨(Thomas Jackson), 새뮤얼 리크(Samuel Leake) P.
+
+루이스 노회: 존 브라운(John Brown)
+
+{CO 514}◇ 1770년
+
+제1필라델피아 노회: 제임스 보이드(James Boyd) P., 제임스 와트(James Watt) P.
+
+도니골 노회: 존 킹(John King), 히스기야 제임스 볼치(Hezekiah James Balch) P.
+
+뉴욕 노회: 윌리엄 우드헐(William Woodhull) P.
+
+하노버 노회: 히스기야 볼치(Hezekiah Balch) P.
+
+제2필라델피아 노회: 새뮤얼 이킨(Samuel Eakin) P.
+
+◇ 1771년
+
+뉴캐슬 노회: 존 우드헐(John Woodhull) P., 조사이어 루이스(Josiah Lewis) P.
+
+뉴욕 노회: 알렉산더 밀러(Alexander Miller) P., 올리버 디밍(Oliver Deeming) Y., 조너선 머독(Jonathan Murdock) Y.
+
+도니골 노회: 조지프 레이(Joseph Rhea) 아일랜드에서 영입
+
+◇ 1772년
+
+뉴캐슬 노회: 토머스 리드(Thomas Read), 제임스 윌슨(James Wilson) P., 제임스 앤더슨(James Anderson)
+
+서퍽 노회: 조슈아 하트(Joshua Hart) P.
+
+뉴브런즈윅 노회: 알렉산더 매클레인(Alexander McLean), 윌리엄 솅크(William Schenck) P., 제이컵 밴아트데일런(Jacob Vanartdalen) P.
+
+뉴욕 노회: 암지 루이스(Amzi Lewis) Y.
+
+도니골 노회: 휴 밴스(Hugh Vance) P.
+
+더치스 노회: 벤저민 스트롱(Benjamin Strong) Y., 뉴잉글랜드에서 영입, 이가봇 루이스(Ichabod Lewis) Y., 새뮤얼 밀스(Samuel Mills) Y.
+
+◇ 1773년
+
+도니골 노회: 윌리엄 톰(William Thom), 로버트 휴스(Robert Hughes) 아일랜드에서 영입, 데이비드 매클루어(David McClure) 뉴잉글랜드에서 영입[^선교사들이며, 대회가 영입하지 않았습니다.], 리바이 프리스비(Levi Frisbie) Dart., 뉴잉글랜드에서 영입[^선교사들이며, 대회가 영입하지 않았습니다.]
+
+◇ 1774년
+
+제1필라델피아 노회: 윌리엄 홀링스헤드(William Hollingshead)
+
+뉴캐슬 노회: 토머스 스마이스(Thomas Smyth) P.
+
+하노버 노회: 윌리엄 어윈(William Irwin)
+
+오렌지 노회: 제임스 캠벨(James Campbell) 사우스캐롤라이나에서 영입, 토머스 리스(Thomas Reese) P., 존 심프슨(John Simpson) P., 제임스 에드먼즈(James Edmonds) 사우스캐롤라이나에서 영입
+
+제2필라델피아 노회: 로버트 데이비드슨(Robert Davidson)
+
+◇ 1775년
+
+제1필라델피아 노회: 너새니얼 어빈(Nathaniel Irvin) P., 대니얼 매캘라(Daniel McCalla) P.
+
+서퍽 노회: 존 대븐포트(John Davenport) P.
+
+뉴욕 노회: 마티아스 버넷(Matthias Burnet) P., 조지프 그로버(Joseph Grover) Y.
+
+뉴브런즈윅 노회: 제임스 굴리(James Gourly) 스코틀랜드에서 영입
+
+도니골 노회: 토머스 맥페린(Thomas McPherrin) P., 콜린 맥파카(Colin McFarquhar) 스코틀랜드에서 영입
+
+더치스 노회: 데이비드 클로즈(David Close) Y., 블랙리치 버넷(Blackleech Burnet)
+
+◇ 1776년
+
+제1필라델피아 노회: 이스라엘 에번스(Israel Evans) P., 윌리엄 린(William Linn) P.
+
+뉴브런즈윅 노회: 존 디보(John Debow) P.
+
+도니골 노회: 새뮤얼 두걸(Samuel Dougal), 존 블랙(John Black) P.
+
+제2필라델피아 노회: 휴 맥길(Hugh McGill) 아일랜드에서 영입.
+
+{CO 515}◇ 1777년
+
+제1필라델피아 노회: 로버트 키스(Robert Keith) P.
+
+뉴캐슬 노회: 제임스 파워(James Power) P.
+
+뉴욕 노회: 에버니저 브래드퍼드(Ebenezer Bradford) P.
+
+뉴브런즈윅 노회: 존 워퍼드(John Warford) P.
+
+도니골 노회: 존 맥밀런(John McMillan) P., 존 맥나이트(John McKnight) P.
+
+하노버 노회: 새뮤얼 스탠호프 스미스(Samuel Stanhope Smith) P.
+
+루이스 노회: 에버니저 브룩스(Ebenezer Brooks)
+
+◇ 1778년
+
+뉴캐슬 노회: 제임스 F. 암스트롱(James F. Armstrong) P.
+
+뉴욕 노회: 앤드루 킹(Andrew King) P., 새디어스 도드(Thaddeus Dodd) P.
+
+◇ 1779년
+
+제1필라델피아 노회: 제임스 그리어(James Grier) P., 앤드루 헌터(Andrew Hunter)
+
+◇ 1780년
+
+제1필라델피아 노회: 아이작 키스(Isaac Keith) P.
+
+뉴캐슬 노회: 윌리엄 스미스(William Smith) P.
+
+뉴브런즈윅 노회: 필립 스톡턴(Philip Stockton), 조지 페이투트(George Faitoute) P.
+
+하노버 노회: 존 블레어 스미스(John Blair Smith) P., 케일럽 월리스(Caleb Wallace) P., 새뮤얼 도크(Samuel Doak) P., 에드워드 크로퍼드(Edward Crawford) P., 제임스 매코널(James McConnell) P.
+
+루이스 노회: 존 랭킨(John Rankin), 새뮤얼 맥매스터스(Samuel McMasters)
+
+오렌지 노회: 새뮤얼 매코클(Samuel McCorkle) P., 로버트 아치볼드(Robert Archibald) P.
+
+◇ 1781년
+
+뉴캐슬 노회: 대니얼 존스(Daniel Jones)
+
+뉴욕 노회: 존 졸라인(John Joline) P.
+
+도니골 노회: 데이비드 바드(David Bard) P., 새뮤얼 워(Samuel Waugh) P., 존 린(John Linn) P.
+
+◇ 1782년
+
+오렌지 노회: 토머스 H. 매콜(Thomas H. McCall) P., 제임스 홀(James Hall) P., 토머스 크레이그헤드(Thomas Creaghead) P., 제임스 템플턴(James Templeton) P., 제임스 매크리(James McRee) P., 존 코슨(John Cosson), 대니얼 새처(Daniel Thatcher), 윌리엄 힐(William Hill)
+
+뉴캐슬 노회: 너새니얼 W. 셈플(Nathaniel W. Semple) P., 존 E. 핀리(John E. Finley) P., 제임스 던랩(James Dunlap) P.
+
+도니골 노회: 존 헨더슨(John Henderson) P.
+
+제1필라델피아 노회: 윌리엄 매키 테넌트(William Mackey Tennent) P., 코네티컷에서 영입
+
+◇ 1783년
+
+도니골 노회: 매슈 우즈(Matthew Woods) P., 스티븐 볼치(Stephen Balch) P.
+
+오렌지 노회: 존 힐(John Hill), 데이비드 바(David Barr)
+
+◇ 1784년
+
+제1필라델피아 노회: 시미언 하이드(Simeon Hyde) Y.
+
+오렌지 노회: 프랜시스 커밍스(Francis Cummings), 제임스 프레이저(James Frazier)
+
+◇ 1785년
+
+제1필라델피아 노회: 윌리엄 매크리(William McRee) 아일랜드에서 영입
+
+뉴브런즈윅 노회: 조지프 루(Joseph Rue) P., 피터 윌슨(Peter Wilson) P., 윌리엄 보이드(William Boyd) P., 조지프 클라크(Joseph Clark) P., 조지 러키(George Luckey) P.
+
+도니골 노회: 제임스 존스턴(James Johnston), 매슈 스티븐스(Matthew Stephens) 아일랜드에서 영입
+
+뉴캐슬 노회: 제임스 먼로(James Munro) 스코틀랜드에서 영입.
+
+{CO 516}◇ 1786년
+
+제1필라델피아 노회: 존 존스턴(John Johnston) 아일랜드에서 영입, 윌리엄 피클스(William Pickels) 잉글랜드에서 영입
+
+뉴캐슬 노회: 존 버턴(John Burton)[^그 전해에 스코틀랜드에서 강도사 또는 목사 후보생으로 영입하였습니다.], 새뮤얼 바(Samuel Barr)[^그 전해에 아일랜드에서 강도사로 영입하였습니다.]
+
+서퍽 노회: 조슈아 윌리엄스(Joshua Williams) Y., 네이선 우드헐(Nathan Woodhull) Y.
+
+뉴욕 노회: 존 맥도널드(John McDonald)[^그 전해에 스코틀랜드에서 강도사 또는 목사 후보생으로 영입하였습니다.], 제임스 윌슨(James Wilson) 스코틀랜드에서 영입, 제임스 윌슨 2세(James Wilson, jr.)[^그 전해에 스코틀랜드에서 강도사 또는 목사 후보생으로 영입하였습니다.], 제임스 글래스브룩(James Glassbrook) 잉글랜드에서 영입
+
+뉴브런즈윅 노회: 제임스 뮤어(James Muir) 버뮤다에서 영입
+
+하노버 노회: 윌리엄 그레이엄(William Graham) P., 모지스 호그(Moses Hoge), 새뮤얼 캐릭(Samuel Carrick), 존 몽고메리(John Montgomery) P., 윌리엄 윌슨(William Wilson), 벤저민 어윈(Benjamin Irwin) P., 존 매큐(John McCue), 새뮤얼 섀넌(Samuel Shannon) P., 앤드루 매클루어(Andrew McClure), 제임스 미첼(James Mitchell), 존 D. 블레어(John D. Blair) P., 새뮤얼 휴스턴(Samuel Houston), 애덤 랭킨(Adam Rankin)
+
+오렌지 노회: 제이컵 리크(Jacob Leake)
+
+◇ 1787년
+
+사우스캐롤라이나 노회: 로버트 홀(Robert Hall), 로버트 핀리(Robert Finley), 로버트 메클린(Lobert Mecklin)[^옮긴이: 원서의 ‘Lobert’는 ‘Robert’의 인쇄 잘못으로 보입니다.]
+
+뉴욕 노회: 제임스 톰프슨(James Thompson) 스코틀랜드에서 영입
+
+뉴브런즈윅 노회: 월터 몬티스(Walter Monteith)
+
+필라델피아 노회: 애슈벨 그린(Ashbel Green) P.
+
+칼라일 노회: 찰스 네즈빗(Charles Nesbit) 스코틀랜드에서 영입
+
+◇ 1788년
+
+노스캐롤라이나 노회: 네이선 그리어(Nathan Grier)
+
+서퍽 노회: 노아 웨트모어(Noah Wetmore) Y.(1757년), 에런 울워스(Aaron Woolworth) Y., 뉴잉글랜드에서 영입, 토머스 러셀(Thomas Russel)
+
+뉴욕 노회: 새뮤얼 포드햄(Samuel Fordham)
+
+뉴브런즈윅 노회: 아이라 콘딕트(Ira Condict) P., 에이사 더넘(Asa Dunham)
+
+칼라일 노회: 새뮤얼 윌슨(Samuel Wilson) P., 휴 모리슨(Hugh Morrison)[^그 전해에 아일랜드에서 강도사로 영입하였습니다.], 제임스 스노드그래스(James Snodgrass)
+
+제2부 끝
