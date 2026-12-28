@@ -465,7 +465,7 @@
   },
   "rutherford": {
    "name": "Samuel Rutherford",
-   "desc": "Scottish theologian and commissioner to the Westminster Assembly, known for Lex, Rex and his Letters.",
+   "desc": "Scottish Presbyterian minister at Anwoth, professor of divinity and principal of St Mary's College, St Andrews, and one of the Scottish commissioners to the Westminster Assembly; author of Lex, Rex (1644) and the Letters.",
    "life": "c. 1600–1661"
   },
   "burroughs": {
@@ -1024,7 +1024,9 @@
   "도서 「장로교회법이란 무엇인가」(J. A. 핫지, 1894) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: What is Presbyterian Law? (J. Aspinwall Hodge, 1894), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「조직신학 제1권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. I (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「조직신학 제2권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. II (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「조직신학 제3권」(찰스 핫지, 1873) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. III (Charles Hodge, 1873), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「조직신학 제3권」(찰스 핫지, 1873) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. III (Charles Hodge, 1873), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「법이 왕이다」(새뮤얼 러더퍼드, 1644) 공개: 영어 원문(1843년 재판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Lex, Rex (Samuel Rutherford, 1644), side by side with the English original (1843). Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「바울의 장로정치를 위한 평화롭고 절제된 변론」(새뮤얼 러더퍼드, 1642) 공개: 영어 원문(1642년 초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: A Peaceable and Temperate Plea (Samuel Rutherford, 1642), side by side with the English original (1642). Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2840,6 +2842,30 @@
     "1": "One Chapter at a Time, Vol. 1 (Old Testament I · Genesis–Job)",
     "2": "One Chapter at a Time, Vol. 2 (Old Testament II · Psalms–Malachi)",
     "3": "One Chapter at a Time, Vol. 3 (New Testament)"
+   }
+  },
+  "rutherford/lex-rex": {
+   "title": "Lex, Rex, or The Law and the Prince",
+   "cite_title": "Lex, Rex, or The Law and the Prince",
+   "summary": "Lex, Rex, or The Law and the Prince (1644) by Samuel Rutherford: a reply in forty-four questions to John Maxwell's Sacro-sancta Regum Majestas, arguing from Scripture, natural law and Scots law that royal power comes from God through the people, is bound by law and covenant, and may be lawfully resisted in defensive war. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1843)",
+   "unit": "Question",
+   "units": "questions",
+   "source_short": "1843 edition",
+   "volumes": {
+    "1": "Lex, Rex, or The Law and the Prince"
+   }
+  },
+  "rutherford/peaceable-plea": {
+   "title": "A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland",
+   "cite_title": "A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland",
+   "summary": "A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland (1642) by Samuel Rutherford: a defence in twenty chapters of the presbyterian government of the Church of Scotland against Independents and Separatists, on the power of the keys, the independence of congregations, separation and the authority of synods, ending with a description of the worship and discipline of the Scottish Kirk. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1642)",
+   "unit": "Chapter",
+   "units": "chapters",
+   "source_short": "1642 edition",
+   "volumes": {
+    "1": "A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland"
    }
   }
  },

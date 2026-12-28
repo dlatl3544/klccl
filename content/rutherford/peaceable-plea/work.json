@@ -1,0 +1,72 @@
+{
+ "id": "peaceable-plea",
+ "author": "rutherford",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "바울의 장로정치를 위한 평화롭고 절제된 변론",
+ "cite_title": "바울의 장로정치를 위한 평화롭고 절제된 변론",
+ "orig_lang": "en",
+ "orig_label": "원문 (영어, 1642년 초판)",
+ "unit": "장",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1642년 초판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1642년 초판의 쪽",
+ "summary": "새뮤얼 러더퍼드의 『바울의 장로정치를 위한 평화롭고 절제된 변론』(A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland, 1642년)으로, 천국 열쇠의 권세, 개별 회중의 독립, 분리, 대회와 총회의 정당성을 스무 개의 질문으로 따져 독립파와 분리주의자에 맞서 스코틀랜드 교회의 장로교 정치를 변호하고, 마지막 장에 그 교회의 예배와 권징의 실제를 적은 책입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문(1642년 초판)과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1642년 초판의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1642 edition.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "영어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "바울의 장로정치를 위한 평화롭고 절제된 변론",
+   "from": 1,
+   "to": 23,
+   "co": null,
+   "pdf": "2612281733_러더퍼드의_바울의장로정치변론_AI번역판.pdf",
+   "pdf_pages": 480,
+   "pdf_size": 2388862,
+   "labels": [
+    "헌사",
+    "그리스도인 독자에게",
+    "정오표",
+    "제1장",
+    "제2장",
+    "제3장",
+    "제4장",
+    "제5장",
+    "제6장",
+    "제7장",
+    "제8장",
+    "제9장",
+    "제10장",
+    "제11장",
+    "제12장",
+    "제13장",
+    "제14장",
+    "제15장",
+    "제16장",
+    "제17장",
+    "제18장",
+    "제19장",
+    "제20장"
+   ]
+  }
+ ],
+ "source_note": "영어: Samuel Rutherford, A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland (London: John Bartlet, 1642), EEBO-TCP 전사(A57976)·인터넷 아카이브 스캔본(peapera00ruth). 바탕 자료: HEIMATSUCHE 블로그 「사무엘 루더포드 - 스코틀랜드의 바울적 장로정치를 위한 평화롭고 절제된 변론」(https://heimatsuche.tistory.com/148)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 23,
+   "title": "사무엘 루더포드 - 스코틀랜드의 바울적 장로정치를 위한 평화롭고 절제된 변론",
+   "url": "https://heimatsuche.tistory.com/148"
+  }
+ ]
+}

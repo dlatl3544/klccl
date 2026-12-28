@@ -3529,6 +3529,44 @@
    "pdf": "content/charles-hodge/systematic-theology-3/pdf/*_핫지의_조직신학_3권_하_AI번역판.pdf",
    "part": "하",
    "vol": 3
+  },
+  {
+   "series": "개혁파 고전 · 새뮤얼 러더퍼드",
+   "badge": "1843년 재판",
+   "badge_b": "영어, 1843년 재판",
+   "title": "법이 왕이다",
+   "title_b": [
+    "법이 왕이다"
+   ],
+   "sub": [
+    "저자 서문 · 제1–44문"
+   ],
+   "latin": "Lex, Rex",
+   "author": "새뮤얼 러더퍼드 지음",
+   "source": "영어 저본: Lex, Rex, or The Law and the Prince, London: John Field, 1644; reprinted Edinburgh: Robert Ogle and Oliver & Boyd, 1843.",
+   "author_id": "rutherford",
+   "blurb": "새뮤얼 러더퍼드(1600?–1661)의 『법이 왕이다』입니다. 왕권은 어디서 오며 무엇에 매이는지, 왕과 백성 사이의 언약, 폭정에 맞선 저항과 방어 전쟁의 정당성을 마흔네 개의 질문으로 논하여 존 맥스웰의 『왕의 신성한 위엄』에 답한 책입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/rutherford/lex-rex/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 새뮤얼 러더퍼드",
+   "badge": "1642년 초판",
+   "badge_b": "영어, 1642년 초판",
+   "title": "바울의 장로정치를 위한 평화롭고 절제된 변론",
+   "title_b": [
+    "바울의 장로정치를 위한 평화롭고 절제된 변론"
+   ],
+   "sub": [
+    "헌사 · 독자에게 · 제1–20장"
+   ],
+   "latin": "A Peaceable and Temperate Plea",
+   "author": "새뮤얼 러더퍼드 지음",
+   "source": "영어 저본: A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland, London: John Bartlet, 1642.",
+   "author_id": "rutherford",
+   "blurb": "새뮤얼 러더퍼드(1600?–1661)의 『바울의 장로정치를 위한 평화롭고 절제된 변론』입니다. 천국 열쇠의 권세, 개별 회중의 독립, 분리, 대회와 총회의 정당성을 스무 개의 질문으로 따져 독립파와 분리주의자에 맞서 스코틀랜드 교회의 장로교 정치를 변호하고, 마지막 장에 그 교회의 예배와 권징의 실제를 적은 책입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/rutherford/peaceable-plea/pdf/*.pdf"
   }
  ],
  "authors": {
@@ -3631,6 +3669,11 @@
    "name": "J. A. 핫지",
    "bg": "#2f3a30",
    "line": "#62705f"
+  },
+  "rutherford": {
+   "name": "새뮤얼 러더퍼드",
+   "bg": "#2c3440",
+   "line": "#5f6b7a"
   }
  }
 }
