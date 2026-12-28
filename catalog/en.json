@@ -930,6 +930,7 @@
   }
  },
  "news": {
+  "「시편, 원문에서 읽다」를 열 권으로 다시 나눔: 구절 상세 분석(2–10권)을 시편 다섯 책의 경계에 맞추어 권마다 600쪽 안팎으로 나누고 서술 문장을 다듬음. 9권(107–119편)과 10권(120–150편)을 새로 공개하고, 1권의 [상세] 쪽 표시를 새 권과 쪽에 맞춤(AI 집필판 · 신학 감수 전)": "Psalms, Read from the Original re-divided into ten volumes: the verse-by-verse analysis (vols. 2–10) now follows the five books of the Psalter, about 600 pages per volume, with the prose revised. Volumes 9 (Pss 107–119) and 10 (Pss 120–150) are new, and the [detail] references in volume 1 now point to the new volumes and pages (AI-written edition · not yet theologically reviewed)",
   "총서 「한 장씩, 그리스도께로」 세 권 공개: 성경 66권 1,189장을 한 장씩 읽는 개혁주의 구속사적 성경 읽기 길잡이. 1권 구약 상(창세기~욥기, PDF 768쪽), 2권 구약 하(시편~말라기, PDF 770쪽), 3권 신약(PDF 594쪽). 장마다 해설과 확인 문제, 2027년 1년 1독 날짜, 낭독 영상 QR코드(AI 집필판 · 신학 감수 전)": "Series One Chapter at a Time, toward Christ published in three volumes: a Reformed, redemptive-historical guide for reading the 66 books and 1,189 chapters of the Bible one chapter at a time. Vol. 1, Old Testament I (Genesis–Job, PDF, 768 pages); Vol. 2, Old Testament II (Psalms–Malachi, PDF, 770 pages); Vol. 3, New Testament (PDF, 594 pages). Each chapter has commentary and review questions, its date in the 2027 one-year plan and a QR code to an audio reading (AI-written, not yet theologically reviewed)",
   "총서 「기독교 시편찬송의 역사」 2~4권 공개: 2권 「제네바와 대륙의 개혁교회」(17장, PDF 277쪽), 3권 「영어권의 시편가」(16장, PDF 559쪽), 4권 「현대와 한국」(11장, PDF 337쪽, 20세기 시편찬송 논쟁과 회복 운동, 한국의 시편찬송, 총서의 결론 포함)으로 총서 네 권 완간(AI 집필판 · 신학 감수 전)": "Series A History of Christian Psalmody, Volumes 2–4, published: Vol. 2, Geneva and the Continental Reformed Churches (17 chapters, PDF, 277 pages); Vol. 3, The Psalters of the English-Speaking World (16 chapters, PDF, 559 pages); Vol. 4, The Modern Era and Korea (11 chapters, PDF, 337 pages, covering twentieth-century debates and recovery movements, Korean psalters and the conclusion of the series), completing the four-volume series (AI-written, not yet theologically reviewed)",
   "신조 탭 신설. 첫 문서로 고대 교회 신경 5편(사도신경, 니케아-콘스탄티노플 신경 동방·서방 공인본, 칼케돈 신앙 정의, 아타나시우스 신경)을 Schaff 판 원문과 조항 단위 대역으로 공개": "New Creeds tab. The first documents: five ancient creeds (the Apostles' Creed, the Niceno-Constantinopolitan Creed in its Eastern and Western received forms, the Definition of Chalcedon, and the Athanasian Creed), published article by article alongside the original text in Schaff's edition",
@@ -1610,16 +1611,18 @@
   "klccl/psalms-study": {
    "title": "Psalms, Read from the Original",
    "cite_title": "Psalms, Read from the Original",
-   "summary": "A new Korean translation of all 150 Psalms from the Hebrew (Leningrad Codex), in eight volumes. Volume 1 gives the full translation (v2.8) side by side with the Korean Revised Version and a short overview of each psalm; volumes 2–8 set every verse beside the Septuagint, Jerome's Psalter from the Hebrew, Calvin's Latin text, the KJV, the ASV, and the Korean Revised Version, and compare the commentaries of Calvin, Bucer, Musculus, Kimhi, Dickson, Alexander, and Delitzsch to assess the reading closest to the original and how certain it is. Each volume carries the translation, its change log, and indexes.",
+   "summary": "A new Korean translation of all 150 Psalms from the Hebrew (Leningrad Codex), in ten volumes. Volume 1 gives the full translation (v2.8) side by side with the Korean Revised Version and a short overview of each psalm; volumes 2–10 set every verse beside the Septuagint, Jerome's Psalter from the Hebrew, Calvin's Latin text, the KJV, the ASV, and the Korean Revised Version, and compare the commentaries of Calvin, Bucer, Musculus, Kimhi, Dickson, Alexander, and Delitzsch to assess the reading closest to the original and how certain it is. Each volume carries the translation, its change log, and indexes.",
    "volumes": {
     "1": "Psalms, Read from the Original, vol. 1 (Text and Overviews)",
-    "2": "Psalms, Read from the Original, vol. 2 (Analysis of Psalms 1–20)",
-    "3": "Psalms, Read from the Original, vol. 3 (Analysis of Psalms 21–40)",
-    "4": "Psalms, Read from the Original, vol. 4 (Analysis of Psalms 41–60)",
-    "5": "Psalms, Read from the Original, vol. 5 (Analysis of Psalms 61–80)",
-    "6": "Psalms, Read from the Original, vol. 6 (Analysis of Psalms 81–100)",
-    "7": "Psalms, Read from the Original, vol. 7 (Analysis of Psalms 101–120)",
-    "8": "Psalms, Read from the Original, vol. 8 (Analysis of Psalms 121–150)"
+    "2": "Psalms, Read from the Original, vol. 2 (Analysis of Psalms 1–16)",
+    "3": "Psalms, Read from the Original, vol. 3 (Analysis of Psalms 17–30)",
+    "4": "Psalms, Read from the Original, vol. 4 (Analysis of Psalms 31–41)",
+    "5": "Psalms, Read from the Original, vol. 5 (Analysis of Psalms 42–57)",
+    "6": "Psalms, Read from the Original, vol. 6 (Analysis of Psalms 58–72)",
+    "7": "Psalms, Read from the Original, vol. 7 (Analysis of Psalms 73–89)",
+    "8": "Psalms, Read from the Original, vol. 8 (Analysis of Psalms 90–106)",
+    "9": "Psalms, Read from the Original, vol. 9 (Analysis of Psalms 107–119)",
+    "10": "Psalms, Read from the Original, vol. 10 (Analysis of Psalms 120–150)"
    },
    "source_short": "Study against the Leningrad Codex",
    "unit": "Part",
