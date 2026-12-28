@@ -904,7 +904,7 @@
    }
   },
   "klccl-bible": {
-   "name": "One Chapter at a Time, toward Christ",
+   "name": "Reformed Redemptive-Historical Bible Reading",
    "desc": "A KLCCL guide for reading all 66 books and 1,189 chapters of the Bible one chapter a day over a year, from a Reformed, redemptive-historical perspective. Each chapter has commentary, review questions, its date in the one-year plan and a QR code to an audio reading; published in three A4 volumes.",
    "branches": {
     "reading": {
@@ -2833,16 +2833,16 @@
    }
   },
   "klccl/one-chapter": {
-   "title": "One Chapter at a Time, toward Christ",
-   "cite_title": "One Chapter at a Time, toward Christ",
+   "title": "Reformed Redemptive-Historical Bible Reading",
+   "cite_title": "Reformed Redemptive-Historical Bible Reading",
    "summary": "A Reformed, redemptive-historical guide for reading the 66 books and 1,189 chapters of the Bible one chapter at a time over a year, so that readers grasp God's work of redemption in Christ as one story. Its standard of interpretation is the Reformed theology confessed in the Westminster Standards. Each book opens with a one-page overview and a book introduction (author, date and purpose, historical setting, maps and timelines, structure, redemptive-historical meaning, reading plan). Each chapter has a summary, its redemptive-historical meaning, doctrine and application (Westminster Confession and Shorter Catechism), key verses, five review questions and a reflection question, with its date in the 2027 one-year plan and a QR code to an audio reading. Published in Korean as three A4 PDF volumes (Vol. 1 Genesis–Job, Vol. 2 Psalms–Malachi, Vol. 3 New Testament).",
    "source_short": "Reformed redemptive-historical Bible reading",
    "unit": "Book",
    "units": "books",
    "volumes": {
-    "1": "One Chapter at a Time, Vol. 1 (Old Testament I · Genesis–Job)",
-    "2": "One Chapter at a Time, Vol. 2 (Old Testament II · Psalms–Malachi)",
-    "3": "One Chapter at a Time, Vol. 3 (New Testament)"
+    "1": "Reformed Redemptive-Historical Bible Reading, Vol. 1 (Old Testament I · Genesis–Job)",
+    "2": "Reformed Redemptive-Historical Bible Reading, Vol. 2 (Old Testament II · Psalms–Malachi)",
+    "3": "Reformed Redemptive-Historical Bible Reading, Vol. 3 (New Testament)"
    }
   },
   "rutherford/lex-rex": {
