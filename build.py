@@ -1327,7 +1327,7 @@ def 신조쪽():
 PSALTER_DIR = 뿌리 / "content" / "psalter" / "genevan"
 PSALTER = (json.loads((PSALTER_DIR / "psalter.json").read_text(encoding="utf-8"))["psalms"]
            if (PSALTER_DIR / "psalter.json").exists() else [])
-# 낱장 악보 PDF는 Dropbox 공유 링크로 낸다: pdf_links.json = {"ps001": "https://…&raw=1", …}
+# 낱장 악보 PDF는 Dropbox 공유 링크로 낸다: pdf_links.json = {"ps001": "https://…&dl=1", …}
 # 원본 PDF와 MusicXML은 PC의 G_시편찬송\G001_제네바시편가_악보\G001_20_원고 에만 둔다
 PSALTER_PDF = (json.loads((PSALTER_DIR / "pdf_links.json").read_text(encoding="utf-8"))
                if (PSALTER_DIR / "pdf_links.json").exists() else {})
