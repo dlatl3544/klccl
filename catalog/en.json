@@ -1026,7 +1026,8 @@
   "도서 「조직신학 제2권」(찰스 핫지, 1872) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. II (Charles Hodge, 1872), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「조직신학 제3권」(찰스 핫지, 1873) 공개: 영어 원문과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Systematic Theology, Vol. III (Charles Hodge, 1873), side by side with the English original. Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
   "도서 「법이 왕이다」(새뮤얼 러더퍼드, 1644) 공개: 영어 원문(1843년 재판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: Lex, Rex (Samuel Rutherford, 1644), side by side with the English original (1843). Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
-  "도서 「바울의 장로정치를 위한 평화롭고 절제된 변론」(새뮤얼 러더퍼드, 1642) 공개: 영어 원문(1642년 초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: A Peaceable and Temperate Plea (Samuel Rutherford, 1642), side by side with the English original (1642). Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
+  "도서 「바울의 장로정치를 위한 평화롭고 절제된 변론」(새뮤얼 러더퍼드, 1642) 공개: 영어 원문(1642년 초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: A Peaceable and Temperate Plea (Samuel Rutherford, 1642), side by side with the English original (1642). Re-edited against the original from AI translation material published on the HEIMATSUCHE blog",
+  "도서 「노회의 정당한 권리」(새뮤얼 러더퍼드, 1644) 공개: 영어 원문(1644년 초판)과 나란히. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 원문과 대조해 다시 편집함": "Book: The Due Right of Presbyteries (Samuel Rutherford, 1644), side by side with the English original (1644). Re-edited against the original from AI translation material published on the HEIMATSUCHE blog"
  },
  "works": {
   "ecumenical/ancient-creeds": {
@@ -2866,6 +2867,18 @@
    "source_short": "1642 edition",
    "volumes": {
     "1": "A Peaceable and Temperate Plea for Pauls Presbyterie in Scotland"
+   }
+  },
+  "rutherford/due-right": {
+   "title": "The Due Right of Presbyteries",
+   "cite_title": "The Due Right of Presbyteries",
+   "summary": "The Due Right of Presbyteries (1644) by Samuel Rutherford: a defence of the presbyterian government of the Church of Scotland that follows the New England Congregationalists' Way of the Churches of Christ in New England, examining the power of the keys, the church covenant, the election and ordination of officers, the membership of the visible church and the synod of Acts 15, and the power of the magistrate in church matters. Re-edited by KLCCL against the English original from AI translation material published on the HEIMATSUCHE blog.",
+   "orig_label": "Original (English, 1644)",
+   "unit": "Section",
+   "units": "sections",
+   "source_short": "1644 edition",
+   "volumes": {
+    "1": "The Due Right of Presbyteries"
    }
   }
  },

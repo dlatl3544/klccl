@@ -3567,6 +3567,48 @@
    "blurb": "새뮤얼 러더퍼드(1600?–1661)의 『바울의 장로정치를 위한 평화롭고 절제된 변론』입니다. 천국 열쇠의 권세, 개별 회중의 독립, 분리, 대회와 총회의 정당성을 스무 개의 질문으로 따져 독립파와 분리주의자에 맞서 스코틀랜드 교회의 장로교 정치를 변호하고, 마지막 장에 그 교회의 예배와 권징의 실제를 적은 책입니다.",
    "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
    "pdf": "content/rutherford/peaceable-plea/pdf/*.pdf"
+  },
+  {
+   "series": "개혁파 고전 · 새뮤얼 러더퍼드",
+   "badge": "1644년 초판 · 상",
+   "badge_b": "영어, 1644년 초판",
+   "title": "노회의 정당한 권리",
+   "title_b": [
+    "노회의 정당한 권리"
+   ],
+   "sub": [
+    "헌사 · 독자에게 · 제1장 제1절–제10장 제10절",
+    "원서 1–484쪽"
+   ],
+   "latin": "The Due Right of Presbyteries",
+   "author": "새뮤얼 러더퍼드 지음",
+   "source": "영어 저본: The Due Right of Presbyteries, London: E. Griffin for Richard Whittaker and Andrew Crook, 1644.",
+   "author_id": "rutherford",
+   "blurb": "새뮤얼 러더퍼드(1600?–1661)의 『노회의 정당한 권리』입니다. 뉴잉글랜드 회중파의 『뉴잉글랜드 그리스도 교회의 방식』을 따라가며 천국 열쇠의 권세, 교회 언약, 직분자의 선출과 임직, 가시적 교회의 지체, 사도행전 15장의 대회를 따져 스코틀랜드 교회의 장로교 정치를 변호하고, 교회 일에서 위정자와 군주의 권세까지 다룬 책입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/rutherford/due-right/pdf/*_러더퍼드의_노회의정당한권리_상_AI번역판.pdf",
+   "part": "상"
+  },
+  {
+   "series": "개혁파 고전 · 새뮤얼 러더퍼드",
+   "badge": "1644년 초판 · 하",
+   "badge_b": "영어, 1644년 초판",
+   "title": "노회의 정당한 권리",
+   "title_b": [
+    "노회의 정당한 권리"
+   ],
+   "sub": [
+    "제4장 제5절–제7장 제1절",
+    "원서 185–468쪽(둘째 매김)"
+   ],
+   "latin": "The Due Right of Presbyteries",
+   "author": "새뮤얼 러더퍼드 지음",
+   "source": "영어 저본: The Due Right of Presbyteries, London: E. Griffin for Richard Whittaker and Andrew Crook, 1644.",
+   "author_id": "rutherford",
+   "blurb": "새뮤얼 러더퍼드(1600?–1661)의 『노회의 정당한 권리』입니다. 뉴잉글랜드 회중파의 『뉴잉글랜드 그리스도 교회의 방식』을 따라가며 천국 열쇠의 권세, 교회 언약, 직분자의 선출과 임직, 가시적 교회의 지체, 사도행전 15장의 대회를 따져 스코틀랜드 교회의 장로교 정치를 변호하고, 교회 일에서 위정자와 군주의 권세까지 다룬 책입니다.",
+   "translator": "AI 번역(HEIMATSUCHE 블로그 공개 AI 번역 자료 · KLCCL 재편집) · 신학 감수 전",
+   "pdf": "content/rutherford/due-right/pdf/*_러더퍼드의_노회의정당한권리_하_AI번역판.pdf",
+   "part": "하"
   }
  ],
  "authors": {

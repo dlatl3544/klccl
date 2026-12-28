@@ -1,0 +1,82 @@
+{
+ "id": "due-right",
+ "author": "rutherford",
+ "series": "reformed",
+ "branch": "treatises",
+ "title": "노회의 정당한 권리",
+ "cite_title": "노회의 정당한 권리",
+ "orig_lang": "en",
+ "orig_label": "원문 (영어, 1644년 초판)",
+ "unit": "장",
+ "co": [],
+ "bible": [],
+ "source": "book",
+ "source_short": "1644년 초판",
+ "page_prefix": "원서 ",
+ "page_prefix_en": "p. ",
+ "page_suffix": "쪽",
+ "check_label": "1644년 초판의 쪽",
+ "summary": "새뮤얼 러더퍼드의 『노회의 정당한 권리』(The Due Right of Presbyteries, 1644년)으로, 뉴잉글랜드 회중파의 『뉴잉글랜드 그리스도 교회의 방식』을 따라가며 천국 열쇠의 권세, 교회 언약, 직분자의 선출과 임직, 가시적 교회의 지체, 사도행전 15장의 대회를 따져 스코틀랜드 교회의 장로교 정치를 변호하고, 교회 일에서 위정자와 군주의 권세까지 다룬 책입니다. HEIMATSUCHE 블로그에 공개된 AI 번역 자료를 바탕으로 KLCCL이 영어 원문(1644년 초판)과 대조해 다시 편집했습니다.",
+ "notice": "AI로 옮긴 번역입니다. HEIMATSUCHE 블로그(heimatsuche.tistory.com)에 공개된 AI 번역 자료를 바탕으로 KLCCL이 원문과 대조해 다시 편집했습니다. 신학 감수를 거치지 않았으니, 인용할 때는 1644년 초판의 해당 쪽을 확인해 주십시오.",
+ "notice_en": "This is an AI translation, re-edited by KLCCL against the original from AI translation material published on the HEIMATSUCHE blog (heimatsuche.tistory.com). It has not been theologically reviewed; when quoting, please check the page of the 1644 edition.",
+ "translated_offline": "",
+ "missing": "",
+ "genre": "treatises",
+ "lang": "영어",
+ "volumes": [
+  {
+   "no": 1,
+   "title": "노회의 정당한 권리 상",
+   "from": 1,
+   "to": 13,
+   "co": null,
+   "pdf": "2612282333_러더퍼드의_노회의정당한권리_상_AI번역판.pdf",
+   "pdf_pages": 691,
+   "part": "상",
+   "pdf_size": 3089910,
+   "labels": [
+    "헌사",
+    "독자에게",
+    "정오표",
+    "제1장 제1절 명제 1",
+    "제2장 제2절 명제",
+    "제3장 제3절 질문 4",
+    "제4장 제4절 질문 5",
+    "제5장 제5절 명제 3 질문 6",
+    "제6장 제6절",
+    "제7장 제7절",
+    "제8장 제8절",
+    "제9장 제9절",
+    "제10장 제10절"
+   ]
+  },
+  {
+   "no": 1,
+   "title": "노회의 정당한 권리 하",
+   "from": 14,
+   "to": 19,
+   "co": null,
+   "pdf": "2612282333_러더퍼드의_노회의정당한권리_하_AI번역판.pdf",
+   "pdf_pages": 416,
+   "part": "하",
+   "pdf_size": 2091004,
+   "labels": [
+    "제4장 제5절",
+    "제4장 제6절",
+    "제5장 제1·2절",
+    "제6장 제1절",
+    "제6장 제5절",
+    "제7장 제1절"
+   ]
+  }
+ ],
+ "source_note": "영어: Samuel Rutherford, The Due Right of Presbyteries (London: E. Griffin for Richard Whittaker and Andrew Crook, 1644), EEBO-TCP 전사(A57969)·인터넷 아카이브 스캔본(duerightofpresby00ruth). 바탕 자료: HEIMATSUCHE 블로그 「사무엘 루더포드 - 노회의 정당한 권리」(https://heimatsuche.tistory.com/147)",
+ "base_sources": [
+  {
+   "from": 1,
+   "to": 19,
+   "title": "사무엘 루더포드 - 노회의 정당한 권리",
+   "url": "https://heimatsuche.tistory.com/147"
+  }
+ ]
+}
